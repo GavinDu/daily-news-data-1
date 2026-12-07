@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-07T08:25:38Z",
+    "collection_window_start": "2026-12-06T08:25:38Z",
+    "collection_window_end": "2026-12-07T08:25:38Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 0,
+    "unique_dedup_keys": 0,
+    "source_status": {
+      "reuters": {
+        "status": "partial_access",
+        "details": "Recent headlines and syndicated Reuters coverage surfaced, but no record had both a verified canonical Reuters URL and exact publication timestamp suitable for admission to this window."
+      },
+      "tradingview_news": {
+        "status": "partial_access",
+        "details": "Live feed surfaced current headlines with relative-age labels; exact publication timestamps and complete article metadata were not available for qualifying records."
+      },
+      "unusual_whales": {
+        "status": "partial_access",
+        "details": "Public newsroom page was accessible, but available dated entries were stale or lacked exact publication timestamps within the declared window; the requested feed endpoint was not independently verified."
+      }
+    },
+    "validation": {
+      "json_schema": "PASS",
+      "schema_dialect": "Draft 2020-12",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "overall": "provisional"
+    },
+    "limitations": [
+      "No event met all timestamp, canonical URL, source attribution, and in-window verification requirements.",
+      "Target of 100 events not met; zero records admitted rather than extrapolating timestamps.",
+      "Canonical Pydantic NewsEvent model was not available for validation.",
+      "Source coverage was incomplete across Reuters, TradingView News, and Unusual Whales."
+    ]
+  },
+  "events": []
+}
