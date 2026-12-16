@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T20:58:53Z",
+    "collection_window_start": "2025-12-31T00:00:00Z",
+    "collection_window_end": "2025-12-31T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "accessed",
+        "verified_event_count": 1,
+        "notes": "One Reuters story with a date-matched publication timestamp was verified; displayed U.S. Eastern time normalized to UTC."
+      },
+      "TradingView": {
+        "status": "not_verified",
+        "verified_event_count": 0,
+        "notes": "No additional separately timestamp-verifiable unique event confirmed for this date."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Required envelope/event fields, timestamp window, event type, numeric ranges, and dedup-key uniqueness checked structurally; canonical RFA Pydantic validation not run."
+    },
+    "limitations": [
+      "Only one verified story collected; 100 is a target, not a quota.",
+      "TradingView and Unusual Whales historical coverage not independently verified for this date.",
+      "Displayed Reuters publication times normalized from U.S. Eastern time to UTC."
+    ]
+  },
+  "events": [
+    {
+      "id": "reuters-2025-12-31-wall-street-final-session-2025-lower",
+      "published_at": "2025-12-31T19:18:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/wall-street-ends-year-s-final-session-lower-but-ends-2025-with-big-annual-gains-ce7e59d8de80f324",
+      "headline": "Wall Street ends year's final session lower but ends 2025 with big annual gains",
+      "summary": "U.S. stocks fell in the final session of 2025, extending a short losing streak, but the major indexes still recorded strong double-digit annual gains. Technology and energy shares slipped, while investors looked ahead to Federal Reserve policy and the possibility of further rate reductions in 2026.",
+      "entities": [
+        "SPX",
+        "DJI",
+        "IXIC",
+        "NVDA",
+        "GOOGL",
+        "MU"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.22,
+      "severity": 0.48,
+      "reliability": 0.93,
+      "dedup_key": "reuters|2025-12-31|wall-street-final-session-lower-annual-gains",
+      "fetched_at": "2026-12-16T20:58:53Z"
+    }
+  ]
+}
