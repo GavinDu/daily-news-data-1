@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:58:00Z",
+    "collection_window_start": "2026-03-05T00:00:00Z",
+    "collection_window_end": "2026-03-06T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication date and UTC day could be established.",
+      "TradingView": "No additional independently timestamp-verified unique rows retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks cover required fields, UTC timestamps, day boundaries, uniqueness, allowed event types, numeric ranges and HTTPS URLs. Canonical NewsEvent Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "Partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "No additional independently timestamp-verified unique public rows from TradingView or Unusual Whales were retained.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "stocks-fall-iran-war-oil-rally-bond-selloff",
+      "published_at": "2026-03-05T15:20:00Z",
+      "source": "Reuters",
+      "url": "https://ca.marketscreener.com/news/wall-street-sees-early-drop-as-iran-war-drives-bond-selloff-ce7e5fdbda8eff20",
+      "headline": "U.S. and European stocks fall as Iran war drives oil rally and bond selloff",
+      "summary": "Equity indexes fell while government bonds sold off and the U.S. dollar strengthened as oil prices surged on supply fears amid intensifying conflict. Investors worried that disrupted energy shipments could raise inflation and delay Federal Reserve rate cuts.",
+      "entities": [
+        "S&P 500",
+        "STOXX 600",
+        "U.S. Treasury",
+        "U.S. dollar",
+        "Brent crude",
+        "WTI",
+        "Federal Reserve"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.68,
+      "severity": 0.9,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-03-05|stocks-fall-iran-war-oil-rally-bond-selloff",
+      "fetched_at": "2026-12-16T23:58:00Z"
+    },
+    {
+      "id": "wall-street-lower-oil-spike-inflation-fed",
+      "published_at": "2026-03-05T20:12:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-investors-weigh-middle-east-war-fallout-4542978",
+      "headline": "Wall Street closes lower as oil spike revives inflation concerns",
+      "summary": "U.S. stocks ended lower as the Middle East conflict pushed crude prices sharply higher and raised concerns about inflation and the Federal Reserve's ability to cut rates. Traders focused on the risk that disruption around the Strait of Hormuz could prolong the energy shock.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "WTI",
+        "Brent crude",
+        "Federal Reserve",
+        "Strait of Hormuz"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.66,
+      "severity": 0.91,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-05|wall-street-lower-oil-spike-inflation-fed",
+      "fetched_at": "2026-12-16T23:58:00Z"
+    }
+  ]
+}
