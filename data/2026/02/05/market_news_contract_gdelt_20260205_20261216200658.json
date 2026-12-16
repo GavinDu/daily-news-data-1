@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:06:58Z",
+    "collection_window_start": "2026-02-05T00:00:00Z",
+    "collection_window_end": "2026-02-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 197 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-02-05-budget-borrowing-casts-a-shadow-on-monetary-transmission-the",
+      "published_at": "2026-02-05T00:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/budget-borrowing-casts-a-shadow-on-monetary-transmission/article70592772.ece",
+      "headline": "Budget borrowing casts a shadow on monetary transmission - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.11,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "hindu-businessline|2026-02-05|budget-borrowing-casts-a-shadow-on-monetary-transmission-the-hindubusinessline"
+    },
+    {
+      "id": "hindu-businessline-2026-02-05-share-market-today-live-updates-5-february-2026-stock-to-buy",
+      "published_at": "2026-02-05T01:13:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/share-market-nifty-sensex-live-updates-5-february-2026/article70592728.ece",
+      "headline": "Share Market Today Live Updates 5 February 2026: Stock to buy today: IOCL (₹172.75) – BUY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "hindu-businessline|2026-02-05|share-market-today-live-updates-5-february-2026-stock-to-buy-today-iocl-172-75-b"
+    },
+    {
+      "id": "morningstar-2026-02-05-emea-morning-briefing-ecb-and-boe-rate-decisions-in-focus",
+      "published_at": "2026-02-05T05:19:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260205103/emea-morning-briefing-ecb-and-boe-rate-decisions-in-focus",
+      "headline": "EMEA Morning Briefing: ECB and BOE Rate Decisions in Focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.014,
+      "severity": 0.553,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "morningstar|2026-02-05|emea-morning-briefing-ecb-and-boe-rate-decisions-in-focus"
+    },
+    {
+      "id": "benzinga-2026-02-05-american-superconductor-amsc-stock-surges-over-22-after-hour",
+      "published_at": "2026-02-05T07:23:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/02/50401692/american-superconductor-amsc-stock-surges-over-22-after-hours-heres-why",
+      "headline": "American Superconductor (AMSC) Stock Surges Over 22% After Hours — Here's Why - American Superconductor (NASDAQ:AMSC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMSC",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.014,
+      "severity": 0.453,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "benzinga|2026-02-05|american-superconductor-amsc-stock-surges-over-22-after-hours-here-s-why-america"
+    },
+    {
+      "id": "bbc-2026-02-05-bank-hints-at-rate-cuts-but-don-t-expect-covid-era-mortgage-",
+      "published_at": "2026-02-05T14:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/czdq9gzdq5qo",
+      "headline": "Bank hints at rate cuts, but don't expect Covid-era mortgage deals",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.214,
+      "severity": 0.403,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "bbc|2026-02-05|bank-hints-at-rate-cuts-but-don-t-expect-covid-era-mortgage-deals"
+    },
+    {
+      "id": "yahoo-finance-2026-02-05-a-year-in-which-the-major-central-banks-part-ways",
+      "published_at": "2026-02-05T15:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/major-central-banks-part-ways-152054840.html",
+      "headline": "A year in which the major central banks part ways",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "yahoo-finance|2026-02-05|a-year-in-which-the-major-central-banks-part-ways"
+    },
+    {
+      "id": "fortune-2026-02-05-trump-is-giving-the-u-s-economy-a-65-billion-tax-refund-shot",
+      "published_at": "2026-02-05T15:23:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/05/trump-tax-refund-obbba-income-consumer-spending-refund-projection-bank-of-america/",
+      "headline": "Trump is giving the U.S. economy a $65 billion tax-refund shot in the arm, BofA says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.026,
+      "severity": 0.356,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "fortune|2026-02-05|trump-is-giving-the-u-s-economy-a-65-billion-tax-refund-shot-in-the-arm-bofa-say"
+    },
+    {
+      "id": "yahoo-finance-2026-02-05-bitcoin-price-sinks-below-67-000-after-bessent-says-the-us-g",
+      "published_at": "2026-02-05T15:36:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bitcoin-price-sinks-below-67000-after-bessent-says-the-us-government-cant-tell-banks-to-bail-out-crypto-022333428.html",
+      "headline": "Bitcoin price sinks below $67,000 after Bessent says the US government can't tell banks to bail out crypto",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.223,
+      "severity": 0.506,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "yahoo-finance|2026-02-05|bitcoin-price-sinks-below-67-000-after-bessent-says-the-us-government-can-t-tell"
+    },
+    {
+      "id": "yahoo-finance-2026-02-05-when-will-mortgage-rates-go-down-insights-as-rates-remain-st",
+      "published_at": "2026-02-05T17:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/when-will-mortgage-rates-go-down-insights-as-rates-remain-stagnant-190610093.html",
+      "headline": "When will mortgage rates go down? Insights as rates remain stagnant.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "yahoo-finance|2026-02-05|when-will-mortgage-rates-go-down-insights-as-rates-remain-stagnant"
+    },
+    {
+      "id": "yahoo-finance-2026-02-05-wall-street-drops-sharply-as-google-s-alphabet-drags-down-st",
+      "published_at": "2026-02-05T17:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/wall-street-drops-sharply-googles-173121313.html",
+      "headline": "Wall Street drops sharply as Google's Alphabet drags down stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.146,
+      "severity": 0.486,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "yahoo-finance|2026-02-05|wall-street-drops-sharply-as-google-s-alphabet-drags-down-stocks"
+    },
+    {
+      "id": "coindesk-2026-02-05-u-s-treasury-s-bessent-calls-out-crypto-nihilists-resisting-",
+      "published_at": "2026-02-05T17:40:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/02/05/u-s-treasury-s-bessent-calls-out-crypto-nihilists-resisting-market-structure-bill",
+      "headline": "U.S. Treasury's Bessent calls out crypto 'nihilists' resisting market structure bill",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.04,
+      "severity": 0.56,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "coindesk|2026-02-05|u-s-treasury-s-bessent-calls-out-crypto-nihilists-resisting-market-structure-bil"
+    },
+    {
+      "id": "abc-australia-2026-02-05-jim-chalmers-s-appetite-for-economic-reform-is-about-to-be-t",
+      "published_at": "2026-02-05T19:05:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-06/jim-chalmers-inflation-interest-rates-economy-federal-budget/106294832",
+      "headline": "Jim Chalmers's appetite for economic reform is about to be tested",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.081,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "abc-australia|2026-02-05|jim-chalmers-s-appetite-for-economic-reform-is-about-to-be-tested"
+    },
+    {
+      "id": "benzinga-2026-02-05-the-software-crypto-trade-is-crumbling-could-strategy-be-for",
+      "published_at": "2026-02-05T19:17:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/02/50426872/the-software-crypto-link-trade-could-strategy-be-forced-to-sell-bitcoin",
+      "headline": "The Software-Crypto Trade Is Crumbling – Could Strategy Be Forced to Dump Bitcoin? - BitMine Immersion (AMEX:BMNR)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BMNR",
+        "BTC"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.124,
+      "severity": 0.481,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "benzinga|2026-02-05|the-software-crypto-trade-is-crumbling-could-strategy-be-forced-to-dump-bitcoin"
+    },
+    {
+      "id": "globe-and-mail-2026-02-05-lightspeed-gets-cool-investor-reception-to-latest-earnings-b",
+      "published_at": "2026-02-05T21:15:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-lightspeed-commerce-third-quarter-2026-results-earnings/",
+      "headline": "Lightspeed gets cool investor reception to latest earnings beat amid broad software market jitters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "globe-and-mail|2026-02-05|lightspeed-gets-cool-investor-reception-to-latest-earnings-beat-amid-broad-softw"
+    },
+    {
+      "id": "globe-and-mail-2026-02-05-yes-your-credit-card-debt-affects-your-mortgage-qualificatio",
+      "published_at": "2026-02-05T21:40:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-credit-card-debt-affects-mortgage-qualification/",
+      "headline": "Yes, your credit card debt affects your mortgage qualification. Here's by how much",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.051,
+      "severity": 0.363,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:06:58Z",
+      "dedup_key": "globe-and-mail|2026-02-05|yes-your-credit-card-debt-affects-your-mortgage-qualification-here-s-by-how-much"
+    }
+  ]
+}

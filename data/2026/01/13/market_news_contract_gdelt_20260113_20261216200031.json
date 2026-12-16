@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:00:31Z",
+    "collection_window_start": "2026-01-13T00:00:00Z",
+    "collection_window_end": "2026-01-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 92 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-01-13-former-fed-chairs-treasury-chiefs-condemn-trump-admin-s-powe",
+      "published_at": "2026-01-13T01:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/former-fed-chairs-treasury-chiefs-174537127.html",
+      "headline": "Former Fed chairs, Treasury chiefs condemn Trump admin's Powell probe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.416,
+      "severity": 0.654,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "yahoo-finance|2026-01-13|former-fed-chairs-treasury-chiefs-condemn-trump-admin-s-powell-probe"
+    },
+    {
+      "id": "fortune-2026-01-13-current-refi-mortgage-rates-jan-13-2026",
+      "published_at": "2026-01-13T08:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-01-13-2026/",
+      "headline": "Current refi mortgage rates: Jan. 13, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "fortune|2026-01-13|current-refi-mortgage-rates-jan-13-2026"
+    },
+    {
+      "id": "bbc-2026-01-13-jerome-powell-world-central-bank-chiefs-declare-support-for-",
+      "published_at": "2026-01-13T10:53:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c041dp0z95yo",
+      "headline": "Jerome Powell: World central bank chiefs declare support for US Fed chair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.093,
+      "severity": 0.573,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "bbc|2026-01-13|jerome-powell-world-central-bank-chiefs-declare-support-for-us-fed-chair"
+    },
+    {
+      "id": "abc-australia-2026-01-13-international-central-bankers-throw-support-behind-us-federa",
+      "published_at": "2026-01-13T11:34:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-13/bank-chiefs-support-us-federal-reserve-chair-jerome-powell/106226728",
+      "headline": "International central bankers throw support behind US Federal Reserve chair Jerome Powell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.01,
+      "severity": 0.552,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "abc-australia|2026-01-13|international-central-bankers-throw-support-behind-us-federal-reserve-chair-jero"
+    },
+    {
+      "id": "cnbc-2026-01-13-cpi-inflation-report-december-2026",
+      "published_at": "2026-01-13T13:31:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/13/cpi-inflation-report-december-2026.html",
+      "headline": "CPI inflation report December 2026:",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.049,
+      "severity": 0.562,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "cnbc|2026-01-13|cpi-inflation-report-december-2026"
+    },
+    {
+      "id": "forbes-2026-01-13-consumer-prices-on-the-rise-as-inflation-remains-high",
+      "published_at": "2026-01-13T13:44:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/tylerroush/2026/01/13/inflation-stays-the-same-but-consumer-prices-tick-upward/",
+      "headline": "Consumer Prices On The Rise—As Inflation Remains High",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "forbes|2026-01-13|consumer-prices-on-the-rise-as-inflation-remains-high"
+    },
+    {
+      "id": "globe-and-mail-2026-01-13-u-s-inflation-eases-to-2-7-in-december-remains-higher-than-f",
+      "published_at": "2026-01-13T13:48:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/international-business/article-us-consumer-prices-inflation-december-2025/",
+      "headline": "U.S. inflation eases to 2.7% in December, remains higher than Fed's target",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.21,
+      "severity": 0.603,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "globe-and-mail|2026-01-13|u-s-inflation-eases-to-2-7-in-december-remains-higher-than-fed-s-target"
+    },
+    {
+      "id": "globe-and-mail-2026-01-13-ready-steady-gold-safety-bid-adds-fuel-to-cenbank-fire",
+      "published_at": "2026-01-13T14:05:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-ready-steady-gold-safety-bid-adds-fuel-to-cenbank-fire/",
+      "headline": "Ready, steady gold! Safety bid adds fuel to cenbank fire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.148,
+      "severity": 0.487,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "globe-and-mail|2026-01-13|ready-steady-gold-safety-bid-adds-fuel-to-cenbank-fire"
+    },
+    {
+      "id": "morningstar-2026-01-13-december-cpi-inflation-comes-in-as-forecast-at-a-2-7-annual-",
+      "published_at": "2026-01-13T14:10:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/economy/december-cpi-inflation-comes-forecast-27-annual-rate",
+      "headline": "December CPI Inflation Comes in as Forecast at a 2.7% Annual Rate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.013,
+      "severity": 0.553,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "morningstar|2026-01-13|december-cpi-inflation-comes-in-as-forecast-at-a-2-7-annual-rate"
+    },
+    {
+      "id": "forbes-2026-01-13-silver-hits-new-high-price-tuesday-as-gold-steadies-amid-fed",
+      "published_at": "2026-01-13T14:34:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/conormurray/2026/01/13/silver-hits-new-high-of-88-as-gold-price-steadies/",
+      "headline": "Silver Hits New High Price Tuesday As Gold Steadies Amid Fed Investigation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.098,
+      "severity": 0.674,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "forbes|2026-01-13|silver-hits-new-high-price-tuesday-as-gold-steadies-amid-fed-investigation"
+    },
+    {
+      "id": "yahoo-finance-2026-01-13-gold-and-silver-hit-record-on-inflation-data-fed-criminal-pr",
+      "published_at": "2026-01-13T15:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/gold-steadies-surging-worries-over-234106356.html",
+      "headline": "Gold and Silver Hit Record on Inflation Data, Fed Criminal Probe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.329,
+      "severity": 0.732,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "yahoo-finance|2026-01-13|gold-and-silver-hit-record-on-inflation-data-fed-criminal-probe"
+    },
+    {
+      "id": "yahoo-finance-2026-01-13-8-strategies-for-getting-the-lowest-mortgage-rate-possible-i",
+      "published_at": "2026-01-13T15:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/8-strategies-for-getting-the-lowest-mortgage-rate-possible-in-2026-224601956.html",
+      "headline": "8 strategies for getting the lowest mortgage rate possible in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.077,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "yahoo-finance|2026-01-13|8-strategies-for-getting-the-lowest-mortgage-rate-possible-in-2026"
+    },
+    {
+      "id": "forbes-2026-01-13-echoing-trump-microsoft-promises-limit-on-data-center-electr",
+      "published_at": "2026-01-13T15:46:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/zacharyfolk/2026/01/13/microsoft-promises-limit-on-data-center-electricity-costs-following-trump-pledge/",
+      "headline": "Echoing Trump Microsoft Promises Limit On Data Center Electricity and Water Costs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSFT"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.011,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "forbes|2026-01-13|echoing-trump-microsoft-promises-limit-on-data-center-electricity-and-water-cost"
+    },
+    {
+      "id": "yahoo-finance-2026-01-13-factbox-how-independence-came-to-be-standard-for-global-cent",
+      "published_at": "2026-01-13T17:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/factbox-independence-came-standard-global-173429613.html",
+      "headline": "Factbox-How independence came to be standard for global central banks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.182,
+      "severity": 0.395,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "yahoo-finance|2026-01-13|factbox-how-independence-came-to-be-standard-for-global-central-banks"
+    },
+    {
+      "id": "straits-times-2026-01-13-trump-touts-economic-record-during-detroit-trip-seeking-to-e",
+      "published_at": "2026-01-13T21:30:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/trump-touts-economic-record-during-detroit-trip-seeking-to-ease-voter-anxieties",
+      "headline": "Trump touts economic record during Detroit trip, seeking to ease voter anxieties",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.092,
+      "severity": 0.373,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:00:31Z",
+      "dedup_key": "straits-times|2026-01-13|trump-touts-economic-record-during-detroit-trip-seeking-to-ease-voter-anxieties"
+    }
+  ]
+}

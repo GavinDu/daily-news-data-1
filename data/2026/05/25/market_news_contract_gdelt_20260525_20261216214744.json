@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:47:44Z",
+    "collection_window_start": "2026-05-25T00:00:00Z",
+    "collection_window_end": "2026-05-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 143 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "coindesk-2026-05-25-bitcoin-options-are-coming-to-nadaq-here-s-what-it-means-for",
+      "published_at": "2026-05-25T05:56:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/05/25/bitcoin-options-are-coming-to-nadaq-here-s-what-it-means-for-you",
+      "headline": "Bitcoin options are coming to Nadaq. Here's what it means for you.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.012,
+      "severity": 0.453,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "coindesk|2026-05-25|bitcoin-options-are-coming-to-nadaq-here-s-what-it-means-for-you"
+    },
+    {
+      "id": "hindu-businessline-2026-05-25-oil-marketing-companies-rally-hpcl-shares-climb-nearly-6",
+      "published_at": "2026-05-25T05:59:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/oil-marketing-companies-rally-hpcl-shares-climb-nearly-6/article71019983.ece",
+      "headline": "Oil marketing companies rally; HPCL shares climb nearly 6%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.371,
+      "severity": 0.443,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "hindu-businessline|2026-05-25|oil-marketing-companies-rally-hpcl-shares-climb-nearly-6"
+    },
+    {
+      "id": "coindesk-2026-05-25-what-next-as-bitcoin-btc-and-asian-equities-cheer-oil-price-",
+      "published_at": "2026-05-25T07:11:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/05/25/bitcoin-trades-above-usd77-000-as-oil-s-5-slide-pushes-asian-equities-higher",
+      "headline": "What next as bitcoin (BTC) and Asian equities cheer oil price slide?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.271,
+      "severity": 0.518,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "coindesk|2026-05-25|what-next-as-bitcoin-btc-and-asian-equities-cheer-oil-price-slide"
+    },
+    {
+      "id": "hindu-businessline-2026-05-25-pvt-banks-likely-to-outperform-govt-banks-in-earnings-growth",
+      "published_at": "2026-05-25T08:15:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/pvt-banks-likely-to-outperform-govt-banks-in-earnings-growth-over-next-2-years-report/article71020316.ece",
+      "headline": "Pvt banks likely to outperform govt banks in earnings growth over next 2 years: Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.335,
+      "severity": 0.434,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "hindu-businessline|2026-05-25|pvt-banks-likely-to-outperform-govt-banks-in-earnings-growth-over-next-2-years-r"
+    },
+    {
+      "id": "globe-and-mail-2026-05-25-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-05-25T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1483/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.023,
+      "severity": 0.356,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "globe-and-mail|2026-05-25|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "globe-and-mail-2026-05-25-premarket-global-stocks-rise-oil-drops-on-u-s-iran-peace-dea",
+      "published_at": "2026-05-25T09:03:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-rise-oil-drops-on-us-iran-peace-deal-optimism/",
+      "headline": "Premarket: Global stocks rise, oil drops on U.S.-Iran peace deal optimism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.426,
+      "severity": 0.456,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "globe-and-mail|2026-05-25|premarket-global-stocks-rise-oil-drops-on-u-s-iran-peace-deal-optimism"
+    },
+    {
+      "id": "business-insider-2026-05-25-how-i-paid-off-150-000-in-student-loan-debt-in-16-months-sac",
+      "published_at": "2026-05-25T09:05:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/how-paid-150000-student-loan-debt-16-months-sacrifices-2026-5",
+      "headline": "How I Paid Off $150,000 in Student Loan Debt in 16 Months; Sacrifices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.03,
+      "severity": 0.357,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "business-insider|2026-05-25|how-i-paid-off-150-000-in-student-loan-debt-in-16-months-sacrifices"
+    },
+    {
+      "id": "business-insider-2026-05-25-economy-to-see-negative-growth-shock-sticky-inflation-jpmorg",
+      "published_at": "2026-05-25T09:20:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/us-economy-outlook-growth-shock-gdp-oil-inflation-jpmorgan-2026-5",
+      "headline": "Economy to See Negative Growth Shock, Sticky Inflation, JPMorgan Warns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.008,
+      "severity": 0.452,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "business-insider|2026-05-25|economy-to-see-negative-growth-shock-sticky-inflation-jpmorgan-warns"
+    },
+    {
+      "id": "motley-fool-2026-05-25-should-an-aging-america-make-you-buy-more-bonds-or-fewer-her",
+      "published_at": "2026-05-25T12:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/25/should-an-aging-america-make-you-buy-more-bonds-or/?source=iedfolrf0000001",
+      "headline": "Should an Aging America Make You Buy More Bonds or Fewer? Here Is What the Research Says.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.05,
+      "severity": 0.362,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "motley-fool|2026-05-25|should-an-aging-america-make-you-buy-more-bonds-or-fewer-here-is-what-the-resear"
+    },
+    {
+      "id": "yahoo-finance-2026-05-25-vig-investors-watch-the-10-year-treasury-yield-this-week-4-7",
+      "published_at": "2026-05-25T13:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/vig-investors-watch-10-treasury-133019681.html",
+      "headline": "VIG Investors: Watch the 10-Year Treasury Yield This Week—4.75% Is the Danger Line",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.036,
+      "severity": 0.559,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "yahoo-finance|2026-05-25|vig-investors-watch-the-10-year-treasury-yield-this-week-4-75-is-the-danger-line"
+    },
+    {
+      "id": "forbes-2026-05-25-who-won-the-xi-trump-summit",
+      "published_at": "2026-05-25T16:22:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/georgecalhoun/2026/05/25/who-won-the-xitrump-summit/",
+      "headline": "Who Won The Xi/Trump Summit?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.152,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "forbes|2026-05-25|who-won-the-xi-trump-summit"
+    },
+    {
+      "id": "yahoo-finance-2026-05-25-us-stock-futures-gain-as-crude-oil-drops-on-iran-markets-wra",
+      "published_at": "2026-05-25T17:02:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-gain-crude-170202219.html",
+      "headline": "US Stock Futures Gain as Crude Oil Drops on Iran: Markets Wrap",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.262,
+      "severity": 0.515,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "yahoo-finance|2026-05-25|us-stock-futures-gain-as-crude-oil-drops-on-iran-markets-wrap"
+    },
+    {
+      "id": "forbes-2026-05-25-what-treasury-bonds-yields-are-telling-you-right-now",
+      "published_at": "2026-05-25T17:18:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/eriksherman/2026/05/25/what-treasury-bonds-yields-are-telling-you-right-now/",
+      "headline": "What Treasury Bonds Yields Are Telling You Right Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.016,
+      "severity": 0.554,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "forbes|2026-05-25|what-treasury-bonds-yields-are-telling-you-right-now"
+    },
+    {
+      "id": "motley-fool-2026-05-25-market-crash-2-stocks-i-d-buy-without-hesitation",
+      "published_at": "2026-05-25T17:26:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/25/market-crash-2-stocks-id-buy-without-hesitation/",
+      "headline": "Market Crash: 2 Stocks I'd Buy Without Hesitation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.286,
+      "severity": 0.421,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "motley-fool|2026-05-25|market-crash-2-stocks-i-d-buy-without-hesitation"
+    },
+    {
+      "id": "yahoo-finance-2026-05-25-transcat-trns-q2-2026-earnings-transcript",
+      "published_at": "2026-05-25T19:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/transcat-trns-q2-2026-earnings-192053616.html",
+      "headline": "Transcat (TRNS) Q2 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.055,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:44Z",
+      "dedup_key": "yahoo-finance|2026-05-25|transcat-trns-q2-2026-earnings-transcript"
+    }
+  ]
+}

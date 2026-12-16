@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:40:28Z",
+    "collection_window_start": "2026-04-24T00:00:00Z",
+    "collection_window_end": "2026-04-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 145 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-04-24-stocks-to-trade-raja-venkatraman-recommends-3-stocks-for-24-",
+      "published_at": "2026-04-24T01:02:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-trade-raja-venkatraman-nifty-sensex-praj-industries-mankind-pharma-cams-11776991767132.html",
+      "headline": "Stocks to trade: Raja Venkatraman recommends 3 stocks for 24 April",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "mint|2026-04-24|stocks-to-trade-raja-venkatraman-recommends-3-stocks-for-24-april"
+    },
+    {
+      "id": "mint-2026-04-24-mint-quick-edit-oil-above-100-makes-the-job-of-india-s-monet",
+      "published_at": "2026-04-24T01:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/mint-quick-edit-crude-oil-100-india-monetary-policy-goldilocks-economy-gulf-war-iran-hormuz-11776967098966.html",
+      "headline": "Mint Quick Edit | Oil above $100 makes the job of India's monetary policymakers hard to envy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "mint|2026-04-24|mint-quick-edit-oil-above-100-makes-the-job-of-india-s-monetary-policymakers-har"
+    },
+    {
+      "id": "morningstar-2026-04-24-dow-jones-top-markets-headlines-at-1-am-et-investors-worries",
+      "published_at": "2026-04-24T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260424560/dow-jones-top-markets-headlines-at-1-am-et-investors-worries-for-softwares-future-middle-easts-present-weigh-on-stocks-japan",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Investors' Worries for Software's Future, Middle East's Present, Weigh on Stocks | Japan ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.225,
+      "severity": 0.506,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "morningstar|2026-04-24|dow-jones-top-markets-headlines-at-1-am-et-investors-worries-for-software-s-futu"
+    },
+    {
+      "id": "morningstar-2026-04-24-dow-jones-top-company-headlines-at-1-am-et-tsmc-shares-rise-",
+      "published_at": "2026-04-24T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260424559/dow-jones-top-company-headlines-at-1-am-et-tsmc-shares-rise-after-taiwan-eases-limits-on-funds-investments-ackmans",
+      "headline": "Dow Jones Top Company Headlines at 1 AM ET: TSMC Shares Rise After Taiwan Eases Limits on Funds' Investments | Ackman's ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSM",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.25,
+      "severity": 0.512,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "morningstar|2026-04-24|dow-jones-top-company-headlines-at-1-am-et-tsmc-shares-rise-after-taiwan-eases-l"
+    },
+    {
+      "id": "morningstar-2026-04-24-european-midday-briefing-middle-east-uncertainty-keeps-inves",
+      "published_at": "2026-04-24T09:21:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202604242843/european-midday-briefing-middle-east-uncertainty-keeps-investors-cautious",
+      "headline": "European Midday Briefing: Middle East Uncertainty Keeps Investors Cautious",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.181,
+      "severity": 0.395,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "morningstar|2026-04-24|european-midday-briefing-middle-east-uncertainty-keeps-investors-cautious"
+    },
+    {
+      "id": "motley-fool-2026-04-24-meet-the-under-the-radar-growth-stock-crushing-the-s-p-500-t",
+      "published_at": "2026-04-24T11:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/24/meet-growth-stock-crushing-sp-500-nasdaq-dow-2026/?source=iedfolrf0000001",
+      "headline": "Meet the Under-the-Radar Growth Stock Crushing the S&P 500, the Nasdaq-100, and the Dow Jones in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.256,
+      "severity": 0.514,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "motley-fool|2026-04-24|meet-the-under-the-radar-growth-stock-crushing-the-s-p-500-the-nasdaq-100-and-th"
+    },
+    {
+      "id": "motley-fool-2026-04-24-fed-chair-nominee-kevin-warsh-just-said-9-words-that-should-",
+      "published_at": "2026-04-24T11:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/24/fed-chair-kevin-warsh-9-words-wall-street-worried/?source=iedfolrf0000001",
+      "headline": "Fed Chair Nominee Kevin Warsh Just Said 9 Words That Should Have Wall Street Worried",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.015,
+      "severity": 0.554,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "motley-fool|2026-04-24|fed-chair-nominee-kevin-warsh-just-said-9-words-that-should-have-wall-street-wor"
+    },
+    {
+      "id": "motley-fool-2026-04-24-ae-red-holdings-just-sold-2-7-million-redwire-shares-for-28-",
+      "published_at": "2026-04-24T11:11:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/04/24/director-sells-rdw-274m-shares-for-284-million/?source=iedfolrf0000001",
+      "headline": "AE Red Holdings Just sold 2.7 Million Redwire Shares for $28.4 Million -- Should You Drop the Space and Defense Stock?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "motley-fool|2026-04-24|ae-red-holdings-just-sold-2-7-million-redwire-shares-for-28-4-million-should-you"
+    },
+    {
+      "id": "fortune-2026-04-24-pirro-drops-powell-probe-but-vows-to-restart-probe-should-th",
+      "published_at": "2026-04-24T14:59:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/04/24/doj-drops-powell-probe-trump-tom-tillis-senator-kevin-warsh-confirmation/",
+      "headline": "Pirro drops Powell probe but vows to restart probe 'should the facts warrant doing so'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.673,
+      "severity": 0.518,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "fortune|2026-04-24|pirro-drops-powell-probe-but-vows-to-restart-probe-should-the-facts-warrant-doin"
+    },
+    {
+      "id": "morningstar-2026-04-24-investors-may-be-ignoring-big-market-disruptions-is-there-ri",
+      "published_at": "2026-04-24T15:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/investors-may-be-ignoring-big-market-disruptions-is-there-risk-rebuff",
+      "headline": "Investors May Be Ignoring Big Market Disruptions. Is There Risk to the Rebuff?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.322,
+      "severity": 0.43,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "morningstar|2026-04-24|investors-may-be-ignoring-big-market-disruptions-is-there-risk-to-the-rebuff"
+    },
+    {
+      "id": "seeking-alpha-2026-04-24-bets-jump-on-powell-leaving-fed-governor-role-after-doj-drop",
+      "published_at": "2026-04-24T15:28:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4579454-bets-jump-on-powell-leaving-fed-governor-role-after-doj-drops-probe",
+      "headline": "Bets jump on Powell leaving Fed governor role after DOJ drops probe (US2Y:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "seeking-alpha|2026-04-24|bets-jump-on-powell-leaving-fed-governor-role-after-doj-drops-probe-us2y"
+    },
+    {
+      "id": "yahoo-finance-2026-04-24-earnings-live-updates-intel-stock-soars-procter-gamble-stock",
+      "published_at": "2026-04-24T15:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/earnings-live-updates-intel-stock-soars-procter--gamble-stock-rises-104416504.html",
+      "headline": "Earnings live updates: Intel stock soars, Procter & Gamble stock rises",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "INTC"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.11,
+      "severity": 0.477,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "yahoo-finance|2026-04-24|earnings-live-updates-intel-stock-soars-procter-gamble-stock-rises"
+    },
+    {
+      "id": "yahoo-finance-2026-04-24-exxon-stock-and-chevron-stock-are-up-20-ytd-why-the-long-oil",
+      "published_at": "2026-04-24T17:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/sectors/energy/articles/exxon-chevron-20-ytd-why-171357518.html",
+      "headline": "Exxon Stock and Chevron Stock Are Up 20%+ YTD – Why the Long Oil Trade Is Stalling Out",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "XOM",
+        "CVX"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.142,
+      "severity": 0.485,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "yahoo-finance|2026-04-24|exxon-stock-and-chevron-stock-are-up-20-ytd-why-the-long-oil-trade-is-stalling-o"
+    },
+    {
+      "id": "yahoo-finance-2026-04-24-president-takes-victory-pose-as-us-stocks-soar-to-fresh-all-",
+      "published_at": "2026-04-24T17:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/president-takes-victory-pose-us-172500383.html",
+      "headline": "President takes victory pose as US stocks soar to fresh all-time highs amid war, oil shocks, inflation: 'Trust in Trump'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.229,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "yahoo-finance|2026-04-24|president-takes-victory-pose-as-us-stocks-soar-to-fresh-all-time-highs-amid-war"
+    },
+    {
+      "id": "dw-2026-04-24-zelenskyy-visits-saudi-arabia-putin-weighs-g20-attendance",
+      "published_at": "2026-04-24T17:37:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ukraine-zelenskyy-visits-saudi-arabia-putin-weighs-g20-attendance/a-76928614",
+      "headline": "Zelenskyy visits Saudi Arabia, Putin weighs G20 attendance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:40:28Z",
+      "dedup_key": "dw|2026-04-24|zelenskyy-visits-saudi-arabia-putin-weighs-g20-attendance"
+    }
+  ]
+}

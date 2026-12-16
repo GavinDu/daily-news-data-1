@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:47:12Z",
+    "collection_window_start": "2026-05-21T00:00:00Z",
+    "collection_window_end": "2026-05-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 126 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-05-21-walmart-wmt-earnings-q1-2027",
+      "published_at": "2026-05-21T04:01:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/21/walmart-wmt-earnings-q1-2027.html",
+      "headline": "Walmart (WMT) earnings Q1 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "WMT"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.052,
+      "severity": 0.463,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "cnbc|2026-05-21|walmart-wmt-earnings-q1-2027"
+    },
+    {
+      "id": "al-jazeera-2026-05-21-the-economic-shock-of-the-iran-war-will-hit-the-world-in-fou",
+      "published_at": "2026-05-21T09:02:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/opinions/2026/5/21/the-crises-caused-by-the-iran-war-will-hit-the-world-in-four-waves",
+      "headline": "The economic shock of the Iran war will hit the world in four waves",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.304,
+      "severity": 0.426,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "al-jazeera|2026-05-21|the-economic-shock-of-the-iran-war-will-hit-the-world-in-four-waves"
+    },
+    {
+      "id": "coindesk-2026-05-21-a-crypto-whale-has-made-a-224-000-bet-that-xrp-s-price-stays",
+      "published_at": "2026-05-21T09:34:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/05/21/a-massive-xrp-trade-is-betting-prices-gravitate-to-usd1-40-until-the-end-of-june",
+      "headline": "A crypto whale has made a $224,000 bet that XRP's price stays perfectly flat through June",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "coindesk|2026-05-21|a-crypto-whale-has-made-a-224-000-bet-that-xrp-s-price-stays-perfectly-flat-thro"
+    },
+    {
+      "id": "motley-fool-2026-05-21-what-a-kevin-warsh-led-fed-could-mean-for-the-big-bank-stock",
+      "published_at": "2026-05-21T11:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/21/what-a-kevin-warsh-led-fed-could-mean-for-the-big/?source=iedfolrf0000001",
+      "headline": "What a Kevin Warsh-Led Fed Could Mean for the Big Bank Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.089,
+      "severity": 0.572,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "motley-fool|2026-05-21|what-a-kevin-warsh-led-fed-could-mean-for-the-big-bank-stocks"
+    },
+    {
+      "id": "globe-and-mail-2026-05-21-can-wall-street-boom-soothe-workers-pain-the-globe-and-mail",
+      "published_at": "2026-05-21T13:05:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-can-wall-street-boom-soothe-workers-pain/",
+      "headline": "Can Wall Street boom soothe workers' pain? - The Globe and Mail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.032,
+      "severity": 0.358,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "globe-and-mail|2026-05-21|can-wall-street-boom-soothe-workers-pain-the-globe-and-mail"
+    },
+    {
+      "id": "yahoo-finance-2026-05-21-bitcoin-miner-stocks-rise-after-nvidia-s-blockbuster-earning",
+      "published_at": "2026-05-21T13:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bitcoin-miner-stocks-rise-nvidia-131700161.html",
+      "headline": "Bitcoin Miner Stocks Rise After Nvidia's Blockbuster Earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "BTC"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.294,
+      "severity": 0.523,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "yahoo-finance|2026-05-21|bitcoin-miner-stocks-rise-after-nvidia-s-blockbuster-earnings"
+    },
+    {
+      "id": "fortune-2026-05-21-current-price-of-ethereum-for-may-21-2026",
+      "published_at": "2026-05-21T13:17:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-ethereum-05-21-2026/",
+      "headline": "Current price of Ethereum for May 21, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.03,
+      "severity": 0.457,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "fortune|2026-05-21|current-price-of-ethereum-for-may-21-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-05-21-boe-s-taylor-sees-less-risk-of-inflation-persistence-than-in",
+      "published_at": "2026-05-21T13:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/boes-taylor-sees-less-risk-132132323.html",
+      "headline": "BoE's Taylor sees less risk of inflation persistence than in 2022",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.422,
+      "severity": 0.455,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "yahoo-finance|2026-05-21|boe-s-taylor-sees-less-risk-of-inflation-persistence-than-in-2022"
+    },
+    {
+      "id": "globe-and-mail-2026-05-21-u-s-yields-slip-after-unemployment-data-surprises-to-the-ups",
+      "published_at": "2026-05-21T13:26:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-us-yields-slip-after-unemployment-data-surprises-to-the-upside/",
+      "headline": "U.S. yields slip after unemployment data surprises to the upside",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.075,
+      "severity": 0.369,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "globe-and-mail|2026-05-21|u-s-yields-slip-after-unemployment-data-surprises-to-the-upside"
+    },
+    {
+      "id": "al-jazeera-2026-05-21-what-s-trump-s-anti-weaponisation-fund-and-why-are-legal-exp",
+      "published_at": "2026-05-21T13:28:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/21/whats-trumps-anti-weaponisation-fund-and-why-are-legal-experts-alarmed",
+      "headline": "What's Trump's 'anti-weaponisation fund' and why are legal experts alarmed? | Crime News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.293,
+      "severity": 0.423,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "al-jazeera|2026-05-21|what-s-trump-s-anti-weaponisation-fund-and-why-are-legal-experts-alarmed-crime-n"
+    },
+    {
+      "id": "yahoo-finance-2026-05-21-jamie-dimon-warns-rates-could-rise-far-above-current-levels",
+      "published_at": "2026-05-21T13:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/jamie-dimon-warns-rates-could-133154876.html",
+      "headline": "Jamie Dimon Warns Rates Could Rise Far Above Current Levels",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.092,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "yahoo-finance|2026-05-21|jamie-dimon-warns-rates-could-rise-far-above-current-levels"
+    },
+    {
+      "id": "yahoo-finance-2026-05-21-stock-market-today-dow-s-p-500-nasdaq-fall-as-oil-prices-ris",
+      "published_at": "2026-05-21T13:40:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/live/stock-market-today-dow-sp-500-nasdaq-fall-as-oil-prices-rise-on-iran-peace-talk-doubts-232311176.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq fall as oil prices rise on Iran peace talk doubts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.138,
+      "severity": 0.484,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "yahoo-finance|2026-05-21|stock-market-today-dow-s-p-500-nasdaq-fall-as-oil-prices-rise-on-iran-peace-talk"
+    },
+    {
+      "id": "cnbc-2026-05-21-strategy-s-michael-saylor-says-tokenization-will-let-investo",
+      "published_at": "2026-05-21T14:48:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/21/strategys-michael-saylor-says-tokenization-will-let-investors-shop-for-yield.html",
+      "headline": "Strategy's Michael Saylor says tokenization will let investors 'shop' for yield",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.12,
+      "severity": 0.38,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "cnbc|2026-05-21|strategy-s-michael-saylor-says-tokenization-will-let-investors-shop-for-yield"
+    },
+    {
+      "id": "seeking-alpha-2026-05-21-lightspeed-stock-slides-after-q4-earnings-disappoint-guidanc",
+      "published_at": "2026-05-21T15:30:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4595893-lightspeed-stock-slides-after-q4-earnings-disappoint-guidance-underwhelms",
+      "headline": "Lightspeed stock slides after Q4 earnings disappoint, guidance underwhelms (LSPD:NYSE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.167,
+      "severity": 0.392,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "seeking-alpha|2026-05-21|lightspeed-stock-slides-after-q4-earnings-disappoint-guidance-underwhelms-lspd-n"
+    },
+    {
+      "id": "morningstar-2026-05-21-dow-jones-top-markets-headlines-at-1-pm-et-oil-prices-surge-",
+      "published_at": "2026-05-21T17:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202605219107/dow-jones-top-markets-headlines-at-1-pm-et-oil-prices-surge-on-report-that-iran-wont-give-up-its-enriched-uranium-stockpile-global",
+      "headline": "Dow Jones Top Markets Headlines at 1 PM ET: Oil Prices Surge on Report That Iran Won't Give Up Its Enriched Uranium Stockpile | Global ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.036,
+      "severity": 0.459,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:47:12Z",
+      "dedup_key": "morningstar|2026-05-21|dow-jones-top-markets-headlines-at-1-pm-et-oil-prices-surge-on-report-that-iran"
+    }
+  ]
+}

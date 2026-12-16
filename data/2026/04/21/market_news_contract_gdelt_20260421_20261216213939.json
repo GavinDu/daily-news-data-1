@@ -1,0 +1,287 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:39:39Z",
+    "collection_window_start": "2026-04-21T00:00:00Z",
+    "collection_window_end": "2026-04-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 165 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "business-insider-2026-04-21-a-day-in-the-life-of-robert-rosenkranz-of-delphi-capital-man",
+      "published_at": "2026-04-21T09:05:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/day-in-the-life-robert-rosenkranz-delphi-capital-power-hours-2026-4",
+      "headline": "A Day in the Life of Robert Rosenkranz of Delphi Capital Management",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.053,
+      "severity": 0.363,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "business-insider|2026-04-21|a-day-in-the-life-of-robert-rosenkranz-of-delphi-capital-management"
+    },
+    {
+      "id": "morningstar-2026-04-21-the-blue-sky-scenario-that-could-take-the-s-p-500-to-8-000-b",
+      "published_at": "2026-04-21T11:25:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026042137/the-blue-sky-scenario-that-could-take-the-sp-500-to-8000-by-years-end-according-to-jpmorgan",
+      "headline": "The 'blue sky' scenario that could take the S&P 500 to 8,000 by year's end, according to JPMorgan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM",
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.016,
+      "severity": 0.454,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "morningstar|2026-04-21|the-blue-sky-scenario-that-could-take-the-s-p-500-to-8-000-by-year-s-end-accordi"
+    },
+    {
+      "id": "cnbc-2026-04-21-latin-america-bulls-undeterred-by-trump-s-policy",
+      "published_at": "2026-04-21T12:29:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/21/latin-america-trump-emerging-markets-brazil-cuba.html",
+      "headline": "Latin America bulls undeterred by Trump's policy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.055,
+      "severity": 0.364,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "cnbc|2026-04-21|latin-america-bulls-undeterred-by-trump-s-policy"
+    },
+    {
+      "id": "globe-and-mail-2026-04-21-with-60-40-losing-its-lustre-investors-turn-to-private-marke",
+      "published_at": "2026-04-21T13:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-with-60-40-losing-its-lustre-investors-turn-to-private-market/",
+      "headline": "With 60-40 losing its lustre, investors turn to private-market strategies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.104,
+      "severity": 0.376,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "globe-and-mail|2026-04-21|with-60-40-losing-its-lustre-investors-turn-to-private-market-strategies"
+    },
+    {
+      "id": "yahoo-finance-2026-04-21-oracle-s-new-cfo-got-26m-in-stock-after-layoffs-employee-thi",
+      "published_at": "2026-04-21T15:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oracles-cfo-got-26m-stock-152100326.html",
+      "headline": "Oracle's new CFO got $26M in stock after layoffs. Employee thinks 'algorithm' targeted workers with stock options first",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.067,
+      "severity": 0.467,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "yahoo-finance|2026-04-21|oracle-s-new-cfo-got-26m-in-stock-after-layoffs-employee-thinks-algorithm-target"
+    },
+    {
+      "id": "yahoo-finance-2026-04-21-kevin-warsh-testifies-that-the-fed-will-remain-strictly-inde",
+      "published_at": "2026-04-21T15:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/kevin-warsh-set-testify-fed-135330512.html",
+      "headline": "Kevin Warsh testifies that the Fed will remain \"strictly independent\"",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.081,
+      "severity": 0.57,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "yahoo-finance|2026-04-21|kevin-warsh-testifies-that-the-fed-will-remain-strictly-independent"
+    },
+    {
+      "id": "yahoo-finance-2026-04-21-brown-brown-bro-q4-2025-earnings-transcript",
+      "published_at": "2026-04-21T17:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/brown-brown-bro-q4-2025-172512747.html",
+      "headline": "Brown & Brown (BRO) Q4 2025 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.062,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "yahoo-finance|2026-04-21|brown-brown-bro-q4-2025-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-04-21-beacon-financial-bbt-q4-2025-earnings-transcript",
+      "published_at": "2026-04-21T19:13:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/21/beacon-financial-bbt-q4-2025-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Beacon Financial (BBT) Q4 2025 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.04,
+      "severity": 0.36,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "motley-fool|2026-04-21|beacon-financial-bbt-q4-2025-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-04-21-bok-financial-bokf-q1-2026-earnings-transcript",
+      "published_at": "2026-04-21T19:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/21/bok-financial-bokf-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "BOK Financial (BOKF) Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.113,
+      "severity": 0.378,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "motley-fool|2026-04-21|bok-financial-bokf-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "business-insider-2026-04-21-3-takeaways-from-fed-nominee-warsh-on-ai-and-fomc-independen",
+      "published_at": "2026-04-21T19:15:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/fed-nominee-kevin-warsh-confirmation-hearing-takeaways-ai-fomc-independence-2026-4",
+      "headline": "3 Takeaways From Fed Nominee Warsh on AI and FOMC Independence",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.02,
+      "severity": 0.555,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "business-insider|2026-04-21|3-takeaways-from-fed-nominee-warsh-on-ai-and-fomc-independence"
+    },
+    {
+      "id": "motley-fool-2026-04-21-rbb-bancorp-rbb-q1-2026-earnings-transcript",
+      "published_at": "2026-04-21T19:17:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/21/rbb-bancorp-rbb-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Rbb Bancorp (RBB) Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.095,
+      "severity": 0.374,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "motley-fool|2026-04-21|rbb-bancorp-rbb-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-04-21-fnb-fnb-q4-2025-earnings-call-transcript",
+      "published_at": "2026-04-21T19:21:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/21/fnb-fnb-q4-2025-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "FNB (FNB) Q4 2025 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.108,
+      "severity": 0.377,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "motley-fool|2026-04-21|fnb-fnb-q4-2025-earnings-call-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-04-21-warsh-says-he-made-no-rate-cut-promises-to-trump",
+      "published_at": "2026-04-21T19:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/warsh-says-made-no-rate-192421082.html",
+      "headline": "Warsh says he made no rate-cut promises to Trump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.365,
+      "severity": 0.441,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "yahoo-finance|2026-04-21|warsh-says-he-made-no-rate-cut-promises-to-trump"
+    },
+    {
+      "id": "business-insider-2026-04-21-recession-risk-is-rising-significantly-but-us-can-still-avoi",
+      "published_at": "2026-04-21T19:28:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/mark-zandi-recession-risk-high-economy-tariffs-ai-jobs-2026-4",
+      "headline": "Recession Risk Is 'Rising Significantly,' but US Can Still Avoid It: Mark Zandi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.674,
+      "severity": 0.518,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "business-insider|2026-04-21|recession-risk-is-rising-significantly-but-us-can-still-avoid-it-mark-zandi"
+    },
+    {
+      "id": "cnbc-2026-04-21-how-warsh-can-give-trump-rate-cuts-keep-fed-independent-and-",
+      "published_at": "2026-04-21T19:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/21/how-warsh-can-give-trump-rate-cuts-keep-fed-independent-and-make-the-market-happy.html",
+      "headline": "How Warsh can give Trump rate cuts, keep Fed independent, and make the market happy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.078,
+      "severity": 0.57,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:39:39Z",
+      "dedup_key": "cnbc|2026-04-21|how-warsh-can-give-trump-rate-cuts-keep-fed-independent-and-make-the-market-happ"
+    }
+  ]
+}

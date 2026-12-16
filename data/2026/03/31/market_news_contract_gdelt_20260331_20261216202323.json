@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:23:23Z",
+    "collection_window_start": "2026-03-31T00:00:00Z",
+    "collection_window_end": "2026-03-31T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 159 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-03-31-mideast-war-tempers-malaysia-central-bank-s-outlook-for-econ",
+      "published_at": "2026-03-31T02:42:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026033011037/mideast-war-tempers-malaysia-central-banks-outlook-for-economy-in-2026",
+      "headline": "Mideast War Tempers Malaysia Central Bank's Outlook for Economy in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "morningstar|2026-03-31|mideast-war-tempers-malaysia-central-bank-s-outlook-for-economy-in-2026"
+    },
+    {
+      "id": "dw-2026-03-31-iran-war-eu-calls-tehran-to-discuss-strait-of-hormuz",
+      "published_at": "2026-03-31T02:44:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/iran-war-eu-calls-tehran-to-discuss-strait-of-hormuz/live-76600314",
+      "headline": "Iran war: EU calls Tehran to discuss Strait of Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.137,
+      "severity": 0.384,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "dw|2026-03-31|iran-war-eu-calls-tehran-to-discuss-strait-of-hormuz"
+    },
+    {
+      "id": "morningstar-2026-03-31-dow-jones-top-markets-headlines-at-11-pm-et-trump-tells-aide",
+      "published_at": "2026-03-31T03:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026033011096/dow-jones-top-markets-headlines-at-11-pm-et-trump-tells-aides-hes-willing-to-end-war-without-reopening-hormuz-stock",
+      "headline": "Dow Jones Top Markets Headlines at 11 PM ET: Trump Tells Aides He's Willing to End War Without Reopening Hormuz | Stock ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.186,
+      "severity": 0.496,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "morningstar|2026-03-31|dow-jones-top-markets-headlines-at-11-pm-et-trump-tells-aides-he-s-willing-to-en"
+    },
+    {
+      "id": "yahoo-finance-2026-03-31-caterpillar-thermon-enpro-methode-electronics-and-mobileye-s",
+      "published_at": "2026-03-31T03:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-thermon-enpro-methode-electronics-031818428.html",
+      "headline": "Caterpillar, Thermon, Enpro, Methode Electronics, and Mobileye Shares Plummet, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.242,
+      "severity": 0.41,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "yahoo-finance|2026-03-31|caterpillar-thermon-enpro-methode-electronics-and-mobileye-shares-plummet-what-y"
+    },
+    {
+      "id": "motley-fool-2026-03-31-11-retirement-rules-that-no-longer-apply-in-2026-and-beyond",
+      "published_at": "2026-03-31T08:44:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/retirement/2026/03/31/11-retirement-rules-that-no-longer-apply-in-2026-a/?source=iedfolrf0000001",
+      "headline": "11 Retirement Rules That No Longer Apply in 2026 and Beyond",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "motley-fool|2026-03-31|11-retirement-rules-that-no-longer-apply-in-2026-and-beyond"
+    },
+    {
+      "id": "yahoo-finance-2026-03-31-nearly-half-of-americans-fear-a-total-economic-collapse-here",
+      "published_at": "2026-03-31T11:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/nearly-half-americans-fear-total-113000391.html",
+      "headline": "Nearly half of Americans fear a total economic collapse — here's what that would actually mean for you",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.734,
+      "severity": 0.533,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "yahoo-finance|2026-03-31|nearly-half-of-americans-fear-a-total-economic-collapse-here-s-what-that-would-a"
+    },
+    {
+      "id": "yahoo-finance-2026-03-31-stock-market-today-dow-s-p-500-nasdaq-rise-after-trump-indic",
+      "published_at": "2026-03-31T13:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-after-trump-indicates-flexibility-on-hormuz-230141609.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq rise after Trump indicates flexibility on Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.173,
+      "severity": 0.493,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "yahoo-finance|2026-03-31|stock-market-today-dow-s-p-500-nasdaq-rise-after-trump-indicates-flexibility-on"
+    },
+    {
+      "id": "motley-fool-2026-03-31-the-market-knocked-this-dividend-stock-down-13-i-m-not-compl",
+      "published_at": "2026-03-31T14:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/31/the-market-knocked-this-dividend-stock-down-13/?source=iedfolrf0000001",
+      "headline": "The Market Knocked This Dividend Stock Down 13%. I'm Not Complaining, I'm Buying.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.067,
+      "severity": 0.367,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "motley-fool|2026-03-31|the-market-knocked-this-dividend-stock-down-13-i-m-not-complaining-i-m-buying"
+    },
+    {
+      "id": "benzinga-2026-03-31-snap-stock-rises-tuesday-after-activist-investor-irenic-push",
+      "published_at": "2026-03-31T15:25:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51573167/snap-stock-rises-tuesday-after-activist-investor-irenic-pushes-value-unlocking-plan",
+      "headline": "Snap Stock Rises Tuesday After Activist Investor Irenic Pushes Value-Unlocking Plan - Snap (NYSE:SNAP)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SNAP"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.329,
+      "severity": 0.532,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "benzinga|2026-03-31|snap-stock-rises-tuesday-after-activist-investor-irenic-pushes-value-unlocking-p"
+    },
+    {
+      "id": "yahoo-finance-2026-03-31-goldman-sees-5-400-gold-after-selloff",
+      "published_at": "2026-03-31T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/goldman-sees-5-400-gold-153117176.html",
+      "headline": "Goldman Sees $5,400 Gold After Selloff",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS",
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.395,
+      "severity": 0.549,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "yahoo-finance|2026-03-31|goldman-sees-5-400-gold-after-selloff"
+    },
+    {
+      "id": "forbes-2026-03-31-japanese-yen-is-losing-safe-haven-status-in-a-time-of-crisis",
+      "published_at": "2026-03-31T16:15:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/williampesek/2026/03/31/japanese-yen-is-losing-safe-haven-status-in-a-time-of-crisis/",
+      "headline": "Japanese Yen Is Losing Safe-Haven Status In A Time Of Crisis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.482,
+      "severity": 0.47,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "forbes|2026-03-31|japanese-yen-is-losing-safe-haven-status-in-a-time-of-crisis"
+    },
+    {
+      "id": "business-insider-2026-03-31-avoid-stocks-oil-demand-shock-to-spread-across-us-economy-mo",
+      "published_at": "2026-03-31T17:03:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-investing-economic-outlook-oil-demand-shock-el-erian-2026-3",
+      "headline": "Avoid Stocks, Oil Demand Shock to Spread Across US Economy: Mohamed El-Erian",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.364,
+      "severity": 0.441,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "business-insider|2026-03-31|avoid-stocks-oil-demand-shock-to-spread-across-us-economy-mohamed-el-erian"
+    },
+    {
+      "id": "cnbc-2026-03-31-the-s-p-500-is-wrapping-up-a-tough-month-why-april-could-be-",
+      "published_at": "2026-03-31T17:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/31/the-sp-500-is-wrapping-up-a-tough-month-why-april-could-be-better.html",
+      "headline": "The S&P 500 is wrapping up a tough month. Why April could be better",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.038,
+      "severity": 0.459,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "cnbc|2026-03-31|the-s-p-500-is-wrapping-up-a-tough-month-why-april-could-be-better"
+    },
+    {
+      "id": "cnbc-2026-03-31-selling-pressure-for-chip-stocks-is-nearing-exhaustion-chart",
+      "published_at": "2026-03-31T17:47:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/31/selling-pressure-for-chip-stocks-is-nearing-exhaustion-charts-show.html",
+      "headline": "Selling pressure for chip stocks is nearing exhaustion, charts show",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.07,
+      "severity": 0.367,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "cnbc|2026-03-31|selling-pressure-for-chip-stocks-is-nearing-exhaustion-charts-show"
+    },
+    {
+      "id": "business-insider-2026-03-31-us-stocks-today-s-p-500-dow-skyrocket-on-us-iran-reports-of-",
+      "published_at": "2026-03-31T18:08:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/us-stocks-today-trump-iran-war-oil-prices-wall-street-2026-3",
+      "headline": "US Stocks Today: S&P 500, Dow Skyrocket on US, Iran Reports of War End",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.217,
+      "severity": 0.504,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:23:23Z",
+      "dedup_key": "business-insider|2026-03-31|us-stocks-today-s-p-500-dow-skyrocket-on-us-iran-reports-of-war-end"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:48:53Z",
+    "collection_window_start": "2026-05-29T00:00:00Z",
+    "collection_window_end": "2026-05-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 83 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "forbes-2026-05-29-new-corporate-quarterly-profit-record-of-4-39-trillion",
+      "published_at": "2026-05-29T01:29:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/eriksherman/2026/05/28/new-corporate-quarterly-profit-record-of-439-trillion/",
+      "headline": "New Corporate Quarterly Profit Record Of $4.39 Trillion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.327,
+      "severity": 0.432,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "forbes|2026-05-29|new-corporate-quarterly-profit-record-of-4-39-trillion"
+    },
+    {
+      "id": "yahoo-finance-2026-05-29-new-zealand-central-bank-governor-signals-earlier-and-steepe",
+      "published_at": "2026-05-29T01:36:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/zealand-central-bank-governor-signals-013605694.html",
+      "headline": "New Zealand central bank governor signals earlier and steeper rate hikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.118,
+      "severity": 0.379,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "yahoo-finance|2026-05-29|new-zealand-central-bank-governor-signals-earlier-and-steeper-rate-hikes"
+    },
+    {
+      "id": "motley-fool-2026-05-29-is-bitcoin-dead-here-are-3-reasons-it-might-be",
+      "published_at": "2026-05-29T08:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/29/is-bitcoin-dead-here-are-3-reasons-why-it-might-be/",
+      "headline": "Is Bitcoin Dead? Here Are 3 Reasons It Might Be.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.163,
+      "severity": 0.491,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "motley-fool|2026-05-29|is-bitcoin-dead-here-are-3-reasons-it-might-be"
+    },
+    {
+      "id": "yahoo-finance-2026-05-29-wall-st-futures-steady-as-investors-await-mideast-deal-updat",
+      "published_at": "2026-05-29T09:10:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-steady-investors-091056175.html",
+      "headline": "Wall St futures steady as investors await Mideast deal updates; Dell soars",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.304,
+      "severity": 0.426,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "yahoo-finance|2026-05-29|wall-st-futures-steady-as-investors-await-mideast-deal-updates-dell-soars"
+    },
+    {
+      "id": "globe-and-mail-2026-05-29-friday-s-analyst-upgrades-and-downgrades-the-globe-and-mail",
+      "published_at": "2026-05-29T10:36:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-fridays-analyst-upgrades-and-downgrades-303/",
+      "headline": "Friday's analyst upgrades and downgrades - The Globe and Mail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": 0.104,
+      "severity": 0.376,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "globe-and-mail|2026-05-29|friday-s-analyst-upgrades-and-downgrades-the-globe-and-mail"
+    },
+    {
+      "id": "globe-and-mail-2026-05-29-canadian-gdp-seen-rebounding-modestly-in-first-quarter",
+      "published_at": "2026-05-29T10:48:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/economy/article-canada-gdp-first-quarter-2026/",
+      "headline": "Canadian GDP seen rebounding modestly in first quarter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.055,
+      "severity": 0.564,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "globe-and-mail|2026-05-29|canadian-gdp-seen-rebounding-modestly-in-first-quarter"
+    },
+    {
+      "id": "yahoo-finance-2026-05-29-after-another-record-sessions-us-stocks-look-set-for-quiet-s",
+      "published_at": "2026-05-29T11:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/another-record-sessions-us-stocks-113000645.html",
+      "headline": "After another record sessions, US stocks look set for quiet start",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "yahoo-finance|2026-05-29|after-another-record-sessions-us-stocks-look-set-for-quiet-start"
+    },
+    {
+      "id": "seeking-alpha-2026-05-29-these-10-large-cap-u-s-stocks-carry-the-market-s-most-expens",
+      "published_at": "2026-05-29T13:35:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4598250-these-10-large-cap-us-stocks-carry-the-markets-most-expensive-valuations",
+      "headline": "These 10 large-cap U.S. stocks carry the market's most expensive valuations (V:NYSE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.145,
+      "severity": 0.386,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "seeking-alpha|2026-05-29|these-10-large-cap-u-s-stocks-carry-the-market-s-most-expensive-valuations-v-nys"
+    },
+    {
+      "id": "yahoo-finance-2026-05-29-retiring-with-2-million-here-s-what-you-can-actually-spend-a",
+      "published_at": "2026-05-29T15:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/retiring-2-million-actually-spend-152034711.html",
+      "headline": "Retiring with $2 Million? Here's What You Can Actually Spend After Taxes and Healthcare",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.2,
+      "severity": 0.4,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "yahoo-finance|2026-05-29|retiring-with-2-million-here-s-what-you-can-actually-spend-after-taxes-and-healt"
+    },
+    {
+      "id": "cnbc-2026-05-29-oil-prices-fall-after-trump-says-he-will-make-final-determin",
+      "published_at": "2026-05-29T15:21:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/29/oil-price-iran-deal-war-ceasefire-trump.html",
+      "headline": "Oil prices fall after Trump says he will make final determination on Iran deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.057,
+      "severity": 0.464,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "cnbc|2026-05-29|oil-prices-fall-after-trump-says-he-will-make-final-determination-on-iran-deal"
+    },
+    {
+      "id": "motley-fool-2026-05-29-dycom-dy-q1-2027-earnings-call-transcript",
+      "published_at": "2026-05-29T15:27:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/29/dycom-dy-q1-2027-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Dycom (DY) Q1 2027 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.106,
+      "severity": 0.377,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "motley-fool|2026-05-29|dycom-dy-q1-2027-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-05-29-this-magnificent-stock-could-deliver-market-beating-returns-",
+      "published_at": "2026-05-29T17:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/29/this-magnificent-stock-could-deliver-marketbeating/",
+      "headline": "This Magnificent Stock Could Deliver Market‑Beating Returns for Years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.261,
+      "severity": 0.415,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "motley-fool|2026-05-29|this-magnificent-stock-could-deliver-market-beating-returns-for-years"
+    },
+    {
+      "id": "motley-fool-2026-05-29-spacex-s-target-valuation-for-its-looming-ipo-is-now-below-2",
+      "published_at": "2026-05-29T17:39:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/29/spacexs-target-valuation-for-its-looming-ipo-is-now-below-2-trillion-is-that-good-news-for-investors/",
+      "headline": "SpaceX's Target Valuation For Its Looming IPO Is Now Below $2 Trillion. Is That Good News For Investors?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.05,
+      "severity": 0.362,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "motley-fool|2026-05-29|spacex-s-target-valuation-for-its-looming-ipo-is-now-below-2-trillion-is-that-go"
+    },
+    {
+      "id": "forbes-2026-05-29-can-trump-sue-himself-into-tax-amnesty",
+      "published_at": "2026-05-29T20:46:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/andrewleahey/2026/05/29/can-trump-sue-himself-into-tax-amnesty/",
+      "headline": "Can Trump Sue Himself Into Tax Amnesty?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.271,
+      "severity": 0.418,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "forbes|2026-05-29|can-trump-sue-himself-into-tax-amnesty"
+    },
+    {
+      "id": "cbc-2026-05-29-whitby-food-bank-holding-emergency-drive-on-saturday-after-r",
+      "published_at": "2026-05-29T20:48:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/st-andrews-food-bank-emergency-drive-9.7217216",
+      "headline": "Whitby food bank holding emergency drive on Saturday after running out of food",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:48:53Z",
+      "dedup_key": "cbc|2026-05-29|whitby-food-bank-holding-emergency-drive-on-saturday-after-running-out-of-food"
+    }
+  ]
+}

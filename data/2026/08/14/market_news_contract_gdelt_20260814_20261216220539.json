@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:05:39Z",
+    "collection_window_start": "2026-08-14T00:00:00Z",
+    "collection_window_end": "2026-08-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 122 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-08-14-asian-stocks-rise-as-us-inflation-tech-spur-gains-the-hindub",
+      "published_at": "2026-08-14T04:32:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/asian-stocks-rise-as-us-inflation-tech-spur-gains/article71343982.ece",
+      "headline": "Asian stocks rise as US inflation, tech spur gains - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.219,
+      "severity": 0.405,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "hindu-businessline|2026-08-14|asian-stocks-rise-as-us-inflation-tech-spur-gains-the-hindubusinessline"
+    },
+    {
+      "id": "motley-fool-2026-08-14-main-street-capital-main-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-14T05:53:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/14/main-street-capital-main-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Main Street Capital (MAIN) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.098,
+      "severity": 0.374,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "motley-fool|2026-08-14|main-street-capital-main-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "hindu-businessline-2026-08-14-india-less-exposed-to-ai-job-risks-than-others-goldman-says",
+      "published_at": "2026-08-14T06:44:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/india-less-exposed-to-ai-job-risks-than-others-goldman-says/article71344393.ece",
+      "headline": "India less exposed to AI job risks than others, Goldman says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.012,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "hindu-businessline|2026-08-14|india-less-exposed-to-ai-job-risks-than-others-goldman-says"
+    },
+    {
+      "id": "yahoo-finance-2026-08-14-gold-heads-for-weekly-loss-as-investors-unwind-inflation-fue",
+      "published_at": "2026-08-14T07:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/gold-heads-weekly-loss-investors-055257076.html",
+      "headline": "Gold heads for weekly loss as investors unwind inflation-fuelled rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "yahoo-finance|2026-08-14|gold-heads-for-weekly-loss-as-investors-unwind-inflation-fuelled-rally"
+    },
+    {
+      "id": "cointelegraph-2026-08-14-sec-cancels-key-crypto-regulatory-meeting",
+      "published_at": "2026-08-14T08:02:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-cancels-crypto-regulatory-meeting",
+      "headline": "SEC Cancels Key Crypto Regulatory Meeting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.034,
+      "severity": 0.558,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "cointelegraph|2026-08-14|sec-cancels-key-crypto-regulatory-meeting"
+    },
+    {
+      "id": "cointelegraph-2026-08-14-ecb-finds-crypto-payment-acceptance-below-1-in-euro-area",
+      "published_at": "2026-08-14T08:22:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ecb-survey-0-2-euro-area-companies-accept-crypto-online",
+      "headline": "ECB Finds Crypto Payment Acceptance Below 1% in Euro Area",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.101,
+      "severity": 0.575,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "cointelegraph|2026-08-14|ecb-finds-crypto-payment-acceptance-below-1-in-euro-area"
+    },
+    {
+      "id": "globe-and-mail-2026-08-14-what-you-can-do-with-an-resp-if-your-child-doesn-t-want-to-g",
+      "published_at": "2026-08-14T09:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-what-you-can-do-with-an-resp-if-your-child-doesnt-want-to-go-to-school/",
+      "headline": "What you can do with an RESP if your child doesn't want to go to school",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.029,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "globe-and-mail|2026-08-14|what-you-can-do-with-an-resp-if-your-child-doesn-t-want-to-go-to-school"
+    },
+    {
+      "id": "globe-and-mail-2026-08-14-premarket-stocks-near-record-highs-benign-u-s-inflation-ecli",
+      "published_at": "2026-08-14T09:33:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-stocks-near-record-highs-benign-us-inflation-eclipses-oil/",
+      "headline": "Premarket: Stocks near record highs; benign U.S. inflation eclipses oil rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.1,
+      "severity": 0.375,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "globe-and-mail|2026-08-14|premarket-stocks-near-record-highs-benign-u-s-inflation-eclipses-oil-rally"
+    },
+    {
+      "id": "arab-news-2026-08-14-global-economic-upheaval-a-survival-guide",
+      "published_at": "2026-08-14T12:30:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2654649",
+      "headline": "Global economic upheaval: a survival guide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "arab-news|2026-08-14|global-economic-upheaval-a-survival-guide"
+    },
+    {
+      "id": "yahoo-finance-2026-08-14-us-retail-sales-weakest-in-over-a-year-consumer-sentiment-pl",
+      "published_at": "2026-08-14T15:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/us-retail-sales-weakest-over-133017202.html",
+      "headline": "US retail sales weakest in over a year, consumer sentiment plunges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.247,
+      "severity": 0.612,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "yahoo-finance|2026-08-14|us-retail-sales-weakest-in-over-a-year-consumer-sentiment-plunges"
+    },
+    {
+      "id": "yahoo-finance-2026-08-14-kodiak-gas-services-kgs-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-14T15:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/kodiak-gas-services-kgs-q2-152334445.html",
+      "headline": "Kodiak Gas Services (KGS) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.108,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "yahoo-finance|2026-08-14|kodiak-gas-services-kgs-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "cnbc-2026-08-14-stock-market-next-week-outlook-for-aug-17-21-2026",
+      "published_at": "2026-08-14T19:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/14/stock-market-next-week-outlook-for-aug-17-21-2026.html",
+      "headline": "Stock market next week: Outlook for Aug. 17-21, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "cnbc|2026-08-14|stock-market-next-week-outlook-for-aug-17-21-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-08-14-cash-pays-3-8-and-the-fed-may-hike-this-t-bill-fund-pays-the",
+      "published_at": "2026-08-14T19:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/cash-pays-3-8-fed-193415000.html",
+      "headline": "Cash Pays 3.8% and the Fed May Hike. This T-Bill Fund Pays the Same but Sends No Tax Bill Until You Sell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.074,
+      "severity": 0.569,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "yahoo-finance|2026-08-14|cash-pays-3-8-and-the-fed-may-hike-this-t-bill-fund-pays-the-same-but-sends-no-t"
+    },
+    {
+      "id": "motley-fool-2026-08-14-stock-market-today-aug-14-rally-stalls-on-disappointing-cons",
+      "published_at": "2026-08-14T21:10:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/08/14/stock-market-today-aug-14-stocks-slip-as-consumer-data-disappoints-broadcom-falls-6/?source=iedfolrf0000001",
+      "headline": "Stock Market Today, Aug. 14: Rally Stalls on Disappointing Consumer Data, Broadcom Falls 6%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AVGO"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.145,
+      "severity": 0.486,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "motley-fool|2026-08-14|stock-market-today-aug-14-rally-stalls-on-disappointing-consumer-data-broadcom-f"
+    },
+    {
+      "id": "motley-fool-2026-08-14-alphabet-just-borrowed-25-billion-and-2-5-billion-of-it-isn-",
+      "published_at": "2026-08-14T21:23:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/14/alphabet-just-borrowed-25-billion-and-25-billion-o/?source=iedfolrf0000001",
+      "headline": "Alphabet Just Borrowed $25 Billion, and $2.5 Billion of It Isn't Due Until 2066",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.052,
+      "severity": 0.463,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:39Z",
+      "dedup_key": "motley-fool|2026-08-14|alphabet-just-borrowed-25-billion-and-2-5-billion-of-it-isn-t-due-until-2066"
+    }
+  ]
+}

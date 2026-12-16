@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:55:44Z",
+    "collection_window_start": "2026-06-30T00:00:00Z",
+    "collection_window_end": "2026-06-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 143 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-06-30-yen-falls-to-40-year-low-versus-dollar-traders-alert-for-pot",
+      "published_at": "2026-06-30T03:03:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606299553/yen-falls-to-40-year-low-versus-dollar-traders-alert-for-potential-fx-intervention-update",
+      "headline": "Yen Falls to 40-Year Low Versus Dollar, Traders Alert for Potential FX Intervention — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.142,
+      "severity": 0.385,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "morningstar|2026-06-30|yen-falls-to-40-year-low-versus-dollar-traders-alert-for-potential-fx-interventi"
+    },
+    {
+      "id": "morningstar-2026-06-30-dow-jones-top-markets-headlines-at-11-pm-et-dow-hits-record-",
+      "published_at": "2026-06-30T03:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606299569/dow-jones-top-markets-headlines-at-11-pm-et-dow-hits-record-as-tech-starts-week-strong-yen",
+      "headline": "Dow Jones Top Markets Headlines at 11 PM ET: Dow Hits Record as Tech Starts Week Strong | Yen ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.191,
+      "severity": 0.498,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "morningstar|2026-06-30|dow-jones-top-markets-headlines-at-11-pm-et-dow-hits-record-as-tech-starts-week"
+    },
+    {
+      "id": "cnbc-2026-06-30-gold-set-for-worst-quarterly-loss-in-13-years-on-hawkish-fed",
+      "published_at": "2026-06-30T04:17:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/30/gold-faces-biggest-monthly-drop-since-late-2008-on-hawkish-fed-stance.html",
+      "headline": "Gold set for worst quarterly loss in 13 years on hawkish Fed stance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.377,
+      "severity": 0.744,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "cnbc|2026-06-30|gold-set-for-worst-quarterly-loss-in-13-years-on-hawkish-fed-stance"
+    },
+    {
+      "id": "yahoo-finance-2026-06-30-asian-stocks-set-for-record-breaking-quarter-dollar-sinks-go",
+      "published_at": "2026-06-30T05:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asian-stocks-set-record-breaking-023905584.html",
+      "headline": "Asian stocks set for record-breaking quarter; dollar sinks gold and yen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.01,
+      "severity": 0.452,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "yahoo-finance|2026-06-30|asian-stocks-set-for-record-breaking-quarter-dollar-sinks-gold-and-yen"
+    },
+    {
+      "id": "yahoo-finance-2026-06-30-strategy-s-new-capital-plan-draws-optimism-while-critics-war",
+      "published_at": "2026-06-30T05:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/strategys-capital-plan-draws-optimism-052757745.html",
+      "headline": "Strategy's New Capital Plan Draws Optimism, While Critics Warn Of A 'Dead Cat Bounce' In Michael Saylor-Chaired Bitcoin Treasury Company",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.11,
+      "severity": 0.677,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "yahoo-finance|2026-06-30|strategy-s-new-capital-plan-draws-optimism-while-critics-warn-of-a-dead-cat-boun"
+    },
+    {
+      "id": "yahoo-finance-2026-06-30-uk-hotels-squeezed-by-labour-costs-and-higher-interest-rates",
+      "published_at": "2026-06-30T07:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/uk-hotels-squeezed-labour-costs-073357471.html",
+      "headline": "UK hotels squeezed by labour costs and higher interest rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "yahoo-finance|2026-06-30|uk-hotels-squeezed-by-labour-costs-and-higher-interest-rates"
+    },
+    {
+      "id": "hindu-businessline-2026-06-30-gold-set-for-biggest-quarterly-fall-since-2013-on-hawkish-fe",
+      "published_at": "2026-06-30T08:21:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-set-for-biggest-quarterly-fall-since-2013-on-hawkish-fed-stance/article71164960.ece",
+      "headline": "Gold set for biggest quarterly fall since 2013 on hawkish Fed stance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.2,
+      "severity": 0.7,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "hindu-businessline|2026-06-30|gold-set-for-biggest-quarterly-fall-since-2013-on-hawkish-fed-stance"
+    },
+    {
+      "id": "hindu-businessline-2026-06-30-gold-futures-rise-to-1-42-lakh-10g-after-early-losses-the-hi",
+      "published_at": "2026-06-30T09:14:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-futures-rise-to-142-lakh10g-after-early-losses/article71165066.ece",
+      "headline": "Gold futures rise to ₹1.42 lakh/10g after early losses - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.065,
+      "severity": 0.466,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "hindu-businessline|2026-06-30|gold-futures-rise-to-1-42-lakh-10g-after-early-losses-the-hindubusinessline"
+    },
+    {
+      "id": "cnbc-2026-06-30-treasury-yields-steady-ahead-of-jobs-data",
+      "published_at": "2026-06-30T09:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/30/treasury-yields-jobs-data-june.html",
+      "headline": "Treasury yields steady ahead of jobs data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.134,
+      "severity": 0.584,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "cnbc|2026-06-30|treasury-yields-steady-ahead-of-jobs-data"
+    },
+    {
+      "id": "forbes-2026-06-30-seven-signals-that-will-reveal-ai-s-true-economic-impact",
+      "published_at": "2026-06-30T11:30:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/billconerly/2026/06/30/seven-signals-that-will-reveal-ais-true-economic-impact/",
+      "headline": "Seven Signals That Will Reveal AI's True Economic Impact",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.09,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "forbes|2026-06-30|seven-signals-that-will-reveal-ai-s-true-economic-impact"
+    },
+    {
+      "id": "morningstar-2026-06-30-dow-jones-top-markets-headlines-at-9-am-et-japanese-yen-fall",
+      "published_at": "2026-06-30T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606304236/dow-jones-top-markets-headlines-at-9-am-et-japanese-yen-falls-to-40-year-low-pleasing-tourists-but-worrying-tokyo-canadas",
+      "headline": "Dow Jones Top Markets Headlines at 9 AM ET: Japanese Yen Falls to 40-Year Low, Pleasing Tourists but Worrying Tokyo | Canada's ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.019,
+      "severity": 0.455,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "morningstar|2026-06-30|dow-jones-top-markets-headlines-at-9-am-et-japanese-yen-falls-to-40-year-low-ple"
+    },
+    {
+      "id": "morningstar-2026-06-30-inflation-fears-are-overblown-what-the-rate-hike-camp-gets-w",
+      "published_at": "2026-06-30T13:31:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026063042/inflation-fears-are-overblown-what-the-rate-hike-camp-gets-wrong-about-the-stock-market",
+      "headline": "Inflation fears are overblown. What the rate-hike camp gets wrong about the stock market.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.073,
+      "severity": 0.368,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "morningstar|2026-06-30|inflation-fears-are-overblown-what-the-rate-hike-camp-gets-wrong-about-the-stock"
+    },
+    {
+      "id": "yahoo-finance-2026-06-30-stock-market-today-dow-s-p-500-nasdaq-waver-after-record-set",
+      "published_at": "2026-06-30T13:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-waver-after-record-setting-session-224823556.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq waver after record-setting session",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.049,
+      "severity": 0.462,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "yahoo-finance|2026-06-30|stock-market-today-dow-s-p-500-nasdaq-waver-after-record-setting-session"
+    },
+    {
+      "id": "globe-and-mail-2026-06-30-u-s-labour-market-in-holding-pattern-as-job-openings-tick-up",
+      "published_at": "2026-06-30T15:06:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-labour-market-in-holding-pattern-as-job-openings-tick-up-hiring/",
+      "headline": "U.S. labour market in holding pattern, as job openings tick up, hiring falls in May",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "globe-and-mail|2026-06-30|u-s-labour-market-in-holding-pattern-as-job-openings-tick-up-hiring-falls-in-may"
+    },
+    {
+      "id": "cbc-2026-06-30-saskatchewan-posts-947m-deficit-for-2025-26-after-predicting",
+      "published_at": "2026-06-30T21:22:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/saskatoon/budget-deficit-spending-debt-health-9.7254569",
+      "headline": "Saskatchewan posts $947M deficit for 2025-26 after predicting surplus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:55:44Z",
+      "dedup_key": "cbc|2026-06-30|saskatchewan-posts-947m-deficit-for-2025-26-after-predicting-surplus"
+    }
+  ]
+}

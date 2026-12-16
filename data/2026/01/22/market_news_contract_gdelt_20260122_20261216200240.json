@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:02:40Z",
+    "collection_window_start": "2026-01-22T00:00:00Z",
+    "collection_window_end": "2026-01-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 184 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-01-22-supreme-court-balks-at-trump-s-push-to-control-the-fed",
+      "published_at": "2026-01-22T01:14:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/supreme-court-balks-at-trump-s-push-to-control-the-fed-11769044082056.html",
+      "headline": "Supreme Court balks at Trump's push to control the Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.184,
+      "severity": 0.596,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "mint|2026-01-22|supreme-court-balks-at-trump-s-push-to-control-the-fed"
+    },
+    {
+      "id": "benzinga-2026-01-22-elizabeth-warren-slams-scott-bessent-huge-deal-if-the-world-",
+      "published_at": "2026-01-22T02:51:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/macro-economic-events/26/01/50058248/elizabeth-warren-slams-scott-bessent-huge-deal-if-the-world-stops-buying-us-treasur",
+      "headline": "Elizabeth Warren Slams Scott Bessent: 'Huge Deal' If The World Stops Buying US Treasuries — Americans Will Pay Higher Interest Rates On Mortgages",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.166,
+      "severity": 0.391,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "benzinga|2026-01-22|elizabeth-warren-slams-scott-bessent-huge-deal-if-the-world-stops-buying-us-trea"
+    },
+    {
+      "id": "abc-australia-2026-01-22-economic-survey-recommends-gst-raise",
+      "published_at": "2026-01-22T06:49:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/aca-on-demand/naum_oecdreportod2_2201/106258922",
+      "headline": "Economic survey recommends GST raise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.333,
+      "severity": 0.433,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "abc-australia|2026-01-22|economic-survey-recommends-gst-raise"
+    },
+    {
+      "id": "investing-com-2026-01-22-tariff-truce-calms-asia-as-risk-assets-reprice-political-rel",
+      "published_at": "2026-01-22T07:00:00Z",
+      "source": "Investing.com",
+      "url": "https://uk.investing.com/analysis/tariff-truce-calms-asia-as-risk-assets-reprice-political-relief-200621716",
+      "headline": "Tariff Truce Calms Asia as Risk Assets Reprice Political Relief",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.406,
+      "severity": 0.452,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "investing-com|2026-01-22|tariff-truce-calms-asia-as-risk-assets-reprice-political-relief"
+    },
+    {
+      "id": "yahoo-finance-2026-01-22-what-makes-glaukos-gkos-a-good-investment",
+      "published_at": "2026-01-22T09:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/makes-glaukos-gkos-good-investment-093021254.html",
+      "headline": "What Makes Glaukos (GKOS) a Good Investment?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.116,
+      "severity": 0.379,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "yahoo-finance|2026-01-22|what-makes-glaukos-gkos-a-good-investment"
+    },
+    {
+      "id": "straits-times-2026-01-22-new-trade-map-takes-shape-in-davos-as-world-adjusts-to-trump",
+      "published_at": "2026-01-22T09:37:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/new-trade-map-takes-shape-in-davos-as-world-adjusts-to-trump-tariffs",
+      "headline": "New trade map takes shape in Davos as world adjusts to Trump tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "straits-times|2026-01-22|new-trade-map-takes-shape-in-davos-as-world-adjusts-to-trump-tariffs"
+    },
+    {
+      "id": "cointelegraph-2026-01-22-f-m-seeks-sec-approval-to-tokenize-shares-of-6b-treasury-etf",
+      "published_at": "2026-01-22T11:25:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/18b-investment-firm-f-m-tokenize-shares-etf",
+      "headline": "F/m Seeks SEC Approval to Tokenize Shares of $6B Treasury ETF TBIL",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.1,
+      "severity": 0.575,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "cointelegraph|2026-01-22|f-m-seeks-sec-approval-to-tokenize-shares-of-6b-treasury-etf-tbil"
+    },
+    {
+      "id": "cnbc-2026-01-22-trump-tariffs-u-turn-after-greenland-deal-revives-taco-trade",
+      "published_at": "2026-01-22T12:26:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/22/trump-tariffs-greenland-europe-deal-taco-trade-sell-america.html",
+      "headline": "Trump tariffs: U-turn after Greenland 'deal' revives TACO trade talk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.207,
+      "severity": 0.402,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "cnbc|2026-01-22|trump-tariffs-u-turn-after-greenland-deal-revives-taco-trade-talk"
+    },
+    {
+      "id": "cnbc-2026-01-22-5-things-to-know-before-the-stock-market-opens-thursday",
+      "published_at": "2026-01-22T13:21:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/22/5-things-to-know-before-the-stock-market-opens.html",
+      "headline": "5 things to know before the stock market opens Thursday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "cnbc|2026-01-22|5-things-to-know-before-the-stock-market-opens-thursday"
+    },
+    {
+      "id": "mint-2026-01-22-market-bats-for-continued-omos-currency-swaps-to-rbi-as-liqu",
+      "published_at": "2026-01-22T14:22:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/market-bats-for-continued-omos-currency-swaps-to-rbi-as-liquidity-pinches-11769082785318.html",
+      "headline": "Market bats for continued OMOs, currency swaps to RBI as liquidity pinches",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.136,
+      "severity": 0.384,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "mint|2026-01-22|market-bats-for-continued-omos-currency-swaps-to-rbi-as-liquidity-pinches"
+    },
+    {
+      "id": "yahoo-finance-2026-01-22-northern-trust-ntrs-q4-2025-earnings-transcript",
+      "published_at": "2026-01-22T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/northern-trust-ntrs-q4-2025-153130711.html",
+      "headline": "Northern Trust (NTRS) Q4 2025 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.114,
+      "severity": 0.379,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "yahoo-finance|2026-01-22|northern-trust-ntrs-q4-2025-earnings-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-01-22-independent-bank-ibcp-earnings-transcript",
+      "published_at": "2026-01-22T17:11:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/independent-bank-ibcp-earnings-transcript-171141626.html",
+      "headline": "Independent Bank (IBCP) Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.093,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "yahoo-finance|2026-01-22|independent-bank-ibcp-earnings-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-01-22-when-will-mortgage-rates-go-down-they-ve-started-to-inch-bac",
+      "published_at": "2026-01-22T17:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/when-will-mortgage-rates-go-down-theyve-started-to-inch-back-up-190610509.html",
+      "headline": "When will mortgage rates go down? They've started to inch back up.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.026,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "yahoo-finance|2026-01-22|when-will-mortgage-rates-go-down-they-ve-started-to-inch-back-up"
+    },
+    {
+      "id": "investing-com-2026-01-22-tax-cuts-and-housing-boom-set-to-drive-6-us-gdp-growth-in-20",
+      "published_at": "2026-01-22T21:00:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/tax-cuts-and-housing-boom-set-to-drive-6-us-gdp-growth-in-2026-200673728",
+      "headline": "Tax Cuts and Housing Boom Set to Drive 6% US GDP Growth in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.168,
+      "severity": 0.592,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "investing-com|2026-01-22|tax-cuts-and-housing-boom-set-to-drive-6-us-gdp-growth-in-2026"
+    },
+    {
+      "id": "benzinga-2026-01-22-csx-stock-climbs-despite-missing-q4-earnings-estimates-csx-n",
+      "published_at": "2026-01-22T21:19:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/earnings/26/01/50084182/csx-stock-climbs-despite-missing-q4-earnings-estimates",
+      "headline": "CSX Stock Climbs Despite Missing Q4 Earnings Estimates - CSX (NASDAQ:CSX)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "CSX",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.128,
+      "severity": 0.482,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "benzinga|2026-01-22|csx-stock-climbs-despite-missing-q4-earnings-estimates-csx-nasdaq-csx"
+    }
+  ]
+}

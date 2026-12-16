@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:03:17Z",
+    "collection_window_start": "2026-08-04T00:00:00Z",
+    "collection_window_end": "2026-08-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 128 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-08-04-asian-shares-mostly-dip-after-us-stocks-rally",
+      "published_at": "2026-08-04T03:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/asian-shares-mostly-dip-us-033425629.html",
+      "headline": "Asian shares mostly dip after US stocks rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.151,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "yahoo-finance|2026-08-04|asian-shares-mostly-dip-after-us-stocks-rally"
+    },
+    {
+      "id": "morningstar-2026-08-04-south-korea-s-july-inflation-eases-from-30-month-high-update",
+      "published_at": "2026-08-04T05:02:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026080311668/south-koreas-july-inflation-eases-from-30-month-high-update",
+      "headline": "South Korea's July Inflation Eases From 30-Month High — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.112,
+      "severity": 0.378,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "morningstar|2026-08-04|south-korea-s-july-inflation-eases-from-30-month-high-update"
+    },
+    {
+      "id": "business-insider-2026-08-04-us-japan-yen-intervention-draws-attention-to-another-challen",
+      "published_at": "2026-08-04T06:30:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/japanese-yen-intervention-dollar-usd-jpy-treasurys-ust-jgb-yields-2026-8",
+      "headline": "US-Japan Yen Intervention Draws Attention to Another Challenge for UST",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.05,
+      "severity": 0.362,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "business-insider|2026-08-04|us-japan-yen-intervention-draws-attention-to-another-challenge-for-ust"
+    },
+    {
+      "id": "yahoo-finance-2026-08-04-most-stock-markets-gain-while-oil-prices-edge-up-after-lates",
+      "published_at": "2026-08-04T07:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/stocks-mixed-seoul-stabilises-oil-025545782.html",
+      "headline": "Most stock markets gain, while oil prices edge up after latest plunge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.023,
+      "severity": 0.456,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "yahoo-finance|2026-08-04|most-stock-markets-gain-while-oil-prices-edge-up-after-latest-plunge"
+    },
+    {
+      "id": "globe-and-mail-2026-08-04-has-canada-s-biotech-moment-finally-arrived-the-globe-and-ma",
+      "published_at": "2026-08-04T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-has-canadas-biotech-moment-finally-arrived/",
+      "headline": "Has Canada's biotech moment finally arrived? - The Globe and Mail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "globe-and-mail|2026-08-04|has-canada-s-biotech-moment-finally-arrived-the-globe-and-mail"
+    },
+    {
+      "id": "globe-and-mail-2026-08-04-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-08-04T09:08:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1532/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "globe-and-mail|2026-08-04|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "cointelegraph-2026-08-04-the-us-japan-yen-intervention-poses-fresh-liquidity-concerns",
+      "published_at": "2026-08-04T09:22:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/us-yen-intervention-puts-bitcoin-risk-assets-on-notice-for-liquidity-flux",
+      "headline": "The US-Japan yen intervention poses fresh liquidity concerns as bond yields spike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.089,
+      "severity": 0.372,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "cointelegraph|2026-08-04|the-us-japan-yen-intervention-poses-fresh-liquidity-concerns-as-bond-yields-spik"
+    },
+    {
+      "id": "fortune-2026-08-04-deutsche-bank-wicksell-s-natural-rate-of-interest-explains-w",
+      "published_at": "2026-08-04T10:55:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/04/knut-wicksell-swedish-economist-us-debt-natural-rate-of-interest/",
+      "headline": "Deutsche Bank: Wicksell's 'natural rate of interest' explains why investors keep funding US debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "fortune|2026-08-04|deutsche-bank-wicksell-s-natural-rate-of-interest-explains-why-investors-keep-fu"
+    },
+    {
+      "id": "hindu-businessline-2026-08-04-markets-dip-as-profit-taking-and-oil-prices-weigh-ahead-of-r",
+      "published_at": "2026-08-04T13:16:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/markets-dip-as-profit-taking-and-oil-prices-weigh-ahead-of-rbi-decision/article71305441.ece",
+      "headline": "Markets dip as profit-taking and oil prices weigh ahead of RBI decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.182,
+      "severity": 0.495,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "hindu-businessline|2026-08-04|markets-dip-as-profit-taking-and-oil-prices-weigh-ahead-of-rbi-decision"
+    },
+    {
+      "id": "yahoo-finance-2026-08-04-philadelphia-fed-president-says-she-s-keeping-an-open-mind-o",
+      "published_at": "2026-08-04T13:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/philadelphia-fed-president-says-shes-keeping-an-open-mind-on-rates-watching-inflation-133424815.html",
+      "headline": "Philadelphia Fed president says she's keeping an 'open mind' on rates, watching inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.058,
+      "severity": 0.565,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "yahoo-finance|2026-08-04|philadelphia-fed-president-says-she-s-keeping-an-open-mind-on-rates-watching-inf"
+    },
+    {
+      "id": "hindu-businessline-2026-08-04-au-small-finance-bank-savings-accounts-competitive-interest-",
+      "published_at": "2026-08-04T15:18:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/brandhub/pr-release/au-small-finance-bank-savings-accounts-competitive-interest-rates-zero-balance-digital-account-opening-and-24x7-mobile-banking/article71304458.ece",
+      "headline": "AU Small Finance Bank Savings Accounts: Competitive Interest Rates, Zero-Balance Digital Account Opening and 24x7 Mobile Banking",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.282,
+      "severity": 0.42,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "hindu-businessline|2026-08-04|au-small-finance-bank-savings-accounts-competitive-interest-rates-zero-balance-d"
+    },
+    {
+      "id": "cnbc-2026-08-04-apple-shares-downgraded-due-to-memory-chip-inflation",
+      "published_at": "2026-08-04T15:23:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/04/apple-shares-downgraded-due-to-memory-chip-inflation.html",
+      "headline": "Apple shares downgraded due to memory chip inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "credit",
+      "sentiment": 0.106,
+      "severity": 0.476,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "cnbc|2026-08-04|apple-shares-downgraded-due-to-memory-chip-inflation"
+    },
+    {
+      "id": "business-insider-2026-08-04-stock-market-today-s-p-500-dow-hit-records-on-hope-for-iran-",
+      "published_at": "2026-08-04T17:10:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-today-sp500-dow-record-high-strait-of-hormuz-pltr-2026-8",
+      "headline": "Stock Market Today: S&P 500, Dow Hit Records, on Hope for Iran War Deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.229,
+      "severity": 0.507,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "business-insider|2026-08-04|stock-market-today-s-p-500-dow-hit-records-on-hope-for-iran-war-deal"
+    },
+    {
+      "id": "globe-and-mail-2026-08-04-trump-makes-rare-trip-to-california-and-nevada-to-promote-ec",
+      "published_at": "2026-08-04T19:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-trump-western-us-trip-california-nevada-economy/",
+      "headline": "Trump makes rare trip to California and Nevada to promote economic policies",
+      "summary": "we'd like the President to keep the promise he made on January 24",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.159,
+      "severity": 0.39,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "globe-and-mail|2026-08-04|trump-makes-rare-trip-to-california-and-nevada-to-promote-economic-policies"
+    },
+    {
+      "id": "yahoo-finance-2026-08-04-moody-s-drops-blunt-warning-on-the-economy",
+      "published_at": "2026-08-04T19:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/moody-drops-blunt-warning-economy-193700705.html",
+      "headline": "Moody's drops blunt warning on the economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.502,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:17Z",
+      "dedup_key": "yahoo-finance|2026-08-04|moody-s-drops-blunt-warning-on-the-economy"
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:45:53Z",
+    "collection_window_start": "2026-05-15T00:00:00Z",
+    "collection_window_end": "2026-05-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 196 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-05-15-japan-may-face-more-price-hikes-for-food-hot-spring-faciliti",
+      "published_at": "2026-05-15T03:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/japan-may-face-more-price-033024103.html",
+      "headline": "Japan may face more price hikes for food, hot spring facilities, central bank says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "yahoo-finance|2026-05-15|japan-may-face-more-price-hikes-for-food-hot-spring-facilities-central-bank-says"
+    },
+    {
+      "id": "morningstar-2026-05-15-emea-morning-briefing-stock-futures-fall-treasury-yields-cli",
+      "published_at": "2026-05-15T04:20:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260515116/emea-morning-briefing-stock-futures-fall-treasury-yields-climb",
+      "headline": "EMEA Morning Briefing: Stock Futures Fall, Treasury Yields Climb",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.089,
+      "severity": 0.572,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "morningstar|2026-05-15|emea-morning-briefing-stock-futures-fall-treasury-yields-climb"
+    },
+    {
+      "id": "morningstar-2026-05-15-dow-jones-top-markets-headlines-at-1-am-et-asia-markets-down",
+      "published_at": "2026-05-15T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260515579/dow-jones-top-markets-headlines-at-1-am-et-asia-markets-downbeat-as-trump-xi-summit-heads-into-final-day-frenzied",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Asia Markets Downbeat as Trump-Xi Summit Heads Into Final Day | Frenzied ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.171,
+      "severity": 0.493,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "morningstar|2026-05-15|dow-jones-top-markets-headlines-at-1-am-et-asia-markets-downbeat-as-trump-xi-sum"
+    },
+    {
+      "id": "motley-fool-2026-05-15-jefferson-capital-jcap-q1-2026-earnings-transcript",
+      "published_at": "2026-05-15T12:27:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/15/jefferson-capital-jcap-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Jefferson Capital JCAP Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.086,
+      "severity": 0.371,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "motley-fool|2026-05-15|jefferson-capital-jcap-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "globe-and-mail-2026-05-15-insolvency-filings-rising-fast-why-more-couples-are-living-a",
+      "published_at": "2026-05-15T12:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-insolvencies-rising-couples-living-together-apart-canada-real-estate/",
+      "headline": "Insolvency filings rising fast, why more couples are living apart together and the Home of the Week: Canadian real estate news for the week of May 15",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.032,
+      "severity": 0.358,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "globe-and-mail|2026-05-15|insolvency-filings-rising-fast-why-more-couples-are-living-apart-together-and-th"
+    },
+    {
+      "id": "cnbc-2026-05-15-5-things-to-know-before-the-market-opens-friday",
+      "published_at": "2026-05-15T12:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/15/5-things-to-know-before-the-market-opens.html",
+      "headline": "5 things to know before the market opens Friday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "cnbc|2026-05-15|5-things-to-know-before-the-market-opens-friday"
+    },
+    {
+      "id": "motley-fool-2026-05-15-kindercare-klc-q1-2026-earnings-transcript",
+      "published_at": "2026-05-15T12:49:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/15/kindercare-klc-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "KinderCare (KLC) Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.103,
+      "severity": 0.376,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "motley-fool|2026-05-15|kindercare-klc-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "globe-and-mail-2026-05-15-global-bonds-battered-as-flaring-inflation-spooks-investors",
+      "published_at": "2026-05-15T12:58:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-global-bonds-battered-as-flaring-inflation-spooks-investors/",
+      "headline": "Global bonds battered as flaring inflation spooks investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.128,
+      "severity": 0.382,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "globe-and-mail|2026-05-15|global-bonds-battered-as-flaring-inflation-spooks-investors"
+    },
+    {
+      "id": "motley-fool-2026-05-15-here-s-what-the-latest-inflation-data-could-mean-for-crypto",
+      "published_at": "2026-05-15T13:13:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/15/what-the-latest-inflation-data-means-for-crypto/?source=iedfolrf0000001",
+      "headline": "Here's What the Latest Inflation Data Could Mean for Crypto",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.032,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "motley-fool|2026-05-15|here-s-what-the-latest-inflation-data-could-mean-for-crypto"
+    },
+    {
+      "id": "fortune-2026-05-15-current-price-of-bitcoin-for-may-15-2026",
+      "published_at": "2026-05-15T13:20:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-bitcoin-05-15-2026/",
+      "headline": "Current price of Bitcoin for May 15, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.026,
+      "severity": 0.456,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "fortune|2026-05-15|current-price-of-bitcoin-for-may-15-2026"
+    },
+    {
+      "id": "cnbc-2026-05-15-wall-street-s-worry-du-jour-the-big-move-higher-in-yields",
+      "published_at": "2026-05-15T13:35:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/15/wall-streets-worry-du-jour-the-big-move-higher-in-yields.html",
+      "headline": "Wall Street's worry du jour? The big move higher in yields",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.144,
+      "severity": 0.386,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "cnbc|2026-05-15|wall-street-s-worry-du-jour-the-big-move-higher-in-yields"
+    },
+    {
+      "id": "yahoo-finance-2026-05-15-fed-rate-cuts-are-over-expect-hikes-as-stagflation-is-ready-",
+      "published_at": "2026-05-15T15:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-rate-cuts-over-expect-152729246.html",
+      "headline": "Fed Rate Cuts Are Over. Expect Hikes as Stagflation Is Ready to Strike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.225,
+      "severity": 0.606,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "yahoo-finance|2026-05-15|fed-rate-cuts-are-over-expect-hikes-as-stagflation-is-ready-to-strike"
+    },
+    {
+      "id": "cnbc-2026-05-15-traders-now-see-next-fed-interest-rate-move-as-a-hike-follow",
+      "published_at": "2026-05-15T17:40:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/15/traders-now-see-next-fed-interest-rate-move-as-a-hike-following-inflation-surge.html",
+      "headline": "Traders now see next Fed interest rate move as a hike following inflation surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.212,
+      "severity": 0.603,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "cnbc|2026-05-15|traders-now-see-next-fed-interest-rate-move-as-a-hike-following-inflation-surge"
+    },
+    {
+      "id": "motley-fool-2026-05-15-lument-lft-q1-2026-earnings-call-transcript",
+      "published_at": "2026-05-15T19:07:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/15/lument-lft-q1-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Lument (LFT) Q1 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.016,
+      "severity": 0.354,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "motley-fool|2026-05-15|lument-lft-q1-2026-earnings-call-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-05-15-mortgage-applications-are-up-21-year-over-year-despite-risin",
+      "published_at": "2026-05-15T19:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mortgage-applications-21-over-despite-192500287.html",
+      "headline": "Mortgage Applications Are Up 21% Year Over Year Despite Rising Interest Rates. These Homebuilder Stocks Could Benefit.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:53Z",
+      "dedup_key": "yahoo-finance|2026-05-15|mortgage-applications-are-up-21-year-over-year-despite-rising-interest-rates-the"
+    }
+  ]
+}

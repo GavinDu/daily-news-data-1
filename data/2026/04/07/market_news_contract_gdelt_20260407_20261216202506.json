@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:25:06Z",
+    "collection_window_start": "2026-04-07T00:00:00Z",
+    "collection_window_end": "2026-04-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 151 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-04-07-stronger-aussie-dollar-and-high-fuel-prices-to-weigh-on-atla",
+      "published_at": "2026-04-07T00:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/company-reports/1465361-stronger-aussie-dollar-and-high-fuel-prices-to-weigh-on-atlas-arterias-earnings-this-year",
+      "headline": "Stronger Aussie Dollar and High Fuel Prices to Weigh on Atlas Arterias Earnings This Year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "morningstar|2026-04-07|stronger-aussie-dollar-and-high-fuel-prices-to-weigh-on-atlas-arterias-earnings"
+    },
+    {
+      "id": "motley-fool-2026-04-07-one-wall-street-analyst-sees-tesla-crashing-60-are-they-righ",
+      "published_at": "2026-04-07T02:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/06/one-wall-street-analyst-sees-tesla-crashing-60-are/?source=iedfolrf0000001",
+      "headline": "One Wall Street Analyst Sees Tesla Crashing 60%. Are They Right?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.074,
+      "severity": 0.468,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "motley-fool|2026-04-07|one-wall-street-analyst-sees-tesla-crashing-60-are-they-right"
+    },
+    {
+      "id": "straits-times-2026-04-07-thai-pm-anutin-vows-to-tackle-economic-fallout-from-iran-war",
+      "published_at": "2026-04-07T03:43:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/thai-pm-anutin-vows-to-tackle-economic-fallout-from-iran-war",
+      "headline": "Thai PM Anutin vows to tackle economic fallout from Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "straits-times|2026-04-07|thai-pm-anutin-vows-to-tackle-economic-fallout-from-iran-war"
+    },
+    {
+      "id": "abc-australia-2026-04-07-australia-s-ev-sales-surge-in-march-amid-growing-fuel-securi",
+      "published_at": "2026-04-07T05:36:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-07/australia-ev-sales-spike-amid-fuel-fears-rising-petrol-prices/106516598",
+      "headline": "Australia's EV sales surge in March amid growing fuel security fears, rising petrol prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.171,
+      "severity": 0.393,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "abc-australia|2026-04-07|australia-s-ev-sales-surge-in-march-amid-growing-fuel-security-fears-rising-petr"
+    },
+    {
+      "id": "fortune-2026-04-07-current-refi-mortgage-rates-report-for-april-7-2026",
+      "published_at": "2026-04-07T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-04-07-2026/",
+      "headline": "Current refi mortgage rates report for April 7, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.029,
+      "severity": 0.357,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "fortune|2026-04-07|current-refi-mortgage-rates-report-for-april-7-2026"
+    },
+    {
+      "id": "benzinga-2026-04-07-s-p-500-gains-for-fourth-session-on-ceasefire-hopes-fear-gre",
+      "published_at": "2026-04-07T07:40:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/market-summary/26/04/51672588/sp-500-gains-for-fourth-session-on-ceasefire-hopes-fear-greed-index-remains-in-extreme-fear-zone",
+      "headline": "S&P 500 Gains For Fourth Session On Ceasefire Hopes: Fear & Greed Index Remains In 'Extreme Fear' Zone -",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.599,
+      "severity": 0.6,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "benzinga|2026-04-07|s-p-500-gains-for-fourth-session-on-ceasefire-hopes-fear-greed-index-remains-in"
+    },
+    {
+      "id": "yahoo-finance-2026-04-07-are-stagflation-fears-creeping-back-into-the-picture-here-s-",
+      "published_at": "2026-04-07T09:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/stagflation-fears-creeping-back-picture-092600654.html",
+      "headline": "Are Stagflation Fears Creeping Back Into the Picture? Here's What the Data and Fed Chair Jerome Powell Have to Say.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.34,
+      "severity": 0.635,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "yahoo-finance|2026-04-07|are-stagflation-fears-creeping-back-into-the-picture-here-s-what-the-data-and-fe"
+    },
+    {
+      "id": "morningstar-2026-04-07-ask-the-analyst-what-investors-need-to-know-about-taxes",
+      "published_at": "2026-04-07T11:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/personal-finance/ask-analyst-what-investors-need-know-about-taxes",
+      "headline": "Ask the Analyst: What Investors Need to Know About Taxes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.141,
+      "severity": 0.385,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "morningstar|2026-04-07|ask-the-analyst-what-investors-need-to-know-about-taxes"
+    },
+    {
+      "id": "yahoo-finance-2026-04-07-gold-price-today-tuesday-april-7-gold-price-holds-as-war-dea",
+      "published_at": "2026-04-07T11:10:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-tuesday-april-7-gold-price-holds-as-war-deadline-looms-110339758.html",
+      "headline": "Gold price today, Tuesday, April 7: Gold price holds as war deadline looms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.072,
+      "severity": 0.468,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "yahoo-finance|2026-04-07|gold-price-today-tuesday-april-7-gold-price-holds-as-war-deadline-looms"
+    },
+    {
+      "id": "benzinga-2026-04-07-trump-strikes-kharg-island-oil-surges-past-115-is-130-next-u",
+      "published_at": "2026-04-07T12:53:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/commodities/26/04/51677688/iran-kharg-island-strikes-oil-price-130-trump-2026",
+      "headline": "Trump Strikes Kharg Island, Oil Surges Past $115 — Is $130 Next? - United States Oil Fund (ARCA:USO)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.32,
+      "severity": 0.53,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "benzinga|2026-04-07|trump-strikes-kharg-island-oil-surges-past-115-is-130-next-united-states-oil-fun"
+    },
+    {
+      "id": "morningstar-2026-04-07-dow-jones-top-markets-headlines-at-9-am-et-stock-futures-unc",
+      "published_at": "2026-04-07T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202604073926/dow-jones-top-markets-headlines-at-9-am-et-stock-futures-unchanged-while-oil-climbs-as-iran-deadline-approaches-oil",
+      "headline": "Dow Jones Top Markets Headlines at 9 AM ET: Stock Futures Unchanged While Oil Climbs as Iran Deadline Approaches | Oil ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.211,
+      "severity": 0.503,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "morningstar|2026-04-07|dow-jones-top-markets-headlines-at-9-am-et-stock-futures-unchanged-while-oil-cli"
+    },
+    {
+      "id": "yahoo-finance-2026-04-07-wall-street-drops-as-caution-lingers-ahead-of-trump-s-iran-d",
+      "published_at": "2026-04-07T15:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-street-drops-caution-lingers-152905718.html",
+      "headline": "Wall Street drops as caution lingers ahead of Trump's Iran deadline",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.168,
+      "severity": 0.392,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "yahoo-finance|2026-04-07|wall-street-drops-as-caution-lingers-ahead-of-trump-s-iran-deadline"
+    },
+    {
+      "id": "benzinga-2026-04-07-alignment-stock-surges-after-2-48-medicare-rate-hike-alignme",
+      "published_at": "2026-04-07T17:24:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/04/51687332/alignment-stock-surges-after-2-48-medicare-rate-hike",
+      "headline": "Alignment Stock Surges After 2.48% Medicare Rate Hike - Alignment Healthcare (NASDAQ:ALHC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ALHC",
+        "QQQ"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.103,
+      "severity": 0.476,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "benzinga|2026-04-07|alignment-stock-surges-after-2-48-medicare-rate-hike-alignment-healthcare-nasdaq"
+    },
+    {
+      "id": "cnbc-2026-04-07-the-chart-on-this-little-known-natural-gas-stock-points-to-e",
+      "published_at": "2026-04-07T18:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/07/the-chart-on-this-little-known-natural-gas-stock-points-to-even-more-gains-ahead.html",
+      "headline": "The chart on this little-known natural gas stock points to even more gains ahead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "cnbc|2026-04-07|the-chart-on-this-little-known-natural-gas-stock-points-to-even-more-gains-ahead"
+    },
+    {
+      "id": "yahoo-finance-2026-04-07-fed-s-austan-goolsbee-sees-economic-weakness-but-not-recessi",
+      "published_at": "2026-04-07T19:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-austan-goolsbee-sees-economic-193217580.html",
+      "headline": "Fed's Austan Goolsbee sees economic weakness, but not recession",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.395,
+      "severity": 0.649,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:06Z",
+      "dedup_key": "yahoo-finance|2026-04-07|fed-s-austan-goolsbee-sees-economic-weakness-but-not-recession"
+    }
+  ]
+}

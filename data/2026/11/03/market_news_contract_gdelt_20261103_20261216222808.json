@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:28:08Z",
+    "collection_window_start": "2026-11-03T00:00:00Z",
+    "collection_window_end": "2026-11-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 93 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cointelegraph-2026-11-03-australia-hikes-rates-to-18-year-high-as-ai-fuels-inflation",
+      "published_at": "2026-11-03T04:14:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/australia-lifts-rates-as-ai-boom-energy-costs-fuel-inflation",
+      "headline": "Australia Hikes Rates to 18-Year High as AI Fuels Inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.068,
+      "severity": 0.367,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "cointelegraph|2026-11-03|australia-hikes-rates-to-18-year-high-as-ai-fuels-inflation"
+    },
+    {
+      "id": "motley-fool-2026-11-03-tactile-tcmd-q3-2026-earnings-call-transcript",
+      "published_at": "2026-11-03T05:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/tactile-tcmd-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Tactile (TCMD) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.107,
+      "severity": 0.377,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "motley-fool|2026-11-03|tactile-tcmd-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "abc-australia-2026-11-03-another-rate-rise-abc-listen",
+      "published_at": "2026-11-03T05:25:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-business-daily/another-rate-rise/107322116",
+      "headline": "Another rate rise - ABC listen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "abc-australia|2026-11-03|another-rate-rise-abc-listen"
+    },
+    {
+      "id": "cnbc-2026-11-03-aramco-profit-rises-as-refining-margins-widen-amid-iran-war",
+      "published_at": "2026-11-03T07:24:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/03/saudi-aramcos-third-quarter-middle-east-.html",
+      "headline": "Aramco profit rises as refining margins widen amid Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.271,
+      "severity": 0.418,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "cnbc|2026-11-03|aramco-profit-rises-as-refining-margins-widen-amid-iran-war"
+    },
+    {
+      "id": "arab-news-2026-11-03-arab-news-gcc-bond-markets-rebound-in-october-as-global-yiel",
+      "published_at": "2026-11-03T09:24:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/finance/gcc-bond-markets-rebound-in-october-as-global-yields-ease-3009410",
+      "headline": "Arab News | GCC bond markets rebound in October as global yields ease",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "arab-news|2026-11-03|arab-news-gcc-bond-markets-rebound-in-october-as-global-yields-ease"
+    },
+    {
+      "id": "cnbc-2026-11-03-apple-margin-outlook-pressures-tech-as-reported-u-s-strike-l",
+      "published_at": "2026-11-03T11:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/03/apple-margin-oil-iran.html",
+      "headline": "Apple margin outlook pressures tech as reported U.S. strike lifts oil",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.178,
+      "severity": 0.494,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "cnbc|2026-11-03|apple-margin-outlook-pressures-tech-as-reported-u-s-strike-lifts-oil"
+    },
+    {
+      "id": "cnbc-2026-11-03-midterm-elections-what-a-democratic-sweep-means-for-stocks",
+      "published_at": "2026-11-03T11:37:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/03/midterm-election-stock-market.html",
+      "headline": "Midterm elections: What a Democratic sweep means for stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "cnbc|2026-11-03|midterm-elections-what-a-democratic-sweep-means-for-stocks"
+    },
+    {
+      "id": "globe-and-mail-2026-11-03-apple-shares-slide-as-higher-memory-costs-fuel-margin-concer",
+      "published_at": "2026-11-03T11:38:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-apple-shares-slide-as-higher-memory-costs-fuel-margin-concerns/",
+      "headline": "Apple shares slide as higher memory costs fuel margin concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.362,
+      "severity": 0.54,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "globe-and-mail|2026-11-03|apple-shares-slide-as-higher-memory-costs-fuel-margin-concerns"
+    },
+    {
+      "id": "globe-and-mail-2026-11-03-barlow-s-research-roundup-oil-condensate-shortage-boosting-p",
+      "published_at": "2026-11-03T13:41:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-barlows-research-roundup-oil-condensate-shortage-boosting-profits-for/",
+      "headline": "Barlow's Research Roundup: Oil condensate shortage boosting profits for these stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.055,
+      "severity": 0.364,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "globe-and-mail|2026-11-03|barlow-s-research-roundup-oil-condensate-shortage-boosting-profits-for-these-sto"
+    },
+    {
+      "id": "globe-and-mail-2026-11-03-as-markets-sway-safe-havens-shine-except-gold",
+      "published_at": "2026-11-03T14:14:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-as-markets-sway-safe-havens-shine-except-gold/",
+      "headline": "As markets sway, safe havens shine. Except gold",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.096,
+      "severity": 0.474,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "globe-and-mail|2026-11-03|as-markets-sway-safe-havens-shine-except-gold"
+    },
+    {
+      "id": "motley-fool-2026-11-03-3-double-digit-yield-stocks-to-buy-that-earned-their-dividen",
+      "published_at": "2026-11-03T17:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/03/double-digit-yield-stocks-buy-earn-dividend/",
+      "headline": "3 Double-Digit-Yield Stocks to Buy That Earned Their Dividends Last Quarter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.033,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "motley-fool|2026-11-03|3-double-digit-yield-stocks-to-buy-that-earned-their-dividends-last-quarter"
+    },
+    {
+      "id": "abc-australia-2026-11-03-interest-rate-hikes-putting-more-pressure-on-already-stresse",
+      "published_at": "2026-11-03T18:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-11-04/interest-rates-putting-pressure-on-stressed-households/107340456",
+      "headline": "Interest rate hikes putting more pressure on already stressed households",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.181,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "abc-australia|2026-11-03|interest-rate-hikes-putting-more-pressure-on-already-stressed-households"
+    },
+    {
+      "id": "abc-australia-2026-11-03-no-need-to-sack-the-governor-and-other-reasons-for-the-rba-s",
+      "published_at": "2026-11-03T18:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-11-04/reserve-bank-australia-origins-of-inflation-target-2-3-per-cent/107322960",
+      "headline": "'No need to sack the governor' and other reasons for the RBA's inflation target",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.06,
+      "severity": 0.365,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "abc-australia|2026-11-03|no-need-to-sack-the-governor-and-other-reasons-for-the-rba-s-inflation-target"
+    },
+    {
+      "id": "motley-fool-2026-11-03-icahn-enterprises-iep-q3-2026-earnings-call-transcript",
+      "published_at": "2026-11-03T21:33:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/icahn-enterprises-iep-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Icahn Enterprises (IEP) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.01,
+      "severity": 0.352,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "motley-fool|2026-11-03|icahn-enterprises-iep-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-11-03-marzetti-company-mzti-q1-2027-earnings-call-transcript",
+      "published_at": "2026-11-03T21:39:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/11/03/marzetti-company-mzti-q1-2027-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Marzetti Company (MZTI) Q1 2027 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.055,
+      "severity": 0.364,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:28:08Z",
+      "dedup_key": "motley-fool|2026-11-03|marzetti-company-mzti-q1-2027-earnings-call-transcript"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:58:58Z",
+    "collection_window_start": "2026-01-02T00:00:00Z",
+    "collection_window_end": "2026-01-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 98 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-01-02-trump-delays-tariff-hike-on-upholstered-furniture-wood-cabin",
+      "published_at": "2026-01-02T00:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-trump-delays-tariff-hike-upholstered-furniture-wood-cabinets/",
+      "headline": "Trump delays tariff hike on upholstered furniture, wood cabinets as trade talks continue",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "globe-and-mail|2026-01-02|trump-delays-tariff-hike-on-upholstered-furniture-wood-cabinets-as-trade-talks-c"
+    },
+    {
+      "id": "benzinga-2026-01-02-trump-s-tariffs-defied-economists-they-were-completely-wrong",
+      "published_at": "2026-01-02T02:41:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/01/49661434/trumps-tariffs-defied-economists-they-were-completely-wrong-says-analyst-as-inflation-drops-gdp-gro",
+      "headline": "Trump's Tariffs Defied Economists: They Were 'Completely Wrong,' Says Analyst As Inflation Drops, GDP Growth Surges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.154,
+      "severity": 0.589,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "benzinga|2026-01-02|trump-s-tariffs-defied-economists-they-were-completely-wrong-says-analyst-as-inf"
+    },
+    {
+      "id": "hindu-businessline-2026-01-02-fiscal-deficit-widens-15-4-y-o-y-to-9-77-lakh-crore-in-april",
+      "published_at": "2026-01-02T03:25:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/fiscal-deficit-widens-154-y-o-y-to-977-lakh-crore-in-april-november-fy26-ubi-report/article70462674.ece",
+      "headline": "Fiscal deficit widens 15.4% y-o-y to ₹9.77 lakh crore in April-November FY26: UBI Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.135,
+      "severity": 0.384,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "hindu-businessline|2026-01-02|fiscal-deficit-widens-15-4-y-o-y-to-9-77-lakh-crore-in-april-november-fy26-ubi-r"
+    },
+    {
+      "id": "hindu-businessline-2026-01-02-precious-metals-kick-off-the-new-year-higher-after-a-robust-",
+      "published_at": "2026-01-02T04:44:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/precious-metals-kick-off-the-new-year-higher-after-a-robust-2025-rally/article70462761.ece",
+      "headline": "Precious metals kick off the New Year higher after a robust 2025 rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.228,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "hindu-businessline|2026-01-02|precious-metals-kick-off-the-new-year-higher-after-a-robust-2025-rally"
+    },
+    {
+      "id": "abc-australia-2026-01-02-queensland-housing-market-continues-to-rise-as-national-grow",
+      "published_at": "2026-01-02T05:14:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-02/qld-home-values-cotality-rent/106194242",
+      "headline": "Queensland housing market continues to rise as national growth slows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.424,
+      "severity": 0.456,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "abc-australia|2026-01-02|queensland-housing-market-continues-to-rise-as-national-growth-slows"
+    },
+    {
+      "id": "cnbc-2026-01-02-european-markets-on-january-2-stoxx-600-ftse-dax-cac-gold-si",
+      "published_at": "2026-01-02T07:21:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/02/european-markets-on-january-2-stoxx-600-ftse-dax-cac-gold-silver.html",
+      "headline": "European markets on January 2: Stoxx 600, FTSE, DAX, CAC, gold, silver",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.129,
+      "severity": 0.482,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "cnbc|2026-01-02|european-markets-on-january-2-stoxx-600-ftse-dax-cac-gold-silver"
+    },
+    {
+      "id": "fortune-2026-01-02-s-p-500-vs-foreign-stocks-u-s-stocks-had-a-terrible-year-rel",
+      "published_at": "2026-01-02T10:34:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/01/02/us-stocks-2025-terrible-year-relatively-speaking/",
+      "headline": "S&P 500 vs foreign stocks: U.S. stocks had a terrible year (relatively speaking)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.06,
+      "severity": 0.465,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "fortune|2026-01-02|s-p-500-vs-foreign-stocks-u-s-stocks-had-a-terrible-year-relatively-speaking"
+    },
+    {
+      "id": "morningstar-2026-01-02-north-american-morning-briefing-stock-futures-rise-as-2026-t",
+      "published_at": "2026-01-02T11:17:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202601021330/north-american-morning-briefing-stock-futures-rise-as-2026-trading-year-begins",
+      "headline": "North American Morning Briefing: Stock Futures Rise as 2026 Trading Year Begins",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.159,
+      "severity": 0.39,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "morningstar|2026-01-02|north-american-morning-briefing-stock-futures-rise-as-2026-trading-year-begins"
+    },
+    {
+      "id": "fortune-2026-01-02-next-us-government-shutdown-is-potentially-now-less-than-a-m",
+      "published_at": "2026-01-02T11:24:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/01/02/government-shutdown-january-deadline-federal-funding-agreement/",
+      "headline": "Next US government shutdown is potentially now less than a month away",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.238,
+      "severity": 0.409,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "fortune|2026-01-02|next-us-government-shutdown-is-potentially-now-less-than-a-month-away"
+    },
+    {
+      "id": "globe-and-mail-2026-01-02-britain-s-ftse-100-hits-10-000-mark-in-milestone-that-could-",
+      "published_at": "2026-01-02T12:32:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-britains-ftse-100-hits-10000-mark-in-milestone-that-could-spur-further/",
+      "headline": "Britain's FTSE 100 hits 10,000 mark in milestone that could spur further buying",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "globe-and-mail|2026-01-02|britain-s-ftse-100-hits-10-000-mark-in-milestone-that-could-spur-further-buying"
+    },
+    {
+      "id": "globe-and-mail-2026-01-02-trendlines-over-headlines-and-no-evidence-of-systemic-risk-i",
+      "published_at": "2026-01-02T12:51:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-trendlines-over-headlines-and-no-evidence-of-systemic-risk-in-ai/",
+      "headline": "'Trendlines over headlines' and no evidence of systemic risk in AI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.293,
+      "severity": 0.423,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "globe-and-mail|2026-01-02|trendlines-over-headlines-and-no-evidence-of-systemic-risk-in-ai"
+    },
+    {
+      "id": "yahoo-finance-2026-01-02-chinese-tech-stocks-charged-into-2026-with-an-ai-chip-ipo-su",
+      "published_at": "2026-01-02T13:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/chinese-tech-stocks-charged-2026-053404474.html",
+      "headline": "Chinese tech stocks charged into 2026 with an AI chip IPO surge and more listings lined up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.309,
+      "severity": 0.427,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "yahoo-finance|2026-01-02|chinese-tech-stocks-charged-into-2026-with-an-ai-chip-ipo-surge-and-more-listing"
+    },
+    {
+      "id": "yahoo-finance-2026-01-02-here-s-how-much-the-world-s-richest-people-made-in-2025",
+      "published_at": "2026-01-02T17:03:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/heres-much-worlds-richest-people-170351762.html",
+      "headline": "Here's how much the world's richest people made in 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "yahoo-finance|2026-01-02|here-s-how-much-the-world-s-richest-people-made-in-2025"
+    },
+    {
+      "id": "yahoo-finance-2026-01-02-eric-trump-saylor-rich-dad-and-billionaires-were-wrong-about",
+      "published_at": "2026-01-02T17:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/eric-trump-saylor-rich-dad-172500590.html",
+      "headline": "Eric Trump, Saylor, 'Rich Dad' and billionaires were wrong about Bitcoin's 2025 price",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.027,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "yahoo-finance|2026-01-02|eric-trump-saylor-rich-dad-and-billionaires-were-wrong-about-bitcoin-s-2025-pric"
+    },
+    {
+      "id": "cointelegraph-2026-01-02-bitventures-pivots-into-crypto-mining-after-nasdaq-rebrand",
+      "published_at": "2026-01-02T17:31:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitventures-crypto-mining-pivot-nasdaq-rebrand",
+      "headline": "BitVentures Pivots into Crypto Mining After Nasdaq Rebrand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T19:58:58Z",
+      "dedup_key": "cointelegraph|2026-01-02|bitventures-pivots-into-crypto-mining-after-nasdaq-rebrand"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:48:32Z",
+    "collection_window_start": "2026-05-28T00:00:00Z",
+    "collection_window_end": "2026-05-28T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 153 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-05-28-south-korea-holds-rates-alert-to-inflation-risks",
+      "published_at": "2026-05-28T01:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/south-korea-holds-rates-alert-011752787.html",
+      "headline": "South Korea holds rates, alert to inflation risks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.117,
+      "severity": 0.379,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "yahoo-finance|2026-05-28|south-korea-holds-rates-alert-to-inflation-risks"
+    },
+    {
+      "id": "hindu-businessline-2026-05-28-q4-results-28th-may-highlights-ashok-leyland-jsw-holdings-q4",
+      "published_at": "2026-05-28T03:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/q4-results-today-highlights-ashok-leyland-alkem-apar-bharat-dynamics-finolex-cables-graphite-india-jsw-lemon-tree-cummins-tvs-ramco-gillette-bata-physicswallah-results-28-may-2026/article71031888.ece",
+      "headline": "Q4 Results 28th May highlights: Ashok Leyland & JSW Holdings Q4 profit up, Graphite India reports Q4 loss, Bharat Dynamics, Alkem Lab & Anup Engineering profit down",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.36,
+      "severity": 0.44,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "hindu-businessline|2026-05-28|q4-results-28th-may-highlights-ashok-leyland-jsw-holdings-q4-profit-up-graphite"
+    },
+    {
+      "id": "coindesk-2026-05-28-bitcoin-news-btc-could-fall-much-lower-as-150-billion-treasu",
+      "published_at": "2026-05-28T04:55:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/05/28/bitcoin-could-be-heading-much-lower-fund-manager-warns-as-usd150-billion-treasury-operation-nears",
+      "headline": "Bitcoin news: BTC could fall much lower as $150 billion Treasury operation nears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.42,
+      "severity": 0.755,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "coindesk|2026-05-28|bitcoin-news-btc-could-fall-much-lower-as-150-billion-treasury-operation-nears"
+    },
+    {
+      "id": "yahoo-finance-2026-05-28-should-you-buy-gold-while-it-s-under-5-000",
+      "published_at": "2026-05-28T05:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/buy-gold-while-under-5-052000029.html",
+      "headline": "Should You Buy Gold While It's Under $5,000?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.042,
+      "severity": 0.46,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "yahoo-finance|2026-05-28|should-you-buy-gold-while-it-s-under-5-000"
+    },
+    {
+      "id": "morningstar-2026-05-28-dow-jones-top-markets-headlines-at-7-am-et-stock-futures-wea",
+      "published_at": "2026-05-28T11:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202605283981/dow-jones-top-markets-headlines-at-7-am-et-stock-futures-weaker-amid-us-strikes-against-iran-oil",
+      "headline": "Dow Jones Top Markets Headlines at 7 AM ET: Stock Futures Weaker Amid U.S. Strikes Against Iran | Oil ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.116,
+      "severity": 0.479,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "morningstar|2026-05-28|dow-jones-top-markets-headlines-at-7-am-et-stock-futures-weaker-amid-u-s-strikes"
+    },
+    {
+      "id": "morningstar-2026-05-28-dow-jones-top-financial-services-headlines-at-7-am-et-cibc-t",
+      "published_at": "2026-05-28T11:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202605283979/dow-jones-top-financial-services-headlines-at-7-am-et-cibc-to-sell-caribbean-arm-for-16-billion-former",
+      "headline": "Dow Jones Top Financial Services Headlines at 7 AM ET: CIBC to Sell Caribbean Arm for $1.6 Billion | Former ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.089,
+      "severity": 0.472,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "morningstar|2026-05-28|dow-jones-top-financial-services-headlines-at-7-am-et-cibc-to-sell-caribbean-arm"
+    },
+    {
+      "id": "yahoo-finance-2026-05-28-us-first-quarter-gdp-growth-revised-lower-to-1-6-pace",
+      "published_at": "2026-05-28T13:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/us-first-quarter-gdp-growth-132046329.html",
+      "headline": "US first-quarter GDP growth revised lower to 1.6% pace",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.156,
+      "severity": 0.589,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "yahoo-finance|2026-05-28|us-first-quarter-gdp-growth-revised-lower-to-1-6-pace"
+    },
+    {
+      "id": "motley-fool-2026-05-28-the-smartest-bank-etf-to-own-if-the-fed-hikes-rates-this-yea",
+      "published_at": "2026-05-28T13:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/28/smartest-bank-etf-to-own-if-fed-hikes-rates-kbwb/?source=iedfolrf0000001",
+      "headline": "The Smartest Bank ETF to Own if the Fed Hikes Rates This Year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.022,
+      "severity": 0.555,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "motley-fool|2026-05-28|the-smartest-bank-etf-to-own-if-the-fed-hikes-rates-this-year"
+    },
+    {
+      "id": "motley-fool-2026-05-28-noah-noah-q1-2026-earnings-call-transcript",
+      "published_at": "2026-05-28T13:49:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/28/noah-noah-q1-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Noah (NOAH) Q1 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.155,
+      "severity": 0.389,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "motley-fool|2026-05-28|noah-noah-q1-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-05-28-diana-shipping-dsx-q1-2026-earnings-transcript",
+      "published_at": "2026-05-28T14:02:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/28/diana-shipping-dsx-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Diana Shipping (DSX) Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.048,
+      "severity": 0.362,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "motley-fool|2026-05-28|diana-shipping-dsx-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "bloomberg-2026-05-28-fed-s-musalem-says-officials-can-t-rely-on-ai-production-boo",
+      "published_at": "2026-05-28T14:15:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-05-28/fed-s-musalem-says-officials-can-t-rely-on-ai-to-fix-inflation",
+      "headline": "Fed's Musalem Says Officials Can't Rely on AI Production Boom to Fix Inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.159,
+      "severity": 0.59,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "bloomberg|2026-05-28|fed-s-musalem-says-officials-can-t-rely-on-ai-production-boom-to-fix-inflation"
+    },
+    {
+      "id": "motley-fool-2026-05-28-reservoir-rsvr-q4-2026-earnings-transcript",
+      "published_at": "2026-05-28T14:53:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/28/reservoir-rsvr-q4-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Reservoir (RSVR) Q4 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.11,
+      "severity": 0.378,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "motley-fool|2026-05-28|reservoir-rsvr-q4-2026-earnings-transcript"
+    },
+    {
+      "id": "bloomberg-2026-05-28-brazil-central-bank-director-sounds-alarm-on-inflation-outlo",
+      "published_at": "2026-05-28T14:54:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-05-28/brazil-central-bank-director-sounds-alarm-on-inflation-outlook",
+      "headline": "Brazil Central Bank Director Sounds Alarm on Inflation Outlook",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.308,
+      "severity": 0.427,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "bloomberg|2026-05-28|brazil-central-bank-director-sounds-alarm-on-inflation-outlook"
+    },
+    {
+      "id": "fortune-2026-05-28-more-americans-face-hunger-as-people-face-a-remarkable-rise-",
+      "published_at": "2026-05-28T16:38:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/28/americans-going-hungry-new-york-fed-says/",
+      "headline": "More Americans face hunger as people face a 'remarkable' rise in food insecurity, per New York Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.099,
+      "severity": 0.575,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "fortune|2026-05-28|more-americans-face-hunger-as-people-face-a-remarkable-rise-in-food-insecurity-p"
+    },
+    {
+      "id": "yahoo-finance-2026-05-28-goldman-sachs-coo-calls-inflation-the-single-biggest-risk-el",
+      "published_at": "2026-05-28T17:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/article/goldman-sachs-coo-calls-inflation-the-single-biggest-risk-element-to-the-economy-173933337.html",
+      "headline": "Goldman Sachs COO calls inflation 'the single biggest risk element' to the economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.302,
+      "severity": 0.525,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:32Z",
+      "dedup_key": "yahoo-finance|2026-05-28|goldman-sachs-coo-calls-inflation-the-single-biggest-risk-element-to-the-economy"
+    }
+  ]
+}

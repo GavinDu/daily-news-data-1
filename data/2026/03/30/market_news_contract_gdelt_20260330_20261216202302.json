@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:23:02Z",
+    "collection_window_start": "2026-03-30T00:00:00Z",
+    "collection_window_end": "2026-03-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 195 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-03-30-emea-morning-briefing-oil-climbs-after-houthis-join-iran-con",
+      "published_at": "2026-03-30T04:22:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026033087/emea-morning-briefing-oil-climbs-after-houthis-join-iran-conflict",
+      "headline": "EMEA Morning Briefing: Oil Climbs After Houthis Join Iran Conflict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.072,
+      "severity": 0.368,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "morningstar|2026-03-30|emea-morning-briefing-oil-climbs-after-houthis-join-iran-conflict"
+    },
+    {
+      "id": "morningstar-2026-03-30-indian-economy-faces-risks-on-multiple-fronts-from-middle-ea",
+      "published_at": "2026-03-30T05:02:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260330181/indian-economy-faces-risks-on-multiple-fronts-from-middle-east-conflict",
+      "headline": "Indian Economy Faces Risks on Multiple Fronts From Middle East Conflict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.295,
+      "severity": 0.424,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "morningstar|2026-03-30|indian-economy-faces-risks-on-multiple-fronts-from-middle-east-conflict"
+    },
+    {
+      "id": "morningstar-2026-03-30-dow-jones-top-markets-headlines-at-1-am-et-oil-rises-asian-e",
+      "published_at": "2026-03-30T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260330316/dow-jones-top-markets-headlines-at-1-am-et-oil-rises-asian-equities-fall-on-fears-of-widening-middle-east-conflict-japan",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Oil Rises, Asian Equities Fall on Fears of Widening Middle East Conflict | Japan ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.595,
+      "severity": 0.599,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "morningstar|2026-03-30|dow-jones-top-markets-headlines-at-1-am-et-oil-rises-asian-equities-fall-on-fear"
+    },
+    {
+      "id": "coindesk-2026-03-30-bitcoin-recovers-to-67-400-after-dipping-below-65-200-as-hou",
+      "published_at": "2026-03-30T05:27:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/03/30/bitcoin-recovers-to-usd67-400-after-dipping-below-usd65-200-as-houthis-enter-iran-war",
+      "headline": "Bitcoin recovers to $67,400 after dipping below $65,200 as Houthis enter Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.23,
+      "severity": 0.507,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "coindesk|2026-03-30|bitcoin-recovers-to-67-400-after-dipping-below-65-200-as-houthis-enter-iran-war"
+    },
+    {
+      "id": "hindu-businessline-2026-03-30-world-gold-prices-steady-the-hindubusinessline",
+      "published_at": "2026-03-30T06:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-price-update-march-2026-volatility-inflation/article70801924.ece",
+      "headline": "World gold prices steady - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.118,
+      "severity": 0.479,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "hindu-businessline|2026-03-30|world-gold-prices-steady-the-hindubusinessline"
+    },
+    {
+      "id": "fortune-2026-03-30-current-refi-mortgage-rates-report-for-march-30-2026",
+      "published_at": "2026-03-30T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-03-30-2026/",
+      "headline": "Current refi mortgage rates report for March 30, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "fortune|2026-03-30|current-refi-mortgage-rates-report-for-march-30-2026"
+    },
+    {
+      "id": "abc-australia-2026-03-30-economists-warn-cutting-fuel-excise-could-keep-inflation-hig",
+      "published_at": "2026-03-30T07:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-30/economists-warn-fuel-excise-cut-impacts-economy/106511336",
+      "headline": "Economists warn cutting fuel excise could keep inflation higher for longer",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.359,
+      "severity": 0.44,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "abc-australia|2026-03-30|economists-warn-cutting-fuel-excise-could-keep-inflation-higher-for-longer"
+    },
+    {
+      "id": "yahoo-finance-2026-03-30-don-t-look-now-but-the-federal-reserve-s-march-inflation-for",
+      "published_at": "2026-03-30T09:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/dont-look-now-federal-reserves-092600901.html",
+      "headline": "Don't Look Now, but the Federal Reserve's March Inflation Forecast Just Worsened",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.15,
+      "severity": 0.588,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "yahoo-finance|2026-03-30|don-t-look-now-but-the-federal-reserve-s-march-inflation-forecast-just-worsened"
+    },
+    {
+      "id": "mint-2026-03-30-war-or-no-war-the-fundamentals-of-investing-remain-unchanged",
+      "published_at": "2026-03-30T09:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/money/west-asia-war-indian-markets-investment-strategy-sanjay-grover-baroda-bnp-paribas-mutual-fund-11774854365933.html",
+      "headline": "War or no war, the fundamentals of investing remain unchanged: Sanjay Grover of Baroda BNP Paribas Mutual Fund",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.008,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "mint|2026-03-30|war-or-no-war-the-fundamentals-of-investing-remain-unchanged-sanjay-grover-of-ba"
+    },
+    {
+      "id": "cnbc-2026-03-30-goldman-sachs-says-traders-have-fed-outlook-wrong-as-oil-sur",
+      "published_at": "2026-03-30T13:11:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/30/goldman-says-traders-have-fed-outlook-wrong-as-oil-surge-drives-rate-hike-fears.html",
+      "headline": "Goldman Sachs says traders have Fed outlook wrong as oil surge drives rate-hike fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.031,
+      "severity": 0.658,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "cnbc|2026-03-30|goldman-sachs-says-traders-have-fed-outlook-wrong-as-oil-surge-drives-rate-hike"
+    },
+    {
+      "id": "yahoo-finance-2026-03-30-the-low-cost-etf-to-buy-now-that-gold-is-above-5-500-again",
+      "published_at": "2026-03-30T13:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/low-cost-etf-buy-now-131742140.html",
+      "headline": "The Low-Cost ETF to Buy Now That Gold Is Above $5,500 Again",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.156,
+      "severity": 0.489,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "yahoo-finance|2026-03-30|the-low-cost-etf-to-buy-now-that-gold-is-above-5-500-again"
+    },
+    {
+      "id": "yahoo-finance-2026-03-30-stock-market-today-dow-s-p-500-nasdaq-rise-entering-shortene",
+      "published_at": "2026-03-30T13:40:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-entering-shortened-week-featuring-jobs-data-war-uncertainty-230645176.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq rise entering shortened week featuring jobs data, war uncertainty",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.138,
+      "severity": 0.484,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "yahoo-finance|2026-03-30|stock-market-today-dow-s-p-500-nasdaq-rise-entering-shortened-week-featuring-job"
+    },
+    {
+      "id": "fortune-2026-03-30-bond-yields-are-falling-even-as-oil-tops-102-showing-that-wa",
+      "published_at": "2026-03-30T14:56:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/30/oil-crisis-iran-war-high-inflation-recession-downturn-fed-rate-cuts/",
+      "headline": "Bond yields are falling even as oil tops $102, showing that Wall Street fears recession more than inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.611,
+      "severity": 0.503,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "fortune|2026-03-30|bond-yields-are-falling-even-as-oil-tops-102-showing-that-wall-street-fears-rece"
+    },
+    {
+      "id": "globe-and-mail-2026-03-30-bond-blues-hit-big-tech-at-the-worst-time",
+      "published_at": "2026-03-30T16:20:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-bond-blues-hit-big-tech-at-the-worst-time/",
+      "headline": "Bond blues hit Big Tech at the worst time",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "globe-and-mail|2026-03-30|bond-blues-hit-big-tech-at-the-worst-time"
+    },
+    {
+      "id": "benzinga-2026-03-30-applied-digital-stock-drops-23-in-march-on-debt-overhang-bit",
+      "published_at": "2026-03-30T16:53:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51546390/applied-digital-stock-drops-23-in-march-on-debt-overhang-bitcoin-weakness",
+      "headline": "Applied Digital Stock Drops 23% In March On Debt Overhang, Bitcoin Weakness - Applied Digital (NASDAQ:APL",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.14,
+      "severity": 0.485,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:23:02Z",
+      "dedup_key": "benzinga|2026-03-30|applied-digital-stock-drops-23-in-march-on-debt-overhang-bitcoin-weakness-applie"
+    }
+  ]
+}

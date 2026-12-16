@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:21:56Z",
+    "collection_window_start": "2026-10-12T00:00:00Z",
+    "collection_window_end": "2026-10-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 42 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-10-12-coming-home-botched-wa-s-mega-uni-trump-s-surprise-ceasefire",
+      "published_at": "2026-10-12T07:25:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/triplej/programs/hack/medical-tourism-surprise-ceasefire-mega-merger/107236634",
+      "headline": "Coming home botched, WA's 'mega uni' + Trump's surprise ceasefire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.081,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "abc-australia|2026-10-12|coming-home-botched-wa-s-mega-uni-trump-s-surprise-ceasefire"
+    },
+    {
+      "id": "cnbc-2026-10-12-zelenskyy-ukraine-ready-to-agree-to-energy-ceasefire-warns-r",
+      "published_at": "2026-10-12T08:25:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/12/russia-ukraine-energy-ceasefire-trump.html",
+      "headline": "Zelenskyy: Ukraine ready to agree to energy ceasefire, warns Russia must do same",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.087,
+      "severity": 0.372,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "cnbc|2026-10-12|zelenskyy-ukraine-ready-to-agree-to-energy-ceasefire-warns-russia-must-do-same"
+    },
+    {
+      "id": "fortune-2026-10-12-can-we-trust-openai-and-anthropic-to-monitor-their-own-techn",
+      "published_at": "2026-10-12T09:21:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/12/can-we-trust-openai-and-anthropic-to-monitor-their-own-technology/",
+      "headline": "Can we trust OpenAI and Anthropic to monitor their own technology?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "fortune|2026-10-12|can-we-trust-openai-and-anthropic-to-monitor-their-own-technology"
+    },
+    {
+      "id": "cnbc-2026-10-12-trump-s-diesel-deal-offers-little-price-relief-deal-ahead-of",
+      "published_at": "2026-10-12T09:29:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/12/russia-ukraine-energy-ceasefire-diesel-prices.html",
+      "headline": "Trump's diesel deal offers little price relief deal ahead of midterms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.376,
+      "severity": 0.444,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "cnbc|2026-10-12|trump-s-diesel-deal-offers-little-price-relief-deal-ahead-of-midterms"
+    },
+    {
+      "id": "morningstar-2026-10-12-how-to-strike-the-right-balance-between-stocks-bonds-and-cas",
+      "published_at": "2026-10-12T10:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/portfolios/how-strike-right-balance-between-stocks-bonds-cash",
+      "headline": "How to Strike the Right Balance Between Stocks, Bonds, and Cash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.018,
+      "severity": 0.354,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "morningstar|2026-10-12|how-to-strike-the-right-balance-between-stocks-bonds-and-cash"
+    },
+    {
+      "id": "fortune-2026-10-12-mastercard-wants-ai-agents-to-shop-for-you-who-pays-if-they-",
+      "published_at": "2026-10-12T12:40:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/mastercard-ai-agent-spending-rogue-risks/",
+      "headline": "Mastercard wants AI agents to shop for you. Who pays if they go rogue?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.022,
+      "severity": 0.355,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "fortune|2026-10-12|mastercard-wants-ai-agents-to-shop-for-you-who-pays-if-they-go-rogue"
+    },
+    {
+      "id": "motley-fool-2026-10-12-bond-market-volatility-history-says-this-is-the-smartest-inv",
+      "published_at": "2026-10-12T13:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/12/bond-market-volatility-history-says-smartest-move/",
+      "headline": "Bond Market Volatility: History Says This Is the Smartest Investing Move Investors Can Make",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.007,
+      "severity": 0.352,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "motley-fool|2026-10-12|bond-market-volatility-history-says-this-is-the-smartest-investing-move-investor"
+    },
+    {
+      "id": "fortune-2026-10-12-current-price-of-gold-october-12-2026",
+      "published_at": "2026-10-12T13:02:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-price-of-gold-10-12-2026/",
+      "headline": "Current price of gold: October 12, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.269,
+      "severity": 0.517,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "fortune|2026-10-12|current-price-of-gold-october-12-2026"
+    },
+    {
+      "id": "morningstar-2026-10-12-dow-jones-top-markets-headlines-at-9-am-et-u-s-futures-mixed",
+      "published_at": "2026-10-12T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610123505/dow-jones-top-markets-headlines-at-9-am-et-us-futures-mixed-oil-rises-after-russia-hits-ukraine-energy-sites-uk",
+      "headline": "Dow Jones Top Markets Headlines at 9 AM ET: U.S. Futures Mixed, Oil Rises After Russia Hits Ukraine Energy Sites | U.K. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.128,
+      "severity": 0.482,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "morningstar|2026-10-12|dow-jones-top-markets-headlines-at-9-am-et-u-s-futures-mixed-oil-rises-after-rus"
+    },
+    {
+      "id": "morningstar-2026-10-12-the-prospectus-looks-impressive-my-financial-adviser-wants-m",
+      "published_at": "2026-10-12T13:16:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026101250/the-prospectus-looks-impressive-my-financial-adviser-wants-me-to-invest-350000-in-a-uae-data-center-is-this-risky",
+      "headline": "'The prospectus looks impressive': My financial adviser wants me to invest $350,000 in a UAE data center. Is this risky?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.012,
+      "severity": 0.353,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "morningstar|2026-10-12|the-prospectus-looks-impressive-my-financial-adviser-wants-me-to-invest-350-000"
+    },
+    {
+      "id": "motley-fool-2026-10-12-stock-market-warning-signal-seen-only-5-times-since-1871-poi",
+      "published_at": "2026-10-12T14:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/12/stock-market-warning-signal-seen-only-5-times/?source=iedfolrf0000001",
+      "headline": "Stock Market Warning Signal Seen Only 5 Times Since 1871 Points to Serious Downside Risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.463,
+      "severity": 0.466,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "motley-fool|2026-10-12|stock-market-warning-signal-seen-only-5-times-since-1871-points-to-serious-downs"
+    },
+    {
+      "id": "motley-fool-2026-10-12-applied-materials-vs-sk-hynix-which-technology-stock-is-a-be",
+      "published_at": "2026-10-12T14:25:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/10/12/applied-materials-vs-sk-hynix-which-technology-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "Applied Materials vs. SK Hynix: Which Technology Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.01,
+      "severity": 0.352,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "motley-fool|2026-10-12|applied-materials-vs-sk-hynix-which-technology-stock-is-a-better-buy-in-2026"
+    },
+    {
+      "id": "motley-fool-2026-10-12-this-could-be-the-biggest-risk-for-artificial-intelligence-a",
+      "published_at": "2026-10-12T14:55:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/12/this-could-be-the-biggest-risk-for-artificial-intelligence-ai-stocks-that-no-one-wants-to-talk-about-hint-it-s-not-rising-debt/",
+      "headline": "This Could Be the Biggest Risk for Artificial Intelligence (AI) Stocks That No One Wants to Talk About (Hint: It's Not Rising Debt)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.446,
+      "severity": 0.461,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "motley-fool|2026-10-12|this-could-be-the-biggest-risk-for-artificial-intelligence-ai-stocks-that-no-one"
+    },
+    {
+      "id": "business-insider-2026-10-12-walmart-recession-signal-points-to-coming-fed-rate-cut-strat",
+      "published_at": "2026-10-12T14:57:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/walmart-recession-signal-fed-rate-cut-economy-jim-paulsen-wmt-2026-10",
+      "headline": "Walmart Recession Signal Points to Coming Fed Rate Cut, Strategist Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "WMT"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.572,
+      "severity": 0.793,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "business-insider|2026-10-12|walmart-recession-signal-points-to-coming-fed-rate-cut-strategist-says"
+    },
+    {
+      "id": "cnbc-2026-10-12-personal-loan-requirements-what-lenders-look-for",
+      "published_at": "2026-10-12T20:04:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/personal-loan-requirements-what-lenders-look-for/",
+      "headline": "Personal Loan Requirements: What Lenders Look For",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.17,
+      "severity": 0.392,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:56Z",
+      "dedup_key": "cnbc|2026-10-12|personal-loan-requirements-what-lenders-look-for"
+    }
+  ]
+}

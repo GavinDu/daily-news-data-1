@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:54:36Z",
+    "collection_window_start": "2026-06-24T00:00:00Z",
+    "collection_window_end": "2026-06-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 142 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-06-24-asian-stocks-under-pressure-oil-near-four-month-low-as-volat",
+      "published_at": "2026-06-24T05:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asian-stocks-wobble-tech-led-014509887.html",
+      "headline": "Asian stocks under pressure, oil near four-month low as volatility risks highlighted",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "yahoo-finance|2026-06-24|asian-stocks-under-pressure-oil-near-four-month-low-as-volatility-risks-highligh"
+    },
+    {
+      "id": "globe-and-mail-2026-06-24-letters-to-the-editor-june-24-the-inability-of-parliament-to",
+      "published_at": "2026-06-24T08:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/opinion/letters/article-no-consensus-maid-for-mental-illness-reflects-profound-ethical-divide/",
+      "headline": "Letters to the editor, June 24: 'The inability of Parliament to reach consensus on MAID for mental illness … may reflect the reality that Canadians themselves remain divided on a profound ethical issue'",
+      "summary": "he would just be a more popular version of familiar politics#1419|72||Canada Big Six banks are soaring like AI stocks. Can it seriously last?#1890|92||Banking regulator lowers capital levels to spur more loans at 'hinge moment' for the economy#2442|96||Politicians can't seem to make a clear decision",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "globe-and-mail|2026-06-24|letters-to-the-editor-june-24-the-inability-of-parliament-to-reach-consensus-on"
+    },
+    {
+      "id": "globe-and-mail-2026-06-24-canada-must-resist-the-seduction-of-more-borrowing-and-risin",
+      "published_at": "2026-06-24T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-canada-resist-seduction-borrowing-rising-debt/",
+      "headline": "Canada must resist the seduction of more borrowing and rising debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.007,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "globe-and-mail|2026-06-24|canada-must-resist-the-seduction-of-more-borrowing-and-rising-debt"
+    },
+    {
+      "id": "yahoo-finance-2026-06-24-the-s-p-500-is-up-9-in-2026-wall-street-says-the-stock-marke",
+      "published_at": "2026-06-24T09:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-9-2026-wall-093200956.html",
+      "headline": "The S&P 500 Is Up 9% in 2026. Wall Street Says the Stock Market Will Do This Next.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.046,
+      "severity": 0.461,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "yahoo-finance|2026-06-24|the-s-p-500-is-up-9-in-2026-wall-street-says-the-stock-market-will-do-this-next"
+    },
+    {
+      "id": "cnbc-2026-06-24-treasury-yields-dip-as-oil-falls-to-pre-war-levels",
+      "published_at": "2026-06-24T09:57:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/24/treasury-yields-oil-falls-pre-war-levels.html",
+      "headline": "Treasury yields dip as oil falls to pre-war levels",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.055,
+      "severity": 0.564,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "cnbc|2026-06-24|treasury-yields-dip-as-oil-falls-to-pre-war-levels"
+    },
+    {
+      "id": "forbes-2026-06-24-inside-the-global-2000-ai-has-rewritten-the-world-s-corporat",
+      "published_at": "2026-06-24T10:22:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/johnhyatt/2026/06/24/inside-the-global-2000-ai-has-rewritten-the-worlds-corporate-scoreboard/",
+      "headline": "Inside The Global 2000: AI Has Rewritten The World's Corporate Scoreboard",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.09,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "forbes|2026-06-24|inside-the-global-2000-ai-has-rewritten-the-world-s-corporate-scoreboard"
+    },
+    {
+      "id": "forbes-2026-06-24-foreign-buying-adds-14-trillion-to-u-s-stock-values",
+      "published_at": "2026-06-24T11:30:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/billconerly/2026/06/24/foreign-buying-adds-14-trillion-to-us-stock-values/",
+      "headline": "Foreign Buying Adds $14 Trillion To U.S. Stock Values",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.087,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "forbes|2026-06-24|foreign-buying-adds-14-trillion-to-u-s-stock-values"
+    },
+    {
+      "id": "bbc-2026-06-24-plaid-cymru-taking-a-lot-for-granted-labour-ms-claims",
+      "published_at": "2026-06-24T12:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cly0xexw41wo",
+      "headline": "Plaid Cymru taking a lot for granted, Labour MS claims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "bbc|2026-06-24|plaid-cymru-taking-a-lot-for-granted-labour-ms-claims"
+    },
+    {
+      "id": "cnbc-2026-06-24-treasury-secretary-bessent-says-u-s-gdp-growth-can-return-to",
+      "published_at": "2026-06-24T12:01:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/24/treasury-secretary-bessent-says-us-gdp-growth-can-return-to-3percent-before-end-of-the-year.html",
+      "headline": "Treasury Secretary Bessent says U.S. GDP growth can return to 3% before end of the year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.17,
+      "severity": 0.593,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "cnbc|2026-06-24|treasury-secretary-bessent-says-u-s-gdp-growth-can-return-to-3-before-end-of-the"
+    },
+    {
+      "id": "yahoo-finance-2026-06-24-trump-says-he-s-ordered-investigation-into-oil-companies-ove",
+      "published_at": "2026-06-24T15:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/politics/articles/trump-says-ordered-investigation-oil-152125396.html",
+      "headline": "Trump says he's ordered investigation into oil companies over alleged price gouging",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.078,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "yahoo-finance|2026-06-24|trump-says-he-s-ordered-investigation-into-oil-companies-over-alleged-price-goug"
+    },
+    {
+      "id": "forbes-2026-06-24-supreme-court-rejects-fair-market-value-in-tax-sale-case-but",
+      "published_at": "2026-06-24T15:38:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/kellyphillipserb/2026/06/24/supreme-court-rejects-fair-market-value-in-tax-sale-case-but-keeps-challenge-alive/",
+      "headline": "Supreme Court Rejects Fair Market Value In Tax Sale Case, But Keeps Challenge Alive",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.213,
+      "severity": 0.403,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "forbes|2026-06-24|supreme-court-rejects-fair-market-value-in-tax-sale-case-but-keeps-challenge-ali"
+    },
+    {
+      "id": "nikkei-2026-06-24-iran-scrambles-to-move-estimated-8-5bn-in-oil-as-us-eases-sa",
+      "published_at": "2026-06-24T16:38:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/energy/iran-scrambles-to-move-estimated-8.5bn-in-oil-as-us-eases-sanctions",
+      "headline": "Iran scrambles to move estimated $8.5bn in oil as US eases sanctions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "nikkei|2026-06-24|iran-scrambles-to-move-estimated-8-5bn-in-oil-as-us-eases-sanctions"
+    },
+    {
+      "id": "yahoo-finance-2026-06-24-stock-market-today-dow-rises-s-p-500-and-nasdaq-slip-as-oil-",
+      "published_at": "2026-06-24T17:46:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-rises-sp-500-and-nasdaq-slip-as-oil-prices-tumble-ai-jitters-return-230105138.html",
+      "headline": "Stock market today: Dow rises, S&P 500 and Nasdaq slip as oil prices tumble, AI jitters return",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.451,
+      "severity": 0.563,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "yahoo-finance|2026-06-24|stock-market-today-dow-rises-s-p-500-and-nasdaq-slip-as-oil-prices-tumble-ai-jit"
+    },
+    {
+      "id": "cnbc-2026-06-24-schwab-s-top-three-income-ideas-for-the-rest-of-2026",
+      "published_at": "2026-06-24T19:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/24/schwabs-top-three-income-ideas-for-the-rest-of-2026.html",
+      "headline": "Schwab's top three income ideas for the rest of 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.006,
+      "severity": 0.351,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "cnbc|2026-06-24|schwab-s-top-three-income-ideas-for-the-rest-of-2026"
+    },
+    {
+      "id": "cnbc-2026-06-24-how-much-do-debt-settlement-companies-charge",
+      "published_at": "2026-06-24T19:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/how-much-does-debt-settlement-cost/",
+      "headline": "How Much Do Debt Settlement Companies Charge?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.274,
+      "severity": 0.418,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:36Z",
+      "dedup_key": "cnbc|2026-06-24|how-much-do-debt-settlement-companies-charge"
+    }
+  ]
+}

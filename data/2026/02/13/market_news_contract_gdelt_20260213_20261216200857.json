@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:08:57Z",
+    "collection_window_start": "2026-02-13T00:00:00Z",
+    "collection_window_end": "2026-02-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 139 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-02-13-cftc-brings-crypto-heavyweights-onto-advisory-panel-amid-fig",
+      "published_at": "2026-02-13T01:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cftc-brings-crypto-heavyweights-onto-012851970.html",
+      "headline": "CFTC Brings Crypto Heavyweights Onto Advisory Panel Amid Fight Over Market Structure",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.063,
+      "severity": 0.566,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "yahoo-finance|2026-02-13|cftc-brings-crypto-heavyweights-onto-advisory-panel-amid-fight-over-market-struc"
+    },
+    {
+      "id": "hindu-businessline-2026-02-13-hindalco-shares-tank-6-5-as-q3-profit-falls-45-brokerages-we",
+      "published_at": "2026-02-13T04:52:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/hindalco-shares-tank-65-as-q3-profit-slides-brokerages-weigh-novelis-impact/article70627101.ece",
+      "headline": "Hindalco shares tank 6.5% as Q3 profit falls 45%, brokerages weigh Novelis impact",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.175,
+      "severity": 0.394,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "hindu-businessline|2026-02-13|hindalco-shares-tank-6-5-as-q3-profit-falls-45-brokerages-weigh-novelis-impact"
+    },
+    {
+      "id": "hindu-businessline-2026-02-13-nomura-drops-april-rate-cut-call-on-firmer-inflation-rbi-ste",
+      "published_at": "2026-02-13T06:51:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/nomura-drops-april-rate%E2%80%90cut-call-on-firmer-inflation-rbi-stealth-easing/article70627380.ece",
+      "headline": "Nomura drops April rate‑cut call on firmer inflation, RBI 'stealth easing'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.234,
+      "severity": 0.408,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "hindu-businessline|2026-02-13|nomura-drops-april-rate-cut-call-on-firmer-inflation-rbi-stealth-easing"
+    },
+    {
+      "id": "investing-com-2026-02-13-emerging-markets-are-crushing-the-s-p-500-is-the-rally-just-",
+      "published_at": "2026-02-13T09:04:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/emerging-markets-are-crushing-the-sp-500-is-the-rally-just-beginning-200674967",
+      "headline": "Emerging Markets Are Crushing the S&P 500: Is the Rally Just Beginning?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.254,
+      "severity": 0.513,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "investing-com|2026-02-13|emerging-markets-are-crushing-the-s-p-500-is-the-rally-just-beginning"
+    },
+    {
+      "id": "investing-com-2026-02-13-ai-scare-trade-intensifies-with-us-inflation-data-on-deck",
+      "published_at": "2026-02-13T09:49:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/ai-scare-trade-intensifies-with-us-inflation-data-on-deck-200674983",
+      "headline": "AI Scare Trade Intensifies With US Inflation Data on Deck",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.051,
+      "severity": 0.363,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "investing-com|2026-02-13|ai-scare-trade-intensifies-with-us-inflation-data-on-deck"
+    },
+    {
+      "id": "investing-com-2026-02-13-cpi-preview-will-sticky-inflation-derail-fed-cuts-and-the-20",
+      "published_at": "2026-02-13T10:02:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/cpi-preview-will-sticky-inflation-derail-fed-cuts-and-the-2026-stock-rally-200674989",
+      "headline": "CPI Preview: Will Sticky Inflation Derail Fed Cuts and the 2026 Stock Rally?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.184,
+      "severity": 0.596,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "investing-com|2026-02-13|cpi-preview-will-sticky-inflation-derail-fed-cuts-and-the-2026-stock-rally"
+    },
+    {
+      "id": "globe-and-mail-2026-02-13-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-02-13T10:11:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1414/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.053,
+      "severity": 0.363,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "globe-and-mail|2026-02-13|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "yahoo-finance-2026-02-13-tariffs-are-such-an-important-factor-some-republicans-are-in",
+      "published_at": "2026-02-13T10:55:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/trump-says-trust-process-tariffs-105500858.html",
+      "headline": "'Tariffs are such an important factor': Some Republicans are increasingly anxious over Trump's signature policy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.061,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "yahoo-finance|2026-02-13|tariffs-are-such-an-important-factor-some-republicans-are-increasingly-anxious-o"
+    },
+    {
+      "id": "investing-com-2026-02-13-bitcoin-reclaiming-this-critical-level-key-for-broader-senti",
+      "published_at": "2026-02-13T11:17:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/bitcoin-reclaiming-this-critical-level-key-for-broader-sentiment-reset-200674995",
+      "headline": "Bitcoin: Reclaiming This Critical Level Key for Broader Sentiment Reset",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.11,
+      "severity": 0.477,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "investing-com|2026-02-13|bitcoin-reclaiming-this-critical-level-key-for-broader-sentiment-reset"
+    },
+    {
+      "id": "seeking-alpha-2026-02-13-market-am-need-to-know-gold-silver-prices-cpi-data-and-more-",
+      "published_at": "2026-02-13T11:25:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4551796-market-am-need-to-know-gold-silver-prices-cpi-data-and-more",
+      "headline": "Market AM Need to Know: gold, silver prices, CPI data, and more (SP500:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.65,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "seeking-alpha|2026-02-13|market-am-need-to-know-gold-silver-prices-cpi-data-and-more-sp500"
+    },
+    {
+      "id": "globe-and-mail-2026-02-13-premarket-u-s-stock-index-futures-muted-inflation-data-on-ta",
+      "published_at": "2026-02-13T12:01:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-shares-retreat-from-record-ahead-of-us-inflation-data/",
+      "headline": "Premarket: U.S. stock index futures muted, inflation data on tap",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.073,
+      "severity": 0.368,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "globe-and-mail|2026-02-13|premarket-u-s-stock-index-futures-muted-inflation-data-on-tap"
+    },
+    {
+      "id": "cointelegraph-2026-02-13-bitcoin-gains-4-as-soft-us-cpi-boosts-march-rate-cut-odds",
+      "published_at": "2026-02-13T15:32:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-passes-68k-on-slower-us-cpi-print-but-fed-rate-cut-odds-stay-low",
+      "headline": "Bitcoin Gains 4% As Soft US CPI Boosts March Rate-Cut Odds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.217,
+      "severity": 0.704,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "cointelegraph|2026-02-13|bitcoin-gains-4-as-soft-us-cpi-boosts-march-rate-cut-odds"
+    },
+    {
+      "id": "cnbc-2026-02-13-stock-market-next-week-outlook-for-feb-16-20-2026",
+      "published_at": "2026-02-13T17:05:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/13/stock-market-next-week-outlook-for-feb-16-20-2026.html",
+      "headline": "Stock market next week: Outlook for Feb. 16-20, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.01,
+      "severity": 0.352,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "cnbc|2026-02-13|stock-market-next-week-outlook-for-feb-16-20-2026"
+    },
+    {
+      "id": "benzinga-2026-02-13-president-trump-s-tariffs-to-face-feb-20-supreme-court-heari",
+      "published_at": "2026-02-13T17:26:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/02/50618787/president-trumps-tariffs-to-face-feb-20-supreme-court-hearing-as-prediction-markets-doubt-favorable-ruling",
+      "headline": "President Trump's Tariffs To Face Feb.20 Supreme Court Hearing As Prediction Markets Doubt Favorable Ruling - Costco Wholesale (NASDAQ:COST)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COST",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.152,
+      "severity": 0.488,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "benzinga|2026-02-13|president-trump-s-tariffs-to-face-feb-20-supreme-court-hearing-as-prediction-mar"
+    },
+    {
+      "id": "yahoo-finance-2026-02-13-stock-market-today-dow-s-p-500-nasdaq-gains-fizzle-to-cap-we",
+      "published_at": "2026-02-13T21:04:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-gains-fizzle-to-cap-week-of-sharp-losses-as-ai-fears-grow-210219798.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq gains fizzle to cap week of sharp losses as AI fears grow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.347,
+      "severity": 0.537,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:57Z",
+      "dedup_key": "yahoo-finance|2026-02-13|stock-market-today-dow-s-p-500-nasdaq-gains-fizzle-to-cap-week-of-sharp-losses-a"
+    }
+  ]
+}

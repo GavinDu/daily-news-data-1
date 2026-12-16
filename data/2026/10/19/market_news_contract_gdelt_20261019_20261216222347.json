@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:23:47Z",
+    "collection_window_start": "2026-10-19T00:00:00Z",
+    "collection_window_end": "2026-10-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 68 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-10-19-oil-slips-from-5-month-high-as-trump-s-russia-sanctions-waiv",
+      "published_at": "2026-10-19T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-oil-slips-from-5-month-high-as-trumps-russia-sanctions-waiver-may/",
+      "headline": "Oil slips from 5-month high as Trump's Russia sanctions waiver may bring more supplies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.201,
+      "severity": 0.4,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "globe-and-mail|2026-10-19|oil-slips-from-5-month-high-as-trump-s-russia-sanctions-waiver-may-bring-more-su"
+    },
+    {
+      "id": "globe-and-mail-2026-10-19-premarket-france-concerns-weigh-on-europe-while-wall-street-",
+      "published_at": "2026-10-19T09:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-france-concerns-weigh-on-europe-while-wall-street-looks-to/",
+      "headline": "Premarket: France concerns weigh on Europe, while Wall Street looks to AI earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.074,
+      "severity": 0.368,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "globe-and-mail|2026-10-19|premarket-france-concerns-weigh-on-europe-while-wall-street-looks-to-ai-earnings"
+    },
+    {
+      "id": "business-insider-2026-10-19-gas-and-oil-prices-soar-as-trump-deals-with-iran-war-inflati",
+      "published_at": "2026-10-19T10:00:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/gas-oil-prices-soar-as-trump-deals-iran-war-inflation-2026-10",
+      "headline": "Gas and Oil Prices Soar As Trump Deals With Iran War, Inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.076,
+      "severity": 0.469,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "business-insider|2026-10-19|gas-and-oil-prices-soar-as-trump-deals-with-iran-war-inflation"
+    },
+    {
+      "id": "cointelegraph-2026-10-19-bitcoin-weekly-close-slips-from-support-zone-as-tech-stocks-",
+      "published_at": "2026-10-19T10:20:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/stocks-rebound-into-key-tech-earnings-three-things-to-know-in-bitcoin-this-week",
+      "headline": "Bitcoin Weekly Close Slips From Support Zone as Tech Stocks Eye Recovery",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.179,
+      "severity": 0.495,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "cointelegraph|2026-10-19|bitcoin-weekly-close-slips-from-support-zone-as-tech-stocks-eye-recovery"
+    },
+    {
+      "id": "coindesk-2026-10-19-defi-tokens-lead-crypto-higher-as-nasdaq-futures-rebound-and",
+      "published_at": "2026-10-19T10:26:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/19/bitcoin-extends-bounce-above-usd82-000-as-stocks-rebound-defi-tokens-lead-altcoin-gains",
+      "headline": "DeFi tokens lead crypto higher as Nasdaq futures rebound and China GDP beats estimates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.29,
+      "severity": 0.723,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "coindesk|2026-10-19|defi-tokens-lead-crypto-higher-as-nasdaq-futures-rebound-and-china-gdp-beats-est"
+    },
+    {
+      "id": "hindu-businessline-2026-10-19-rbi-conducts-1-lakh-cr-variable-rate-repo-auction-to-push-li",
+      "published_at": "2026-10-19T11:02:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-conducts-1-lakh-cr-variable-rate-repo-auction-to-push-liquidity-into-banking-system/article71602581.ece",
+      "headline": "RBI conducts ₹1 lakh cr Variable Rate Repo auction to push liquidity into banking system",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.018,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "hindu-businessline|2026-10-19|rbi-conducts-1-lakh-cr-variable-rate-repo-auction-to-push-liquidity-into-banking"
+    },
+    {
+      "id": "coindesk-2026-10-19-live-updates-bitcoin-tags-83-000-and-slips-back-as-chip-stoc",
+      "published_at": "2026-10-19T11:05:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/19/live-updates-bitcoin-tags-usd83-000-and-slips-back-as-chip-stocks-lead-a-rebound",
+      "headline": "Live updates: Bitcoin tags $83,000 and slips back as chip stocks lead a rebound",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.052,
+      "severity": 0.463,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "coindesk|2026-10-19|live-updates-bitcoin-tags-83-000-and-slips-back-as-chip-stocks-lead-a-rebound"
+    },
+    {
+      "id": "motley-fool-2026-10-19-should-you-buy-bank-of-america-stock-after-a-1-2-billion-reg",
+      "published_at": "2026-10-19T12:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/19/should-you-buy-bank-of-america-stock-after-fine/",
+      "headline": "Should You Buy Bank of America Stock After a $1.2 Billion Regulatory Fine?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.333,
+      "severity": 0.533,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "motley-fool|2026-10-19|should-you-buy-bank-of-america-stock-after-a-1-2-billion-regulatory-fine"
+    },
+    {
+      "id": "cointelegraph-2026-10-19-strategy-buys-22m-in-bitcoin-repurchases-193m-in-strc",
+      "published_at": "2026-10-19T12:30:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/strategy-btc-22-million-buy-strc-buyback-193-million",
+      "headline": "Strategy Buys $22M in Bitcoin, Repurchases $193M in STRC",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.107,
+      "severity": 0.477,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "cointelegraph|2026-10-19|strategy-buys-22m-in-bitcoin-repurchases-193m-in-strc"
+    },
+    {
+      "id": "motley-fool-2026-10-19-if-a-market-correction-is-coming-warren-buffett-says-this-1-",
+      "published_at": "2026-10-19T12:57:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/19/if-a-market-correction-is-coming-warren-buffett-sa/",
+      "headline": "If a Market Correction Is Coming, Warren Buffett Says This 1 Move Is Key to Building Wealth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.133,
+      "severity": 0.383,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "motley-fool|2026-10-19|if-a-market-correction-is-coming-warren-buffett-says-this-1-move-is-key-to-build"
+    },
+    {
+      "id": "hindu-businessline-2026-10-19-gold-climbs-400-to-1-5-lakh-per-10-gm-as-festive-buying-elev",
+      "published_at": "2026-10-19T15:06:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-climbs-400-to-15-lakh-per-10-gm-as-festive-buying-elevates-demand/article71602834.ece",
+      "headline": "Gold climbs ₹400 to ₹1.5 lakh per 10 gm as festive buying elevates demand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.145,
+      "severity": 0.486,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "hindu-businessline|2026-10-19|gold-climbs-400-to-1-5-lakh-per-10-gm-as-festive-buying-elevates-demand"
+    },
+    {
+      "id": "fortune-2026-10-19-va-loans-vs-conventional-loans-which-is-right-for-you",
+      "published_at": "2026-10-19T17:41:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/va-loan-vs-conventional/",
+      "headline": "VA loans vs. conventional loans: Which is right for you?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.081,
+      "severity": 0.37,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "fortune|2026-10-19|va-loans-vs-conventional-loans-which-is-right-for-you"
+    },
+    {
+      "id": "fortune-2026-10-19-morgan-stanley-s-favorite-ai-stock-is-92-exposed-to-the-1-6-",
+      "published_at": "2026-10-19T18:30:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/19/nvidia-concentration-hyperscaler-1-6-trillion-92-percent-exposure/",
+      "headline": "Morgan Stanley's favorite AI stock is 92% exposed to the $1.6 trillion buildout it's bullish on",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MS"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.097,
+      "severity": 0.474,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "fortune|2026-10-19|morgan-stanley-s-favorite-ai-stock-is-92-exposed-to-the-1-6-trillion-buildout-it"
+    },
+    {
+      "id": "cnbc-2026-10-19-crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positi",
+      "published_at": "2026-10-19T18:52:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/10/19/crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly.html",
+      "headline": "Crushed tech stocks bounce; new doctor survey keeps us positive on Lilly",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.038,
+      "severity": 0.359,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "cnbc|2026-10-19|crushed-tech-stocks-bounce-new-doctor-survey-keeps-us-positive-on-lilly"
+    },
+    {
+      "id": "fortune-2026-10-19-france-s-riots-over-prices-and-schools-come-as-debt-hits-a-r",
+      "published_at": "2026-10-19T19:31:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/19/why-is-france-rioting-inflation-schools-debt-trump-america/",
+      "headline": "France's riots over prices and schools come as debt hits a record. The U.S. has the same problems,",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.202,
+      "severity": 0.4,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:23:47Z",
+      "dedup_key": "fortune|2026-10-19|france-s-riots-over-prices-and-schools-come-as-debt-hits-a-record-the-u-s-has-th"
+    }
+  ]
+}

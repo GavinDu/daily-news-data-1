@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:16:11Z",
+    "collection_window_start": "2026-03-09T00:00:00Z",
+    "collection_window_end": "2026-03-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 275 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-03-09-the-stock-market-sounds-an-alarm-as-investors-get-bad-news-a",
+      "published_at": "2026-03-09T08:12:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/09/stock-market-alarm-bad-news-president-trump-econom/",
+      "headline": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump's Economy. History Says This Will Happen Next.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.281,
+      "severity": 0.42,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "motley-fool|2026-03-09|the-stock-market-sounds-an-alarm-as-investors-get-bad-news-about-president-trump"
+    },
+    {
+      "id": "benzinga-2026-03-09-stock-market-today-dow-jones-s-p-500-futures-plunge-as-oil-p",
+      "published_at": "2026-03-09T09:28:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/03/51120946/stock-market-today-dow-jones-sp-500-futures-plunge-as-oil-prices-jump-trump-dismisses-short-term-spike-hims-hers-ovintiv-uniqure-in-focus",
+      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Plunge As Oil Prices Jump, Trump Dismisses 'Short Term' Spike—Hims & Hers, Ovintiv, Uniqure In Focus - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "DIA",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.169,
+      "severity": 0.492,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "benzinga|2026-03-09|stock-market-today-dow-jones-s-p-500-futures-plunge-as-oil-prices-jump-trump-dis"
+    },
+    {
+      "id": "yahoo-finance-2026-03-09-once-a-beacon-of-cheap-homes-nevada-has-become-a-symbol-of-a",
+      "published_at": "2026-03-09T11:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/once-beacon-cheap-homes-nevada-111338907.html",
+      "headline": "Once a beacon of cheap homes, Nevada has become a symbol of America's struggle with high costs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "yahoo-finance|2026-03-09|once-a-beacon-of-cheap-homes-nevada-has-become-a-symbol-of-america-s-struggle-wi"
+    },
+    {
+      "id": "fortune-2026-03-09-oil-price-over-100-markets-in-freefall-and-iran-s-new-leader",
+      "published_at": "2026-03-09T12:05:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/09/oil-price-100-stocks-in-freefall-iran-new-supreme-leader-trump-worst-case-scenario/",
+      "headline": "Oil price over $100, markets in freefall, and Iran's new leader is Trump's 'worst case' scenario",
+      "summary": "which will drop rapidly when the destruction of the Iran nuclear threat is over",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.17,
+      "severity": 0.392,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "fortune|2026-03-09|oil-price-over-100-markets-in-freefall-and-iran-s-new-leader-is-trump-s-worst-ca"
+    },
+    {
+      "id": "forbes-2026-03-09-forbes-daily-crude-oil-prices-surge-over-100-amid-iran-confl",
+      "published_at": "2026-03-09T12:12:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/daniellechemtob/2026/03/09/forbes-daily-crude-oil-prices-surge-over-100-amid-iran-conflict/",
+      "headline": "Forbes Daily: Crude Oil Prices Surge Over $100 Amid Iran Conflict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.138,
+      "severity": 0.484,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "forbes|2026-03-09|forbes-daily-crude-oil-prices-surge-over-100-amid-iran-conflict"
+    },
+    {
+      "id": "fortune-2026-03-09-dow-nasdaq-s-p-all-falling-as-oil-spikes-briefly-over-120-pe",
+      "published_at": "2026-03-09T12:22:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/09/dow-nasdaq-sp-all-falling-as-oil-spikes-briefly-over-120-per-barrel/",
+      "headline": "Dow, Nasdaq, S&P all falling as oil spikes briefly over $120 per barrel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.196,
+      "severity": 0.499,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "fortune|2026-03-09|dow-nasdaq-s-p-all-falling-as-oil-spikes-briefly-over-120-per-barrel"
+    },
+    {
+      "id": "fortune-2026-03-09-the-iran-oil-shock-is-really-bad-for-countries-in-a-region-w",
+      "published_at": "2026-03-09T12:36:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/09/iran-oil-shock-africa-ghana-ivory-coast/",
+      "headline": "The Iran oil shock is really bad for countries in a region where cars and roads transport almost all food: Africa",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.139,
+      "severity": 0.385,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "fortune|2026-03-09|the-iran-oil-shock-is-really-bad-for-countries-in-a-region-where-cars-and-roads"
+    },
+    {
+      "id": "fortune-2026-03-09-current-price-of-ethereum-for-march-9-2026",
+      "published_at": "2026-03-09T13:04:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-ethereum-03-09-2026/",
+      "headline": "Current price of Ethereum for March 9, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.457,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "fortune|2026-03-09|current-price-of-ethereum-for-march-9-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-03-09-bernie-sanders-slams-billions-for-an-illegal-unconstitutiona",
+      "published_at": "2026-03-09T13:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/bernie-sanders-slams-billions-illegal-133025812.html",
+      "headline": "Bernie Sanders Slams 'Billions For An Illegal & Unconstitutional War' As Democrats Criticize Military Spending Over Health Care, Housing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.213,
+      "severity": 0.403,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "yahoo-finance|2026-03-09|bernie-sanders-slams-billions-for-an-illegal-unconstitutional-war-as-democrats-c"
+    },
+    {
+      "id": "forbes-2026-03-09-how-big-banks-are-trying-to-cash-in-on-the-ai-boom",
+      "published_at": "2026-03-09T13:56:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/zennonkapron/2026/03/09/how-big-banks-are-trying-to-cash-in-on-the-ai-boom/",
+      "headline": "How Big Banks Are Trying To Cash In On The AI Boom",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.159,
+      "severity": 0.39,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "forbes|2026-03-09|how-big-banks-are-trying-to-cash-in-on-the-ai-boom"
+    },
+    {
+      "id": "benzinga-2026-03-09-the-diesel-crisis-crushing-america-is-a-goldmine-for-these-3",
+      "published_at": "2026-03-09T14:15:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/commodities/26/03/51129410/diesel-prices-surge-crack-spread-iran-war-hormuz-crisis-refiners-valero-marathon-phillips66",
+      "headline": "The Diesel Crisis Crushing America Is A Goldmine For These 3 Refiners - State Street SPDR S&P 500 ETF Trust (ARCA:SPY), Valero Energy (NYSE:VLO)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "VLO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.348,
+      "severity": 0.537,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "benzinga|2026-03-09|the-diesel-crisis-crushing-america-is-a-goldmine-for-these-3-refiners-state-stre"
+    },
+    {
+      "id": "forbes-2026-03-09-is-s-p-500-headed-for-a-25-correction",
+      "published_at": "2026-03-09T14:54:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/03/09/is-sp-500-headed-for-a-25-correction/",
+      "headline": "Is S&P 500 Headed For A 25% Correction?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.245,
+      "severity": 0.511,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "forbes|2026-03-09|is-s-p-500-headed-for-a-25-correction"
+    },
+    {
+      "id": "motley-fool-2026-03-09-5-reasons-to-buy-robinhood-hood-stock-like-there-s-no-tomorr",
+      "published_at": "2026-03-09T15:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/09/5-reasons-to-buy-robinhood-stock-like-theres-no/?source=iedfolrf0000001",
+      "headline": "5 Reasons to Buy Robinhood (HOOD) Stock Like There's No Tomorrow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.126,
+      "severity": 0.381,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "motley-fool|2026-03-09|5-reasons-to-buy-robinhood-hood-stock-like-there-s-no-tomorrow"
+    },
+    {
+      "id": "yahoo-finance-2026-03-09-billionaires-elon-musk-and-mark-zuckerberg-used-mortgages-to",
+      "published_at": "2026-03-09T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/billionaires-elon-musk-mark-zuckerberg-153157317.html",
+      "headline": "Billionaires Elon Musk and Mark Zuckerberg used mortgages to buy multimillion-dollar mansions. Here's why that's a savvy financial decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.111,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "yahoo-finance|2026-03-09|billionaires-elon-musk-and-mark-zuckerberg-used-mortgages-to-buy-multimillion-do"
+    },
+    {
+      "id": "forbes-2026-03-09-thank-you-mr-president-trump-oil-price-shock-crashes-bitcoin",
+      "published_at": "2026-03-09T18:04:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/03/09/thank-you-mr-president-trump-oil-price-shock-crashes-bitcoin-price/",
+      "headline": "'Thank You, Mr. President'—Trump Oil Price Shock Crashes Bitcoin Price",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.195,
+      "severity": 0.499,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:11Z",
+      "dedup_key": "forbes|2026-03-09|thank-you-mr-president-trump-oil-price-shock-crashes-bitcoin-price"
+    }
+  ]
+}

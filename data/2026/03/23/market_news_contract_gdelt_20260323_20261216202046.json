@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:20:46Z",
+    "collection_window_start": "2026-03-23T00:00:00Z",
+    "collection_window_end": "2026-03-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 159 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-03-23-asx-falls-asia-tumbles-gold-crashes-as-trump-keeps-markets-o",
+      "published_at": "2026-03-23T06:56:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-23/asx-falls-asia-tumbles-gold-crashes-markets-on-edge/106486008",
+      "headline": "ASX falls, Asia tumbles, gold crashes as Trump keeps markets on edge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.207,
+      "severity": 0.502,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "abc-australia|2026-03-23|asx-falls-asia-tumbles-gold-crashes-as-trump-keeps-markets-on-edge"
+    },
+    {
+      "id": "yahoo-finance-2026-03-23-markets-tumble-as-oil-prices-climb-over-100-on-middle-east-c",
+      "published_at": "2026-03-23T08:51:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/markets-tumble-oil-prices-climb-085102610.html",
+      "headline": "Markets tumble as oil prices climb over $100 on Middle East conflict fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.415,
+      "severity": 0.554,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "yahoo-finance|2026-03-23|markets-tumble-as-oil-prices-climb-over-100-on-middle-east-conflict-fears"
+    },
+    {
+      "id": "coindesk-2026-03-23-crypto-market-rattled-by-400-million-liquidations-as-bitcoin",
+      "published_at": "2026-03-23T10:49:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/03/23/bitcoin-retreats-to-usd68-000-leaving-cme-gap-as-traders-eye-usd70-000-rebound",
+      "headline": "Crypto market rattled by $400 million liquidations as bitcoin dips to $68,000: Crypto Markets Today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.102,
+      "severity": 0.475,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "coindesk|2026-03-23|crypto-market-rattled-by-400-million-liquidations-as-bitcoin-dips-to-68-000-cryp"
+    },
+    {
+      "id": "coindesk-2026-03-23-polymarket-traders-bet-on-iran-ceasefire-even-as-oil-shock-c",
+      "published_at": "2026-03-23T11:16:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/03/23/polymarket-traders-bet-on-iran-ceasefire-even-oil-shock-concerns-persist",
+      "headline": "Polymarket traders bet on Iran ceasefire even as oil shock concerns persist: Crypto Daybook Americas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.126,
+      "severity": 0.381,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "coindesk|2026-03-23|polymarket-traders-bet-on-iran-ceasefire-even-as-oil-shock-concerns-persist-cryp"
+    },
+    {
+      "id": "yahoo-finance-2026-03-23-dollar-scarcity-in-venezuela-forces-small-firms-to-raise-pri",
+      "published_at": "2026-03-23T11:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/dollar-scarcity-venezuela-forces-small-111044988.html",
+      "headline": "Dollar scarcity in Venezuela forces small firms to raise prices, turn to crypto",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.201,
+      "severity": 0.4,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "yahoo-finance|2026-03-23|dollar-scarcity-in-venezuela-forces-small-firms-to-raise-prices-turn-to-crypto"
+    },
+    {
+      "id": "coindesk-2026-03-23-brazil-s-finance-minister-delays-divisive-crypto-tax-plan",
+      "published_at": "2026-03-23T11:55:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/03/23/brazil-s-finance-minister-delays-divisive-crypto-tax-plan",
+      "headline": "Brazil's finance minister delays divisive crypto tax plan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.196,
+      "severity": 0.399,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "coindesk|2026-03-23|brazil-s-finance-minister-delays-divisive-crypto-tax-plan"
+    },
+    {
+      "id": "fortune-2026-03-23-us-39-trillion-national-debt-is-crushing-legacy-says-budget-",
+      "published_at": "2026-03-23T12:08:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/23/national-debt-budget-chair-warning-burden-article-v/",
+      "headline": "US $39 trillion national debt is 'crushing legacy' says budget committee chairman",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.121,
+      "severity": 0.38,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "fortune|2026-03-23|us-39-trillion-national-debt-is-crushing-legacy-says-budget-committee-chairman"
+    },
+    {
+      "id": "fortune-2026-03-23-current-price-of-ethereum-for-march-23-2026",
+      "published_at": "2026-03-23T13:17:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-ethereum-03-23-2026/",
+      "headline": "Current price of Ethereum for March 23, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.457,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "fortune|2026-03-23|current-price-of-ethereum-for-march-23-2026"
+    },
+    {
+      "id": "motley-fool-2026-03-23-president-donald-trump-just-made-a-huge-announcement-about-t",
+      "published_at": "2026-03-23T14:33:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/23/president-donald-trump-just-made-a-huge-announceme/?source=iedfolrf0000001",
+      "headline": "President Donald Trump Just Made a Huge Announcement About the Iran War: Here's Why it Could Be a Major Turning Point for the Stock Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.223,
+      "severity": 0.406,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "motley-fool|2026-03-23|president-donald-trump-just-made-a-huge-announcement-about-the-iran-war-here-s-w"
+    },
+    {
+      "id": "investing-com-2026-03-23-3-etfs-that-could-cushion-your-portfolio-from-war-risk",
+      "published_at": "2026-03-23T15:24:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/3-etfs-that-could-cushion-your-portfolio-from-war-risk-200677105",
+      "headline": "3 ETFs That Could Cushion Your Portfolio From War Risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.28,
+      "severity": 0.42,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "investing-com|2026-03-23|3-etfs-that-could-cushion-your-portfolio-from-war-risk"
+    },
+    {
+      "id": "yahoo-finance-2026-03-23-tax-refunds-are-up-from-a-year-ago-will-that-help-the-burn-o",
+      "published_at": "2026-03-23T15:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/taxes/article/tax-refunds-are-up-from-a-year-ago-will-that-help-the-burn-of-higher-gas-prices-152806737.html",
+      "headline": "Tax refunds are up from a year ago. Will that help the burn of higher gas prices?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "yahoo-finance|2026-03-23|tax-refunds-are-up-from-a-year-ago-will-that-help-the-burn-of-higher-gas-prices"
+    },
+    {
+      "id": "motley-fool-2026-03-23-bitcoin-is-headed-to-500-000-according-to-this-wall-street-a",
+      "published_at": "2026-03-23T15:40:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/23/bitcoin-is-headed-to-500000-according-to-this-wall/?source=iedfolrf0000001",
+      "headline": "Bitcoin Is Headed to $500,000 According to This Wall Street Analyst and the Reasoning Is Hard to Dismiss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.053,
+      "severity": 0.463,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "motley-fool|2026-03-23|bitcoin-is-headed-to-500-000-according-to-this-wall-street-analyst-and-the-reaso"
+    },
+    {
+      "id": "globe-and-mail-2026-03-23-canadian-dollar-recovers-from-two-month-low-speculators-cut-",
+      "published_at": "2026-03-23T19:37:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-recovers-from-two-month-low-speculators-cut-bullish/",
+      "headline": "Canadian dollar recovers from two-month low; speculators cut bullish bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.337,
+      "severity": 0.434,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "globe-and-mail|2026-03-23|canadian-dollar-recovers-from-two-month-low-speculators-cut-bullish-bets"
+    },
+    {
+      "id": "fortune-2026-03-23-iran-issues-its-largest-ever-currency-denomination-as-spiral",
+      "published_at": "2026-03-23T19:38:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/23/iran-rial-largest-ever-currency-denomination-inflation-financial-sector-ponzi-scheme/",
+      "headline": "Iran issues its largest-ever currency denomination as spiraling inflation ravages financial sector",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.281,
+      "severity": 0.42,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "fortune|2026-03-23|iran-issues-its-largest-ever-currency-denomination-as-spiraling-inflation-ravage"
+    },
+    {
+      "id": "investing-com-2026-03-23-postponed-gdp-growth-until-strait-of-hormuz-reopens-and-comm",
+      "published_at": "2026-03-23T20:25:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/postponed-gdp-growth-until-strait-of-hormuz-reopens-and-commerce-recovers-200677110",
+      "headline": "Postponed GDP Growth Until Strait of Hormuz Reopens and Commerce Recovers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.167,
+      "severity": 0.592,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:20:46Z",
+      "dedup_key": "investing-com|2026-03-23|postponed-gdp-growth-until-strait-of-hormuz-reopens-and-commerce-recovers"
+    }
+  ]
+}

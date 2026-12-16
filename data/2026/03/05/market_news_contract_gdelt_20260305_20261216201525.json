@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:15:25Z",
+    "collection_window_start": "2026-03-05T00:00:00Z",
+    "collection_window_end": "2026-03-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 148 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "benzinga-2026-03-05-bitcoin-tops-74-000-ethereum-xrp-dogecoin-also-recover-analy",
+      "published_at": "2026-03-05T02:07:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51057064/bitcoin-tops-74000-ethereum-xrp-dogecoin-also-recover-analyst-says-market-heavily-overprice",
+      "headline": "Bitcoin Tops $74,000, Ethereum, XRP, Dogecoin Also Recover: Analyst Says Market 'Heavily Overpriced' Middle East War - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.075,
+      "severity": 0.469,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "benzinga|2026-03-05|bitcoin-tops-74-000-ethereum-xrp-dogecoin-also-recover-analyst-says-market-heavi"
+    },
+    {
+      "id": "yahoo-finance-2026-03-05-eric-trump-blasts-jpmorgan-over-blocking-returns-for-america",
+      "published_at": "2026-03-05T03:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/eric-trump-blasts-jpmorgan-over-033100753.html",
+      "headline": "Eric Trump blasts JPMorgan over blocking returns for Americans",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "yahoo-finance|2026-03-05|eric-trump-blasts-jpmorgan-over-blocking-returns-for-americans"
+    },
+    {
+      "id": "fortune-2026-03-05-top-high-yield-savings-rates-march-5-2026-up-to-5-00-apy",
+      "published_at": "2026-03-05T11:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/best-savings-account-rates-3-5-2026/",
+      "headline": "Top high-yield savings rates March 5, 2026: Up to 5.00% APY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.274,
+      "severity": 0.418,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "fortune|2026-03-05|top-high-yield-savings-rates-march-5-2026-up-to-5-00-apy"
+    },
+    {
+      "id": "fortune-2026-03-05-fed-rate-cuts-iran-war-and-jobs-data-lower-odds-of-2026-inte",
+      "published_at": "2026-03-05T11:32:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/05/fed-chairman-nomination-base-rate-cut-iran-inflation-jobs/",
+      "headline": "Fed rate cuts: Iran war and jobs data lower odds of 2026 interest cut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.445,
+      "severity": 0.661,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "fortune|2026-03-05|fed-rate-cuts-iran-war-and-jobs-data-lower-odds-of-2026-interest-cut"
+    },
+    {
+      "id": "fortune-2026-03-05-in-the-iran-war-it-s-not-the-oil-that-s-important-it-s-the-w",
+      "published_at": "2026-03-05T12:50:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/05/iran-war-its-not-the-oil-its-the-water/",
+      "headline": "In the Iran war, it's not the oil that's important—it's the water",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.086,
+      "severity": 0.371,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "fortune|2026-03-05|in-the-iran-war-it-s-not-the-oil-that-s-important-it-s-the-water"
+    },
+    {
+      "id": "yahoo-finance-2026-03-05-the-s-p-500-just-hit-a-3-month-low-but-oil-stocks-are-surgin",
+      "published_at": "2026-03-05T13:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/p-500-just-hit-3-132000032.html",
+      "headline": "The S&P 500 Just Hit a 3-Month Low, But Oil Stocks Are Surging. Should Investors Join the Crude Oil Rally?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.13,
+      "severity": 0.482,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "yahoo-finance|2026-03-05|the-s-p-500-just-hit-a-3-month-low-but-oil-stocks-are-surging-should-investors-j"
+    },
+    {
+      "id": "benzinga-2026-03-05-how-to-trade-spy-qqq-aapl-msft-nvda-googl-meta-tsla-using-te",
+      "published_at": "2026-03-05T13:22:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/26/03/51064358/how-to-trade-spy-qqq-aapl-msft-nvda-googl-meta-tsla-using-technical-analysis-48",
+      "headline": "How To Trade SPY, QQQ, AAPL, MSFT, NVDA, GOOGL, META, TSLA Using Technical Analysis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "META"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.078,
+      "severity": 0.469,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "benzinga|2026-03-05|how-to-trade-spy-qqq-aapl-msft-nvda-googl-meta-tsla-using-technical-analysis"
+    },
+    {
+      "id": "mint-2026-03-05-us-stock-market-wall-street-set-to-open-flat-as-us-iran-war-",
+      "published_at": "2026-03-05T13:41:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/us-stock-market-wall-street-set-to-open-flat-as-us-iran-war-widens-us-dollar-index-climbs-above-99-11772713895334.html",
+      "headline": "US stock market: Wall Street set to open flat as US–Iran war widens; US dollar index climbs above 99",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.309,
+      "severity": 0.427,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "mint|2026-03-05|us-stock-market-wall-street-set-to-open-flat-as-us-iran-war-widens-us-dollar-ind"
+    },
+    {
+      "id": "mint-2026-03-05-wall-street-dips-oil-climbs-amid-raging-middle-east-war",
+      "published_at": "2026-03-05T14:48:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/wall-street-dips-oil-climbs-amid-middle-east-war-11772719896982.html",
+      "headline": "Wall Street dips, oil climbs amid raging Middle East war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.166,
+      "severity": 0.391,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "mint|2026-03-05|wall-street-dips-oil-climbs-amid-raging-middle-east-war"
+    },
+    {
+      "id": "benzinga-2026-03-05-burlington-stock-jumps-after-q4-earnings-beat-as-ceo-highlig",
+      "published_at": "2026-03-05T15:17:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/earnings/26/03/51069497/burlington-stock-jumps-after-q4-earnings-beat-as-ceo-highlights-strong-tariff-strategy",
+      "headline": "Burlington Stock Jumps After Q4 Earnings Beat As CEO Highlights Strong Tariff Strategy - Burlington Stores (NYSE:BURL)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BURL"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.5,
+      "severity": 0.575,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "benzinga|2026-03-05|burlington-stock-jumps-after-q4-earnings-beat-as-ceo-highlights-strong-tariff-st"
+    },
+    {
+      "id": "forbes-2026-03-05-iran-war-oil-prices-why-trump-s-succession-problem-drives-ma",
+      "published_at": "2026-03-05T16:32:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/guneyyildiz/2026/03/05/oil-markets-are-pricing-trumps-iran-succession-problem/",
+      "headline": "Iran War Oil Prices: Why Trump's Succession Problem Drives Markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.257,
+      "severity": 0.514,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "forbes|2026-03-05|iran-war-oil-prices-why-trump-s-succession-problem-drives-markets"
+    },
+    {
+      "id": "yahoo-finance-2026-03-05-average-us-long-term-mortgage-rate-ticks-up-to-6-ending-a-th",
+      "published_at": "2026-03-05T17:03:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/average-us-long-term-mortgage-170334491.html",
+      "headline": "Average US long-term mortgage rate ticks up to 6%, ending a three-week slide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.236,
+      "severity": 0.409,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "yahoo-finance|2026-03-05|average-us-long-term-mortgage-rate-ticks-up-to-6-ending-a-three-week-slide"
+    },
+    {
+      "id": "benzinga-2026-03-05-bitcoin-surges-7-but-the-march-rally-may-just-be-a-textbook-",
+      "published_at": "2026-03-05T17:13:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51074762/bitcoin-surges-7-but-the-march-rally-may-just-be-a-textbook-bull-trap",
+      "headline": "Bitcoin Surges 7%, But The March Rally May Just Be A Textbook Bull Trap",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.015,
+      "severity": 0.454,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "benzinga|2026-03-05|bitcoin-surges-7-but-the-march-rally-may-just-be-a-textbook-bull-trap"
+    },
+    {
+      "id": "yahoo-finance-2026-03-05-stock-market-today-dow-falls-more-than-900-points-s-p-500-an",
+      "published_at": "2026-03-05T17:44:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-falls-more-than-900-points-sp-500-and-nasdaq-slide-as-iran-war-jitters-return-with-another-oil-surge-154559424.html",
+      "headline": "Stock market today: Dow falls more than 900 points, S&P 500 and Nasdaq slide as Iran war jitters return with another oil surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.049,
+      "severity": 0.462,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "yahoo-finance|2026-03-05|stock-market-today-dow-falls-more-than-900-points-s-p-500-and-nasdaq-slide-as-ir"
+    },
+    {
+      "id": "investing-com-2026-03-05-philip-morris-dip-tests-investor-confidence-in-its-dividend-",
+      "published_at": "2026-03-05T20:54:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/philip-morris-dip-tests-investor-confidence-in-its-dividend-growth-story-200676160",
+      "headline": "Philip Morris Dip Tests Investor Confidence in Its Dividend Growth Story",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.29,
+      "severity": 0.422,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:15:25Z",
+      "dedup_key": "investing-com|2026-03-05|philip-morris-dip-tests-investor-confidence-in-its-dividend-growth-story"
+    }
+  ]
+}

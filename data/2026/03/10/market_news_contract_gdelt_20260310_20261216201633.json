@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:16:33Z",
+    "collection_window_start": "2026-03-10T00:00:00Z",
+    "collection_window_end": "2026-03-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 197 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-03-10-us-israel-war-with-iran-sends-oil-soaring-raises-alarms-for-",
+      "published_at": "2026-03-10T00:15:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/indian-companies-face-energy-import-cost-supply-chain-disruption-risks-11773066655439.html",
+      "headline": "US-Israel war with Iran sends oil soaring, raises alarms for India Inc",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.215,
+      "severity": 0.404,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "mint|2026-03-10|us-israel-war-with-iran-sends-oil-soaring-raises-alarms-for-india-inc"
+    },
+    {
+      "id": "hindu-businessline-2026-03-10-stock-market-live-mar-10-stock-to-buy-today-markets-likely-t",
+      "published_at": "2026-03-10T01:12:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/share-market-nifty-sensex-live-updates-10th-march-2026/article69563847.ece",
+      "headline": "Stock Market Live Mar 10: Stock to buy today: Markets likely to see a gap up opening of over 300 points",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "hindu-businessline|2026-03-10|stock-market-live-mar-10-stock-to-buy-today-markets-likely-to-see-a-gap-up-openi"
+    },
+    {
+      "id": "morningstar-2026-03-10-japan-s-economic-growth-beats-estimates-in-boost-for-boj-hik",
+      "published_at": "2026-03-10T03:07:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026030911343/japans-economic-growth-beats-estimates-in-boost-for-boj-hikes-update",
+      "headline": "Japan's Economic Growth Beats Estimates in Boost for BOJ Hikes — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.341,
+      "severity": 0.635,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "morningstar|2026-03-10|japan-s-economic-growth-beats-estimates-in-boost-for-boj-hikes-update"
+    },
+    {
+      "id": "hindu-businessline-2026-03-10-gold-rises-after-trump-signals-iran-conflict-may-be-nearing-",
+      "published_at": "2026-03-10T03:09:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-rises-after-trump-signals-iran-conflict-may-be-nearing-end/article70724924.ece",
+      "headline": "Gold rises after trump signals Iran conflict may be nearing end",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.101,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "hindu-businessline|2026-03-10|gold-rises-after-trump-signals-iran-conflict-may-be-nearing-end"
+    },
+    {
+      "id": "morningstar-2026-03-10-dow-jones-top-markets-headlines-at-11-pm-et-oil-prices-fall-",
+      "published_at": "2026-03-10T03:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026030911356/dow-jones-top-markets-headlines-at-11-pm-et-oil-prices-fall-even-more-on-report-that-trump-called-iran-war-very-complete-stocks",
+      "headline": "Dow Jones Top Markets Headlines at 11 PM ET: Oil Prices Fall Even More on Report That Trump Called Iran War 'Very Complete' | Stocks ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.354,
+      "severity": 0.538,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "morningstar|2026-03-10|dow-jones-top-markets-headlines-at-11-pm-et-oil-prices-fall-even-more-on-report"
+    },
+    {
+      "id": "mint-2026-03-10-silver-rate-today-rises-4-on-mcx-as-dollar-falls-after-trump",
+      "published_at": "2026-03-10T03:37:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-rate-today-silver-price-rises-4-on-mcx-as-dollar-falls-after-trump-signals-us-iran-war-may-end-soon-11773112620963.html",
+      "headline": "Silver rate today rises 4% on MCX as dollar falls after Trump signals US-Iran war may end soon - What should you do?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.205,
+      "severity": 0.401,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "mint|2026-03-10|silver-rate-today-rises-4-on-mcx-as-dollar-falls-after-trump-signals-us-iran-war"
+    },
+    {
+      "id": "investing-com-2026-03-10-3-market-narratives-that-could-break-the-rally",
+      "published_at": "2026-03-10T06:38:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/3-market-narratives-that-could-break-the-rally-200676337",
+      "headline": "3 Market Narratives That Could Break the Rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.341,
+      "severity": 0.435,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "investing-com|2026-03-10|3-market-narratives-that-could-break-the-rally"
+    },
+    {
+      "id": "benzinga-2026-03-10-stock-market-today-dow-jones-nasdaq-100-futures-gain-as-trum",
+      "published_at": "2026-03-10T09:15:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/03/51150208/stock-market-today-dow-jones-nasdaq-100-futures-gain-as-trump-hints-at-ending-iran-us-conflict-l",
+      "headline": "Stock Market Today: Dow Jones, Nasdaq 100 Futures Gain As Trump Hints At Ending Iran-US Conflict—Lumentum, Coherent, Strategy, Oracle In Focus - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "ORCL",
+        "QQQ",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.204,
+      "severity": 0.501,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "benzinga|2026-03-10|stock-market-today-dow-jones-nasdaq-100-futures-gain-as-trump-hints-at-ending-ir"
+    },
+    {
+      "id": "fortune-2026-03-10-the-u-s-borrowed-50-billion-a-week-for-the-past-five-months-",
+      "published_at": "2026-03-10T14:52:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/10/treasury-debt-borrowing-five-months-deficit-warning/",
+      "headline": "The U.S. borrowed $50 billion a week for the past five months, finds the CBO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.117,
+      "severity": 0.379,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "fortune|2026-03-10|the-u-s-borrowed-50-billion-a-week-for-the-past-five-months-finds-the-cbo"
+    },
+    {
+      "id": "yahoo-finance-2026-03-10-earnings-live-kohl-s-stock-rises-on-earnings-beat-nio-pops-w",
+      "published_at": "2026-03-10T17:04:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/earnings-live-kohls-stock-rises-on-earnings-beat-nio-pops-with-oracle-earnings-on-deck-120028243.html",
+      "headline": "Earnings live: Kohl's stock rises on earnings beat, Nio pops, with Oracle earnings on deck",
+      "summary": "setting a new monthly delivery record among vehicles priced above RMB400",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.486,
+      "severity": 0.571,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "yahoo-finance|2026-03-10|earnings-live-kohl-s-stock-rises-on-earnings-beat-nio-pops-with-oracle-earnings"
+    },
+    {
+      "id": "yahoo-finance-2026-03-10-cme-group-cme-gets-buy-rating-from-erste-group-argus-researc",
+      "published_at": "2026-03-10T17:08:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cme-group-cme-gets-buy-170806246.html",
+      "headline": "CME Group (CME) Gets Buy Rating From Erste Group; Argus Research Moves to Hold",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "yahoo-finance|2026-03-10|cme-group-cme-gets-buy-rating-from-erste-group-argus-research-moves-to-hold"
+    },
+    {
+      "id": "yahoo-finance-2026-03-10-these-dividend-stocks-pay-more-than-10-year-treasury-bonds",
+      "published_at": "2026-03-10T17:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/dividend-stocks-pay-more-10-172432495.html",
+      "headline": "These Dividend Stocks Pay More Than 10-Year Treasury Bonds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.159,
+      "severity": 0.59,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "yahoo-finance|2026-03-10|these-dividend-stocks-pay-more-than-10-year-treasury-bonds"
+    },
+    {
+      "id": "forbes-2026-03-10-more-than-they-can-sell-saylor-bitcoin-buying-fuels-200k-for",
+      "published_at": "2026-03-10T18:15:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/boazsobrado/2026/03/10/more-than-they-can-sell-saylor-bitcoin-buying-fuels-200k-forecast/",
+      "headline": "'More Than They Can Sell'—Saylor Bitcoin Buying Fuels $200K Forecast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.085,
+      "severity": 0.471,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "forbes|2026-03-10|more-than-they-can-sell-saylor-bitcoin-buying-fuels-200k-forecast"
+    },
+    {
+      "id": "forbes-2026-03-10-can-kla-stock-fall-to-1-000",
+      "published_at": "2026-03-10T18:31:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/03/10/can-kla-stock-rise-to-1000/",
+      "headline": "Can KLA Stock Fall To $1,000?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.302,
+      "severity": 0.425,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "forbes|2026-03-10|can-kla-stock-fall-to-1-000"
+    },
+    {
+      "id": "yahoo-finance-2026-03-10-stock-market-today-dow-s-p-500-nasdaq-trim-gains-oil-falls-a",
+      "published_at": "2026-03-10T19:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-trim-gains-oil-falls-as-wall-street-weighs-iran-war-signals-193316227.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq trim gains, oil falls as Wall Street weighs Iran war signals",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.2,
+      "severity": 0.5,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:16:33Z",
+      "dedup_key": "yahoo-finance|2026-03-10|stock-market-today-dow-s-p-500-nasdaq-trim-gains-oil-falls-as-wall-street-weighs"
+    }
+  ]
+}

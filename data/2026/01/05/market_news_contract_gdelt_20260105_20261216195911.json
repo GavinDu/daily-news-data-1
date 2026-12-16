@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:59:11Z",
+    "collection_window_start": "2026-01-05T00:00:00Z",
+    "collection_window_end": "2026-01-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 126 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-01-05-trump-takedown-of-venezuela-s-dictator-could-inject-price-pr",
+      "published_at": "2026-01-05T00:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260104132/trump-takedown-of-venezuelas-dictator-could-inject-price-premium-into-oil-market-strategist-projects",
+      "headline": "Trump takedown of Venezuela's dictator could inject price premium into oil market, strategist projects",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.13,
+      "severity": 0.382,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "morningstar|2026-01-05|trump-takedown-of-venezuela-s-dictator-could-inject-price-premium-into-oil-marke"
+    },
+    {
+      "id": "japan-times-2026-01-05-stablecoins-likely-to-be-a-factor-not-a-game-changer-in-japa",
+      "published_at": "2026-01-05T01:05:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/01/05/markets/stablecoins-bond-market/",
+      "headline": "Stablecoins likely to be a factor, not a game changer, in Japan's bond market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.238,
+      "severity": 0.409,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "japan-times|2026-01-05|stablecoins-likely-to-be-a-factor-not-a-game-changer-in-japan-s-bond-market"
+    },
+    {
+      "id": "fortune-2026-01-05-crude-oil-prices-rise-after-maduro-ouster-as-wall-street-bra",
+      "published_at": "2026-01-05T01:09:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/01/04/crude-oil-prices-venezuela-maduro-ouster-stock-market-today-dow-futures-jobs-report/",
+      "headline": "Crude oil prices rise after Maduro ouster as Wall Street braces for jobs data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.138,
+      "severity": 0.484,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "fortune|2026-01-05|crude-oil-prices-rise-after-maduro-ouster-as-wall-street-braces-for-jobs-data"
+    },
+    {
+      "id": "hindu-businessline-2026-01-05-gold-silver-prices-may-cool-off-the-hindubusinessline",
+      "published_at": "2026-01-05T04:26:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/portfolio/personal-finance/gold-silver-prices-may-cool-off/article70470058.ece",
+      "headline": "Gold, silver prices may cool off - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.173,
+      "severity": 0.493,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "hindu-businessline|2026-01-05|gold-silver-prices-may-cool-off-the-hindubusinessline"
+    },
+    {
+      "id": "japan-times-2026-01-05-ueda-highlights-boj-s-intention-to-keep-raising-rate-to-bank",
+      "published_at": "2026-01-05T05:59:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/01/05/economy/boj-interest-rates/",
+      "headline": "Ueda highlights BOJ's intention to keep raising rate to bankers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.068,
+      "severity": 0.567,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "japan-times|2026-01-05|ueda-highlights-boj-s-intention-to-keep-raising-rate-to-bankers"
+    },
+    {
+      "id": "yahoo-finance-2026-01-05-ai-driven-inflation-is-2026-s-most-overlooked-risk-investors",
+      "published_at": "2026-01-05T06:02:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/analysis-ai-driven-inflation-2026s-060212201.html",
+      "headline": "AI-driven inflation is 2026's most overlooked risk, investors say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.261,
+      "severity": 0.415,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "yahoo-finance|2026-01-05|ai-driven-inflation-is-2026-s-most-overlooked-risk-investors-say"
+    },
+    {
+      "id": "cnbc-2026-01-05-what-market-signals-are-investors-watching-after-u-s-venezue",
+      "published_at": "2026-01-05T08:10:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/05/what-market-signals-are-investors-watching-after-us-venezuela-strike.html",
+      "headline": "What market signals are investors watching after U.S. Venezuela strike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.146,
+      "severity": 0.386,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "cnbc|2026-01-05|what-market-signals-are-investors-watching-after-u-s-venezuela-strike"
+    },
+    {
+      "id": "al-jazeera-2026-01-05-syria-s-new-currency-removes-al-assad-family-images-seeks-to",
+      "published_at": "2026-01-05T08:23:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/1/5/syrias-new-currency-removes-al-assad-family-images-seeks-to-boost-economy",
+      "headline": "Syria's new currency removes al-Assad family images, seeks to boost economy | Syria's War News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.038,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "al-jazeera|2026-01-05|syria-s-new-currency-removes-al-assad-family-images-seeks-to-boost-economy-syria"
+    },
+    {
+      "id": "straits-times-2026-01-05-trump-warns-of-higher-tariffs-on-india-over-russian-oil-purc",
+      "published_at": "2026-01-05T08:50:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/south-asia/trump-warns-of-higher-tariffs-on-india-over-russian-oil-purchases",
+      "headline": "Trump warns of higher tariffs on India over Russian oil purchases",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.24,
+      "severity": 0.41,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "straits-times|2026-01-05|trump-warns-of-higher-tariffs-on-india-over-russian-oil-purchases"
+    },
+    {
+      "id": "yahoo-finance-2026-01-05-trump-s-tariffs-will-make-for-a-grim-us-economy-in-2026",
+      "published_at": "2026-01-05T09:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/trumps-tariffs-grim-us-economy-093049133.html",
+      "headline": "Trump's tariffs will make for a grim US economy in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.071,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "yahoo-finance|2026-01-05|trump-s-tariffs-will-make-for-a-grim-us-economy-in-2026"
+    },
+    {
+      "id": "globe-and-mail-2026-01-05-analysts-forecast-returns-recommendations-and-yields-for-all",
+      "published_at": "2026-01-05T12:11:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-analysts-forecast-returns-recommendations-and-yields-for-all-stocks-in-50/",
+      "headline": "Analysts' forecast returns, recommendations and yields for all stocks in the S&P/TSX Composite Index",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.043,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "globe-and-mail|2026-01-05|analysts-forecast-returns-recommendations-and-yields-for-all-stocks-in-the-s-p-t"
+    },
+    {
+      "id": "yahoo-finance-2026-01-05-treasuries-advance-ahead-of-key-us-manufacturing-numbers",
+      "published_at": "2026-01-05T12:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/treasuries-advance-drop-oil-prices-101003211.html",
+      "headline": "Treasuries Advance Ahead of Key US Manufacturing Numbers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.115,
+      "severity": 0.379,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "yahoo-finance|2026-01-05|treasuries-advance-ahead-of-key-us-manufacturing-numbers"
+    },
+    {
+      "id": "globe-and-mail-2026-01-05-short-sales-on-the-tsx-what-bearish-investors-are-betting-ag",
+      "published_at": "2026-01-05T14:48:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-short-sales-on-the-tsx-what-bearish-investors-are-betting-against-73/",
+      "headline": "Short sales on the TSX: What bearish investors are betting against",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "globe-and-mail|2026-01-05|short-sales-on-the-tsx-what-bearish-investors-are-betting-against"
+    },
+    {
+      "id": "globe-and-mail-2026-01-05-minto-apartment-reit-going-private-in-2-3-billion-deal-as-im",
+      "published_at": "2026-01-05T15:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-minto-apartment-reit-going-private-in-23-billion-deal-as-immigration/",
+      "headline": "Minto Apartment REIT going private in $2.3-billion deal as immigration, condo supply hit real estate market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.155,
+      "severity": 0.389,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "globe-and-mail|2026-01-05|minto-apartment-reit-going-private-in-2-3-billion-deal-as-immigration-condo-supp"
+    },
+    {
+      "id": "yahoo-finance-2026-01-05-when-will-mortgage-rates-go-down-the-outlook-heading-into-20",
+      "published_at": "2026-01-05T15:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/when-will-mortgage-rates-go-down-the-outlook-heading-into-2026-january-5-2026-190610678.html",
+      "headline": "When will mortgage rates go down? The outlook heading into 2026.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.014,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:11Z",
+      "dedup_key": "yahoo-finance|2026-01-05|when-will-mortgage-rates-go-down-the-outlook-heading-into-2026"
+    }
+  ]
+}

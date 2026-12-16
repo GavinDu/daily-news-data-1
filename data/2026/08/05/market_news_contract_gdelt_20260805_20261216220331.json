@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:03:31Z",
+    "collection_window_start": "2026-08-05T00:00:00Z",
+    "collection_window_end": "2026-08-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 135 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-08-05-stock-market-today-live-august-5-rate-sensitive-stocks-in-fo",
+      "published_at": "2026-08-05T01:02:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-5th-august-2026/article71306480.ece",
+      "headline": "Stock Market Today Live, August 5: Rate sensitive stocks in focus ahead of RBI's monetary policy decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "hindu-businessline|2026-08-05|stock-market-today-live-august-5-rate-sensitive-stocks-in-focus-ahead-of-rbi-s-m"
+    },
+    {
+      "id": "hindu-businessline-2026-08-05-asia-shares-surge-on-tech-mood-swing-oil-retreats-the-hindub",
+      "published_at": "2026-08-05T03:34:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/asia-shares-surge-on-tech-mood-swing-oil-retreats/article71307949.ece",
+      "headline": "Asia shares surge on tech mood swing, oil retreats - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "hindu-businessline|2026-08-05|asia-shares-surge-on-tech-mood-swing-oil-retreats-the-hindubusinessline"
+    },
+    {
+      "id": "yahoo-finance-2026-08-05-stock-market-today-dow-and-s-p-500-rise-as-oil-falls-nasdaq-",
+      "published_at": "2026-08-05T09:36:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-august-5-dow-sp-500-nasdaq-oil-093653327.html",
+      "headline": "Stock market today: Dow and S&P 500 rise as oil falls, Nasdaq digests tech earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.217,
+      "severity": 0.504,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "yahoo-finance|2026-08-05|stock-market-today-dow-and-s-p-500-rise-as-oil-falls-nasdaq-digests-tech-earning"
+    },
+    {
+      "id": "motley-fool-2026-08-05-as-26-year-stock-market-milestone-approaches-history-points-",
+      "published_at": "2026-08-05T09:40:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/05/26-year-stock-market-milestone-approaches-histo/?source=iedfolrf0000001",
+      "headline": "As 26-Year Stock Market Milestone Approaches, History Points to What Comes Next",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.08,
+      "severity": 0.37,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "motley-fool|2026-08-05|as-26-year-stock-market-milestone-approaches-history-points-to-what-comes-next"
+    },
+    {
+      "id": "motley-fool-2026-08-05-if-a-stock-market-crash-is-coming-history-says-the-smartest-",
+      "published_at": "2026-08-05T10:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/05/if-a-stock-market-crash-is-coming-history-says-the/?source=iedfolrf0000001",
+      "headline": "If a Stock Market Crash Is Coming, History Says the Smartest Investors Are Already Making This 1 Move",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.325,
+      "severity": 0.431,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "motley-fool|2026-08-05|if-a-stock-market-crash-is-coming-history-says-the-smartest-investors-are-alread"
+    },
+    {
+      "id": "straits-times-2026-08-05-china-announces-countermeasures-after-us-trade-sanctions",
+      "published_at": "2026-08-05T10:15:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/china-announces-countermeasures-after-us-trade-sanctions",
+      "headline": "China announces 'countermeasures' after US trade sanctions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.386,
+      "severity": 0.447,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "straits-times|2026-08-05|china-announces-countermeasures-after-us-trade-sanctions"
+    },
+    {
+      "id": "straits-times-2026-08-05-wp-calls-for-rethink-of-singapore-s-economic-strategy",
+      "published_at": "2026-08-05T10:16:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/singapore/politics/workers-party-calls-for-rethink-of-singapores-economic-strategy",
+      "headline": "WP calls for rethink of Singapore's economic strategy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.11,
+      "severity": 0.378,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "straits-times|2026-08-05|wp-calls-for-rethink-of-singapore-s-economic-strategy"
+    },
+    {
+      "id": "yahoo-finance-2026-08-05-is-now-the-time-for-investors-to-pull-money-out-of-s-p-500-i",
+      "published_at": "2026-08-05T11:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/now-time-investors-pull-money-112000331.html",
+      "headline": "Is Now the Time for Investors to Pull Money Out of S&P 500 Index Funds?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.01,
+      "severity": 0.452,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "yahoo-finance|2026-08-05|is-now-the-time-for-investors-to-pull-money-out-of-s-p-500-index-funds"
+    },
+    {
+      "id": "motley-fool-2026-08-05-forget-the-anthropic-ipo-2-magnificent-ai-stocks-to-buy-and-",
+      "published_at": "2026-08-05T12:37:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/05/forget-anthropic-ipo-2-magnificent-ai-stocks/",
+      "headline": "Forget the Anthropic IPO: 2 Magnificent AI Stocks to Buy and Hold Instead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.063,
+      "severity": 0.366,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "motley-fool|2026-08-05|forget-the-anthropic-ipo-2-magnificent-ai-stocks-to-buy-and-hold-instead"
+    },
+    {
+      "id": "business-insider-2026-08-05-stock-market-today-investors-top-fears-fade-as-indexes-hit-r",
+      "published_at": "2026-08-05T13:37:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-today-record-high-dow-spx-ndx-iran-tech-2026-8",
+      "headline": "Stock Market Today: Investors' Top Fears Fade As Indexes Hit Records",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "business-insider|2026-08-05|stock-market-today-investors-top-fears-fade-as-indexes-hit-records"
+    },
+    {
+      "id": "arab-news-2026-08-05-saudi-startup-rush-rooms-bets-on-trust-to-unlock-kingdom-s-s",
+      "published_at": "2026-08-05T13:39:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2653508/business-economy",
+      "headline": "Saudi startup Rush Rooms bets on trust to unlock Kingdom's sharing economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.16,
+      "severity": 0.39,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "arab-news|2026-08-05|saudi-startup-rush-rooms-bets-on-trust-to-unlock-kingdom-s-sharing-economy"
+    },
+    {
+      "id": "yahoo-finance-2026-08-05-where-will-bitcoin-be-in-3-years",
+      "published_at": "2026-08-05T15:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/where-bitcoin-3-years-152500857.html",
+      "headline": "Where Will Bitcoin Be in 3 Years?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.011,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "yahoo-finance|2026-08-05|where-will-bitcoin-be-in-3-years"
+    },
+    {
+      "id": "yahoo-finance-2026-08-05-michael-saylor-s-strategy-approved-a-multi-billion-dollar-bi",
+      "published_at": "2026-08-05T19:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/michael-saylors-strategy-approved-multi-193000173.html",
+      "headline": "Michael Saylor's Strategy Approved a Multi-Billion Dollar Bitcoin Sale to Fund Stock Buybacks. Here's What It Means for MSTR Shareholders.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.066,
+      "severity": 0.466,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "yahoo-finance|2026-08-05|michael-saylor-s-strategy-approved-a-multi-billion-dollar-bitcoin-sale-to-fund-s"
+    },
+    {
+      "id": "cnbc-2026-08-05-fed-governor-cook-says-she-s-prepared-to-act-on-rate-hike-to",
+      "published_at": "2026-08-05T20:36:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/05/fed-governor-cook-says-shes-prepared-to-act-on-rate-hike-to-address-inflation.html",
+      "headline": "Fed Governor Cook says she's 'prepared to act' on rate hike to address inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.077,
+      "severity": 0.569,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "cnbc|2026-08-05|fed-governor-cook-says-she-s-prepared-to-act-on-rate-hike-to-address-inflation"
+    },
+    {
+      "id": "cointelegraph-2026-08-05-senator-warren-questions-us-ai-chip-policy-after-trump-crypt",
+      "published_at": "2026-08-05T21:15:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/senator-warren-us-policy-uae-ai-chips-trump-crypto-investment",
+      "headline": "Senator Warren Questions US AI Chip Policy After Trump Crypto Investment: Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.127,
+      "severity": 0.382,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:03:31Z",
+      "dedup_key": "cointelegraph|2026-08-05|senator-warren-questions-us-ai-chip-policy-after-trump-crypto-investment-report"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:45:25Z",
+    "collection_window_start": "2026-05-14T00:00:00Z",
+    "collection_window_end": "2026-05-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 155 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-05-14-bonds-seen-little-changed-as-oil-us-yields-remain-elevated",
+      "published_at": "2026-05-14T03:28:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/bonds-seen-little-changed-as-oil-us-yields-remain-elevated/article70976871.ece",
+      "headline": "Bonds seen little changed as oil, US yields remain elevated",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.155,
+      "severity": 0.389,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "hindu-businessline|2026-05-14|bonds-seen-little-changed-as-oil-us-yields-remain-elevated"
+    },
+    {
+      "id": "morningstar-2026-05-14-boj-policymaker-signals-that-near-term-rate-hike-is-on-the-t",
+      "published_at": "2026-05-14T04:55:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260514294/boj-policymaker-signals-that-near-term-rate-hike-is-on-the-table",
+      "headline": "BOJ Policymaker Signals That Near-Term Rate Hike Is on the Table",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.064,
+      "severity": 0.566,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "morningstar|2026-05-14|boj-policymaker-signals-that-near-term-rate-hike-is-on-the-table"
+    },
+    {
+      "id": "cnbc-2026-05-14-goldman-sachs-says-uk-t-bills-are-no-magic-bullet-for-britai",
+      "published_at": "2026-05-14T05:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/14/goldman-sachs-uk-debt-borrowing-gilts-yields-britain.html",
+      "headline": "Goldman Sachs says UK T-bills are no 'magic bullet' for Britain's debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.154,
+      "severity": 0.488,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "cnbc|2026-05-14|goldman-sachs-says-uk-t-bills-are-no-magic-bullet-for-britain-s-debt"
+    },
+    {
+      "id": "morningstar-2026-05-14-dow-jones-top-markets-headlines-at-1-am-et-nvidia-rally-prop",
+      "published_at": "2026-05-14T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260514655/dow-jones-top-markets-headlines-at-1-am-et-nvidia-rally-propels-stocks-to-new-records-trump",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Nvidia Rally Propels Stocks to New Records | Trump ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.095,
+      "severity": 0.474,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "morningstar|2026-05-14|dow-jones-top-markets-headlines-at-1-am-et-nvidia-rally-propels-stocks-to-new-re"
+    },
+    {
+      "id": "mint-2026-05-14-excessive-austerity-could-worsen-the-economic-situation-that",
+      "published_at": "2026-05-14T06:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/excessive-austerity-economic-situation-india-gdp-sri-lanka-forex-imports-current-account-deficit-11778675338601.html",
+      "headline": "Excessive austerity could worsen the economic situation that India is trying to escape",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.403,
+      "severity": 0.451,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "mint|2026-05-14|excessive-austerity-could-worsen-the-economic-situation-that-india-is-trying-to"
+    },
+    {
+      "id": "mint-2026-05-14-investment-outflows-india-may-need-to-adopt-extraordinary-me",
+      "published_at": "2026-05-14T07:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/investment-outflows-india-extraordinary-measures-foreign-money-capital-gains-tax-exodus-11778675606500.html",
+      "headline": "Investment outflows: India may need to adopt extraordinary measures to reverse this exodus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.188,
+      "severity": 0.397,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "mint|2026-05-14|investment-outflows-india-may-need-to-adopt-extraordinary-measures-to-reverse-th"
+    },
+    {
+      "id": "yahoo-finance-2026-05-14-european-shares-gain-on-tech-optimism-mideast-developments-i",
+      "published_at": "2026-05-14T07:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-gain-tech-optimism-072041696.html",
+      "headline": "European shares gain on tech optimism; Mideast developments in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.228,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "yahoo-finance|2026-05-14|european-shares-gain-on-tech-optimism-mideast-developments-in-focus"
+    },
+    {
+      "id": "yahoo-finance-2026-05-14-dollar-lifted-by-growing-odds-of-fed-rate-hikes-trump-xi-sum",
+      "published_at": "2026-05-14T07:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-boosted-rate-expectations-safe-012256623.html",
+      "headline": "Dollar lifted by growing odds of Fed rate hikes; Trump-Xi summit under way",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.011,
+      "severity": 0.553,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "yahoo-finance|2026-05-14|dollar-lifted-by-growing-odds-of-fed-rate-hikes-trump-xi-summit-under-way"
+    },
+    {
+      "id": "motley-fool-2026-05-14-goldman-sachs-just-added-unitedhealth-unh-to-its-conviction-",
+      "published_at": "2026-05-14T08:44:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/14/goldman-sachs-just-added-unitedhealth-unh-to-its-c/?source=iedfolrf0000001",
+      "headline": "Goldman Sachs Just Added UnitedHealth (UNH) to Its Conviction List. Here's Why the Stock Could Soar.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.383,
+      "severity": 0.546,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "motley-fool|2026-05-14|goldman-sachs-just-added-unitedhealth-unh-to-its-conviction-list-here-s-why-the"
+    },
+    {
+      "id": "motley-fool-2026-05-14-stock-market-investors-just-got-bad-news-about-president-tru",
+      "published_at": "2026-05-14T08:48:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/14/stock-market-bad-news-trumps-economy-domino-effect/?source=iedfolrf0000001",
+      "headline": "Stock Market Investors Just Got Bad News About President Trump's Economy. History Says a Domino Effect Could Follow.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "motley-fool|2026-05-14|stock-market-investors-just-got-bad-news-about-president-trump-s-economy-history"
+    },
+    {
+      "id": "yahoo-finance-2026-05-14-stock-market-today-dow-s-p-500-nasdaq-rise-as-nvidia-jumps-t",
+      "published_at": "2026-05-14T13:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-as-nvidia-jumps-trump-xi-summit-kicks-off-223230348.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq rise as Nvidia jumps, Trump-Xi summit kicks off",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.199,
+      "severity": 0.5,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "yahoo-finance|2026-05-14|stock-market-today-dow-s-p-500-nasdaq-rise-as-nvidia-jumps-trump-xi-summit-kicks"
+    },
+    {
+      "id": "fortune-2026-05-14-the-advice-powerful-women-are-telling-the-class-of-2026",
+      "published_at": "2026-05-14T16:30:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/14/mpw-daily-advice-powerful-women-giving-gen-z-2026-college-graduates/",
+      "headline": "The advice powerful women are telling the class of 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.026,
+      "severity": 0.356,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "fortune|2026-05-14|the-advice-powerful-women-are-telling-the-class-of-2026"
+    },
+    {
+      "id": "cbc-2026-05-14-april-home-sales-down-amid-frosty-start-to-spring-real-estat",
+      "published_at": "2026-05-14T16:32:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/business/april-2026-crea-home-sales-9.7199521",
+      "headline": "April home sales down amid frosty start to spring real estate market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.078,
+      "severity": 0.369,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "cbc|2026-05-14|april-home-sales-down-amid-frosty-start-to-spring-real-estate-market"
+    },
+    {
+      "id": "yahoo-finance-2026-05-14-can-you-use-home-equity-to-buy-another-house",
+      "published_at": "2026-05-14T17:09:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/home-equity-buy-second-home-213942480.html",
+      "headline": "Can you use home equity to buy another house?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.051,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "yahoo-finance|2026-05-14|can-you-use-home-equity-to-buy-another-house"
+    },
+    {
+      "id": "seeking-alpha-2026-05-14-gemini-stock-soars-after-q1-earnings-beat-expectations-inves",
+      "published_at": "2026-05-14T21:15:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4593384-gemini-stock-soars-after-q1-earnings-beat-expectations-investment-by-winklevoss-capital-fund",
+      "headline": "Gemini stock soars after Q1 earnings beat expectations, investment by Winklevoss Capital Fund (GEMI:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.432,
+      "severity": 0.558,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:45:25Z",
+      "dedup_key": "seeking-alpha|2026-05-14|gemini-stock-soars-after-q1-earnings-beat-expectations-investment-by-winklevoss"
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:24:30Z",
+    "collection_window_start": "2026-04-03T00:00:00Z",
+    "collection_window_end": "2026-04-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 85 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-04-03-goldman-sachs-predicts-new-low-for-bitcoin",
+      "published_at": "2026-04-03T00:51:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/goldman-sachs-predicts-low-bitcoin-005113544.html",
+      "headline": "Goldman Sachs predicts new low for Bitcoin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS",
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.114,
+      "severity": 0.478,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "yahoo-finance|2026-04-03|goldman-sachs-predicts-new-low-for-bitcoin"
+    },
+    {
+      "id": "morningstar-2026-04-03-dow-jones-top-financial-services-headlines-at-12-am-et-blue-",
+      "published_at": "2026-04-03T04:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026040326/dow-jones-top-financial-services-headlines-at-12-am-et-blue-owl-investors-seek-to-pull-54-billion-from-two-private-credit-funds-the",
+      "headline": "Dow Jones Top Financial Services Headlines at 12 AM ET: Blue Owl Investors Seek to Pull $5.4 Billion From Two Private-Credit Funds | The ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.012,
+      "severity": 0.453,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "morningstar|2026-04-03|dow-jones-top-financial-services-headlines-at-12-am-et-blue-owl-investors-seek-t"
+    },
+    {
+      "id": "morningstar-2026-04-03-dow-jones-top-markets-headlines-at-1-am-et-investors-waver-a",
+      "published_at": "2026-04-03T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260403239/dow-jones-top-markets-headlines-at-1-am-et-investors-waver-after-trump-speech-on-iran-ending-two-day-surge-in-stocks-investors",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Investors Waver After Trump Speech on Iran, Ending Two-Day Surge in Stocks | Investors ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.142,
+      "severity": 0.485,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "morningstar|2026-04-03|dow-jones-top-markets-headlines-at-1-am-et-investors-waver-after-trump-speech-on"
+    },
+    {
+      "id": "straits-times-2026-04-03-impact-of-iran-war-contained-but-s-poreans-starting-to-feel-",
+      "published_at": "2026-04-03T08:00:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/impact-of-iran-war-contained-but-sporeans-starting-to-feel-pinch",
+      "headline": "Impact of Iran war contained, but S'poreans starting to feel pinch",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.036,
+      "severity": 0.359,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "straits-times|2026-04-03|impact-of-iran-war-contained-but-s-poreans-starting-to-feel-pinch"
+    },
+    {
+      "id": "motley-fool-2026-04-03-the-stock-market-s-trump-slump-likely-isn-t-over-and-there-s",
+      "published_at": "2026-04-03T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/03/stock-market-trump-slump-isnt-over-big-reason-why/?source=iedfolrf0000001",
+      "headline": "The Stock Market's \"Trump Slump\" Likely Isn't Over -- and There's a Big Reason Why",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.091,
+      "severity": 0.373,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "motley-fool|2026-04-03|the-stock-market-s-trump-slump-likely-isn-t-over-and-there-s-a-big-reason-why"
+    },
+    {
+      "id": "motley-fool-2026-04-03-2-energy-stocks-worth-buying-now-and-holding-through-whateve",
+      "published_at": "2026-04-03T08:44:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/03/3-energy-stocks-worth-buying-now-and-holding-throu/?source=iedfolrf0000001",
+      "headline": "2 Energy Stocks Worth Buying Now and Holding Through Whatever Comes Next",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "motley-fool|2026-04-03|2-energy-stocks-worth-buying-now-and-holding-through-whatever-comes-next"
+    },
+    {
+      "id": "yahoo-finance-2026-04-03-coreweave-owes-21-billion-its-customers-are-its-biggest-risk",
+      "published_at": "2026-04-03T09:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coreweave-owes-21-billion-customers-093500381.html",
+      "headline": "CoreWeave Owes $21 Billion. Its Customers Are Its Biggest Risk.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.412,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "yahoo-finance|2026-04-03|coreweave-owes-21-billion-its-customers-are-its-biggest-risk"
+    },
+    {
+      "id": "al-jazeera-2026-04-03-i-don-t-know-how-we-ll-emerge-from-this-how-much-more-can-is",
+      "published_at": "2026-04-03T11:24:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/4/3/i-dont-know-how-well-emerge-from-this-how-much-more-can-israelis-take",
+      "headline": "'I don't know how we'll emerge from this': How much more can Israelis take? | US-Israel war on Iran News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "al-jazeera|2026-04-03|i-don-t-know-how-we-ll-emerge-from-this-how-much-more-can-israelis-take-us-israe"
+    },
+    {
+      "id": "yahoo-finance-2026-04-03-us-jobs-surge-unexpectedly-in-march-despite-iran-war",
+      "published_at": "2026-04-03T13:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/us-jobs-surge-march-despite-124437736.html",
+      "headline": "US jobs surge unexpectedly in March despite Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.083,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "yahoo-finance|2026-04-03|us-jobs-surge-unexpectedly-in-march-despite-iran-war"
+    },
+    {
+      "id": "yahoo-finance-2026-04-03-federal-reserve-chairman-jerome-powell-just-delivered-fantas",
+      "published_at": "2026-04-03T17:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/federal-chairman-jerome-powell-just-173500495.html",
+      "headline": "Federal Reserve Chairman Jerome Powell Just Delivered Fantastic News for Stock Market Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.015,
+      "severity": 0.554,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "yahoo-finance|2026-04-03|federal-reserve-chairman-jerome-powell-just-delivered-fantastic-news-for-stock-m"
+    },
+    {
+      "id": "morningstar-2026-04-03-jobs-data-iran-war-add-to-inflation-fears-for-retirees",
+      "published_at": "2026-04-03T18:54:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260403214/jobs-data-iran-war-add-to-inflation-fears-for-retirees",
+      "headline": "Jobs data, Iran war add to inflation fears for retirees",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.232,
+      "severity": 0.408,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "morningstar|2026-04-03|jobs-data-iran-war-add-to-inflation-fears-for-retirees"
+    },
+    {
+      "id": "morningstar-2026-04-03-dow-jones-top-markets-headlines-at-3-pm-et-hiring-defied-exp",
+      "published_at": "2026-04-03T19:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202604032641/dow-jones-top-markets-headlines-at-3-pm-et-hiring-defied-expectations-in-march-with-178000-new-jobs-sp",
+      "headline": "Dow Jones Top Markets Headlines at 3 PM ET: Hiring Defied Expectations in March, With 178,000 New Jobs | S&P ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.093,
+      "severity": 0.473,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "morningstar|2026-04-03|dow-jones-top-markets-headlines-at-3-pm-et-hiring-defied-expectations-in-march-w"
+    },
+    {
+      "id": "al-jazeera-2026-04-03-us-judge-upholds-decision-to-toss-subpoenas-into-fed-chair-j",
+      "published_at": "2026-04-03T19:24:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/4/3/us-judge-upholds-decision-to-toss-subpoenas-into-fed-chair-jerome-powell",
+      "headline": "US judge upholds decision to toss subpoenas into Fed Chair Jerome Powell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.375,
+      "severity": 0.644,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "al-jazeera|2026-04-03|us-judge-upholds-decision-to-toss-subpoenas-into-fed-chair-jerome-powell"
+    },
+    {
+      "id": "globe-and-mail-2026-04-03-release-of-trump-spending-agenda-demonstrates-breakdown-of-u",
+      "published_at": "2026-04-03T19:32:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-analysis-trump-fiscal-budget/",
+      "headline": "Release of Trump spending agenda demonstrates breakdown of U.S. budget process",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.15,
+      "severity": 0.387,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "globe-and-mail|2026-04-03|release-of-trump-spending-agenda-demonstrates-breakdown-of-u-s-budget-process"
+    },
+    {
+      "id": "globe-and-mail-2026-04-03-can-dana-63-afford-to-retire-again-and-still-give-money-to-h",
+      "published_at": "2026-04-03T21:19:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/financial-facelift/article-can-dana-63-afford-to-retire-again-and-still-give-money-to-her-five/",
+      "headline": "Can Dana, 63, afford to retire again and still give money to her five kids?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.057,
+      "severity": 0.364,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:24:30Z",
+      "dedup_key": "globe-and-mail|2026-04-03|can-dana-63-afford-to-retire-again-and-still-give-money-to-her-five-kids"
+    }
+  ]
+}

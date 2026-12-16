@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:20:24Z",
+    "collection_window_start": "2026-10-06T00:00:00Z",
+    "collection_window_end": "2026-10-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 111 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-10-06-dow-jones-top-markets-headlines-at-5-am-et-u-s-stock-futures",
+      "published_at": "2026-10-06T09:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610061332/dow-jones-top-markets-headlines-at-5-am-et-us-stock-futures-nudge-higher-as-oil-falls-below-100-companies",
+      "headline": "Dow Jones Top Markets Headlines at 5 AM ET: U.S. Stock Futures Nudge Higher as Oil Falls Below $100 | Companies ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.111,
+      "severity": 0.478,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "morningstar|2026-10-06|dow-jones-top-markets-headlines-at-5-am-et-u-s-stock-futures-nudge-higher-as-oil"
+    },
+    {
+      "id": "morningstar-2026-10-06-the-s-p-500-is-facing-rate-chaos-and-narrow-breadth-why-one-",
+      "published_at": "2026-10-06T09:21:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026100615/the-sp-500-is-facing-rate-chaos-and-narrow-breadth-why-one-goldman-sachs-insider-is-still-bullish-on-stocks",
+      "headline": "The S&P 500 is facing rate chaos and narrow breadth. Why one Goldman Sachs insider is still bullish on stocks.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS",
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.043,
+      "severity": 0.461,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "morningstar|2026-10-06|the-s-p-500-is-facing-rate-chaos-and-narrow-breadth-why-one-goldman-sachs-inside"
+    },
+    {
+      "id": "arab-news-2026-10-06-arab-news-tunisia-inflation-rises-to-5-6-in-september-on-hig",
+      "published_at": "2026-10-06T09:42:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/business/tunisia-inflation-rises-to-56-in-september-on-higher-food-prices-3004845",
+      "headline": "Arab News | Tunisia inflation rises to 5.6% in September on higher food prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.073,
+      "severity": 0.368,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "arab-news|2026-10-06|arab-news-tunisia-inflation-rises-to-5-6-in-september-on-higher-food-prices"
+    },
+    {
+      "id": "fortune-2026-10-06-a-bond-market-crisis-would-be-a-good-thing-wall-street-losin",
+      "published_at": "2026-10-06T10:11:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/06/bond-market-crisis-would-be-a-good-thing-wall-street-government-debt/",
+      "headline": "'A bond-market crisis would be a good thing': Wall Street losing patience with government debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.388,
+      "severity": 0.447,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "fortune|2026-10-06|a-bond-market-crisis-would-be-a-good-thing-wall-street-losing-patience-with-gove"
+    },
+    {
+      "id": "cbc-2026-10-06-hundreds-of-schools-in-france-blockaded-in-biggest-day-of-st",
+      "published_at": "2026-10-06T12:59:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/france-student-protests-photos-9.7370647",
+      "headline": "Hundreds of schools in France blockaded in biggest day of student protests so far",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.337,
+      "severity": 0.434,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "cbc|2026-10-06|hundreds-of-schools-in-france-blockaded-in-biggest-day-of-student-protests-so-fa"
+    },
+    {
+      "id": "hindu-businessline-2026-10-06-nvidia-nears-6-trillion-market-value-on-growth-outlook-and-r",
+      "published_at": "2026-10-06T13:04:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/nvidia-nears-6-trillion-market-value-on-growth-outlook-and-record-buyback/article71550752.ece",
+      "headline": "Nvidia nears $6 trillion market value on growth outlook and record buyback",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.267,
+      "severity": 0.517,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "hindu-businessline|2026-10-06|nvidia-nears-6-trillion-market-value-on-growth-outlook-and-record-buyback"
+    },
+    {
+      "id": "hindu-businessline-2026-10-06-india-growth-may-slip-below-7-in-second-half-still-average-7",
+      "published_at": "2026-10-06T13:11:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/india-growth-may-slip-below-7-in-second-half-still-average-72-sabnavis/article71550819.ece",
+      "headline": "India growth may slip below 7% in second half, still average 7.2%: Sabnavis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.214,
+      "severity": 0.403,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "hindu-businessline|2026-10-06|india-growth-may-slip-below-7-in-second-half-still-average-7-2-sabnavis"
+    },
+    {
+      "id": "cointelegraph-2026-10-06-capital-starting-to-rotate-back-to-crypto-from-ai-raoul-pal",
+      "published_at": "2026-10-06T13:30:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/features/weaker-dollar-crypto-green-light-raoul-pal-trade-secrets",
+      "headline": "Capital Starting To Rotate Back To Crypto From AI: Raoul Pal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "cointelegraph|2026-10-06|capital-starting-to-rotate-back-to-crypto-from-ai-raoul-pal"
+    },
+    {
+      "id": "motley-fool-2026-10-06-wall-street-expects-the-s-p-500-s-earnings-growth-rate-to-at",
+      "published_at": "2026-10-06T14:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/06/wall-street-expects-sp-500s-earnings-growth-rate/?source=iedfolrf0000001",
+      "headline": "Wall Street Expects the S&P 500's Earnings Growth Rate to at Least Get Cut in Half in 2027. Should Investors Be Worried?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.067,
+      "severity": 0.467,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "motley-fool|2026-10-06|wall-street-expects-the-s-p-500-s-earnings-growth-rate-to-at-least-get-cut-in-ha"
+    },
+    {
+      "id": "motley-fool-2026-10-06-schwab-treasury-etf-vs-ishares-corporate-bond-fund",
+      "published_at": "2026-10-06T14:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/etfs/2026/10/06/schwab-treasury-etf-vs-ishares-corporate-bond-fund/?source=iedfolrf0000001",
+      "headline": "Schwab Treasury ETF vs iShares Corporate Bond Fund",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.008,
+      "severity": 0.552,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "motley-fool|2026-10-06|schwab-treasury-etf-vs-ishares-corporate-bond-fund"
+    },
+    {
+      "id": "cnbc-2026-10-06-credit-card-statement-dates-and-your-credit-score",
+      "published_at": "2026-10-06T14:36:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/make-it/2026/10/06/credit-card-statement-date-credit-score.html",
+      "headline": "Credit card statement dates and your credit score",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.146,
+      "severity": 0.386,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "cnbc|2026-10-06|credit-card-statement-dates-and-your-credit-score"
+    },
+    {
+      "id": "motley-fool-2026-10-06-investors-worried-about-inflation-interest-rates-or-the-econ",
+      "published_at": "2026-10-06T14:55:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/06/investors-worried-about-inflation-interest-rates-or-the-economy-should-consider-warren-buffett-s-approach-to-investing/?source=iedfolrf0000001",
+      "headline": "Investors Worried About Inflation, Interest Rates, or the Economy, Should Consider Warren Buffett's Approach to Investing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.02,
+      "severity": 0.355,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "motley-fool|2026-10-06|investors-worried-about-inflation-interest-rates-or-the-economy-should-consider"
+    },
+    {
+      "id": "seeking-alpha-2026-10-06-s-p-500-tags-record-high-as-markets-climb-on-tech-rally",
+      "published_at": "2026-10-06T15:10:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4650553-sp-500-tags-record-high-as-markets-climb-on-tech-rally",
+      "headline": "S&P 500 tags record high as markets climb on tech rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.692,
+      "severity": 0.623,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "seeking-alpha|2026-10-06|s-p-500-tags-record-high-as-markets-climb-on-tech-rally"
+    },
+    {
+      "id": "cnbc-2026-10-06-ubs-ceo-says-france-debt-crisis-needs-hard-measures",
+      "published_at": "2026-10-06T15:13:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/06/france-debt-crisis-ubs-ermotti.html",
+      "headline": "UBS CEO says France debt crisis needs 'hard measures'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.517,
+      "severity": 0.479,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "cnbc|2026-10-06|ubs-ceo-says-france-debt-crisis-needs-hard-measures"
+    },
+    {
+      "id": "motley-fool-2026-10-06-stock-market-midday-oct-6-s-p-500-sets-new-high-nuclear-stoc",
+      "published_at": "2026-10-06T16:18:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/10/06/stock-market-midday-oct-6-s-and-p-500-sets-new-high-nuclear-stocks-surge/",
+      "headline": "Stock Market Midday, Oct. 6: S&P 500 Sets New High, Nuclear Stocks Surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.348,
+      "severity": 0.537,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:20:24Z",
+      "dedup_key": "motley-fool|2026-10-06|stock-market-midday-oct-6-s-p-500-sets-new-high-nuclear-stocks-surge"
+    }
+  ]
+}

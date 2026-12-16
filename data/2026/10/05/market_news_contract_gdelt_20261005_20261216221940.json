@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:19:40Z",
+    "collection_window_start": "2026-10-05T00:00:00Z",
+    "collection_window_end": "2026-10-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 45 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cointelegraph-2026-10-05-okx-nyse-parent-file-for-tokenized-us-stock-platform",
+      "published_at": "2026-10-05T03:44:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/okx-nyse-parent-file-to-launch-tokenized-us-stock-platform",
+      "headline": "OKX, NYSE Parent File for Tokenized US Stock Platform",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.11,
+      "severity": 0.378,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "cointelegraph|2026-10-05|okx-nyse-parent-file-for-tokenized-us-stock-platform"
+    },
+    {
+      "id": "morningstar-2026-10-05-markets-brief-utility-stock-dividends-vs-bond-yields-citadel",
+      "published_at": "2026-10-05T06:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/markets-brief-utility-stock-dividends-vs-bond-yields-citadels-bullish-turn-cooling-ipo-market",
+      "headline": "Markets Brief: Utility Stock Dividends vs. Bond Yields, Citadel's Bullish Turn, and a Cooling IPO Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.005,
+      "severity": 0.351,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "morningstar|2026-10-05|markets-brief-utility-stock-dividends-vs-bond-yields-citadel-s-bullish-turn-and"
+    },
+    {
+      "id": "hindu-businessline-2026-10-05-new-india-investment-treaty-template-sets-five-year-window-f",
+      "published_at": "2026-10-05T07:06:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/policy/new-bilateral-investment-treaty-framework-to-get-cabinet-nod-soon-fm-sitharaman/article71546184.ece",
+      "headline": "New India investment treaty template sets five-year window for arbitration",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.061,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "hindu-businessline|2026-10-05|new-india-investment-treaty-template-sets-five-year-window-for-arbitration"
+    },
+    {
+      "id": "abc-australia-2026-10-05-spanish-prime-minister-pedro-s-nchez-announces-early-electio",
+      "published_at": "2026-10-05T07:28:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-05/spanish-prime-minister-pedro-sanchez-announces-early-election/107230816",
+      "headline": "Spanish Prime Minister Pedro Sánchez announces early election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.053,
+      "severity": 0.363,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "abc-australia|2026-10-05|spanish-prime-minister-pedro-s-nchez-announces-early-election"
+    },
+    {
+      "id": "cbc-2026-10-05-n-s-dealership-car-owner-react-to-new-ev-plug-in-hybrid-levy",
+      "published_at": "2026-10-05T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/ns-dealership-car-owner-ev-plug-in-hybrid-levy-9.7367340",
+      "headline": "N.S. dealership, car owner react to new EV, plug-in hybrid levy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "cbc|2026-10-05|n-s-dealership-car-owner-react-to-new-ev-plug-in-hybrid-levy"
+    },
+    {
+      "id": "morningstar-2026-10-05-dow-jones-top-markets-headlines-at-5-am-et-u-s-stock-futures",
+      "published_at": "2026-10-05T09:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610051384/dow-jones-top-markets-headlines-at-5-am-et-us-stock-futures-steady-as-french-fiscal-pressure-raises-contagion-risk-french",
+      "headline": "Dow Jones Top Markets Headlines at 5 AM ET: U.S. Stock Futures Steady as French Fiscal Pressure Raises Contagion Risk | French ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.423,
+      "severity": 0.556,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "morningstar|2026-10-05|dow-jones-top-markets-headlines-at-5-am-et-u-s-stock-futures-steady-as-french-fi"
+    },
+    {
+      "id": "morningstar-2026-10-05-what-bessent-is-now-saying-after-bond-yields-didn-t-stop-ris",
+      "published_at": "2026-10-05T09:22:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026100522/what-bessent-is-now-saying-after-bond-yields-didnt-stop-rising-on-i-am-the-house-remark",
+      "headline": "What Bessent is now saying after bond yields didn't stop rising on 'I am the house' remark",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.028,
+      "severity": 0.357,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "morningstar|2026-10-05|what-bessent-is-now-saying-after-bond-yields-didn-t-stop-rising-on-i-am-the-hous"
+    },
+    {
+      "id": "morningstar-2026-10-05-bitcoin-holds-above-86-000-after-fed-rate-hike-bets-ease",
+      "published_at": "2026-10-05T09:24:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610051423/bitcoin-holds-above-86000-after-fed-rate-hike-bets-ease",
+      "headline": "Bitcoin Holds Above $86,000 After Fed Rate Hike Bets Ease",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.094,
+      "severity": 0.673,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "morningstar|2026-10-05|bitcoin-holds-above-86-000-after-fed-rate-hike-bets-ease"
+    },
+    {
+      "id": "cnbc-2026-10-05-jim-cramer-s-top-10-things-to-watch-in-the-stock-market-mond",
+      "published_at": "2026-10-05T12:59:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/10/05/jim-cramers-top-10-things-to-watch-in-the-stock-market-monday.html",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Monday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.006,
+      "severity": 0.351,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "cnbc|2026-10-05|jim-cramer-s-top-10-things-to-watch-in-the-stock-market-monday"
+    },
+    {
+      "id": "cnbc-2026-10-05-the-price-of-gold-today-oct-5-2026-and-the-best-places-to-bu",
+      "published_at": "2026-10-05T13:03:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-oct-5-2026/",
+      "headline": "The Price of Gold Today, Oct. 5, 2026 — And The Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.255,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "cnbc|2026-10-05|the-price-of-gold-today-oct-5-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "cnbc-2026-10-05-jpmorgan-s-trading-desk-is-bullish-near-term-once-again",
+      "published_at": "2026-10-05T13:19:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/05/jpmorgans-trading-desk-is-bullish-near-term-once-again.html",
+      "headline": "JPMorgan's trading desk is bullish near term once again",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.08,
+      "severity": 0.47,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "cnbc|2026-10-05|jpmorgan-s-trading-desk-is-bullish-near-term-once-again"
+    },
+    {
+      "id": "cnbc-2026-10-05-this-premier-data-center-play-has-30-upside-ahead-says-bmo",
+      "published_at": "2026-10-05T14:01:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/05/this-premier-data-center-play-has-30percent-upside-ahead-says-bmo.html",
+      "headline": "This 'premier' data center play has 30% upside ahead, says BMO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.015,
+      "severity": 0.354,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "cnbc|2026-10-05|this-premier-data-center-play-has-30-upside-ahead-says-bmo"
+    },
+    {
+      "id": "dw-2026-10-05-euro-falls-against-us-dollar-amid-french-debt-panic",
+      "published_at": "2026-10-05T14:28:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/euro-plummets-against-us-dollar-has-the-next-crisis-begun/a-79549031",
+      "headline": "Euro falls against US dollar amid French debt panic",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.295,
+      "severity": 0.424,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "dw|2026-10-05|euro-falls-against-us-dollar-amid-french-debt-panic"
+    },
+    {
+      "id": "abc-australia-2026-10-05-recession-talk-has-australians-on-edge-why-the-official-figu",
+      "published_at": "2026-10-05T18:26:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-06/recession-leads-to-high-unemployment-pain-not-evenly-shared/107230632",
+      "headline": "Recession talk has Australians on edge. Why the official figures don't tell the whole truth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.533,
+      "severity": 0.483,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "abc-australia|2026-10-05|recession-talk-has-australians-on-edge-why-the-official-figures-don-t-tell-the-w"
+    },
+    {
+      "id": "cbc-2026-10-05-avengers-endgame-once-again-beats-avatar-as-highest-grossing",
+      "published_at": "2026-10-05T19:05:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/entertainment/avengers-endgame-avatar-box-office-record-9.7369846",
+      "headline": "Avengers: Endgame once again beats Avatar as highest-grossing movie of all time",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.174,
+      "severity": 0.393,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:19:40Z",
+      "dedup_key": "cbc|2026-10-05|avengers-endgame-once-again-beats-avatar-as-highest-grossing-movie-of-all-time"
+    }
+  ]
+}

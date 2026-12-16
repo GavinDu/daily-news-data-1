@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:58:38Z",
+    "collection_window_start": "2026-07-14T00:00:00Z",
+    "collection_window_end": "2026-07-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 118 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-07-14-private-credit-stress-test-as-higher-rates-squeeze-borrowers",
+      "published_at": "2026-07-14T05:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/14/private-credit-stress-test-inflation-borrowers.html",
+      "headline": "Private credit stress test as higher rates squeeze borrowers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.1,
+      "severity": 0.375,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "cnbc|2026-07-14|private-credit-stress-test-as-higher-rates-squeeze-borrowers"
+    },
+    {
+      "id": "seeking-alpha-2026-07-14-stock-futures-mixed-as-investors-await-bank-earnings-inflati",
+      "published_at": "2026-07-14T08:22:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4613444-sp500-nasdaq-dow-jones-outlook-stock-market",
+      "headline": "Stock futures mixed as investors await bank earnings, inflation data (SPX:) (SPX:) (SPX:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.094,
+      "severity": 0.373,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "seeking-alpha|2026-07-14|stock-futures-mixed-as-investors-await-bank-earnings-inflation-data-spx-spx-spx"
+    },
+    {
+      "id": "cnbc-2026-07-14-treasury-yields-rise-as-fed-rate-hike-expectations-grow",
+      "published_at": "2026-07-14T08:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/14/treasury-yields-rise-as-fed-rate-hike-expectations-grow.html",
+      "headline": "Treasury yields rise as Fed rate hike expectations grow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.229,
+      "severity": 0.607,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "cnbc|2026-07-14|treasury-yields-rise-as-fed-rate-hike-expectations-grow"
+    },
+    {
+      "id": "seeking-alpha-2026-07-14-june-cpi-preview-inflation-likely-eased-as-gas-prices-fell",
+      "published_at": "2026-07-14T08:48:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4613431-june-cpi-preview-gas-prices",
+      "headline": "June CPI preview: Inflation likely eased as gas prices fell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.429,
+      "severity": 0.657,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "seeking-alpha|2026-07-14|june-cpi-preview-inflation-likely-eased-as-gas-prices-fell"
+    },
+    {
+      "id": "fortune-2026-07-14-top-high-yield-savings-rates-july-14-2026-up-to-4-50-apy",
+      "published_at": "2026-07-14T13:02:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/best-savings-account-rates-7-14-2026/",
+      "headline": "Top high-yield savings rates July 14, 2026: Up to 4.50% APY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.264,
+      "severity": 0.416,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "fortune|2026-07-14|top-high-yield-savings-rates-july-14-2026-up-to-4-50-apy"
+    },
+    {
+      "id": "forbes-2026-07-14-consumer-prices-cooled-last-month-down-from-3-year-high-as-g",
+      "published_at": "2026-07-14T13:13:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/tylerroush/2026/07/14/inflation-fell-at-fastest-rate-in-years-in-june-as-gas-prices-eased/",
+      "headline": "Consumer Prices Cooled Last Month—Down From 3-Year High As Gas Prices Eased",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.01,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "forbes|2026-07-14|consumer-prices-cooled-last-month-down-from-3-year-high-as-gas-prices-eased"
+    },
+    {
+      "id": "cnbc-2026-07-14-watch-fed-chairman-kevin-warsh-testify-live-to-house-financi",
+      "published_at": "2026-07-14T14:01:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/14/watch-fed-chairman-kevin-warsh-testify-live-to-house-financial-services-committee.html",
+      "headline": "Watch Fed Chairman Kevin Warsh testify live to House Financial Services committee",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.117,
+      "severity": 0.579,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "cnbc|2026-07-14|watch-fed-chairman-kevin-warsh-testify-live-to-house-financial-services-committe"
+    },
+    {
+      "id": "yahoo-finance-2026-07-14-bitcoin-ticks-up-to-64k-following-largest-inflation-slowdown",
+      "published_at": "2026-07-14T15:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-ticks-64k-following-largest-152427907.html",
+      "headline": "Bitcoin Ticks Up to $64K Following Largest Inflation Slowdown in Six Years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.273,
+      "severity": 0.518,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "yahoo-finance|2026-07-14|bitcoin-ticks-up-to-64k-following-largest-inflation-slowdown-in-six-years"
+    },
+    {
+      "id": "yahoo-finance-2026-07-14-we-are-committed-to-the-2-inflation-goal-warsh-tells-house-l",
+      "published_at": "2026-07-14T15:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/we-are-committed-to-the-2-inflation-goal-warsh-tells-house-lawmakers-123000475.html",
+      "headline": "'We are committed to the 2% inflation goal,' Warsh tells House lawmakers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.013,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "yahoo-finance|2026-07-14|we-are-committed-to-the-2-inflation-goal-warsh-tells-house-lawmakers"
+    },
+    {
+      "id": "yahoo-finance-2026-07-14-fed-chair-kevin-warsh-just-got-great-news",
+      "published_at": "2026-07-14T15:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-chair-kevin-warsh-just-152901333.html",
+      "headline": "Fed Chair Kevin Warsh Just Got Great News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.086,
+      "severity": 0.572,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "yahoo-finance|2026-07-14|fed-chair-kevin-warsh-just-got-great-news"
+    },
+    {
+      "id": "cnbc-2026-07-14-wells-fargo-did-enough-to-remain-in-our-portfolio-what-we-li",
+      "published_at": "2026-07-14T19:03:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/14/wells-fargo-did-enough-to-remain-in-our-portfolio-what-we-liked-about-earnings.html",
+      "headline": "Wells Fargo did enough to remain in our portfolio. What we liked about earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.052,
+      "severity": 0.363,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "cnbc|2026-07-14|wells-fargo-did-enough-to-remain-in-our-portfolio-what-we-liked-about-earnings"
+    },
+    {
+      "id": "business-insider-2026-07-14-what-growing-public-opposition-to-the-data-center-boom-means",
+      "published_at": "2026-07-14T19:04:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/data-center-protests-ai-trade-markets-sei-be-morgan-stanley-2026-7",
+      "headline": "What Growing Public Opposition to the Data Center Boom Means for Markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.191,
+      "severity": 0.398,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "business-insider|2026-07-14|what-growing-public-opposition-to-the-data-center-boom-means-for-markets"
+    },
+    {
+      "id": "abc-australia-2026-07-14-what-would-australia-s-economy-look-like-under-one-nation",
+      "published_at": "2026-07-14T20:26:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-15/one-nation-economic-policies-reserve-bank-gina-rinehart/106909282",
+      "headline": "What would Australia's economy look like under One Nation?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.003,
+      "severity": 0.351,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "abc-australia|2026-07-14|what-would-australia-s-economy-look-like-under-one-nation"
+    },
+    {
+      "id": "seeking-alpha-2026-07-14-gold-prices-surge-following-sharp-drop-in-u-s-inflation-gld-",
+      "published_at": "2026-07-14T21:30:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4613787-gold-prices-surge-following-sharp-drop-in-us-inflation",
+      "headline": "Gold prices surge following sharp drop in U.S. inflation (GLD:NYSEARCA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.081,
+      "severity": 0.47,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "seeking-alpha|2026-07-14|gold-prices-surge-following-sharp-drop-in-u-s-inflation-gld-nysearca"
+    },
+    {
+      "id": "yahoo-finance-2026-07-14-macom-lattice-semiconductor-and-amtech-shares-skyrocket-what",
+      "published_at": "2026-07-14T21:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/macom-lattice-semiconductor-amtech-shares-213511796.html",
+      "headline": "MACOM, Lattice Semiconductor, and Amtech Shares Skyrocket, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.123,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:38Z",
+      "dedup_key": "yahoo-finance|2026-07-14|macom-lattice-semiconductor-and-amtech-shares-skyrocket-what-you-need-to-know"
+    }
+  ]
+}

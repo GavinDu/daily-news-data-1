@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:05:10Z",
+    "collection_window_start": "2026-01-30T00:00:00Z",
+    "collection_window_end": "2026-01-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 194 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-01-30-what-7-key-indicators-are-saying-about-the-market",
+      "published_at": "2026-01-30T01:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/what-7-key-indicators-are-saying-about-financial-markets",
+      "headline": "What 7 Key Indicators Are Saying About the Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.098,
+      "severity": 0.374,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "morningstar|2026-01-30|what-7-key-indicators-are-saying-about-the-market"
+    },
+    {
+      "id": "yahoo-finance-2026-01-30-trump-says-he-s-announcing-new-fed-chair-nominee-tomorrow-mo",
+      "published_at": "2026-01-30T01:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/trump-says-hes-announcing-fed-002146948.html",
+      "headline": "Trump says he's announcing new Fed chair nominee tomorrow morning",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.118,
+      "severity": 0.58,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "yahoo-finance|2026-01-30|trump-says-he-s-announcing-new-fed-chair-nominee-tomorrow-morning"
+    },
+    {
+      "id": "morningstar-2026-01-30-dow-jones-top-markets-headlines-at-9-pm-et-microsoft-earning",
+      "published_at": "2026-01-30T02:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026012914943/dow-jones-top-markets-headlines-at-9-pm-et-microsoft-earnings-prompt-tech-stock-selloff-trump",
+      "headline": "Dow Jones Top Markets Headlines at 9 PM ET: Microsoft Earnings Prompt Tech Stock Selloff | Trump ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSFT",
+        "DIA"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.324,
+      "severity": 0.531,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "morningstar|2026-01-30|dow-jones-top-markets-headlines-at-9-pm-et-microsoft-earnings-prompt-tech-stock"
+    },
+    {
+      "id": "morningstar-2026-01-30-tokyo-inflation-slows-in-new-signal-for-boj-update",
+      "published_at": "2026-01-30T03:03:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026012915047/tokyo-inflation-slows-in-new-signal-for-boj-update",
+      "headline": "Tokyo Inflation Slows in New Signal for BOJ — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.145,
+      "severity": 0.586,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "morningstar|2026-01-30|tokyo-inflation-slows-in-new-signal-for-boj-update"
+    },
+    {
+      "id": "yahoo-finance-2026-01-30-what-are-the-key-challenges-awaiting-the-new-us-fed-chair",
+      "published_at": "2026-01-30T09:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/key-challenges-awaiting-us-fed-213644045.html",
+      "headline": "What are the key challenges awaiting the new US Fed chair?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.133,
+      "severity": 0.583,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "yahoo-finance|2026-01-30|what-are-the-key-challenges-awaiting-the-new-us-fed-chair"
+    },
+    {
+      "id": "coindesk-2026-01-30-president-donald-trump-nominates-kevin-warsh-as-fed-chair",
+      "published_at": "2026-01-30T12:02:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/01/30/president-donald-trump-nominates-kevin-warsh-as-fed-chair",
+      "headline": "President Donald Trump nominates Kevin Warsh as Fed Chair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.064,
+      "severity": 0.566,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "coindesk|2026-01-30|president-donald-trump-nominates-kevin-warsh-as-fed-chair"
+    },
+    {
+      "id": "coindesk-2026-01-30-tumbling-market-sets-giants-into-plunge-protection-mode-cryp",
+      "published_at": "2026-01-30T12:16:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/01/30/crypto-s-rough-day-sets-giants-into-plunge-protection-mode",
+      "headline": "Tumbling market sets giants into 'plunge protection' mode: Crypto Daybook Americas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "coindesk|2026-01-30|tumbling-market-sets-giants-into-plunge-protection-mode-crypto-daybook-americas"
+    },
+    {
+      "id": "forbes-2026-01-30-trump-s-kevin-warsh-fed-pick-why-turkey-s-central-bank-is-a-",
+      "published_at": "2026-01-30T13:28:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/guneyyildiz/2026/01/30/trumps-kevin-warsh-fed-pick-why-turkeys-central-bank-is-a-cautionary-tale/",
+      "headline": "Trump's Kevin Warsh Fed Pick: Why Turkey's Central Bank Is A Cautionary Tale",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.188,
+      "severity": 0.597,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "forbes|2026-01-30|trump-s-kevin-warsh-fed-pick-why-turkey-s-central-bank-is-a-cautionary-tale"
+    },
+    {
+      "id": "yahoo-finance-2026-01-30-stock-market-today-dow-s-p-500-nasdaq-futures-pare-losses-as",
+      "published_at": "2026-01-30T13:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-pare-losses-as-wall-street-digests-warsh-as-trumps-fed-pick-234128619.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures pare losses as Wall Street digests Warsh as Trump's Fed pick",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.337,
+      "severity": 0.734,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "yahoo-finance|2026-01-30|stock-market-today-dow-s-p-500-nasdaq-futures-pare-losses-as-wall-street-digests"
+    },
+    {
+      "id": "hindu-businessline-2026-01-30-economic-survey-2025-26-signals-and-silences-the-hindubusine",
+      "published_at": "2026-01-30T13:40:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/economic-survey-2025-26-signals-and-silences/article70570675.ece",
+      "headline": "Economic Survey 2025-26: Signals and silences - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.149,
+      "severity": 0.387,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "hindu-businessline|2026-01-30|economic-survey-2025-26-signals-and-silences-the-hindubusinessline"
+    },
+    {
+      "id": "mint-2026-01-30-pulse-of-the-street-markets-snap-three-week-slide-on-budget-",
+      "published_at": "2026-01-30T14:18:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/india-stock-market-fpi-outflows-budget-impact-rupee-depreciation-11769775769199.html",
+      "headline": "Pulse of the Street: Markets snap three-week slide on budget hopes, earnings boost",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.386,
+      "severity": 0.447,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "mint|2026-01-30|pulse-of-the-street-markets-snap-three-week-slide-on-budget-hopes-earnings-boost"
+    },
+    {
+      "id": "mint-2026-01-30-wall-street-slips-after-trump-nominates-kevin-warsh-to-head-",
+      "published_at": "2026-01-30T14:52:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/wall-street-slips-after-trump-nominates-kevin-warsh-to-head-federal-reserve-11769784020858.html",
+      "headline": "Wall Street slips after Trump nominates Kevin Warsh to head Federal Reserve",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "mint|2026-01-30|wall-street-slips-after-trump-nominates-kevin-warsh-to-head-federal-reserve"
+    },
+    {
+      "id": "investing-com-2026-01-30-mainstream-expectations-hope-vs-potential-risk",
+      "published_at": "2026-01-30T15:04:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/mainstream-expectations-hope-vs-potential-risk-200674166",
+      "headline": "Mainstream Expectations: Hope Vs. Potential Risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.383,
+      "severity": 0.446,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "investing-com|2026-01-30|mainstream-expectations-hope-vs-potential-risk"
+    },
+    {
+      "id": "cnbc-2026-01-30-kelly-evans-what-a-warsh-fed-looks-like",
+      "published_at": "2026-01-30T15:13:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/30/kelly-evans-what-a-warsh-fed-looks-like.html",
+      "headline": "Kelly Evans: What a Warsh Fed looks like",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.055,
+      "severity": 0.564,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "cnbc|2026-01-30|kelly-evans-what-a-warsh-fed-looks-like"
+    },
+    {
+      "id": "yahoo-finance-2026-01-30-what-is-a-personal-line-of-credit-how-borrowing-interest-and",
+      "published_at": "2026-01-30T15:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/personal-loans/article/what-is-a-personal-line-of-credit-153919518.html",
+      "headline": "What is a personal line of credit? How borrowing, interest, and repayment work.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.211,
+      "severity": 0.403,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:10Z",
+      "dedup_key": "yahoo-finance|2026-01-30|what-is-a-personal-line-of-credit-how-borrowing-interest-and-repayment-work"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:04:22Z",
+    "collection_window_start": "2026-08-10T00:00:00Z",
+    "collection_window_end": "2026-08-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 84 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-08-10-the-5-most-interesting-analyst-questions-from-perella-weinbe",
+      "published_at": "2026-08-10T01:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/5-most-interesting-analyst-questions-012522585.html",
+      "headline": "The 5 Most Interesting Analyst Questions From Perella Weinberg's Q2 Earnings Call",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.072,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "yahoo-finance|2026-08-10|the-5-most-interesting-analyst-questions-from-perella-weinberg-s-q2-earnings-cal"
+    },
+    {
+      "id": "hindu-businessline-2026-08-10-stocks-to-watch-today-signature-global-indusind-bank-pharma-",
+      "published_at": "2026-08-10T01:28:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/20-stocks-in-focus-today-signature-global-indusind-bank-pharma-railway-and-power-counters/article71324466.ece",
+      "headline": "Stocks to watch today: Signature Global, IndusInd Bank, pharma, railway and renewable energy stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "hindu-businessline|2026-08-10|stocks-to-watch-today-signature-global-indusind-bank-pharma-railway-and-renewabl"
+    },
+    {
+      "id": "al-jazeera-2026-08-10-oil-prices-climb-as-iranian-demands-cloud-outlook-for-strait",
+      "published_at": "2026-08-10T03:24:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/8/10/oil-prices-climb-as-iranian-demands-cloud-outlook-for-strait-of-hormuz",
+      "headline": "Oil prices climb as Iranian demands cloud outlook for Strait of Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.023,
+      "severity": 0.456,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "al-jazeera|2026-08-10|oil-prices-climb-as-iranian-demands-cloud-outlook-for-strait-of-hormuz"
+    },
+    {
+      "id": "business-insider-2026-08-10-jamie-dimon-says-dollar-could-lose-reserve-status-if-us-lose",
+      "published_at": "2026-08-10T05:02:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/jamie-dimon-dollar-reserve-currency-us-economic-military-strength-dedollarization-2026-8",
+      "headline": "Jamie Dimon Says Dollar Could Lose Reserve Status If US Loses Edge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.217,
+      "severity": 0.404,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "business-insider|2026-08-10|jamie-dimon-says-dollar-could-lose-reserve-status-if-us-loses-edge"
+    },
+    {
+      "id": "motley-fool-2026-08-10-new-fed-chair-kevin-warsh-has-refused-to-give-forward-guidan",
+      "published_at": "2026-08-10T05:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/10/new-fed-chair-kevin-warsh-has-refused-to-give-forw/?source=iedfolrf0000001",
+      "headline": "New Fed Chair Kevin Warsh Has Refused to Give Forward Guidance for 2 Straight Meetings. Here's Why That Should Worry Markets.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.138,
+      "severity": 0.585,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "motley-fool|2026-08-10|new-fed-chair-kevin-warsh-has-refused-to-give-forward-guidance-for-2-straight-me"
+    },
+    {
+      "id": "yahoo-finance-2026-08-10-dollar-climbs-from-two-month-trough-as-oil-gains-inflation-d",
+      "published_at": "2026-08-10T05:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/dollar-near-two-month-trough-013132165.html",
+      "headline": "Dollar climbs from two-month trough as oil gains, inflation data eyed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.032,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "yahoo-finance|2026-08-10|dollar-climbs-from-two-month-trough-as-oil-gains-inflation-data-eyed"
+    },
+    {
+      "id": "motley-fool-2026-08-10-iran-tensions-highlight-defense-supply-gaps-poised-to-lift-2",
+      "published_at": "2026-08-10T05:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/10/iran-tensions-highlight-defense-supply-gaps-poised/?source=iedfolrf0000001",
+      "headline": "Iran Tensions Highlight Defense Supply Gaps Poised to Lift 2 Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.197,
+      "severity": 0.399,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "motley-fool|2026-08-10|iran-tensions-highlight-defense-supply-gaps-poised-to-lift-2-stocks"
+    },
+    {
+      "id": "arab-news-2026-08-10-indonesian-president-nominates-acting-head-to-lead-central-b",
+      "published_at": "2026-08-10T07:35:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2654070/world",
+      "headline": "Indonesian president nominates acting head to lead central bank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.123,
+      "severity": 0.381,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "arab-news|2026-08-10|indonesian-president-nominates-acting-head-to-lead-central-bank"
+    },
+    {
+      "id": "yahoo-finance-2026-08-10-s-p-500-hits-record-high-as-iran-nuclear-deal-stalls",
+      "published_at": "2026-08-10T11:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-hits-record-high-112812492.html",
+      "headline": "S&P 500 hits record high as Iran nuclear deal stalls",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.457,
+      "severity": 0.564,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "yahoo-finance|2026-08-10|s-p-500-hits-record-high-as-iran-nuclear-deal-stalls"
+    },
+    {
+      "id": "arab-news-2026-08-10-lebanon-files-new-suit-against-ex-central-bank-chief-judicia",
+      "published_at": "2026-08-10T12:24:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2654103/middle-east",
+      "headline": "Lebanon files new suit against ex-central bank chief: judicial official",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.471,
+      "severity": 0.468,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "arab-news|2026-08-10|lebanon-files-new-suit-against-ex-central-bank-chief-judicial-official"
+    },
+    {
+      "id": "yahoo-finance-2026-08-10-chip-equipment-stocks-rise-after-taiwan-semiconductor-revenu",
+      "published_at": "2026-08-10T13:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/chip-equipment-stocks-rise-after-taiwan-semiconductor-revenue-surges-45-133813616.html",
+      "headline": "Chip equipment stocks rise after Taiwan Semiconductor revenue surges 45%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.217,
+      "severity": 0.404,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "yahoo-finance|2026-08-10|chip-equipment-stocks-rise-after-taiwan-semiconductor-revenue-surges-45"
+    },
+    {
+      "id": "globe-and-mail-2026-08-10-berkshire-shares-rise-to-highest-since-greg-abel-replaced-bu",
+      "published_at": "2026-08-10T16:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-berkshire-shares-rise-greg-abel-warren-buffett-stock-buybacks/",
+      "headline": "Berkshire shares rise to highest since Greg Abel replaced Buffett after stock buybacks, topping analysts' expectations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BRK.B"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.235,
+      "severity": 0.509,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "globe-and-mail|2026-08-10|berkshire-shares-rise-to-highest-since-greg-abel-replaced-buffett-after-stock-bu"
+    },
+    {
+      "id": "cointelegraph-2026-08-10-disappointing-crypto-advocates-react-to-delay-in-clarity-vot",
+      "published_at": "2026-08-10T17:08:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/clarity-act-vote-disappointing-crypto-advocates-delay",
+      "headline": "'Disappointing' — Crypto Advocates React to Delay in CLARITY Vote",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.121,
+      "severity": 0.38,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "cointelegraph|2026-08-10|disappointing-crypto-advocates-react-to-delay-in-clarity-vote"
+    },
+    {
+      "id": "cnbc-2026-08-10-trump-extends-jones-act-waiver-as-iran-war-roils-oil-market",
+      "published_at": "2026-08-10T19:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/10/trump-iran-oil-jones-act-shipping.html",
+      "headline": "Trump extends Jones Act waiver as Iran war roils oil market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.165,
+      "severity": 0.391,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "cnbc|2026-08-10|trump-extends-jones-act-waiver-as-iran-war-roils-oil-market"
+    },
+    {
+      "id": "cointelegraph-2026-08-10-judge-stays-cftc-s-case-against-us-soldier-over-prediction-m",
+      "published_at": "2026-08-10T20:50:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/cftc-us-solider-insider-trading-polymarket-nicolas-maduro",
+      "headline": "Judge Stays CFTC's Case Against US Soldier Over Prediction Market Bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.297,
+      "severity": 0.624,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:04:22Z",
+      "dedup_key": "cointelegraph|2026-08-10|judge-stays-cftc-s-case-against-us-soldier-over-prediction-market-bets"
+    }
+  ]
+}

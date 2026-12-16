@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:41:58Z",
+    "collection_window_start": "2026-04-29T00:00:00Z",
+    "collection_window_end": "2026-04-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 180 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-04-29-s-p-500-nasdaq-100-tumble-as-report-on-openai-fuels-tech-jit",
+      "published_at": "2026-04-29T03:46:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sp-500-nasdaq-100-tumble-as-report-on-openai-fuels-tech-jitters/article70918992.ece",
+      "headline": "S&P 500, Nasdaq 100 tumble as report on OpenAI fuels tech jitters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.32,
+      "severity": 0.53,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "hindu-businessline|2026-04-29|s-p-500-nasdaq-100-tumble-as-report-on-openai-fuels-tech-jitters"
+    },
+    {
+      "id": "hindu-businessline-2026-04-29-gold-steady-after-2-day-drop-as-iran-war-fans-inflation-fear",
+      "published_at": "2026-04-29T04:15:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-steady-after-2-day-drop-as-iran-war-fans-inflation-fears/article70919007.ece",
+      "headline": "Gold steady after 2-day drop as Iran war fans inflation fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.263,
+      "severity": 0.516,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "hindu-businessline|2026-04-29|gold-steady-after-2-day-drop-as-iran-war-fans-inflation-fears"
+    },
+    {
+      "id": "morningstar-2026-04-29-spanish-inflation-rises-further-as-iran-war-drives-energy-pr",
+      "published_at": "2026-04-29T07:30:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202604292966/spanish-inflation-rises-further-as-iran-war-drives-energy-prices-higher-update",
+      "headline": "Spanish Inflation Rises Further as Iran War Drives Energy Prices Higher — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.095,
+      "severity": 0.374,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "morningstar|2026-04-29|spanish-inflation-rises-further-as-iran-war-drives-energy-prices-higher-update"
+    },
+    {
+      "id": "seeking-alpha-2026-04-29-stock-index-futures-muted-ahead-of-mag-7-earnings-fed-rate-d",
+      "published_at": "2026-04-29T08:28:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4581315-sp500-nasdaq-dow-jones-outlook-stock-market",
+      "headline": "Stock index futures muted ahead of Mag 7 earnings, Fed rate decision (SPX:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "seeking-alpha|2026-04-29|stock-index-futures-muted-ahead-of-mag-7-earnings-fed-rate-decision-spx"
+    },
+    {
+      "id": "globe-and-mail-2026-04-29-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-04-29T09:05:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1465/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.022,
+      "severity": 0.355,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "globe-and-mail|2026-04-29|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "motley-fool-2026-04-29-jerome-powell-s-last-fomc-meeting-as-fed-chair-is-being-over",
+      "published_at": "2026-04-29T09:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/29/jerome-powell-last-fomc-meeting-narrative-shift/",
+      "headline": "Jerome Powell's Last FOMC Meeting as Fed Chair Is Being Overshadowed by a Possible Narrative Shift",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.127,
+      "severity": 0.582,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "motley-fool|2026-04-29|jerome-powell-s-last-fomc-meeting-as-fed-chair-is-being-overshadowed-by-a-possib"
+    },
+    {
+      "id": "yahoo-finance-2026-04-29-are-you-worse-off-financially-today-more-americans-say-yes-h",
+      "published_at": "2026-04-29T09:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/worse-off-financially-today-more-092811766.html",
+      "headline": "Are you worse off financially today? More Americans say yes. Here's why",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.141,
+      "severity": 0.385,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "yahoo-finance|2026-04-29|are-you-worse-off-financially-today-more-americans-say-yes-here-s-why"
+    },
+    {
+      "id": "motley-fool-2026-04-29-better-high-yield-dividend-stock-agnc-investment-vs-ares-cap",
+      "published_at": "2026-04-29T09:40:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/29/better-high-yield-dividend-stock-agnc-investment-v/",
+      "headline": "Better High-Yield Dividend Stock: AGNC Investment vs. Ares Capital Corporation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "motley-fool|2026-04-29|better-high-yield-dividend-stock-agnc-investment-vs-ares-capital-corporation"
+    },
+    {
+      "id": "morningstar-2026-04-29-dow-jones-top-markets-headlines-at-7-am-et-u-s-stock-futures",
+      "published_at": "2026-04-29T11:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202604297387/dow-jones-top-markets-headlines-at-7-am-et-us-stock-futures-edge-higher-oil",
+      "headline": "Dow Jones Top Markets Headlines at 7 AM ET: U.S. Stock Futures Edge Higher | Oil ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.117,
+      "severity": 0.479,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "morningstar|2026-04-29|dow-jones-top-markets-headlines-at-7-am-et-u-s-stock-futures-edge-higher-oil"
+    },
+    {
+      "id": "yahoo-finance-2026-04-29-mbl-wealth-boosts-bond-exposure-with-2-8-million-uitb-purcha",
+      "published_at": "2026-04-29T17:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/mbl-wealth-boosts-bond-exposure-172719066.html",
+      "headline": "MBL Wealth Boosts Bond Exposure With $2.8 Million UITB Purchase",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.011,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "yahoo-finance|2026-04-29|mbl-wealth-boosts-bond-exposure-with-2-8-million-uitb-purchase"
+    },
+    {
+      "id": "yahoo-finance-2026-04-29-galaxy-digital-reports-216m-loss-as-novogratz-flags-bitcoin-",
+      "published_at": "2026-04-29T17:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/galaxy-digital-reports-216m-loss-173455206.html",
+      "headline": "Galaxy Digital Reports $216M Loss as Novogratz Flags Bitcoin $100K Hurdles",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.358,
+      "severity": 0.539,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "yahoo-finance|2026-04-29|galaxy-digital-reports-216m-loss-as-novogratz-flags-bitcoin-100k-hurdles"
+    },
+    {
+      "id": "globe-and-mail-2026-04-29-departing-chair-powell-to-stay-on-u-s-fed-board-citing-trump",
+      "published_at": "2026-04-29T19:26:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-jerome-powell-federal-reserve-chair-board-trump/",
+      "headline": "Departing chair Powell to stay on U.S. Fed board, citing Trump's attacks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.18,
+      "severity": 0.595,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "globe-and-mail|2026-04-29|departing-chair-powell-to-stay-on-u-s-fed-board-citing-trump-s-attacks"
+    },
+    {
+      "id": "forbes-2026-04-29-think-buying-a-house-will-make-you-rich",
+      "published_at": "2026-04-29T21:12:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/teresaghilarducci/2026/04/29/think-buying-a-house-will-make-you-rich/",
+      "headline": "Think Buying A House Will Make You Rich?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.019,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "forbes|2026-04-29|think-buying-a-house-will-make-you-rich"
+    },
+    {
+      "id": "forbes-2026-04-29-well-capitalized-banks-stronger-ratings-lower-borrowing-cost",
+      "published_at": "2026-04-29T21:33:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/mayrarodriguezvalladares/2026/04/29/well-capitalized-banks-stronger-ratings-lower-borrowing-costs/",
+      "headline": "WELL-CAPITALIZED BANKS, STRONGER RATINGS, LOWER BORROWING COSTS",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.01,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "forbes|2026-04-29|well-capitalized-banks-stronger-ratings-lower-borrowing-costs"
+    },
+    {
+      "id": "yahoo-finance-2026-04-29-four-key-takeaways-from-jerome-powell-s-final-rate-decision-",
+      "published_at": "2026-04-29T21:44:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/four-key-takeaways-jerome-powells-200133382.html",
+      "headline": "Four key takeaways from Jerome Powell's final rate decision as Fed chair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.172,
+      "severity": 0.593,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:58Z",
+      "dedup_key": "yahoo-finance|2026-04-29|four-key-takeaways-from-jerome-powell-s-final-rate-decision-as-fed-chair"
+    }
+  ]
+}

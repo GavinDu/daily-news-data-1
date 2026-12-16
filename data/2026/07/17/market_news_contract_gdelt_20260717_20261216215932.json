@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:59:32Z",
+    "collection_window_start": "2026-07-17T00:00:00Z",
+    "collection_window_end": "2026-07-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 122 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-07-17-don-t-overpay-for-growth-nippon-life-amc-s-sailesh-raj-bhan-",
+      "published_at": "2026-07-17T03:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/money/personal-finance/nippon-amc-sailesh-raj-bhan-market-outlook-equity-strategy-11784124925582.html",
+      "headline": "Don't overpay for growth: Nippon Life AMC's Sailesh Raj Bhan on navigating India's next market cycle",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.369,
+      "severity": 0.442,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "mint|2026-07-17|don-t-overpay-for-growth-nippon-life-amc-s-sailesh-raj-bhan-on-navigating-india"
+    },
+    {
+      "id": "morningstar-2026-07-17-dow-jones-top-energy-headlines-at-12-am-et-oil-futures-settl",
+      "published_at": "2026-07-17T04:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026071722/dow-jones-top-energy-headlines-at-12-am-et-oil-futures-settle-lower-in-choppy-trade-us",
+      "headline": "Dow Jones Top Energy Headlines at 12 AM ET: Oil Futures Settle Lower in Choppy Trade | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.139,
+      "severity": 0.485,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "morningstar|2026-07-17|dow-jones-top-energy-headlines-at-12-am-et-oil-futures-settle-lower-in-choppy-tr"
+    },
+    {
+      "id": "morningstar-2026-07-17-dow-jones-top-markets-headlines-at-1-am-et-chip-stocks-fall-",
+      "published_at": "2026-07-17T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260717487/dow-jones-top-markets-headlines-at-1-am-et-chip-stocks-fall-as-ai-trade-loses-steam-trumps",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Chip Stocks Fall as AI Trade Loses Steam | Trump's ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.461,
+      "severity": 0.565,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "morningstar|2026-07-17|dow-jones-top-markets-headlines-at-1-am-et-chip-stocks-fall-as-ai-trade-loses-st"
+    },
+    {
+      "id": "hindu-businessline-2026-07-17-fcnr-scheme-could-bring-70-80-billion-from-nris-to-boost-ind",
+      "published_at": "2026-07-17T06:03:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/indias-fcnr-scheme-has-potential-to-attract-70-80-billion-from-nris/article71232882.ece",
+      "headline": "FCNR scheme could bring $70-80 billion from NRIs to boost India's forex reserves",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.187,
+      "severity": 0.397,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "hindu-businessline|2026-07-17|fcnr-scheme-could-bring-70-80-billion-from-nris-to-boost-india-s-forex-reserves"
+    },
+    {
+      "id": "fortune-2026-07-17-current-refi-mortgage-rates-report-for-july-17-2026",
+      "published_at": "2026-07-17T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-07-17-2026/",
+      "headline": "Current refi mortgage rates report for July 17, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.012,
+      "severity": 0.353,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "fortune|2026-07-17|current-refi-mortgage-rates-report-for-july-17-2026"
+    },
+    {
+      "id": "hindu-businessline-2026-07-17-central-bank-of-india-q1-results-profit-jumps-13-to-1-324-cr",
+      "published_at": "2026-07-17T09:10:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/central-bank-of-india-q1-results-profit-jumps-13-to-1324-cr/article71233264.ece",
+      "headline": "Central Bank of India Q1 results: Profit jumps 13% to ₹1,324 cr",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.311,
+      "severity": 0.428,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "hindu-businessline|2026-07-17|central-bank-of-india-q1-results-profit-jumps-13-to-1-324-cr"
+    },
+    {
+      "id": "motley-fool-2026-07-17-the-fed-chair-just-said-he-prefers-policy-that-avoids-booms-",
+      "published_at": "2026-07-17T09:50:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/17/the-fed-chair-just-said-he-prefers-policy-that-avo/?source=iedfolrf0000001",
+      "headline": "The Fed Chair Just Said He Prefers Policy That Avoids Booms and Busts. Here's What That Could Mean for the Crypto Market.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.138,
+      "severity": 0.585,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "motley-fool|2026-07-17|the-fed-chair-just-said-he-prefers-policy-that-avoids-booms-and-busts-here-s-wha"
+    },
+    {
+      "id": "motley-fool-2026-07-17-elon-musk-s-spacex-ipo-reset-the-entire-space-sector-here-ar",
+      "published_at": "2026-07-17T10:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/17/elon-musk-spacex-ipo-reset-space-sector-stock-buy/?source=iedfolrf0000001",
+      "headline": "Elon Musk's SpaceX IPO Reset the Entire Space Sector. Here Are 2 Space Stocks I Would Buy the Dip On Without Hesitation.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.033,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "motley-fool|2026-07-17|elon-musk-s-spacex-ipo-reset-the-entire-space-sector-here-are-2-space-stocks-i-w"
+    },
+    {
+      "id": "globe-and-mail-2026-07-17-cities-where-home-prices-are-changing-fast-interest-rate-unc",
+      "published_at": "2026-07-17T12:47:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-cities-where-home-prices-are-changing-fast-interest-rate-uncertainty/",
+      "headline": "Cities where home prices are changing fast, interest rate uncertainty and the Home of the Week: Canadian real estate news for the week of July 17",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.004,
+      "severity": 0.351,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "globe-and-mail|2026-07-17|cities-where-home-prices-are-changing-fast-interest-rate-uncertainty-and-the-hom"
+    },
+    {
+      "id": "morningstar-2026-07-17-chip-selloff-deepens-as-investors-rotate-away-from-tech-stoc",
+      "published_at": "2026-07-17T12:57:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/chip-selloff-deepens-investors-rotate-away-tech-stocks",
+      "headline": "Chip Selloff Deepens As Investors Rotate Away From Tech Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.299,
+      "severity": 0.425,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "morningstar|2026-07-17|chip-selloff-deepens-as-investors-rotate-away-from-tech-stocks"
+    },
+    {
+      "id": "yahoo-finance-2026-07-17-could-the-stock-market-crash-this-summer-6-moves-for-boomer-",
+      "published_at": "2026-07-17T13:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/could-stock-market-crash-summer-133012978.html",
+      "headline": "Could The Stock Market Crash This Summer? – 6 Moves For Boomer Investors to Do Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.447,
+      "severity": 0.462,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "yahoo-finance|2026-07-17|could-the-stock-market-crash-this-summer-6-moves-for-boomer-investors-to-do-now"
+    },
+    {
+      "id": "fortune-2026-07-17-trump-is-selling-millisecond-access-to-his-truth-social-blas",
+      "published_at": "2026-07-17T13:52:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/07/17/trump-media-truth-psi-fast-market-posts/",
+      "headline": "Trump is selling millisecond access to his Truth Social blasts — and traders are already lining up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "fortune|2026-07-17|trump-is-selling-millisecond-access-to-his-truth-social-blasts-and-traders-are-a"
+    },
+    {
+      "id": "fortune-2026-07-17-should-you-pay-for-mortgage-points",
+      "published_at": "2026-07-17T14:48:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/mortgage-discount-points/",
+      "headline": "Should You Pay for Mortgage Points?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.045,
+      "severity": 0.361,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "fortune|2026-07-17|should-you-pay-for-mortgage-points"
+    },
+    {
+      "id": "morningstar-2026-07-17-dow-jones-top-financial-services-headlines-at-11-am-et-how-s",
+      "published_at": "2026-07-17T15:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202607175019/dow-jones-top-financial-services-headlines-at-11-am-et-how-sky-high-deficits-threaten-the-bond-market-travelers",
+      "headline": "Dow Jones Top Financial Services Headlines at 11 AM ET: How Sky-High Deficits Threaten the Bond Market | Travelers ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.094,
+      "severity": 0.473,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "morningstar|2026-07-17|dow-jones-top-financial-services-headlines-at-11-am-et-how-sky-high-deficits-thr"
+    },
+    {
+      "id": "yahoo-finance-2026-07-17-q1-earnings-highs-and-lows-broadridge-nyse-br-vs-the-rest-of",
+      "published_at": "2026-07-17T19:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/q1-earnings-highs-lows-broadridge-192946131.html",
+      "headline": "Q1 Earnings Highs And Lows: Broadridge (NYSE:BR) Vs The Rest Of The Data & Business Process Services Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BR"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.049,
+      "severity": 0.462,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:32Z",
+      "dedup_key": "yahoo-finance|2026-07-17|q1-earnings-highs-and-lows-broadridge-nyse-br-vs-the-rest-of-the-data-business-p"
+    }
+  ]
+}

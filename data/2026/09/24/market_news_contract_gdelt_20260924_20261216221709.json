@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:17:09Z",
+    "collection_window_start": "2026-09-24T00:00:00Z",
+    "collection_window_end": "2026-09-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 75 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-09-24-2-monster-dividend-stocks-to-buy-now-and-hold-for-decades",
+      "published_at": "2026-09-24T00:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/23/2-monster-dividend-stocks-to-buy-now-and-hold-for/?source=iedfolrf0000001",
+      "headline": "2 Monster Dividend Stocks to Buy Now and Hold for Decades",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.088,
+      "severity": 0.372,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "motley-fool|2026-09-24|2-monster-dividend-stocks-to-buy-now-and-hold-for-decades"
+    },
+    {
+      "id": "mint-2026-09-24-three-indian-stocks-to-watch-as-saudi-arabia-rebuilds-its-oi",
+      "published_at": "2026-09-24T03:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-with-presence-in-saudi-arabia-indian-companies-operating-in-saudi-arabia-11790163119485.html",
+      "headline": "Three Indian stocks to watch as Saudi Arabia rebuilds its oil & gas infra",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.105,
+      "severity": 0.376,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "mint|2026-09-24|three-indian-stocks-to-watch-as-saudi-arabia-rebuilds-its-oil-gas-infra"
+    },
+    {
+      "id": "hindu-businessline-2026-09-24-rbi-said-to-conduct-at-least-10-billion-fx-swaps-to-drain-ca",
+      "published_at": "2026-09-24T03:54:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-said-to-conduct-at-least-10-billion-fx-swaps-to-drain-cash/article71502676.ece",
+      "headline": "RBI said to conduct at least $10 billion FX swaps to drain cash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "hindu-businessline|2026-09-24|rbi-said-to-conduct-at-least-10-billion-fx-swaps-to-drain-cash"
+    },
+    {
+      "id": "hindu-businessline-2026-09-24-indian-govt-bonds-plummet-as-us-treasury-yields-spike-trader",
+      "published_at": "2026-09-24T05:11:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/indian-govt-bonds-plummet-as-us-treasury-yields-spike-traders-raise-rbi-rate-hike-bets/article71502831.ece",
+      "headline": "Indian govt bonds plummet as US Treasury yields spike, traders raise RBI rate hike bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.14,
+      "severity": 0.585,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "hindu-businessline|2026-09-24|indian-govt-bonds-plummet-as-us-treasury-yields-spike-traders-raise-rbi-rate-hik"
+    },
+    {
+      "id": "business-insider-2026-09-24-the-biggest-short-term-risk-to-your-bond-portfolio-may-be-oi",
+      "published_at": "2026-09-24T06:23:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/bond-yields-10-year-treasury-market-oil-prices-2026-9",
+      "headline": "The Biggest Short-Term Risk to Your Bond Portfolio May Be Oil Prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.28,
+      "severity": 0.52,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "business-insider|2026-09-24|the-biggest-short-term-risk-to-your-bond-portfolio-may-be-oil-prices"
+    },
+    {
+      "id": "abc-australia-2026-09-24-former-follower-of-northern-nsw-spiritual-group-seeks-2-55m-",
+      "published_at": "2026-09-24T08:44:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-24/spiritual-group-in-court-over-millions-in-loans-from-follower/107189680",
+      "headline": "Former follower of northern NSW spiritual group seeks $2.55m over unrepaid loans",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.087,
+      "severity": 0.372,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "abc-australia|2026-09-24|former-follower-of-northern-nsw-spiritual-group-seeks-2-55m-over-unrepaid-loans"
+    },
+    {
+      "id": "motley-fool-2026-09-24-kevin-warsh-told-jackson-hole-that-a-quieter-fed-serves-mark",
+      "published_at": "2026-09-24T10:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/24/kevin-warsh-jackson-hole-quiet-fed-rate-hike/",
+      "headline": "Kevin Warsh Told Jackson Hole That a \"Quieter\" Fed Serves Markets Better, Even as Investors Priced in Rising Odds of a Rate Hike. Here's Why Less Guidance Could Mean More Volatility.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.157,
+      "severity": 0.589,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "motley-fool|2026-09-24|kevin-warsh-told-jackson-hole-that-a-quieter-fed-serves-markets-better-even-as-i"
+    },
+    {
+      "id": "motley-fool-2026-09-24-if-a-recession-is-coming-i-m-buying-these-4-top-etfs-on-the-",
+      "published_at": "2026-09-24T11:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/24/if-recession-coming-buying-these-4-top-etfs-dip/",
+      "headline": "If a Recession Is Coming, I'm Buying These 4 Top ETFs on the Dip",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.286,
+      "severity": 0.421,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "motley-fool|2026-09-24|if-a-recession-is-coming-i-m-buying-these-4-top-etfs-on-the-dip"
+    },
+    {
+      "id": "motley-fool-2026-09-24-if-kevin-warsh-keeps-rates-elevated-these-2-stocks-are-built",
+      "published_at": "2026-09-24T11:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/24/if-kevin-warsh-keeps-rates-elevated-these-2-stocks/",
+      "headline": "If Kevin Warsh Keeps Rates Elevated, These 2 Stocks Are Built to Handle It",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.013,
+      "severity": 0.353,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "motley-fool|2026-09-24|if-kevin-warsh-keeps-rates-elevated-these-2-stocks-are-built-to-handle-it"
+    },
+    {
+      "id": "business-insider-2026-09-24-nobel-winning-economist-daron-acemoglu-backs-california-bill",
+      "published_at": "2026-09-24T11:50:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/nobel-winning-economist-daron-acemoglu-backs-california-billionaire-tax-2026-9",
+      "headline": "Nobel-Winning Economist Daron Acemoglu Backs California Billionaire Tax",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.03,
+      "severity": 0.357,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "business-insider|2026-09-24|nobel-winning-economist-daron-acemoglu-backs-california-billionaire-tax"
+    },
+    {
+      "id": "coindesk-2026-09-24-ark-invest-securitize-secz-tokenize-venture-fund-with-openai",
+      "published_at": "2026-09-24T13:00:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/09/24/cathie-wood-s-ark-teams-with-securitize-to-tokenize-venture-fund-with-openai-anthropic-stakes",
+      "headline": "ARK Invest, Securitize (SECZ) tokenize venture fund with OpenAI, Anthropic stakes on Ethereum",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.111,
+      "severity": 0.478,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "coindesk|2026-09-24|ark-invest-securitize-secz-tokenize-venture-fund-with-openai-anthropic-stakes-on"
+    },
+    {
+      "id": "nikkei-2026-09-24-trump-xi-summit-live-us-president-says-super-intelligence-wi",
+      "published_at": "2026-09-24T13:25:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/trump-xi-summit/trump-xi-summit-live-us-president-says-super-intelligence-will-be-big-topic",
+      "headline": "Trump-Xi summit live: US president says 'Super Intelligence' will be big topic",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.024,
+      "severity": 0.356,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "nikkei|2026-09-24|trump-xi-summit-live-us-president-says-super-intelligence-will-be-big-topic"
+    },
+    {
+      "id": "business-insider-2026-09-24-bond-yields-spike-to-2-decade-peaks-what-it-means-for-invest",
+      "published_at": "2026-09-24T14:41:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/bond-market-explained-higher-yields-spike-stock-market-impact-inflation-2026-9",
+      "headline": "Bond Yields Spike to 2-Decade Peaks: What It Means for Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "business-insider|2026-09-24|bond-yields-spike-to-2-decade-peaks-what-it-means-for-investors"
+    },
+    {
+      "id": "coindesk-2026-09-24-crypto-for-advisors-the-hidden-costs-of-holding-your-own-bit",
+      "published_at": "2026-09-24T15:05:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/09/24/crypto-for-advisors-the-hidden-costs-of-holding-your-own-bitcoin",
+      "headline": "Crypto for Advisors:The hidden costs of holding your own bitcoin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.071,
+      "severity": 0.468,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "coindesk|2026-09-24|crypto-for-advisors-the-hidden-costs-of-holding-your-own-bitcoin"
+    },
+    {
+      "id": "coindesk-2026-09-24-bitcoin-s-bear-markets-are-getting-milder-the-bull-markets-m",
+      "published_at": "2026-09-24T15:26:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/09/24/bitcoin-s-bear-markets-are-getting-milder-the-bull-markets-may-be-next",
+      "headline": "Bitcoin's bear markets are getting milder. The bull markets may be next",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.15,
+      "severity": 0.487,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:17:09Z",
+      "dedup_key": "coindesk|2026-09-24|bitcoin-s-bear-markets-are-getting-milder-the-bull-markets-may-be-next"
+    }
+  ]
+}

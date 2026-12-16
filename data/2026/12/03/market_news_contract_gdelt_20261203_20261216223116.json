@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:31:16Z",
+    "collection_window_start": "2026-12-03T00:00:00Z",
+    "collection_window_end": "2026-12-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "financial-post": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 101 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "seeking-alpha-2026-12-03-crude-oil-takes-a-breather-from-rally-as-persian-gulf-attack",
+      "published_at": "2026-12-03T00:50:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4678946-crude-oil-takes-a-breather-from-rally-as-persian-gulf-attacks-slow-us-inventories-increase",
+      "headline": "Crude oil takes a breather from rally as Persian Gulf attacks slow, U.S. inventories increase",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.02,
+      "severity": 0.455,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "seeking-alpha|2026-12-03|crude-oil-takes-a-breather-from-rally-as-persian-gulf-attacks-slow-u-s-inventori"
+    },
+    {
+      "id": "arab-news-2026-12-03-arab-news-oil-rises-for-a-third-day-as-gulf-shipping-attacks",
+      "published_at": "2026-12-03T07:14:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/energy/oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-worries-3015025",
+      "headline": "Arab News | Oil rises for a third day as Gulf shipping attacks increase supply worries",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.211,
+      "severity": 0.403,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "arab-news|2026-12-03|arab-news-oil-rises-for-a-third-day-as-gulf-shipping-attacks-increase-supply-wor"
+    },
+    {
+      "id": "motley-fool-2026-12-03-stablecoin-supply-dropped-by-14-6-billion-during-the-past-mo",
+      "published_at": "2026-12-03T11:20:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/stablecoin-supply-dropped-by-14-6-billion-over-the-past-month-if-history-is-any-guide-this-happens-next/",
+      "headline": "Stablecoin Supply Dropped By $14.6 Billion During the Past Month. If History Is Any Guide, This Happens Next.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.337,
+      "severity": 0.434,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "motley-fool|2026-12-03|stablecoin-supply-dropped-by-14-6-billion-during-the-past-month-if-history-is-an"
+    },
+    {
+      "id": "cbc-2026-12-03-longtime-yellowknife-tenant-says-she-faces-more-than-600-mon",
+      "published_at": "2026-12-03T12:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/north/longtime-yellowknife-tenant-says-she-faces-more-than-600-monthly-rent-hike-9.7445785",
+      "headline": "Longtime Yellowknife tenant says she faces more than $600 monthly rent hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "cbc|2026-12-03|longtime-yellowknife-tenant-says-she-faces-more-than-600-monthly-rent-hike"
+    },
+    {
+      "id": "motley-fool-2026-12-03-prediction-this-is-what-will-happen-to-oracle-stock-in-decem",
+      "published_at": "2026-12-03T13:04:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/prediction-this-is-what-will-happen-to-oracle-stock-in-december/",
+      "headline": "Prediction: This Is What Will Happen to Oracle Stock in December",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.036,
+      "severity": 0.459,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "motley-fool|2026-12-03|prediction-this-is-what-will-happen-to-oracle-stock-in-december"
+    },
+    {
+      "id": "motley-fool-2026-12-03-if-i-could-tell-every-investor-just-1-thing-about-bear-marke",
+      "published_at": "2026-12-03T13:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/if-i-could-tell-every-investor-just-1-thing-about-bear-markets-its-this/",
+      "headline": "If I Could Tell Every Investor Just 1 Thing About Bear Markets, It's This",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.129,
+      "severity": 0.382,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "motley-fool|2026-12-03|if-i-could-tell-every-investor-just-1-thing-about-bear-markets-it-s-this"
+    },
+    {
+      "id": "financial-post-2026-12-03-high-arctic-announces-agreement-to-sell-non-core-real-estate",
+      "published_at": "2026-12-03T13:16:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/globe-newswire/high-arctic-announces-agreement-to-sell-non-core-real-estate-asset/",
+      "headline": "High Arctic Announces Agreement to Sell Non-Core Real Estate Asset",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.008,
+      "severity": 0.352,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "financial-post|2026-12-03|high-arctic-announces-agreement-to-sell-non-core-real-estate-asset"
+    },
+    {
+      "id": "financial-post-2026-12-03-capital-power-announces-agreement-to-be-acquired-by-apollo-f",
+      "published_at": "2026-12-03T13:17:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/globe-newswire/capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investments-in-14-billion-all-cash-transaction/",
+      "headline": "Capital Power Announces Agreement to Be Acquired by Apollo Funds and CPP Investments in $14 Billion All-Cash Transaction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.168,
+      "severity": 0.392,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "financial-post|2026-12-03|capital-power-announces-agreement-to-be-acquired-by-apollo-funds-and-cpp-investm"
+    },
+    {
+      "id": "yahoo-finance-2026-12-03-bitcoin-crash-nears-1-5t-wipeout-as-washington-and-big-tech-",
+      "published_at": "2026-12-03T14:03:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html",
+      "headline": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.261,
+      "severity": 0.515,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "yahoo-finance|2026-12-03|bitcoin-crash-nears-1-5t-wipeout-as-washington-and-big-tech-sound-an-encryption"
+    },
+    {
+      "id": "dw-2026-12-03-bitcoin-shares-tumble-after-ai-giants-encryption-warning",
+      "published_at": "2026-12-03T14:30:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/bitcoin-crypto-shares-tumble-after-ai-giants-encryption-warning/a-80129587",
+      "headline": "Bitcoin shares tumble after AI giants' encryption warning",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.614,
+      "severity": 0.603,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "dw|2026-12-03|bitcoin-shares-tumble-after-ai-giants-encryption-warning"
+    },
+    {
+      "id": "hindu-businessline-2026-12-03-j-c-flowers-asset-reconstruction-files-insolvency-petition-a",
+      "published_at": "2026-12-03T15:12:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/jc-flowers-asset-reconstruction-files-insolvency-petition-against-debt-laden-mcleod-russellfor-793-crore-default/article71773920.ece",
+      "headline": "J.C. Flowers Asset Reconstruction files insolvency petition against debt-laden McLeod Russell for ₹793-crore default",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": -0.367,
+      "severity": 0.442,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "hindu-businessline|2026-12-03|j-c-flowers-asset-reconstruction-files-insolvency-petition-against-debt-laden-mc"
+    },
+    {
+      "id": "motley-fool-2026-12-03-democrats-retook-congress-history-says-this-is-what-the-stoc",
+      "published_at": "2026-12-03T15:22:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/03/democrats-retook-congress-history-says-this-is-what-the-stock-market-does-in-2027/",
+      "headline": "Democrats Retook Congress. History Says This Is What the Stock Market Does in 2027.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "motley-fool|2026-12-03|democrats-retook-congress-history-says-this-is-what-the-stock-market-does-in-202"
+    },
+    {
+      "id": "hindu-businessline-2026-12-03-government-to-help-startups-put-made-in-india-chips-into-pro",
+      "published_at": "2026-12-03T15:28:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/info-tech/government-to-help-startups-put-made-in-india-chips-into-products/article71773541.ece",
+      "headline": "Government to help startups put Made-in-India chips into products",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.215,
+      "severity": 0.404,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "hindu-businessline|2026-12-03|government-to-help-startups-put-made-in-india-chips-into-products"
+    },
+    {
+      "id": "financial-post-2026-12-03-greystone-housing-impact-investors-lp-announces-appointment-",
+      "published_at": "2026-12-03T21:16:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/globe-newswire/greystone-housing-impact-investors-lp-announces-appointment-of-permanent-chief-financial-officer/",
+      "headline": "Greystone Housing Impact Investors LP Announces Appointment of Permanent Chief Financial Officer",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "financial-post|2026-12-03|greystone-housing-impact-investors-lp-announces-appointment-of-permanent-chief-f"
+    },
+    {
+      "id": "cnbc-2026-12-03-the-november-2026-jobs-report-will-be-released-friday-here-s",
+      "published_at": "2026-12-03T21:28:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html",
+      "headline": "The November 2026 jobs report will be released Friday. Here's what to expect",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.084,
+      "severity": 0.571,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:31:16Z",
+      "dedup_key": "cnbc|2026-12-03|the-november-2026-jobs-report-will-be-released-friday-here-s-what-to-expect"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:59:28Z",
+    "collection_window_start": "2026-01-07T00:00:00Z",
+    "collection_window_end": "2026-01-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "barron-s": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 172 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "benzinga-2026-01-07-bitcoin-xrp-dogecoin-fall-while-ethereum-trades-flat-analyst",
+      "published_at": "2026-01-07T02:00:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/01/49744255/bitcoin-xrp-dogecoin-fall-while-ethereum-trades-flat-analyst-says-increase-in-this-indicator-could-mean-a-very-positive-signal-for-the-market",
+      "headline": "Bitcoin, XRP, Dogecoin Fall, While Ethereum Trades Flat: Analyst Says Increase In This Indicator Could Mean A ' Very Positive' Signal For The Market - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.512,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "benzinga|2026-01-07|bitcoin-xrp-dogecoin-fall-while-ethereum-trades-flat-analyst-says-increase-in-th"
+    },
+    {
+      "id": "mint-2026-01-07-gold-price-today-rates-drop-on-mcx-on-profit-booking-amid-do",
+      "published_at": "2026-01-07T03:35:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/commodities/gold-price-today-rates-drop-on-mcx-on-profit-booking-amid-dollars-rise-is-it-the-right-time-to-buy-the-yellow-metal-11767755858921.html",
+      "headline": "Gold price today: Rates drop on MCX on profit booking amid dollar's rise; is it the right time to buy the yellow metal?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.368,
+      "severity": 0.542,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "mint|2026-01-07|gold-price-today-rates-drop-on-mcx-on-profit-booking-amid-dollar-s-rise-is-it-th"
+    },
+    {
+      "id": "hindu-businessline-2026-01-07-crude-oil-futures-fall-over-1-after-trump-announces-venezuel",
+      "published_at": "2026-01-07T04:49:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-fall-as-trump-announces-venezuelan-oil-supply-to-us/article70480802.ece",
+      "headline": "Crude oil futures fall over 1% after Trump announces Venezuelan oil supply to US",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.27,
+      "severity": 0.517,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "hindu-businessline|2026-01-07|crude-oil-futures-fall-over-1-after-trump-announces-venezuelan-oil-supply-to-us"
+    },
+    {
+      "id": "barron-s-2026-01-07-stock-market-today-dow-set-to-open-up-s-p-500-nasdaq-futures",
+      "published_at": "2026-01-07T09:08:00Z",
+      "source": "Barron's",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-010726",
+      "headline": "Stock Market Today: Dow Set to Open Up, S&P 500, Nasdaq Futures Lower; Oil Prices Falling as Trump Says Venezuela to Send 50 Million Barrels to U.S.; SanDisk Stock, Nvidia, Tesla, and Other Movers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "TSLA",
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.168,
+      "severity": 0.492,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "barron-s|2026-01-07|stock-market-today-dow-set-to-open-up-s-p-500-nasdaq-futures-lower-oil-prices-fa"
+    },
+    {
+      "id": "yahoo-finance-2026-01-07-germany-s-blue-chip-dax-index-soars-past-25-000-for-first-ti",
+      "published_at": "2026-01-07T09:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/germanys-blue-chip-dax-index-092538500.html",
+      "headline": "Germany's blue-chip DAX index soars past 25,000 for first time",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.019,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "yahoo-finance|2026-01-07|germany-s-blue-chip-dax-index-soars-past-25-000-for-first-time"
+    },
+    {
+      "id": "cnbc-2026-01-07-oil-sales-from-venezuela-to-continue-indefinitely-and-sancti",
+      "published_at": "2026-01-07T13:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/07/oil-sales-from-venezuela-to-continue-indefinitely-sanctions-will-be-reduced-source-says.html",
+      "headline": "Oil sales from Venezuela to continue indefinitely and sanctions will be reduced, sources say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.235,
+      "severity": 0.409,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "cnbc|2026-01-07|oil-sales-from-venezuela-to-continue-indefinitely-and-sanctions-will-be-reduced"
+    },
+    {
+      "id": "forbes-2026-01-07-microstrategy-how-mstr-stock-rises-3x-to-450",
+      "published_at": "2026-01-07T13:34:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/01/07/microstrategy-how-mstr-stock-rises-3x-to-450/",
+      "headline": "MicroStrategy: How MSTR Stock Rises 3x To $450?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.08,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "forbes|2026-01-07|microstrategy-how-mstr-stock-rises-3x-to-450"
+    },
+    {
+      "id": "investing-com-2026-01-07-usd-jpy-early-year-positive-us-data-could-reignite-the-next-",
+      "published_at": "2026-01-07T14:16:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/usdjpy-earlyyear-positive-us-data-could-reignite-the-next-leg-higher-200672847",
+      "headline": "USD/JPY: Early-Year Positive US Data Could Reignite the Next Leg Higher",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "investing-com|2026-01-07|usd-jpy-early-year-positive-us-data-could-reignite-the-next-leg-higher"
+    },
+    {
+      "id": "forbes-2026-01-07-micron-technology-stock-is-surging-what-could-sustain-the-ra",
+      "published_at": "2026-01-07T14:52:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/01/07/micron-technology-stock-is-surging-what-could-sustain-the-rally/",
+      "headline": "Micron Technology Stock Is Surging: What Could Sustain The Rally?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.276,
+      "severity": 0.519,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "forbes|2026-01-07|micron-technology-stock-is-surging-what-could-sustain-the-rally"
+    },
+    {
+      "id": "forbes-2026-01-07-the-year-of-the-fire-horse-the-year-that-central-bankers-bec",
+      "published_at": "2026-01-07T15:17:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/vineerbhansali/2026/01/07/the-year-of-the-fire-horse-the-year-that-central-bankers-become-largely-irrelevant/",
+      "headline": "The Year Of The Fire Horse: The Year That Central Bankers Become Largely Irrelevant",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "forbes|2026-01-07|the-year-of-the-fire-horse-the-year-that-central-bankers-become-largely-irreleva"
+    },
+    {
+      "id": "forbes-2026-01-07-job-openings-dropped-to-a-four-year-low-in-november",
+      "published_at": "2026-01-07T15:36:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/tylerroush/2026/01/07/job-openings-fell-to-four-year-low-in-november/",
+      "headline": "Job Openings Dropped To A Four-Year Low In November",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.424,
+      "severity": 0.456,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "forbes|2026-01-07|job-openings-dropped-to-a-four-year-low-in-november"
+    },
+    {
+      "id": "yahoo-finance-2026-01-07-1-stock-i-d-buy-before-chargepoint-in-2026",
+      "published_at": "2026-01-07T17:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/1-stock-id-buy-chargepoint-171300466.html",
+      "headline": "1 Stock I'd Buy Before ChargePoint in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "yahoo-finance|2026-01-07|1-stock-i-d-buy-before-chargepoint-in-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-01-07-mortgage-lenders-with-the-best-rates-this-week-jan-5-11-2026",
+      "published_at": "2026-01-07T17:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-lenders-with-the-best-rates-this-week-jan-5-11-2026-170834338.html",
+      "headline": "Mortgage lenders with the best rates this week, Jan. 5-11, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.075,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "yahoo-finance|2026-01-07|mortgage-lenders-with-the-best-rates-this-week-jan-5-11-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-01-07-3-reasons-the-stock-market-might-crash-under-trump-in-2026",
+      "published_at": "2026-01-07T17:36:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/3-reasons-stock-market-might-173600923.html",
+      "headline": "3 Reasons the Stock Market Might Crash Under Trump in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.34,
+      "severity": 0.435,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "yahoo-finance|2026-01-07|3-reasons-the-stock-market-might-crash-under-trump-in-2026"
+    },
+    {
+      "id": "benzinga-2026-01-07-we-re-61-with-900k-saved-and-a-250k-mortgage-should-we-use-i",
+      "published_at": "2026-01-07T21:37:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/personal-finance/financial-advisors/26/01/49770685/were-61-with-900k-saved-and-a-250k-mortgage-should-we-use-ira-money-to-be-com",
+      "headline": "We're 61 With $900k Saved and a $250k Mortgage. Should We Use IRA Money to Be Completely Debt‑free Before We Stop Working?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:59:28Z",
+      "dedup_key": "benzinga|2026-01-07|we-re-61-with-900k-saved-and-a-250k-mortgage-should-we-use-ira-money-to-be-compl"
+    }
+  ]
+}

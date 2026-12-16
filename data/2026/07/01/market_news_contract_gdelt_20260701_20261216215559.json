@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:55:59Z",
+    "collection_window_start": "2026-07-01T00:00:00Z",
+    "collection_window_end": "2026-07-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 132 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-07-01-wall-street-s-best-quarter-in-six-years-will-be-a-hard-act-t",
+      "published_at": "2026-07-01T00:55:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/wall-street-s-best-quarter-in-six-years-will-be-a-hard-act-to-follow-11782867220030.html",
+      "headline": "Wall Street's best quarter in six years will be a hard act to follow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.048,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "mint|2026-07-01|wall-street-s-best-quarter-in-six-years-will-be-a-hard-act-to-follow"
+    },
+    {
+      "id": "mint-2026-07-01-raja-venkatraman-recommends-three-stocks-for-1-july",
+      "published_at": "2026-07-01T01:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/raja-venkatraman-recommends-three-stocks-sensex-nifty-11782866554951.html",
+      "headline": "Raja Venkatraman recommends three stocks for 1 July",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.05,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "mint|2026-07-01|raja-venkatraman-recommends-three-stocks-for-1-july"
+    },
+    {
+      "id": "hindu-businessline-2026-07-01-stock-market-today-live-july-1-stock-to-buy-today-greaves-co",
+      "published_at": "2026-07-01T01:02:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-june-2026/article71165456.ece",
+      "headline": "Stock Market Today Live, July 1: Stock to buy today: Greaves Cotton (₹220) – BUY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.06,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "hindu-businessline|2026-07-01|stock-market-today-live-july-1-stock-to-buy-today-greaves-cotton-220-buy"
+    },
+    {
+      "id": "yahoo-finance-2026-07-01-survey-shows-japan-s-business-sentiment-improving-for-a-5th-",
+      "published_at": "2026-07-01T05:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/survey-shows-japans-business-sentiment-052728912.html",
+      "headline": "Survey shows Japan's business sentiment improving for a 5th straight quarter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.152,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "yahoo-finance|2026-07-01|survey-shows-japan-s-business-sentiment-improving-for-a-5th-straight-quarter"
+    },
+    {
+      "id": "fortune-2026-07-01-current-refi-mortgage-rates-report-for-july-1-2026",
+      "published_at": "2026-07-01T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-07-01-2026/",
+      "headline": "Current refi mortgage rates report for July 1, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.022,
+      "severity": 0.355,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "fortune|2026-07-01|current-refi-mortgage-rates-report-for-july-1-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-07-01-asian-stocks-mostly-up-as-traders-eye-crucial-us-jobs-data",
+      "published_at": "2026-07-01T07:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-fluctuate-traders-eye-022724685.html",
+      "headline": "Asian stocks mostly up as traders eye crucial US jobs data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.056,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "yahoo-finance|2026-07-01|asian-stocks-mostly-up-as-traders-eye-crucial-us-jobs-data"
+    },
+    {
+      "id": "motley-fool-2026-07-01-etsy-vs-mercadolibre-which-consumer-stock-is-a-better-buy-in",
+      "published_at": "2026-07-01T09:52:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/07/01/etsy-vs-mercadolibre-which-consumer-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "Etsy vs. MercadoLibre: Which Consumer Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.052,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "motley-fool|2026-07-01|etsy-vs-mercadolibre-which-consumer-stock-is-a-better-buy-in-2026"
+    },
+    {
+      "id": "motley-fool-2026-07-01-the-fed-s-bank-stress-test-results-are-in-here-s-what-they-m",
+      "published_at": "2026-07-01T10:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/01/the-feds-bank-stress-test-results-are-in-heres-wha/?source=iedfolrf0000001",
+      "headline": "The Fed's Bank Stress Test Results Are In. Here's What They Mean for Dividends and Buybacks.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.007,
+      "severity": 0.552,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "motley-fool|2026-07-01|the-fed-s-bank-stress-test-results-are-in-here-s-what-they-mean-for-dividends-an"
+    },
+    {
+      "id": "yahoo-finance-2026-07-01-nigeria-s-unreported-spending-equals-2-of-gdp-imf-official-s",
+      "published_at": "2026-07-01T11:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/nigerias-unreported-spending-equals-2-111453662.html",
+      "headline": "Nigeria's unreported spending equals 2% of GDP, IMF official says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.205,
+      "severity": 0.601,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "yahoo-finance|2026-07-01|nigeria-s-unreported-spending-equals-2-of-gdp-imf-official-says"
+    },
+    {
+      "id": "motley-fool-2026-07-01-would-you-like-3-000-in-passive-income-each-year-buy-2-239-s",
+      "published_at": "2026-07-01T11:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/01/would-you-like-3000-in-passive-income-each-year-bu/?source=iedfolrf0000001",
+      "headline": "Would You Like $3,000 in Passive Income Each Year? Buy 2,239 Shares of This Top High-Yield Dividend Stock.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "motley-fool|2026-07-01|would-you-like-3-000-in-passive-income-each-year-buy-2-239-shares-of-this-top-hi"
+    },
+    {
+      "id": "coindesk-2026-07-01-what-s-next-for-bitcoin-and-stocks-analysts-see-a-volatile-s",
+      "published_at": "2026-07-01T13:00:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/06/30/what-s-next-for-bitcoin-and-stocks-analysts-see-a-volatile-second-half",
+      "headline": "What's next for Bitcoin and stocks? Analysts see a volatile second half",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.199,
+      "severity": 0.5,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "coindesk|2026-07-01|what-s-next-for-bitcoin-and-stocks-analysts-see-a-volatile-second-half"
+    },
+    {
+      "id": "coindesk-2026-07-01-bitcoin-btc-climbs-toward-60-000-level-after-fed-chair-warsh",
+      "published_at": "2026-07-01T14:36:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/07/01/bitcoin-retakes-usd60-000-level-after-fed-chair-warsh-said-inflation-risks-has-come-down",
+      "headline": "Bitcoin (BTC) climbs toward $60,000 level after Fed Chair Warsh said inflation risks has come down",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.024,
+      "severity": 0.656,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "coindesk|2026-07-01|bitcoin-btc-climbs-toward-60-000-level-after-fed-chair-warsh-said-inflation-risk"
+    },
+    {
+      "id": "coindesk-2026-07-01-cantor-says-crypto-market-near-bottom-as-bitcoin-btc-cycle-p",
+      "published_at": "2026-07-01T15:11:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/07/01/cantor-says-bitcoin-bear-market-may-be-entering-final-stretch",
+      "headline": "Cantor says crypto market near bottom as bitcoin (BTC) cycle points to October low",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.109,
+      "severity": 0.477,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "coindesk|2026-07-01|cantor-says-crypto-market-near-bottom-as-bitcoin-btc-cycle-points-to-october-low"
+    },
+    {
+      "id": "globe-and-mail-2026-07-01-usmca-wasn-t-renewed-what-s-next-for-the-north-american-trad",
+      "published_at": "2026-07-01T17:17:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-usmca-wasnt-renewed-whats-next-for-the-north-american-trade-deal/",
+      "headline": "USMCA wasn't renewed. What's next for the North American trade deal?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.272,
+      "severity": 0.418,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "globe-and-mail|2026-07-01|usmca-wasn-t-renewed-what-s-next-for-the-north-american-trade-deal"
+    },
+    {
+      "id": "cnbc-2026-07-01-warsh-faces-multiple-alternative-inflation-signs-as-fed-char",
+      "published_at": "2026-07-01T17:20:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/01/warsh-faces-multiple-alternative-inflation-signs-as-fed-charts-new-course.html",
+      "headline": "Warsh faces multiple alternative inflation signs as Fed charts new course",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:55:59Z",
+      "dedup_key": "cnbc|2026-07-01|warsh-faces-multiple-alternative-inflation-signs-as-fed-charts-new-course"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:57:35Z",
+    "collection_window_start": "2025-12-26T00:00:00Z",
+    "collection_window_end": "2025-12-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 97 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2025-12-26-mexican-stocks-hammer-wall-street-as-peso-notches-best-year-",
+      "published_at": "2025-12-26T01:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/mexican-stocks-hammer-wall-street-013112848.html",
+      "headline": "Mexican Stocks Hammer Wall Street As Peso Notches Best Year Since 1993",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "yahoo-finance|2025-12-26|mexican-stocks-hammer-wall-street-as-peso-notches-best-year-since-1993"
+    },
+    {
+      "id": "morningstar-2025-12-26-dow-jones-top-energy-headlines-at-12-am-et-america-s-biggest",
+      "published_at": "2025-12-26T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2025122629/dow-jones-top-energy-headlines-at-12-am-et-americas-biggest-oil-field-is-turning-into-a-pressure-cooker-trumps",
+      "headline": "Dow Jones Top Energy Headlines at 12 AM ET: America's Biggest Oil Field Is Turning Into a Pressure Cooker | Trump's ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.109,
+      "severity": 0.477,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "morningstar|2025-12-26|dow-jones-top-energy-headlines-at-12-am-et-america-s-biggest-oil-field-is-turnin"
+    },
+    {
+      "id": "mint-2025-12-26-soaring-gold-silver-rates-fuel-titan-share-price-to-record-h",
+      "published_at": "2025-12-26T05:23:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/soaring-gold-prices-silver-rates-fuel-titan-share-price-at-record-high-do-you-own-11766726482944.html",
+      "headline": "Soaring gold, silver rates fuel Titan share price to record high. Do you own?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.444,
+      "severity": 0.561,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "mint|2025-12-26|soaring-gold-silver-rates-fuel-titan-share-price-to-record-high-do-you-own"
+    },
+    {
+      "id": "yahoo-finance-2025-12-26-asian-shares-are-mixed-while-gold-and-silver-hit-record-high",
+      "published_at": "2025-12-26T05:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asian-shares-mixed-while-gold-053144827.html",
+      "headline": "Asian shares are mixed, while gold and silver hit record highs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.012,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "yahoo-finance|2025-12-26|asian-shares-are-mixed-while-gold-and-silver-hit-record-highs"
+    },
+    {
+      "id": "hindu-businessline-2025-12-26-rrts-can-transform-urban-mobility-act-as-catalyst-for-decent",
+      "published_at": "2025-12-26T10:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/logistics/rrts-can-transform-urban-mobility-act-as-catalyst-for-decentralised-economic-growth-knight-frank/article70439483.ece",
+      "headline": "RRTS can transform urban mobility, act as catalyst for decentralised economic growth: Knight Frank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.494,
+      "severity": 0.473,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "hindu-businessline|2025-12-26|rrts-can-transform-urban-mobility-act-as-catalyst-for-decentralised-economic-gro"
+    },
+    {
+      "id": "yahoo-finance-2025-12-26-trump-launched-global-tariff-wars-in-2025-here-s-a-recap-of-",
+      "published_at": "2025-12-26T11:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/trump-launched-global-tariff-wars-112255136.html",
+      "headline": "Trump launched global tariff wars in 2025. Here's a recap of his trade actions this year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.355,
+      "severity": 0.439,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "yahoo-finance|2025-12-26|trump-launched-global-tariff-wars-in-2025-here-s-a-recap-of-his-trade-actions-th"
+    },
+    {
+      "id": "hindu-businessline-2025-12-26-icra-revises-tractor-industry-growth-forecast-to-15-17-for-f",
+      "published_at": "2025-12-26T11:24:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/icra-revises-tractor-industry-growth-forecast-to-15-17-for-fy2026/article70439648.ece",
+      "headline": "ICRA revises tractor industry growth forecast to 15-17% for FY26",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.446,
+      "severity": 0.461,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "hindu-businessline|2025-12-26|icra-revises-tractor-industry-growth-forecast-to-15-17-for-fy26"
+    },
+    {
+      "id": "yahoo-finance-2025-12-26-trump-overturned-decades-of-us-trade-policy-in-2025-see-the-",
+      "published_at": "2025-12-26T11:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/trump-overturned-decades-us-trade-113127202.html",
+      "headline": "Trump overturned decades of US trade policy in 2025. See the impact of his tariffs, in four charts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.149,
+      "severity": 0.387,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "yahoo-finance|2025-12-26|trump-overturned-decades-of-us-trade-policy-in-2025-see-the-impact-of-his-tariff"
+    },
+    {
+      "id": "forbes-2025-12-26-u-s-dollar-collapse-crisis-warning-2026-gold-and-silver-surg",
+      "published_at": "2025-12-26T12:15:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2025/12/26/us-dollar-collapse-crisis-warning-2026-gold-and-silver-surge-predicted-to-blow-up-the-bitcoin-price/",
+      "headline": "U.S. Dollar 'Collapse' Crisis Warning—2026 Gold And Silver Surge Predicted To Blow Up The Bitcoin Price",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.257,
+      "severity": 0.514,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "forbes|2025-12-26|u-s-dollar-collapse-crisis-warning-2026-gold-and-silver-surge-predicted-to-blow"
+    },
+    {
+      "id": "forbes-2025-12-26-beyond-the-forecast-uhnw-investors-must-think-differently-ab",
+      "published_at": "2025-12-26T12:30:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbesfinancecouncil/2025/12/26/beyond-the-forecast-uhnw-investors-must-think-differently-about-2026/",
+      "headline": "Beyond The Forecast: UHNW Investors Must Think Differently About 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.341,
+      "severity": 0.435,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "forbes|2025-12-26|beyond-the-forecast-uhnw-investors-must-think-differently-about-2026"
+    },
+    {
+      "id": "forbes-2025-12-26-what-interest-rates-markets-and-the-2026-economic-outlook-me",
+      "published_at": "2025-12-26T13:23:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/emmawaldman/2025/12/26/what-interest-rates-markets-and-the-2026-economic-outlook-mean-for-your-money/",
+      "headline": "What Interest Rates, Markets And The 2026 Economic Outlook Mean For Your Money",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.121,
+      "severity": 0.38,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "forbes|2025-12-26|what-interest-rates-markets-and-the-2026-economic-outlook-mean-for-your-money"
+    },
+    {
+      "id": "benzinga-2025-12-26-geneplus-to-gauge-hong-kong-market-s-appetite-for-ai-focused",
+      "published_at": "2025-12-26T13:40:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/25/12/49592486/geneplus-to-gauge-hong-kong-market-appetite-for-ai-focused-healthcare-ipos",
+      "headline": "Geneplus To Gauge Hong Kong Market's Appetite For AI-focused Healthcare IPOs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.091,
+      "severity": 0.373,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "benzinga|2025-12-26|geneplus-to-gauge-hong-kong-market-s-appetite-for-ai-focused-healthcare-ipos"
+    },
+    {
+      "id": "forbes-2025-12-26-price-of-silver-hits-all-time-high",
+      "published_at": "2025-12-26T15:01:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/conormurray/2025/12/26/silver-price-crosses-75-mark-for-first-time-amid-record-breaking-surge/",
+      "headline": "Price Of Silver Hits All-Time High",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.03,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "forbes|2025-12-26|price-of-silver-hits-all-time-high"
+    },
+    {
+      "id": "cnbc-2025-12-26-there-are-two-risks-the-market-isn-t-pricing-in-heading-into",
+      "published_at": "2025-12-26T16:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/26/there-are-two-risks-the-market-isnt-pricing-in-heading-into-the-new-year-according-to-apollos-torsten-slok.html",
+      "headline": "There are two risks the market isn't pricing in heading into the new year, according to Apollo's Torsten Slok",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "cnbc|2025-12-26|there-are-two-risks-the-market-isn-t-pricing-in-heading-into-the-new-year-accord"
+    },
+    {
+      "id": "mint-2025-12-26-yen-weaker-in-thin-trading-as-traders-stay-alert-to-interven",
+      "published_at": "2025-12-26T19:43:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/yen-weaker-in-thin-trading-as-traders-stay-alert-to-intervention-risk-11766778196272.html",
+      "headline": "Yen weaker in thin trading as traders stay alert to intervention risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.362,
+      "severity": 0.441,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:35Z",
+      "dedup_key": "mint|2025-12-26|yen-weaker-in-thin-trading-as-traders-stay-alert-to-intervention-risk"
+    }
+  ]
+}

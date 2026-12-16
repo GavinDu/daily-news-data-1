@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:11:59Z",
+    "collection_window_start": "2026-09-08T00:00:00Z",
+    "collection_window_end": "2026-09-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 159 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-09-08-the-stock-market-s-breezy-summer-is-over-investors-beware",
+      "published_at": "2026-09-08T01:07:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/the-stock-market-s-breezy-summer-is-over-investors-beware-11788829522756.html",
+      "headline": "The stock market's breezy summer is over. Investors beware.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.081,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "mint|2026-09-08|the-stock-market-s-breezy-summer-is-over-investors-beware"
+    },
+    {
+      "id": "morningstar-2026-09-08-japan-will-keep-working-with-u-s-to-ensure-orderly-fx-market",
+      "published_at": "2026-09-08T02:42:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609073757/japan-will-keep-working-with-us-to-ensure-orderly-fx-market-finance-minister-says",
+      "headline": "Japan Will Keep Working With U.S. to Ensure Orderly FX Market, Finance Minister Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "morningstar|2026-09-08|japan-will-keep-working-with-u-s-to-ensure-orderly-fx-market-finance-minister-sa"
+    },
+    {
+      "id": "morningstar-2026-09-08-dow-jones-top-markets-headlines-at-11-pm-et-asian-stock-mark",
+      "published_at": "2026-09-08T03:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609073799/dow-jones-top-markets-headlines-at-11-pm-et-asian-stock-markets-mixed-as-investors-look-to-us-cpi-data-oil",
+      "headline": "Dow Jones Top Markets Headlines at 11 PM ET: Asian Stock Markets Mixed as Investors Look to U.S. CPI Data | Oil ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.221,
+      "severity": 0.705,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "morningstar|2026-09-08|dow-jones-top-markets-headlines-at-11-pm-et-asian-stock-markets-mixed-as-investo"
+    },
+    {
+      "id": "morningstar-2026-09-08-yen-hits-six-month-high-vs-dollar-on-boj-rate-hike-bets",
+      "published_at": "2026-09-08T03:16:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609073802/yen-hits-six-month-high-vs-dollar-on-boj-rate-hike-bets",
+      "headline": "Yen Hits Six-Month High Vs. Dollar on BOJ Rate-Hike Bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.029,
+      "severity": 0.557,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "morningstar|2026-09-08|yen-hits-six-month-high-vs-dollar-on-boj-rate-hike-bets"
+    },
+    {
+      "id": "hindu-businessline-2026-09-08-bonds-seen-boxed-in-narrow-range-as-traders-eye-fresh-trigge",
+      "published_at": "2026-09-08T03:23:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/bonds-seen-boxed-in-narrow-range-as-traders-eye-fresh-triggers/article71441171.ece",
+      "headline": "Bonds seen boxed in narrow range as traders eye fresh triggers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "hindu-businessline|2026-09-08|bonds-seen-boxed-in-narrow-range-as-traders-eye-fresh-triggers"
+    },
+    {
+      "id": "hindu-businessline-2026-09-08-gold-gains-as-dollar-eases-with-us-inflation-data-on-radar",
+      "published_at": "2026-09-08T03:29:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-gains-as-dollar-eases-with-us-inflation-data-on-radar/article71441176.ece",
+      "headline": "Gold gains as dollar eases with US inflation data on radar",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.014,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "hindu-businessline|2026-09-08|gold-gains-as-dollar-eases-with-us-inflation-data-on-radar"
+    },
+    {
+      "id": "mint-2026-09-08-five-penny-stocks-with-strong-order-book-as-of-june-2026",
+      "published_at": "2026-09-08T03:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/penny-stocks-india-penny-stocks-with-order-books-11788778545580.html",
+      "headline": "Five penny stocks with strong order book as of June 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.278,
+      "severity": 0.419,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "mint|2026-09-08|five-penny-stocks-with-strong-order-book-as-of-june-2026"
+    },
+    {
+      "id": "motley-fool-2026-09-08-trumpflation-is-a-problem-for-fed-chair-kevin-warsh-but-it-s",
+      "published_at": "2026-09-08T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/08/trumpflation-problem-for-fed-chair-kevin-warsh-but-not-only-serious-inflation-threat/?source=iedfolrf0000001",
+      "headline": "Trumpflation Is a Problem for Fed Chair Kevin Warsh, but It's Not the Only Serious Inflationary Threat",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "motley-fool|2026-09-08|trumpflation-is-a-problem-for-fed-chair-kevin-warsh-but-it-s-not-the-only-seriou"
+    },
+    {
+      "id": "yahoo-finance-2026-09-08-stock-market-today-dow-s-p-500-nasdaq-futures-slip-amid-risi",
+      "published_at": "2026-09-08T09:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-september-8-dow-sp-500-nasdaq-080440338.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures slip amid rising oil prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.135,
+      "severity": 0.484,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "yahoo-finance|2026-09-08|stock-market-today-dow-s-p-500-nasdaq-futures-slip-amid-rising-oil-prices"
+    },
+    {
+      "id": "motley-fool-2026-09-08-investing-in-gold-or-the-s-p-500-what-s-the-best-move-for-in",
+      "published_at": "2026-09-08T09:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/08/investing-in-gold-or-the-s-and-p-500-what-s-the-best-move-for-investors-in-the-final-quarter-of-2026/?source=iedfolrf0000001",
+      "headline": "Investing in Gold or the S&P 500: What's the Best Move for Investors in the Final Quarter of 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.007,
+      "severity": 0.452,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "motley-fool|2026-09-08|investing-in-gold-or-the-s-p-500-what-s-the-best-move-for-investors-in-the-final"
+    },
+    {
+      "id": "yahoo-finance-2026-09-08-gold-edges-lower-as-weaker-dollar-offsets-fed-rate-hike-expe",
+      "published_at": "2026-09-08T09:08:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-lower-weaker-dollar-090852876.html",
+      "headline": "Gold Edges Lower as Weaker Dollar Offsets Fed Rate-Hike Expectations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.09,
+      "severity": 0.672,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "yahoo-finance|2026-09-08|gold-edges-lower-as-weaker-dollar-offsets-fed-rate-hike-expectations"
+    },
+    {
+      "id": "motley-fool-2026-09-08-worried-about-the-september-effect-here-s-what-history-tells",
+      "published_at": "2026-09-08T10:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/08/worried-about-the-september-effect-here-s-what-history-tells-us-about-investing-during-what-s-generally-been-the-worst-month-for-stocks/?source=iedfolrf0000001",
+      "headline": "Worried About the September Effect? Here's What History Tells Us About Investing During What's Generally Been the Worst Month for Stocks.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "motley-fool|2026-09-08|worried-about-the-september-effect-here-s-what-history-tells-us-about-investing"
+    },
+    {
+      "id": "yahoo-finance-2026-09-08-dow-futures-drop-as-iran-war-canada-tariffs-hit-wall-street",
+      "published_at": "2026-09-08T11:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/dow-futures-drop-iran-war-112756050.html",
+      "headline": "Dow futures drop as Iran war, Canada tariffs hit Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.359,
+      "severity": 0.44,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "yahoo-finance|2026-09-08|dow-futures-drop-as-iran-war-canada-tariffs-hit-wall-street"
+    },
+    {
+      "id": "cbc-2026-09-08-separation-making-alberta-master-of-its-destiny-a-fiction-bu",
+      "published_at": "2026-09-08T19:13:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/adam-legge-business-council-of-alberta-keith-wilson-9.7336020",
+      "headline": "Separation making Alberta master of its destiny 'a fiction,' business leader says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "cbc|2026-09-08|separation-making-alberta-master-of-its-destiny-a-fiction-business-leader-says"
+    },
+    {
+      "id": "yahoo-finance-2026-09-08-s-p-500-falls-as-ai-worries-hit-software-makers",
+      "published_at": "2026-09-08T19:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/articles/wall-st-futures-slip-oil-091327897.html",
+      "headline": "S&P 500 falls as AI worries hit software makers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.053,
+      "severity": 0.463,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:59Z",
+      "dedup_key": "yahoo-finance|2026-09-08|s-p-500-falls-as-ai-worries-hit-software-makers"
+    }
+  ]
+}

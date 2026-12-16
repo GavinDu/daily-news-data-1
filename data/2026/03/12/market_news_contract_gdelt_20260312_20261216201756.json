@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:17:56Z",
+    "collection_window_start": "2026-03-12T00:00:00Z",
+    "collection_window_end": "2026-03-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 167 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-03-12-stocks-to-watch-wipro-idfc-first-bank-ashok-leyland-among-10",
+      "published_at": "2026-03-12T02:32:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-watch-wipro-idfc-first-bank-ashok-leyland-among-10-shares-in-focus-on-thursday-11773281088612.html",
+      "headline": "Stocks to watch: Wipro, IDFC First Bank, Ashok Leyland among 10 shares in focus on Thursday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.095,
+      "severity": 0.374,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "mint|2026-03-12|stocks-to-watch-wipro-idfc-first-bank-ashok-leyland-among-10-shares-in-focus-on"
+    },
+    {
+      "id": "yahoo-finance-2026-03-12-the-oil-spike-is-hitting-the-markets-here-s-what-investors-a",
+      "published_at": "2026-03-12T03:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/oil-spike-hitting-markets-heres-033500106.html",
+      "headline": "The Oil Spike Is Hitting the Markets. Here's What Investors Are Watching Next.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.126,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "yahoo-finance|2026-03-12|the-oil-spike-is-hitting-the-markets-here-s-what-investors-are-watching-next"
+    },
+    {
+      "id": "mint-2026-03-12-silver-price-today-slips-marginally-as-firm-dollar-oil-surge",
+      "published_at": "2026-03-12T03:39:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/commodities/gold-and-silver-prices-silver-rate-today-fall-as-dollar-crude-oil-surge-dent-rate-cut-hopes-silver-price-outlook-11773284769826.html",
+      "headline": "Silver price today slips marginally as firm dollar, oil surge dent rate-cut hopes - where is the white metal headed?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.221,
+      "severity": 0.405,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "mint|2026-03-12|silver-price-today-slips-marginally-as-firm-dollar-oil-surge-dent-rate-cut-hopes"
+    },
+    {
+      "id": "benzinga-2026-03-12-stock-market-today-s-p-500-dow-futures-fall-despite-trump-cl",
+      "published_at": "2026-03-12T09:07:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/03/51205352/stock-market-today-sp-500-dow-futures-fall-despite-trump-claiming-us-won-the-iran-war-bumble-morgan-stanley-adobe-in-focus",
+      "headline": "Stock Market Today: S&P 500, Dow Futures Fall Despite Trump Claiming US 'Won' The Iran War—Bumble, Morgan Stanley, Adobe In Focus - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "MS"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.35,
+      "severity": 0.537,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "benzinga|2026-03-12|stock-market-today-s-p-500-dow-futures-fall-despite-trump-claiming-us-won-the-ir"
+    },
+    {
+      "id": "benzinga-2026-03-12-anthony-scaramucci-says-oil-s-massive-spike-won-t-last-predi",
+      "published_at": "2026-03-12T11:35:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/commodities/26/03/51208290/anthony-scaramucci-says-oils-massive-spike-wont-last-predicts-prices-will-fall-back-as-panic-fades-play-the-volatility-trade",
+      "headline": "Anthony Scaramucci Says Oil's Massive Spike Won't Last, Predicts Prices Will Fall Back As Panic Fades: '...Play The Volatility Trade' - United States Oil Fund (ARCA:USO)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.417,
+      "severity": 0.554,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "benzinga|2026-03-12|anthony-scaramucci-says-oil-s-massive-spike-won-t-last-predicts-prices-will-fall"
+    },
+    {
+      "id": "cnbc-2026-03-12-5-things-to-know-before-the-market-opens-thursday",
+      "published_at": "2026-03-12T12:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/12/5-things-to-know-before-the-market-opens.html",
+      "headline": "5 things to know before the market opens Thursday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.071,
+      "severity": 0.368,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "cnbc|2026-03-12|5-things-to-know-before-the-market-opens-thursday"
+    },
+    {
+      "id": "globe-and-mail-2026-03-12-stock-market-today-oil-jumps-and-shares-slide-as-surging-cru",
+      "published_at": "2026-03-12T12:28:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/international-business/article-stock-market-today-live-updates-march-12/",
+      "headline": "Stock market today: Oil jumps and shares slide as surging crude prices stoke inflation ‌worries",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.341,
+      "severity": 0.435,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "globe-and-mail|2026-03-12|stock-market-today-oil-jumps-and-shares-slide-as-surging-crude-prices-stoke-infl"
+    },
+    {
+      "id": "globe-and-mail-2026-03-12-u-s-jobless-claims-fell-last-week-allaying-fears-of-labour-m",
+      "published_at": "2026-03-12T13:13:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/economy/article-us-jobless-claims-unemployment-labour-market/",
+      "headline": "U.S. jobless claims fell last week, allaying fears of labour market downturn",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.528,
+      "severity": 0.682,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "globe-and-mail|2026-03-12|u-s-jobless-claims-fell-last-week-allaying-fears-of-labour-market-downturn"
+    },
+    {
+      "id": "yahoo-finance-2026-03-12-stocks-sink-as-the-price-of-oil-rises-and-the-middle-east-co",
+      "published_at": "2026-03-12T13:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/stocks-sink-price-oil-rises-133341008.html",
+      "headline": "Stocks sink as the price of oil rises and the Middle East conflict deepens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.128,
+      "severity": 0.382,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "yahoo-finance|2026-03-12|stocks-sink-as-the-price-of-oil-rises-and-the-middle-east-conflict-deepens"
+    },
+    {
+      "id": "yahoo-finance-2026-03-12-stock-market-today-dow-s-p-500-nasdaq-resume-sell-off-oil-su",
+      "published_at": "2026-03-12T13:41:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-resume-sell-off-oil-surges-as-middle-east-conflict-escalates-133750725.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq resume sell-off, oil surges as Middle East conflict escalates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.12,
+      "severity": 0.48,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "yahoo-finance|2026-03-12|stock-market-today-dow-s-p-500-nasdaq-resume-sell-off-oil-surges-as-middle-east"
+    },
+    {
+      "id": "globe-and-mail-2026-03-12-iran-war-is-one-taco-too-far-the-globe-and-mail",
+      "published_at": "2026-03-12T15:14:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-iran-war-is-one-taco-too-far/",
+      "headline": "Iran war is one 'TACO' too far - The Globe and Mail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.178,
+      "severity": 0.394,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "globe-and-mail|2026-03-12|iran-war-is-one-taco-too-far-the-globe-and-mail"
+    },
+    {
+      "id": "benzinga-2026-03-12-stocks-fall-oil-surges-to-95-on-hormuz-standoff-markets-toda",
+      "published_at": "2026-03-12T16:54:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/market-summary/26/03/51220607/stock-market-news-thursday-iran-hormuz-crisis-wall-street-dollar-general-earnings-energy-o",
+      "headline": "Stocks Fall, Oil Surges To $95 On Hormuz Standoff: Markets Today - Adobe (NASDAQ:ADBE), Celanese (NYSE:CE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ADBE",
+        "CE",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.58,
+      "severity": 0.595,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "benzinga|2026-03-12|stocks-fall-oil-surges-to-95-on-hormuz-standoff-markets-today-adobe-nasdaq-adbe"
+    },
+    {
+      "id": "benzinga-2026-03-12-taiwan-semiconductor-stock-slides-thursday-what-s-happening-",
+      "published_at": "2026-03-12T17:30:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51221808/taiwan-semiconductor-stock-slides-thursday-whats-happening",
+      "headline": "Taiwan Semiconductor Stock Slides Thursday: What's Happening? - Taiwan Semiconductor (NYSE:TSM)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSM"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.346,
+      "severity": 0.536,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "benzinga|2026-03-12|taiwan-semiconductor-stock-slides-thursday-what-s-happening-taiwan-semiconductor"
+    },
+    {
+      "id": "yahoo-finance-2026-03-12-fed-s-top-cop-previews-changes-to-bank-capital-requirements-",
+      "published_at": "2026-03-12T17:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/feds-top-cop-previews-changes-to-bank-capital-requirements-to-jump-start-lending-173203668.html",
+      "headline": "Fed's top cop previews changes to bank capital requirements to jump-start lending",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.224,
+      "severity": 0.606,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "yahoo-finance|2026-03-12|fed-s-top-cop-previews-changes-to-bank-capital-requirements-to-jump-start-lendin"
+    },
+    {
+      "id": "globe-and-mail-2026-03-12-canadian-dollar-hits-six-day-low-after-soft-trade-data",
+      "published_at": "2026-03-12T18:43:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-hits-six-day-low-after-soft-trade-data/",
+      "headline": "Canadian dollar hits six-day low after 'soft' trade data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.087,
+      "severity": 0.372,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:17:56Z",
+      "dedup_key": "globe-and-mail|2026-03-12|canadian-dollar-hits-six-day-low-after-soft-trade-data"
+    }
+  ]
+}

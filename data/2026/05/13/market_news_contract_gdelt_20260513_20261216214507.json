@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:45:07Z",
+    "collection_window_start": "2026-05-13T00:00:00Z",
+    "collection_window_end": "2026-05-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 171 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-05-13-india-raises-gold-and-silver-import-duty-to-15-to-curb-impor",
+      "published_at": "2026-05-13T02:02:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/india-raises-gold-and-silver-tariffs-to-15-to-ease-pressure-on-forex-reserves/article70972391.ece",
+      "headline": "India raises gold and silver import duty to 15% to curb imports and protect forex reserves",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.018,
+      "severity": 0.454,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "hindu-businessline|2026-05-13|india-raises-gold-and-silver-import-duty-to-15-to-curb-imports-and-protect-forex"
+    },
+    {
+      "id": "mint-2026-05-13-a-narrow-group-of-stocks-posts-outsized-gains-amid-market-tu",
+      "published_at": "2026-05-13T02:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/narrow-group-of-stocks-posts-outsized-gains-amid-market-turmoil-11778592391868.html",
+      "headline": "A narrow group of stocks posts outsized gains amid market turmoil",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.023,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "mint|2026-05-13|a-narrow-group-of-stocks-posts-outsized-gains-amid-market-turmoil"
+    },
+    {
+      "id": "mint-2026-05-13-from-tariffs-to-war-why-indian-stocks-keep-losing-momentum",
+      "published_at": "2026-05-13T02:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-volatility-fii-selling-trump-tariffs-west-asia-war-11778583237908.html",
+      "headline": "From tariffs to war: why Indian stocks keep losing momentum",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "mint|2026-05-13|from-tariffs-to-war-why-indian-stocks-keep-losing-momentum"
+    },
+    {
+      "id": "hindu-businessline-2026-05-13-how-the-us-israel-war-on-iran-is-testing-the-limits-of-the-p",
+      "published_at": "2026-05-13T03:22:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/forex/how-the-us-israel-conflict-with-iran-is-exposing-cracks-in-the-petrodollar-system/article70972480.ece",
+      "headline": "How the US-Israel war on Iran is testing the limits of the petrodollar system",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "hindu-businessline|2026-05-13|how-the-us-israel-war-on-iran-is-testing-the-limits-of-the-petrodollar-system"
+    },
+    {
+      "id": "yahoo-finance-2026-05-13-thailand-s-central-bank-signals-no-rush-to-hike-rates-as-inf",
+      "published_at": "2026-05-13T05:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/thailands-central-bank-signals-no-052414038.html",
+      "headline": "Thailand's central bank signals no rush to hike rates as inflation outlook improves",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "yahoo-finance|2026-05-13|thailand-s-central-bank-signals-no-rush-to-hike-rates-as-inflation-outlook-impro"
+    },
+    {
+      "id": "globe-and-mail-2026-05-13-world-markets-feel-the-strain-as-u-s-iran-war-grinds-on",
+      "published_at": "2026-05-13T09:18:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-world-markets-feel-the-strain-as-usiran-war-grinds-on/",
+      "headline": "World markets feel the strain as U.S.–Iran war grinds on",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.242,
+      "severity": 0.41,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "globe-and-mail|2026-05-13|world-markets-feel-the-strain-as-u-s-iran-war-grinds-on"
+    },
+    {
+      "id": "cnbc-2026-05-13-3-ways-the-pros-are-trading-markets-right-now",
+      "published_at": "2026-05-13T13:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/13/nasdaq-ai-rally-investment-strategies-china-uk-bonds.html",
+      "headline": "3 ways the pros are trading markets right now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "cnbc|2026-05-13|3-ways-the-pros-are-trading-markets-right-now"
+    },
+    {
+      "id": "yahoo-finance-2026-05-13-stock-market-today-dow-s-p-500-nasdaq-mixed-as-ppi-inflation",
+      "published_at": "2026-05-13T13:40:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-mixed-as-ppi-inflation-data-comes-in-hot-223045340.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq mixed as PPI inflation data comes in hot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.072,
+      "severity": 0.668,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "yahoo-finance|2026-05-13|stock-market-today-dow-s-p-500-nasdaq-mixed-as-ppi-inflation-data-comes-in-hot"
+    },
+    {
+      "id": "yahoo-finance-2026-05-13-bond-investors-flee-as-inflation-worry-sends-yields-to-2026-",
+      "published_at": "2026-05-13T15:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/us-10-yield-hits-highest-134750410.html",
+      "headline": "Bond Investors Flee as Inflation Worry Sends Yields to 2026 High",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.034,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "yahoo-finance|2026-05-13|bond-investors-flee-as-inflation-worry-sends-yields-to-2026-high"
+    },
+    {
+      "id": "yahoo-finance-2026-05-13-gold-slips-as-us-inflation-resurgence-raises-odds-of-fed-hik",
+      "published_at": "2026-05-13T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/gold-holds-decline-jump-us-060857543.html",
+      "headline": "Gold Slips as US Inflation Resurgence Raises Odds of Fed Hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.061,
+      "severity": 0.665,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "yahoo-finance|2026-05-13|gold-slips-as-us-inflation-resurgence-raises-odds-of-fed-hike"
+    },
+    {
+      "id": "cnbc-2026-05-13-kevin-warsh-wins-senate-confirmation-as-the-next-federal-res",
+      "published_at": "2026-05-13T18:48:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/13/kevin-warsh-wins-senate-confirmation-as-the-next-federal-reserve-chair.html",
+      "headline": "Kevin Warsh wins Senate confirmation as the next Federal Reserve chair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.084,
+      "severity": 0.571,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "cnbc|2026-05-13|kevin-warsh-wins-senate-confirmation-as-the-next-federal-reserve-chair"
+    },
+    {
+      "id": "nikkei-2026-05-13-warsh-clinches-us-senate-approval-to-be-fed-s-next-chair",
+      "published_at": "2026-05-13T19:18:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/economy/warsh-clinches-us-senate-approval-to-be-fed-s-next-chair",
+      "headline": "Warsh clinches US Senate approval to be Fed's next chair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.092,
+      "severity": 0.573,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "nikkei|2026-05-13|warsh-clinches-us-senate-approval-to-be-fed-s-next-chair"
+    },
+    {
+      "id": "globe-and-mail-2026-05-13-we-need-to-talk-about-kevin-the-new-trump-man-at-the-fed",
+      "published_at": "2026-05-13T19:27:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-we-need-to-talk-about-kevin-the-new-trump-man-at-the-fed/",
+      "headline": "We need to talk about Kevin, the new Trump man at the Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.141,
+      "severity": 0.585,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "globe-and-mail|2026-05-13|we-need-to-talk-about-kevin-the-new-trump-man-at-the-fed"
+    },
+    {
+      "id": "abc-australia-2026-05-13-opposition-leader-angus-taylor-proposes-migration-cap-tied-t",
+      "published_at": "2026-05-13T19:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-14/angus-taylor-ties-migration-cap-to-housing-budget-reply/106676622",
+      "headline": "Opposition Leader Angus Taylor proposes migration cap tied to housing construction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "abc-australia|2026-05-13|opposition-leader-angus-taylor-proposes-migration-cap-tied-to-housing-constructi"
+    },
+    {
+      "id": "bbc-2026-05-13-trump-fed-chair-pick-kevin-warsh-confirmed-by-senate",
+      "published_at": "2026-05-13T20:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ce8p71p4nezo",
+      "headline": "Trump Fed chair pick Kevin Warsh confirmed by Senate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.077,
+      "severity": 0.569,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T21:45:07Z",
+      "dedup_key": "bbc|2026-05-13|trump-fed-chair-pick-kevin-warsh-confirmed-by-senate"
+    }
+  ]
+}

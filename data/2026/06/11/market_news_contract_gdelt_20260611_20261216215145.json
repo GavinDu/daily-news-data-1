@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:51:45Z",
+    "collection_window_start": "2026-06-11T00:00:00Z",
+    "collection_window_end": "2026-06-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 134 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "business-insider-2026-06-11-investors-are-actually-underestimating-the-ai-boom-goldman-s",
+      "published_at": "2026-06-11T05:21:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-wall-street-tech-selloff-ai-token-goldman-sachs-2026-6",
+      "headline": "Investors Are Actually Underestimating the AI Boom, Goldman Sachs Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.066,
+      "severity": 0.466,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "business-insider|2026-06-11|investors-are-actually-underestimating-the-ai-boom-goldman-sachs-says"
+    },
+    {
+      "id": "motley-fool-2026-06-11-nvidia-just-announced-a-potential-windfall-for-shareholders",
+      "published_at": "2026-06-11T07:02:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/11/nvidia-just-announced-a-potential-windfall-for-sha/",
+      "headline": "Nvidia Just Announced a Potential Windfall for Shareholders",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.066,
+      "severity": 0.466,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "motley-fool|2026-06-11|nvidia-just-announced-a-potential-windfall-for-shareholders"
+    },
+    {
+      "id": "motley-fool-2026-06-11-uh-oh-the-probability-of-an-fomc-rate-hike-within-the-next-y",
+      "published_at": "2026-06-11T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/11/uh-oh-probability-of-an-fomc-rate-hike-is-soaring/?source=iedfolrf0000001",
+      "headline": "Uh-Oh! The Probability of an FOMC Rate Hike Within the Next Year Is Soaring.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.122,
+      "severity": 0.38,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "motley-fool|2026-06-11|uh-oh-the-probability-of-an-fomc-rate-hike-within-the-next-year-is-soaring"
+    },
+    {
+      "id": "motley-fool-2026-06-11-a-robinhood-insider-just-bought-a-boatload-of-shares-of-the-",
+      "published_at": "2026-06-11T09:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/11/robinhood-insider-bought-stock-micky-malka/",
+      "headline": "A Robinhood Insider Just Bought a Boatload of Shares of the Beaten-Down Stock. Should Investors Follow Suit?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.073,
+      "severity": 0.368,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "motley-fool|2026-06-11|a-robinhood-insider-just-bought-a-boatload-of-shares-of-the-beaten-down-stock-sh"
+    },
+    {
+      "id": "yahoo-finance-2026-06-11-home-sales-hit-a-new-normal-until-the-next-surprise",
+      "published_at": "2026-06-11T11:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/home-sales-hit-normal-until-113000368.html",
+      "headline": "Home Sales Hit A New Normal—Until The Next Surprise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.034,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "yahoo-finance|2026-06-11|home-sales-hit-a-new-normal-until-the-next-surprise"
+    },
+    {
+      "id": "business-insider-2026-06-11-top-software-stocks-poised-to-rally-in-the-2nd-half-accordin",
+      "published_at": "2026-06-11T14:50:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/top-software-stock-picks-to-buy-ddog-mdb-snow-saaspocalypse-2026-6",
+      "headline": "Top Software Stocks Poised to Rally in the 2nd Half, According to BofA",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.462,
+      "severity": 0.465,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "business-insider|2026-06-11|top-software-stocks-poised-to-rally-in-the-2nd-half-according-to-bofa"
+    },
+    {
+      "id": "cnbc-2026-06-11-josh-brown-says-a-new-ai-trade-is-emerging-and-this-best-sto",
+      "published_at": "2026-06-11T15:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/11/josh-brown-says-a-new-ai-trade-is-emerging-and-this-best-stock-is-benefitting-.html",
+      "headline": "Josh Brown says a new AI trade is emerging and this 'Best Stock' is benefitting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.063,
+      "severity": 0.366,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "cnbc|2026-06-11|josh-brown-says-a-new-ai-trade-is-emerging-and-this-best-stock-is-benefitting"
+    },
+    {
+      "id": "cnbc-2026-06-11-gold-slumps-to-6-month-low-even-as-inflation-fears-rise-here",
+      "published_at": "2026-06-11T15:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/11/gold-slumps-to-6-month-low-even-as-inflation-fears-rise-heres-why-bullion-is-out-of-favor.html",
+      "headline": "Gold slumps to 6-month low even as inflation fears rise. Here's why bullion is out of favor",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.211,
+      "severity": 0.503,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "cnbc|2026-06-11|gold-slumps-to-6-month-low-even-as-inflation-fears-rise-here-s-why-bullion-is-ou"
+    },
+    {
+      "id": "cnbc-2026-06-11-oracle-shares-tumble-11-on-increased-capital-raise-cash-conc",
+      "published_at": "2026-06-11T15:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/11/oracle-shares-tumble-11percent-on-increased-capital-raise-cash-concerns.html",
+      "headline": "Oracle shares tumble 11% on increased capital raise, cash concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.282,
+      "severity": 0.52,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "cnbc|2026-06-11|oracle-shares-tumble-11-on-increased-capital-raise-cash-concerns"
+    },
+    {
+      "id": "yahoo-finance-2026-06-11-the-fed-is-poised-to-shake-wall-street-this-month-here-is-th",
+      "published_at": "2026-06-11T17:08:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fed-poised-shake-wall-street-170800967.html",
+      "headline": "The Fed Is Poised to Shake Wall Street This Month: Here Is the 1 Dirt-Cheap Stock I'm Loading Up on Anyway",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.061,
+      "severity": 0.565,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "yahoo-finance|2026-06-11|the-fed-is-poised-to-shake-wall-street-this-month-here-is-the-1-dirt-cheap-stock"
+    },
+    {
+      "id": "yahoo-finance-2026-06-11-dow-jones-and-s-p-500-climb-thursday-as-wall-street-shakes-o",
+      "published_at": "2026-06-11T17:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-p-500-climb-172133559.html",
+      "headline": "Dow Jones and S&P 500 Climb Thursday as Wall Street Shakes Off Three-Day Slump Before SpaceX IPO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.175,
+      "severity": 0.494,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "yahoo-finance|2026-06-11|dow-jones-and-s-p-500-climb-thursday-as-wall-street-shakes-off-three-day-slump-b"
+    },
+    {
+      "id": "seeking-alpha-2026-06-11-adobe-stock-breaks-to-lowest-level-since-2019-ahead-of-earni",
+      "published_at": "2026-06-11T17:22:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4602704-adobe-stock-breaks-to-lowest-level-since-2019-ahead-of-earnings",
+      "headline": "Adobe stock breaks to lowest level since 2019 ahead of earnings (ADBE:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.079,
+      "severity": 0.47,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "seeking-alpha|2026-06-11|adobe-stock-breaks-to-lowest-level-since-2019-ahead-of-earnings-adbe-nasdaq"
+    },
+    {
+      "id": "morningstar-2026-06-11-dow-jones-top-markets-headlines-at-3-pm-et-trump-cancels-ira",
+      "published_at": "2026-06-11T19:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606116985/dow-jones-top-markets-headlines-at-3-pm-et-trump-cancels-iran-strikes-says-tehran-has-approved-talks-ecb",
+      "headline": "Dow Jones Top Markets Headlines at 3 PM ET: Trump Cancels Iran Strikes, Says Tehran Has 'Approved' Talks | ECB ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.237,
+      "severity": 0.709,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "morningstar|2026-06-11|dow-jones-top-markets-headlines-at-3-pm-et-trump-cancels-iran-strikes-says-tehra"
+    },
+    {
+      "id": "cnbc-2026-06-11-warren-questions-spacex-ipo-oversight-in-new-letter-to-stock",
+      "published_at": "2026-06-11T21:14:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/11/warren-spacex-ipo-exchanges.html",
+      "headline": "Warren questions SpaceX IPO oversight in new letter to stock indexes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.043,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "cnbc|2026-06-11|warren-questions-spacex-ipo-oversight-in-new-letter-to-stock-indexes"
+    },
+    {
+      "id": "yahoo-finance-2026-06-11-lennar-misses-estimates-as-housing-headwinds-persist",
+      "published_at": "2026-06-11T21:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lennar-misses-estimates-housing-headwinds-212540906.html",
+      "headline": "Lennar misses estimates as housing headwinds persist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:45Z",
+      "dedup_key": "yahoo-finance|2026-06-11|lennar-misses-estimates-as-housing-headwinds-persist"
+    }
+  ]
+}

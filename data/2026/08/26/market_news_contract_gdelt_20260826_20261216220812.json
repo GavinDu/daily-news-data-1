@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:08:12Z",
+    "collection_window_start": "2026-08-26T00:00:00Z",
+    "collection_window_end": "2026-08-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 133 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-08-26-stocks-edge-higher-as-oil-drops-on-fresh-mideast-hopes",
+      "published_at": "2026-08-26T07:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-edge-higher-oil-drops-023953523.html",
+      "headline": "Stocks edge higher as oil drops on fresh Mideast hopes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "yahoo-finance|2026-08-26|stocks-edge-higher-as-oil-drops-on-fresh-mideast-hopes"
+    },
+    {
+      "id": "abc-australia-2026-08-26-inflation-figures-higher-than-expected",
+      "published_at": "2026-08-26T07:55:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/pm/inflation-figures-higher-than-expected/107082302",
+      "headline": "Inflation figures higher than expected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "abc-australia|2026-08-26|inflation-figures-higher-than-expected"
+    },
+    {
+      "id": "abc-australia-2026-08-26-national-cabinet-thrashes-out-ai-data-centre-rules",
+      "published_at": "2026-08-26T09:15:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/pm/national-cabinet-thrashes-out-ai-data-centre-rules/107007332",
+      "headline": "National Cabinet thrashes out AI data centre rules",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "abc-australia|2026-08-26|national-cabinet-thrashes-out-ai-data-centre-rules"
+    },
+    {
+      "id": "fortune-2026-08-26-mark-cuban-wants-companies-to-give-employees-more-stock-coul",
+      "published_at": "2026-08-26T09:34:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/26/mark-cuban-companies-should-give-employees-stock/",
+      "headline": "Mark Cuban wants companies to give employees more stock. Could that narrow wealth inequality?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "fortune|2026-08-26|mark-cuban-wants-companies-to-give-employees-more-stock-could-that-narrow-wealth"
+    },
+    {
+      "id": "fortune-2026-08-26-there-s-a-deal-to-reopen-the-strait-of-hormuz-but-trump-isn-",
+      "published_at": "2026-08-26T10:24:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/26/deal-open-the-strait-of-hormuz-iran-us-trump/",
+      "headline": "There's a deal to reopen the Strait of Hormuz, but Trump isn't part of it—yet",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.237,
+      "severity": 0.409,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "fortune|2026-08-26|there-s-a-deal-to-reopen-the-strait-of-hormuz-but-trump-isn-t-part-of-it-yet"
+    },
+    {
+      "id": "yahoo-finance-2026-08-26-s-p-500-nasdaq-futures-flat-before-pce-data-nvidia-q2-earnin",
+      "published_at": "2026-08-26T11:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-flat-112543447.html",
+      "headline": "S&P 500, Nasdaq futures flat before PCE data, Nvidia Q2 earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.045,
+      "severity": 0.461,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "yahoo-finance|2026-08-26|s-p-500-nasdaq-futures-flat-before-pce-data-nvidia-q2-earnings"
+    },
+    {
+      "id": "yahoo-finance-2026-08-26-retire-while-trump-is-president-if-you-can-answer-yes-to-the",
+      "published_at": "2026-08-26T11:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/retire-while-trump-president-answer-112500157.html",
+      "headline": "Retire while Trump is president if you can answer 'yes' to these 5 questions — you're closer to freedom than you think",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "yahoo-finance|2026-08-26|retire-while-trump-is-president-if-you-can-answer-yes-to-these-5-questions-you-r"
+    },
+    {
+      "id": "forbes-2026-08-26-how-mid-market-advisory-firms-can-win-against-big-names-in-a",
+      "published_at": "2026-08-26T12:45:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/08/26/how-mid-market-advisory-firms-can-win-a-three-front-war-against-big-names-in-audit/",
+      "headline": "How Mid-Market Advisory Firms Can Win Against Big Names In Audit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "forbes|2026-08-26|how-mid-market-advisory-firms-can-win-against-big-names-in-audit"
+    },
+    {
+      "id": "cointelegraph-2026-08-26-sec-s-proposed-crypto-cules-probably-won-t-spark-new-ico-boo",
+      "published_at": "2026-08-26T13:30:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/magazine/the-sec-wants-to-bring-back-icos-theres-a-catch",
+      "headline": "SEC's Proposed Crypto Cules Probably Won't Spark New ICO Boom",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.013,
+      "severity": 0.553,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "cointelegraph|2026-08-26|sec-s-proposed-crypto-cules-probably-won-t-spark-new-ico-boom"
+    },
+    {
+      "id": "yahoo-finance-2026-08-26-fed-seen-a-bit-more-likely-to-hike-after-inflation-data",
+      "published_at": "2026-08-26T13:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-seen-bit-more-likely-133145872.html",
+      "headline": "Fed seen a bit more likely to hike after inflation data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.016,
+      "severity": 0.554,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "yahoo-finance|2026-08-26|fed-seen-a-bit-more-likely-to-hike-after-inflation-data"
+    },
+    {
+      "id": "forbes-2026-08-26-private-credit-comes-for-the-retail-investor-and-the-fund-st",
+      "published_at": "2026-08-26T14:52:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/jasonkirsch/2026/08/26/private-credit-comes-for-the-retail-investor-and-the-fund-structure-is-the-problem/",
+      "headline": "Private Credit Comes For The Retail Investor, And The Fund Structure Is The Problem",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "forbes|2026-08-26|private-credit-comes-for-the-retail-investor-and-the-fund-structure-is-the-probl"
+    },
+    {
+      "id": "cointelegraph-2026-08-26-bitcoin-fails-to-return-to-80-000-as-high-pce-inflation-data",
+      "published_at": "2026-08-26T15:58:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-dips-below-78k-as-stocks-gold-fall-on-higher-us-pce-data",
+      "headline": "Bitcoin Fails To Return To $80,000 As High PCE Inflation Data Bites",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.089,
+      "severity": 0.472,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "cointelegraph|2026-08-26|bitcoin-fails-to-return-to-80-000-as-high-pce-inflation-data-bites"
+    },
+    {
+      "id": "cointelegraph-2026-08-26-sec-advances-crypto-custody-rules-for-investment-advisers",
+      "published_at": "2026-08-26T16:19:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-crypto-custody-rules-investment-firms-white-house",
+      "headline": "SEC Advances Crypto Custody Rules for Investment Advisers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.097,
+      "severity": 0.574,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "cointelegraph|2026-08-26|sec-advances-crypto-custody-rules-for-investment-advisers"
+    },
+    {
+      "id": "arab-news-2026-08-26-french-nobel-laureate-lauds-french-saudi-cooperation-in-the-",
+      "published_at": "2026-08-26T17:32:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2655945/saudi-arabia",
+      "headline": "French Nobel laureate lauds French-Saudi cooperation in the age of AI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.154,
+      "severity": 0.388,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "arab-news|2026-08-26|french-nobel-laureate-lauds-french-saudi-cooperation-in-the-age-of-ai"
+    },
+    {
+      "id": "seeking-alpha-2026-08-26-gold-turns-lower-as-pce-inflation-data-keeps-september-rate-",
+      "published_at": "2026-08-26T21:30:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4637230-gold-turns-lower-as-pce-inflation-data-keeps-september-fed-hike-potential-alive",
+      "headline": "Gold turns lower as PCE inflation data keeps September rate hike potential alive (GLD:NYSEARCA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.357,
+      "severity": 0.539,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:08:12Z",
+      "dedup_key": "seeking-alpha|2026-08-26|gold-turns-lower-as-pce-inflation-data-keeps-september-rate-hike-potential-alive"
+    }
+  ]
+}

@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:48:17Z",
+    "collection_window_start": "2026-05-27T00:00:00Z",
+    "collection_window_end": "2026-05-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 108 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-05-27-d-wave-quantum-vs-ionq-which-quantum-computing-stock-is-a-be",
+      "published_at": "2026-05-27T01:11:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/05/26/d-wave-quantum-vs-ionq-which-quantum-computing-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "D-Wave Quantum vs. IonQ: Which Quantum Computing Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.052,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "motley-fool|2026-05-27|d-wave-quantum-vs-ionq-which-quantum-computing-stock-is-a-better-buy-in-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-05-27-shares-scale-new-peaks-as-markets-eye-shaky-us-iran-truce",
+      "published_at": "2026-05-27T03:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/articles/asian-shares-climb-oil-holds-005844032.html",
+      "headline": "Shares scale new peaks as markets eye shaky US-Iran truce",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.156,
+      "severity": 0.389,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "yahoo-finance|2026-05-27|shares-scale-new-peaks-as-markets-eye-shaky-us-iran-truce"
+    },
+    {
+      "id": "al-jazeera-2026-05-27-taiwan-s-economy-is-booming-thanks-to-ai-not-everyone-sees-t",
+      "published_at": "2026-05-27T07:12:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/27/taiwans-economy-is-booming-thanks-to-ai-not-everyone-sees-the-benefits",
+      "headline": "Taiwan's economy is booming thanks to AI. Not everyone sees the benefits | Business and Economy News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.018,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "al-jazeera|2026-05-27|taiwan-s-economy-is-booming-thanks-to-ai-not-everyone-sees-the-benefits-business"
+    },
+    {
+      "id": "hindu-businessline-2026-05-27-senco-gold-q4-net-profit-jumps-151-to-157-crore-on-strong-de",
+      "published_at": "2026-05-27T07:24:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/senco-gold-q4-net-profit-jumps-151-to-157-crore-on-strong-demand-soaring-gold-prices/article71028279.ece",
+      "headline": "Senco Gold Q4 net profit jumps 151% to ₹157 crore on strong demand, soaring gold prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.609,
+      "severity": 0.602,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "hindu-businessline|2026-05-27|senco-gold-q4-net-profit-jumps-151-to-157-crore-on-strong-demand-soaring-gold-pr"
+    },
+    {
+      "id": "motley-fool-2026-05-27-fed-chair-kevin-warsh-dropped-the-hammer-with-this-11-word-s",
+      "published_at": "2026-05-27T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/27/fed-chair-kevin-warsh-drop-hammer-11-word-remark/?source=iedfolrf0000001",
+      "headline": "Fed Chair Kevin Warsh Dropped the Hammer With This 11-Word Statement at His Swearing-in Ceremony -- and Wall Street Isn't Ready for It",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.613,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "motley-fool|2026-05-27|fed-chair-kevin-warsh-dropped-the-hammer-with-this-11-word-statement-at-his-swea"
+    },
+    {
+      "id": "motley-fool-2026-05-27-stock-market-investors-got-a-final-warning-from-fed-chair-je",
+      "published_at": "2026-05-27T08:53:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/27/stock-market-warning-from-jerome-powell-this-next/?source=iedfolrf0000001",
+      "headline": "Stock Market Investors Got a Final Warning From Fed Chair Jerome Powell. History Says This Will Happen Next.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.473,
+      "severity": 0.668,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "motley-fool|2026-05-27|stock-market-investors-got-a-final-warning-from-fed-chair-jerome-powell-history"
+    },
+    {
+      "id": "business-insider-2026-05-27-i-grew-my-salary-to-180k-at-age-38-while-paying-down-credit-",
+      "published_at": "2026-05-27T09:07:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/salary-journeys-38-year-old-marketing-180k-credit-card-debt-2026-5",
+      "headline": "I Grew My Salary to 180K at Age 38 While Paying Down Credit Card Debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.06,
+      "severity": 0.365,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "business-insider|2026-05-27|i-grew-my-salary-to-180k-at-age-38-while-paying-down-credit-card-debt"
+    },
+    {
+      "id": "business-insider-2026-05-27-bond-yields-could-keep-rising-even-after-the-iran-war-ends",
+      "published_at": "2026-05-27T09:15:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/bond-yields-treasury-market-rates-inflation-iran-war-zandi-slok-2026-5",
+      "headline": "Bond Yields Could Keep Rising Even After the Iran War Ends",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "business-insider|2026-05-27|bond-yields-could-keep-rising-even-after-the-iran-war-ends"
+    },
+    {
+      "id": "cnbc-2026-05-27-treasury-yields-fall-on-iran-peace-deal-prospects-despite-u-",
+      "published_at": "2026-05-27T09:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/27/treasury-yields-investor-optimism-ceasefire-prospects-rise.html",
+      "headline": "Treasury yields fall on Iran peace deal prospects despite U.S. strikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.19,
+      "severity": 0.598,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "cnbc|2026-05-27|treasury-yields-fall-on-iran-peace-deal-prospects-despite-u-s-strikes"
+    },
+    {
+      "id": "cnbc-2026-05-27-taiwan-chip-stocks-climb-after-nvidia-announces-150-billion-",
+      "published_at": "2026-05-27T09:41:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/27/nvidia-taiwan-investment-150-billion-spending.html",
+      "headline": "Taiwan chip stocks climb after Nvidia announces $150 billion spending",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.266,
+      "severity": 0.516,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "cnbc|2026-05-27|taiwan-chip-stocks-climb-after-nvidia-announces-150-billion-spending"
+    },
+    {
+      "id": "yahoo-finance-2026-05-27-us-mortgage-rate-rises-to-nine-month-high",
+      "published_at": "2026-05-27T11:09:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-mortgage-rate-rises-nine-110213314.html",
+      "headline": "US mortgage rate rises to nine-month high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "yahoo-finance|2026-05-27|us-mortgage-rate-rises-to-nine-month-high"
+    },
+    {
+      "id": "business-insider-2026-05-27-finance-titan-warns-about-frothy-memory-stocks-crypto-winter",
+      "published_at": "2026-05-27T13:10:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/jan-van-eck-memory-stocks-bubble-crypto-winter-us-debt-2026-5",
+      "headline": "Finance Titan Warns About Frothy Memory Stocks, Crypto Winter, US Debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "business-insider|2026-05-27|finance-titan-warns-about-frothy-memory-stocks-crypto-winter-us-debt"
+    },
+    {
+      "id": "hindu-businessline-2026-05-27-coal-india-s-ofs-subscribed-over-8-times-on-day-1-the-hindub",
+      "published_at": "2026-05-27T13:41:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/coal-indias-ofs-subscribed-over-8-times-on-day-1/article71029357.ece",
+      "headline": "Coal India's OFS subscribed over 8 times on Day 1 - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.015,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "hindu-businessline|2026-05-27|coal-india-s-ofs-subscribed-over-8-times-on-day-1-the-hindubusinessline"
+    },
+    {
+      "id": "yahoo-finance-2026-05-27-ny-fed-finds-remarkable-increase-in-food-insecurity-for-many",
+      "published_at": "2026-05-27T14:45:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ny-fed-finds-remarkable-increase-143251686.html",
+      "headline": "NY Fed finds 'remarkable increase' in food insecurity for many Americans",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.052,
+      "severity": 0.563,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "yahoo-finance|2026-05-27|ny-fed-finds-remarkable-increase-in-food-insecurity-for-many-americans"
+    },
+    {
+      "id": "yahoo-finance-2026-05-27-is-it-worth-investing-in-bitcoin-right-now",
+      "published_at": "2026-05-27T21:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/worth-investing-bitcoin-now-212633679.html",
+      "headline": "Is It Worth Investing in Bitcoin Right Now?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.028,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:48:17Z",
+      "dedup_key": "yahoo-finance|2026-05-27|is-it-worth-investing-in-bitcoin-right-now"
+    }
+  ]
+}

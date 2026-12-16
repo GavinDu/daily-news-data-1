@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:58:06Z",
+    "collection_window_start": "2026-07-10T00:00:00Z",
+    "collection_window_end": "2026-07-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 103 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-07-10-costco-s-june-sales-rose-10-6-but-the-stock-fell-4-here-s-wh",
+      "published_at": "2026-07-10T03:31:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/09/costcos-june-sales-rose-106-but-the-stock-fell-4-h/",
+      "headline": "Costco's June Sales Rose 10.6%, but the Stock Fell 4%. Here's What Spooked Investors.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COST"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.038,
+      "severity": 0.459,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "motley-fool|2026-07-10|costco-s-june-sales-rose-10-6-but-the-stock-fell-4-here-s-what-spooked-investors"
+    },
+    {
+      "id": "motley-fool-2026-07-10-best-3-vanguard-bond-etf-picks-for-the-second-half-of-2026",
+      "published_at": "2026-07-10T07:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/10/best-3-vanguard-bond-etf-picks-for-the-second-half/?source=iedfolrf0000001",
+      "headline": "Best 3 Vanguard Bond ETF Picks for the Second Half of 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.076,
+      "severity": 0.369,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "motley-fool|2026-07-10|best-3-vanguard-bond-etf-picks-for-the-second-half-of-2026"
+    },
+    {
+      "id": "dw-2026-07-10-germany-bundestag-passes-controversial-health-care-reform",
+      "published_at": "2026-07-10T07:05:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-bundestag-passes-controversial-health-care-reform/live-77899497",
+      "headline": "Germany: Bundestag passes controversial health care reform",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "dw|2026-07-10|germany-bundestag-passes-controversial-health-care-reform"
+    },
+    {
+      "id": "arab-news-2026-07-10-fiscal-discipline-supports-the-sustainability-of-the-saudi-e",
+      "published_at": "2026-07-10T07:37:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2650364/business-economy",
+      "headline": "Fiscal discipline supports the sustainability of the Saudi economy, Barclays tells Al-Eqtisadiah",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "arab-news|2026-07-10|fiscal-discipline-supports-the-sustainability-of-the-saudi-economy-barclays-tell"
+    },
+    {
+      "id": "globe-and-mail-2026-07-10-the-inflation-rate-that-actually-matters-most-in-retirement",
+      "published_at": "2026-07-10T09:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-the-inflation-rate-that-actually-matters-most-in-retirement/",
+      "headline": "The inflation rate that actually matters most in retirement",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "globe-and-mail|2026-07-10|the-inflation-rate-that-actually-matters-most-in-retirement"
+    },
+    {
+      "id": "yahoo-finance-2026-07-10-fed-officials-fret-over-inflation-risk-weigh-rate-hikes",
+      "published_at": "2026-07-10T11:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-officials-fret-over-inflation-101154060.html",
+      "headline": "Fed officials fret over inflation risk, weigh rate hikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.34,
+      "severity": 0.635,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "yahoo-finance|2026-07-10|fed-officials-fret-over-inflation-risk-weigh-rate-hikes"
+    },
+    {
+      "id": "morningstar-2026-07-10-dow-jones-top-markets-headlines-at-9-am-et-stock-futures-low",
+      "published_at": "2026-07-10T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202607103926/dow-jones-top-markets-headlines-at-9-am-et-stock-futures-lower-as-nasdaq-slips-ahead-of-sk-hynix-debut-oil",
+      "headline": "Dow Jones Top Markets Headlines at 9 AM ET: Stock Futures Lower as Nasdaq Slips Ahead of SK Hynix Debut | Oil ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ",
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.013,
+      "severity": 0.453,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "morningstar|2026-07-10|dow-jones-top-markets-headlines-at-9-am-et-stock-futures-lower-as-nasdaq-slips-a"
+    },
+    {
+      "id": "yahoo-finance-2026-07-10-canada-s-labor-market-firms-as-jobless-rate-dips-to-6-5",
+      "published_at": "2026-07-10T13:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/canada-labor-market-firms-jobless-132610543.html",
+      "headline": "Canada's labor market firms as jobless rate dips to 6.5%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.017,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "yahoo-finance|2026-07-10|canada-s-labor-market-firms-as-jobless-rate-dips-to-6-5"
+    },
+    {
+      "id": "morningstar-2026-07-10-as-sk-hynix-lands-in-the-u-s-here-s-why-investors-should-be-",
+      "published_at": "2026-07-10T13:30:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260710116/as-sk-hynix-lands-in-the-us-heres-why-investors-should-be-wary-of-the-chip-sectors-bubblelike-volatility",
+      "headline": "As SK Hynix lands in the U.S., here's why investors should be wary of the chip sector's 'bubblelike' volatility",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "morningstar|2026-07-10|as-sk-hynix-lands-in-the-u-s-here-s-why-investors-should-be-wary-of-the-chip-sec"
+    },
+    {
+      "id": "morningstar-2026-07-10-can-t-buy-bonds-can-t-sell-stocks-bank-of-america-tells-inve",
+      "published_at": "2026-07-10T13:34:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260710119/cant-buy-bonds-cant-sell-stocks-bank-of-america-tells-investors-what-they-can-do",
+      "headline": "'Can't buy bonds, can't sell stocks.' Bank of America tells investors what they can do.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.017,
+      "severity": 0.454,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "morningstar|2026-07-10|can-t-buy-bonds-can-t-sell-stocks-bank-of-america-tells-investors-what-they-can"
+    },
+    {
+      "id": "globe-and-mail-2026-07-10-we-are-likely-past-peak-pessimism-canadian-dollar-heads-for-",
+      "published_at": "2026-07-10T17:17:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-we-are-likely-past-peak-pessimism-canadian-dollar-heads-for-first/",
+      "headline": "'We are ⁠likely past peak pessimism': Canadian dollar heads for first weekly gain in six weeks after jobs beat",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.47,
+      "severity": 0.467,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "globe-and-mail|2026-07-10|we-are-likely-past-peak-pessimism-canadian-dollar-heads-for-first-weekly-gain-in"
+    },
+    {
+      "id": "cnbc-2026-07-10-as-bank-earnings-approach-a-market-anomaly-emerges",
+      "published_at": "2026-07-10T17:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/10/as-bank-earnings-approach-a-market-anomaly-emerges.html",
+      "headline": "As bank earnings approach, a market anomaly emerges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.011,
+      "severity": 0.353,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "cnbc|2026-07-10|as-bank-earnings-approach-a-market-anomaly-emerges"
+    },
+    {
+      "id": "globe-and-mail-2026-07-10-most-economists-see-the-boc-keeping-rates-unchanged-for-the-",
+      "published_at": "2026-07-10T17:24:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-most-economists-see-the-boc-keeping-rates-unchanged-for-the-next-12/",
+      "headline": "Most economists see the BoC keeping rates unchanged for the next 12 months: poll",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.048,
+      "severity": 0.362,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "globe-and-mail|2026-07-10|most-economists-see-the-boc-keeping-rates-unchanged-for-the-next-12-months-poll"
+    },
+    {
+      "id": "yahoo-finance-2026-07-10-q1-earnings-outperformers-columbus-mckinnon-nasdaq-cmco-and-",
+      "published_at": "2026-07-10T19:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/q1-earnings-outperformers-columbus-mckinnon-193520488.html",
+      "headline": "Q1 Earnings Outperformers: Columbus McKinnon (NASDAQ:CMCO) And The Rest Of The General Industrial Machinery Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "CMCO",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.198,
+      "severity": 0.499,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "yahoo-finance|2026-07-10|q1-earnings-outperformers-columbus-mckinnon-nasdaq-cmco-and-the-rest-of-the-gene"
+    },
+    {
+      "id": "yahoo-finance-2026-07-10-bitcoin-treasury-company-sells-48-of-holdings-to-repay-debt",
+      "published_at": "2026-07-10T21:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-treasury-company-sells-48-213558524.html",
+      "headline": "Bitcoin treasury company sells 48% of holdings to repay debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.098,
+      "severity": 0.674,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:06Z",
+      "dedup_key": "yahoo-finance|2026-07-10|bitcoin-treasury-company-sells-48-of-holdings-to-repay-debt"
+    }
+  ]
+}

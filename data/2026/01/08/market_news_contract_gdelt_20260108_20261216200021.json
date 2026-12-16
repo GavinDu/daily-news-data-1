@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:00:21Z",
+    "collection_window_start": "2026-01-08T00:00:00Z",
+    "collection_window_end": "2026-01-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 171 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-01-08-housing-costs-continue-driving-inflation",
+      "published_at": "2026-01-08T00:22:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/am/inflation-housing/106208378",
+      "headline": "Housing costs continue driving inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.208,
+      "severity": 0.402,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "abc-australia|2026-01-08|housing-costs-continue-driving-inflation"
+    },
+    {
+      "id": "forbes-2026-01-08-december-s-jobs-report-may-expose-a-labor-market-built-for-f",
+      "published_at": "2026-01-08T01:22:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/jasminebrowley/2026/01/07/decembers-jobs-report-may-expose-a-labor-market-built-for-fewer-workers/",
+      "headline": "December's Jobs Report May Expose A Labor Market Built For Fewer Workers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.18,
+      "severity": 0.595,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "forbes|2026-01-08|december-s-jobs-report-may-expose-a-labor-market-built-for-fewer-workers"
+    },
+    {
+      "id": "mint-2026-01-08-mint-quick-edit-single-digit-nominal-gdp-growth-could-compli",
+      "published_at": "2026-01-08T01:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/mint-quick-edit-single-digit-nominal-gdp-growth-complicate-government-fiscal-planning-11767796986532.html",
+      "headline": "Mint Quick Edit | Single-digit nominal GDP growth could complicate the government's fiscal planning",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.08,
+      "severity": 0.57,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "mint|2026-01-08|mint-quick-edit-single-digit-nominal-gdp-growth-could-complicate-the-government"
+    },
+    {
+      "id": "mint-2026-01-08-india-s-growth-seen-at-6-6-in-fy27-as-consumption-capex-fuel",
+      "published_at": "2026-01-08T03:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/indias-growth-seen-at-6-6-in-fy27-as-consumption-capex-fuel-next-phase-11767794443841.html",
+      "headline": "India's growth seen at 6.6% in FY27 as consumption, capex fuel next phase: Dun & Bradstreet",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.371,
+      "severity": 0.443,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "mint|2026-01-08|india-s-growth-seen-at-6-6-in-fy27-as-consumption-capex-fuel-next-phase-dun-brad"
+    },
+    {
+      "id": "morningstar-2026-01-08-swiss-inflation-inches-up-easing-pressure-on-snb-over-negati",
+      "published_at": "2026-01-08T09:08:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202601081903/swiss-inflation-inches-up-easing-pressure-on-snb-over-negative-rates-2nd-update",
+      "headline": "Swiss Inflation Inches Up, Easing Pressure on SNB Over Negative Rates — 2nd Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.08,
+      "severity": 0.37,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "morningstar|2026-01-08|swiss-inflation-inches-up-easing-pressure-on-snb-over-negative-rates-2nd-update"
+    },
+    {
+      "id": "cnbc-2026-01-08-u-s-treasury-yields-investors-look-ahead-to-key-jobs-report",
+      "published_at": "2026-01-08T10:29:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/08/us-treasury-yields-investors-look-ahead-to-key-jobs-report.html",
+      "headline": "U.S. Treasury Yields: investors look ahead to key jobs report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.563,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "cnbc|2026-01-08|u-s-treasury-yields-investors-look-ahead-to-key-jobs-report"
+    },
+    {
+      "id": "benzinga-2026-01-08-helen-of-troy-flags-tariff-pain-cuts-outlook-helen-of-troy-n",
+      "published_at": "2026-01-08T15:24:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/earnings/26/01/49786936/helen-of-troy-flags-tariff-pain-cuts-outlook",
+      "headline": "Helen Of Troy Flags Tariff Pain, Cuts Outlook - Helen Of Troy (NASDAQ:HELE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "HELE",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.057,
+      "severity": 0.464,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-08|helen-of-troy-flags-tariff-pain-cuts-outlook-helen-of-troy-nasdaq-hele"
+    },
+    {
+      "id": "yahoo-finance-2026-01-08-italy-approves-2026-budget-focusing-on-deficit-reduction-ign",
+      "published_at": "2026-01-08T15:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/italy-approves-2026-budget-focusing-152943404.html",
+      "headline": "Italy approves 2026 Budget, focusing on deficit reduction, ignores construction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.029,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-08|italy-approves-2026-budget-focusing-on-deficit-reduction-ignores-construction"
+    },
+    {
+      "id": "yahoo-finance-2026-01-08-what-to-ask-for-in-a-divorce-settlement-agreement-now",
+      "published_at": "2026-01-08T15:41:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://creators.yahoo.com/lifestyle/story/what-to-ask-for-in-a-divorce-settlement-agreement-now-152440463.html",
+      "headline": "What to ask for in a divorce settlement agreement now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.071,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-08|what-to-ask-for-in-a-divorce-settlement-agreement-now"
+    },
+    {
+      "id": "benzinga-2026-01-08-trump-targets-wall-street-homebuyers-why-blackrock-blackston",
+      "published_at": "2026-01-08T17:18:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/real-estate/26/01/49791786/trump-institutional-homebuyers-wall-street-real-estate-selloff-crackdown",
+      "headline": "Trump Targets Wall Street Homebuyers: Why BlackRock, Blackstone Are Feeling The Heat - Apollo Asset Management (NYSE:APO), Ares Management (NYSE:ARES)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "APO",
+        "ARES"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.109,
+      "severity": 0.477,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-08|trump-targets-wall-street-homebuyers-why-blackrock-blackstone-are-feeling-the-he"
+    },
+    {
+      "id": "business-insider-2026-01-08-ca-billionaire-tax-what-jensen-huang-larry-page-s-reactions-",
+      "published_at": "2026-01-08T17:24:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/california-wealth-billionaire-tax-reveals-risk-tolerance-larry-page-huang-2026-1",
+      "headline": "CA Billionaire Tax: What Jensen Huang, Larry Page's Reactions Reveal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.205,
+      "severity": 0.401,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "business-insider|2026-01-08|ca-billionaire-tax-what-jensen-huang-larry-page-s-reactions-reveal"
+    },
+    {
+      "id": "benzinga-2026-01-08-dow-jumps-over-250-points-us-initial-jobless-claims-increase",
+      "published_at": "2026-01-08T17:33:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/market-summary/26/01/49792408/dow-jumps-over-250-points-us-initial-jobless-claims-increase",
+      "headline": "Dow Jumps Over 250 Points; US Initial Jobless Claims Increase - Acrivon Therapeutics (NASDAQ:ACRV), Cormedix (NASDAQ:CRMD)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ACRV",
+        "CRMD",
+        "QQQ"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.092,
+      "severity": 0.673,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-08|dow-jumps-over-250-points-us-initial-jobless-claims-increase-acrivon-therapeutic"
+    },
+    {
+      "id": "investing-com-2026-01-08-tariffs-appear-to-be-working-as-trade-balance-improves-sharp",
+      "published_at": "2026-01-08T18:57:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/tariffs-appear-to-be-working-as-trade-balance-improves-sharply-200672937",
+      "headline": "Tariffs Appear to Be Working as Trade Balance Improves Sharply",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "investing-com|2026-01-08|tariffs-appear-to-be-working-as-trade-balance-improves-sharply"
+    },
+    {
+      "id": "cnbc-2026-01-08-the-supreme-court-may-rule-friday-on-trump-s-tariffs-here-s-",
+      "published_at": "2026-01-08T19:25:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/08/the-supreme-court-may-rule-friday-on-trumps-tariffs-heres-whats-at-stake-for-the-economy.html",
+      "headline": "The Supreme Court may rule Friday on Trump's tariffs. Here's what's at stake for the economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.117,
+      "severity": 0.379,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "cnbc|2026-01-08|the-supreme-court-may-rule-friday-on-trump-s-tariffs-here-s-what-s-at-stake-for"
+    },
+    {
+      "id": "benzinga-2026-01-08-trump-has-his-fed-chair-pick-but-won-t-tell-anyone-here-s-wh",
+      "published_at": "2026-01-08T19:34:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/01/49797157/trump-has-his-fed-chair-pick-but-wont-tell-anyone-heres-what-we-know",
+      "headline": "Trump Has His Fed Chair Pick But Won't Tell Anyone—Here's What We Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.201,
+      "severity": 0.6,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-08|trump-has-his-fed-chair-pick-but-won-t-tell-anyone-here-s-what-we-know"
+    }
+  ]
+}

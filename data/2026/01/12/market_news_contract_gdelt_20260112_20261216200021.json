@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:00:21Z",
+    "collection_window_start": "2026-01-12T00:00:00Z",
+    "collection_window_end": "2026-01-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 219 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "benzinga-2026-01-12-bitcoin-ethereum-dogecoin-gain-while-xrp-slips-analyst-says-",
+      "published_at": "2026-01-12T03:04:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/01/49833244/bitcoin-ethereum-dogecoin-gain-while-xrp-slips-analyst-says-btc-remains-structurally-weak-with-no-credible-signs-of-bottom",
+      "headline": "Bitcoin, Ethereum, Dogecoin Gain, While XRP Slips: Analyst Says BTC Remains 'Structurally Weak' With No 'Credible' Signs Of Bottom - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.163,
+      "severity": 0.491,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-12|bitcoin-ethereum-dogecoin-gain-while-xrp-slips-analyst-says-btc-remains-structur"
+    },
+    {
+      "id": "yahoo-finance-2026-01-12-fed-s-powell-reveals-doj-has-subpoenaed-the-central-bank-and",
+      "published_at": "2026-01-12T03:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/feds-powell-reveals-doj-has-subpoenaed-the-central-bank-and-is-threatening-a-criminal-indictment-against-him-033156531.html",
+      "headline": "Fed's Powell reveals DOJ has subpoenaed the central bank and is threatening a criminal indictment against him",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.258,
+      "severity": 0.615,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-12|fed-s-powell-reveals-doj-has-subpoenaed-the-central-bank-and-is-threatening-a-cr"
+    },
+    {
+      "id": "yahoo-finance-2026-01-12-bankrate-s-2026-credit-card-debt-report",
+      "published_at": "2026-01-12T05:01:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bankrate-2024-credit-card-debt-040100247.html",
+      "headline": "Bankrate's 2026 Credit Card Debt Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.007,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-12|bankrate-s-2026-credit-card-debt-report"
+    },
+    {
+      "id": "hindu-businessline-2026-01-12-sp-group-unit-likely-to-face-higher-costs-in-new-fundraising",
+      "published_at": "2026-01-12T05:16:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/real-estate/sp-group-unit-likely-to-face-higher-costs-in-new-fundraising/article70500163.ece",
+      "headline": "SP Group unit likely to face higher costs in new fundraising",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.038,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "hindu-businessline|2026-01-12|sp-group-unit-likely-to-face-higher-costs-in-new-fundraising"
+    },
+    {
+      "id": "benzinga-2026-01-12-stock-market-today-dow-jones-s-p-500-futures-tumble-as-doj-s",
+      "published_at": "2026-01-12T10:33:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/01/49835931/stock-market-today-dow-jones-sp-500-futures-tumble-as-doj-serves-federal-reserve-vistra-tempus-a",
+      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Tumble As DOJ Serves Federal Reserve—Vistra, Tempus AI, Alibaba In Focus - SPDR S&P 500 (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.265,
+      "severity": 0.716,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-12|stock-market-today-dow-jones-s-p-500-futures-tumble-as-doj-serves-federal-reserv"
+    },
+    {
+      "id": "globe-and-mail-2026-01-12-bmo-analyst-reveals-his-top-picks-in-copper-mining-as-its-pr",
+      "published_at": "2026-01-12T12:40:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-bmo-analyst-reveals-his-top-picks-in-copper-mining-as-its-price-hits/",
+      "headline": "BMO analyst reveals his top picks in copper mining as its price hits new records",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.094,
+      "severity": 0.373,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "globe-and-mail|2026-01-12|bmo-analyst-reveals-his-top-picks-in-copper-mining-as-its-price-hits-new-records"
+    },
+    {
+      "id": "globe-and-mail-2026-01-12-u-s-financial-stocks-fall-after-trump-calls-for-credit-card-",
+      "published_at": "2026-01-12T12:46:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-us-financial-stocks-fall-after-trump-calls-for-credit-card-rate-cap/",
+      "headline": "U.S. financial stocks fall after Trump calls for credit card rate cap",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "globe-and-mail|2026-01-12|u-s-financial-stocks-fall-after-trump-calls-for-credit-card-rate-cap"
+    },
+    {
+      "id": "yahoo-finance-2026-01-12-credit-card-stocks-sink-after-trump-proposes-10-cap-on-fees-",
+      "published_at": "2026-01-12T13:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/credit-card-stocks-sink-after-trump-proposes-10-cap-on-fees-yikes-131352785.html",
+      "headline": "Credit card stocks sink after Trump proposes 10% cap on fees: 'Yikes'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.053,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-12|credit-card-stocks-sink-after-trump-proposes-10-cap-on-fees-yikes"
+    },
+    {
+      "id": "morningstar-2026-01-12-fed-independence-in-question-as-trump-s-doj-targets-powell",
+      "published_at": "2026-01-12T14:20:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/economy/fed-independence-question-trumps-doj-targets-powell",
+      "headline": "Fed Independence in Question as Trump's DoJ Targets Powell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.209,
+      "severity": 0.602,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "morningstar|2026-01-12|fed-independence-in-question-as-trump-s-doj-targets-powell"
+    },
+    {
+      "id": "benzinga-2026-01-12-exclusive-the-fed-turmoil-is-bullish-for-gold-and-silver-exp",
+      "published_at": "2026-01-12T15:36:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/commodities/26/01/49847895/why-fed-debt-crisis-is-bullish-for-gold-and-silver-expert",
+      "headline": "EXCLUSIVE: The Fed Turmoil Is Bullish For Gold And Silver, Expert Says - iShares Silver Trust (ARCA:SLV)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SLV",
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.223,
+      "severity": 0.706,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-12|exclusive-the-fed-turmoil-is-bullish-for-gold-and-silver-expert-says-ishares-sil"
+    },
+    {
+      "id": "bbc-2026-01-12-former-fed-chairs-condemn-criminal-investigation-into-jerome",
+      "published_at": "2026-01-12T16:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c394xwdve9lo",
+      "headline": "Former Fed chairs condemn criminal investigation into Jerome Powell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.144,
+      "severity": 0.586,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "bbc|2026-01-12|former-fed-chairs-condemn-criminal-investigation-into-jerome-powell"
+    },
+    {
+      "id": "benzinga-2026-01-12-prudent-investors-pay-attention-to-unintended-consequences-o",
+      "published_at": "2026-01-12T17:04:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/26/01/49851537/prudent-investors-pay-attention-to-unintended-consequences-of-powell-criminal-investigation-gold-antidote",
+      "headline": "Prudent Investors Pay Attention To Unintended Consequences Of Powell Criminal Investigation - Gold Antidote - Apple (NASDAQ:AAPL)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL",
+        "QQQ",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.08,
+      "severity": 0.47,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-12|prudent-investors-pay-attention-to-unintended-consequences-of-powell-criminal-in"
+    },
+    {
+      "id": "morningstar-2026-01-12-here-s-what-s-at-stake-for-investors-as-trump-opens-a-new-pr",
+      "published_at": "2026-01-12T17:26:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026011286/heres-whats-at-stake-for-investors-as-trump-opens-a-new-pressure-campaign-against-feds-powell",
+      "headline": "Here's what's at stake for investors as Trump opens a new pressure campaign against Fed's Powell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.132,
+      "severity": 0.583,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "morningstar|2026-01-12|here-s-what-s-at-stake-for-investors-as-trump-opens-a-new-pressure-campaign-agai"
+    },
+    {
+      "id": "yahoo-finance-2026-01-12-cpi-preview-inflation-expected-to-be-muted-in-december-as-ec",
+      "published_at": "2026-01-12T19:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/cpi-preview-inflation-expected-to-be-muted-in-december-as-economic-data-gets-back-on-track-192628286.html",
+      "headline": "CPI preview: Inflation expected to be muted in December as economic data gets back on track",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.076,
+      "severity": 0.569,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-12|cpi-preview-inflation-expected-to-be-muted-in-december-as-economic-data-gets-bac"
+    },
+    {
+      "id": "globe-and-mail-2026-01-12-boc-s-macklem-says-u-s-fed-chair-powell-has-his-full-support",
+      "published_at": "2026-01-12T21:17:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-tiff-macklem-bank-of-canada-jerome-powell-federal-reserve-trump/",
+      "headline": "BoC's Macklem says U.S. Fed Chair Powell has his 'full support'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.146,
+      "severity": 0.587,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "globe-and-mail|2026-01-12|boc-s-macklem-says-u-s-fed-chair-powell-has-his-full-support"
+    }
+  ]
+}

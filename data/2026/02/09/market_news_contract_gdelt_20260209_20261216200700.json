@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:07:00Z",
+    "collection_window_start": "2026-02-09T00:00:00Z",
+    "collection_window_end": "2026-02-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 145 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "benzinga-2026-02-09-gold-silver-bitcoin-gain-while-ethereum-xrp-dogecoin-lag-ana",
+      "published_at": "2026-02-09T01:48:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/02/50471073/gold-silver-bitcoin-gain-while-ethereum-xrp-dogecoin-lag-analyst-sees-tests-for-btc-definit",
+      "headline": "Gold, Silver, Bitcoin Gain, While Ethereum, XRP, Dogecoin Lag: Analyst Sees Tests For BTC 'Definitely On The Cards' At This Level - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.226,
+      "severity": 0.506,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "benzinga|2026-02-09|gold-silver-bitcoin-gain-while-ethereum-xrp-dogecoin-lag-analyst-sees-tests-for"
+    },
+    {
+      "id": "hindu-businessline-2026-02-09-gold-silver-extend-gains-on-softer-dollar-investors-eye-us-e",
+      "published_at": "2026-02-09T06:02:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-silver-extend-gains-on-softer-dollar-investors-eye-us-economic-data/article70609781.ece",
+      "headline": "Gold, silver extend gains on softer dollar; investors eye US economic data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.04,
+      "severity": 0.46,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "hindu-businessline|2026-02-09|gold-silver-extend-gains-on-softer-dollar-investors-eye-us-economic-data"
+    },
+    {
+      "id": "hindu-businessline-2026-02-09-pearl-global-industries-shares-fall-despite-strong-q3-result",
+      "published_at": "2026-02-09T06:18:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/pearl-global-industries-shares-slip-despite-strong-q3-and-nine-month-growth/article70609793.ece",
+      "headline": "Pearl Global Industries shares fall despite strong Q3 results and tariff tailwinds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "hindu-businessline|2026-02-09|pearl-global-industries-shares-fall-despite-strong-q3-results-and-tariff-tailwin"
+    },
+    {
+      "id": "investing-com-2026-02-09-usd-jpy-japanese-yen-at-a-crossroads-as-global-liquidity-dyn",
+      "published_at": "2026-02-09T06:56:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/usdjpy-yen-at-a-crossroads-as-global-liquidity-dynamics-tighten-200674628",
+      "headline": "USD/JPY: Japanese Yen at a Crossroads as Global Liquidity Dynamics Tighten",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.119,
+      "severity": 0.38,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "investing-com|2026-02-09|usd-jpy-japanese-yen-at-a-crossroads-as-global-liquidity-dynamics-tighten"
+    },
+    {
+      "id": "investing-com-2026-02-09-fed-leadership-changes-have-historically-raised-market-volat",
+      "published_at": "2026-02-09T08:42:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/fed-leadership-changes-have-historically-raised-market-volatility-200674652",
+      "headline": "Fed Leadership Changes Have Historically Raised Market Volatility",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.218,
+      "severity": 0.605,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "investing-com|2026-02-09|fed-leadership-changes-have-historically-raised-market-volatility"
+    },
+    {
+      "id": "yahoo-finance-2026-02-09-the-dow-hit-50-000-here-s-what-history-says-happens-next",
+      "published_at": "2026-02-09T09:10:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/dow-hit-50-000-heres-091000013.html",
+      "headline": "The Dow Hit 50,000. Here's What History Says Happens Next.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.04,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "yahoo-finance|2026-02-09|the-dow-hit-50-000-here-s-what-history-says-happens-next"
+    },
+    {
+      "id": "benzinga-2026-02-09-strategy-bitmine-immersion-technologies-and-other-big-stocks",
+      "published_at": "2026-02-09T13:04:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/02/50476702/strategy-bitmine-immersion-technologies-and-other-big-stocks-moving-lower-in-mondays-pre-mar",
+      "headline": "Strategy, Bitmine Immersion Technologies And Other Big Stocks Moving Lower In Monday's Pre-Market Session - Akso Health (NASDAQ:AHG)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AHG",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.189,
+      "severity": 0.497,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "benzinga|2026-02-09|strategy-bitmine-immersion-technologies-and-other-big-stocks-moving-lower-in-mon"
+    },
+    {
+      "id": "mint-2026-02-09-goldman-sachs-raises-india-s-2026-growth-forecast-to-6-9-on-",
+      "published_at": "2026-02-09T13:07:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/goldman-sachs-india-2026-gdp-forecast-lower-us-tariffs-11770636956547.html",
+      "headline": "Goldman Sachs raises India's 2026 growth forecast to 6.9% on lower US tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.182,
+      "severity": 0.495,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "mint|2026-02-09|goldman-sachs-raises-india-s-2026-growth-forecast-to-6-9-on-lower-us-tariffs"
+    },
+    {
+      "id": "yahoo-finance-2026-02-09-hedge-funds-boost-bearish-pound-bets-as-50-call-option-imbal",
+      "published_at": "2026-02-09T13:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/hedge-funds-boost-bearish-pound-132809470.html",
+      "headline": "Hedge Funds Boost Bearish Pound Bets as 50% Call Option Imbalance Emerges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.13,
+      "severity": 0.382,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "yahoo-finance|2026-02-09|hedge-funds-boost-bearish-pound-bets-as-50-call-option-imbalance-emerges"
+    },
+    {
+      "id": "yahoo-finance-2026-02-09-suze-orman-s-exact-roadmap-for-a-financially-successful-2026",
+      "published_at": "2026-02-09T13:55:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/suze-orman-exact-roadmap-financially-135505054.html",
+      "headline": "Suze Orman's Exact Roadmap for a Financially Successful 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.066,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "yahoo-finance|2026-02-09|suze-orman-s-exact-roadmap-for-a-financially-successful-2026"
+    },
+    {
+      "id": "mint-2026-02-09-wall-street-edges-lower-ahead-of-key-economic-data",
+      "published_at": "2026-02-09T14:48:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/wall-street-edges-lower-ahead-of-key-economic-data-11770647284705.html",
+      "headline": "Wall Street edges lower ahead of key economic data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "mint|2026-02-09|wall-street-edges-lower-ahead-of-key-economic-data"
+    },
+    {
+      "id": "business-insider-2026-02-09-china-has-reportedly-told-banks-to-scale-back-treasury-holdi",
+      "published_at": "2026-02-09T15:39:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/treasury-bonds-china-holdings-us-debt-sell-america-yields-dollar-2026-2",
+      "headline": "China Has Reportedly Told Banks to Scale Back Treasury Holdings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.126,
+      "severity": 0.582,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "business-insider|2026-02-09|china-has-reportedly-told-banks-to-scale-back-treasury-holdings"
+    },
+    {
+      "id": "benzinga-2026-02-09-robinhood-rivian-and-more-stocks-with-earnings-this-week-app",
+      "published_at": "2026-02-09T16:30:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/earnings/26/02/50485675/robinhood-applovin-rivian-and-more-stocks-with-earnings-this-week",
+      "headline": "Robinhood, Rivian and More Stocks With Earnings This Week - AppLovin (NASDAQ:APP), Coinbase Global (NASDAQ:COIN), Robinhood Markets (NASDAQ:HOOD), Rivian Automotive (NASDAQ:RIVN)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "APP",
+        "COIN",
+        "HOOD",
+        "RIVN",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.053,
+      "severity": 0.463,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "benzinga|2026-02-09|robinhood-rivian-and-more-stocks-with-earnings-this-week-applovin-nasdaq-app-coi"
+    },
+    {
+      "id": "yahoo-finance-2026-02-09-stock-market-today-dow-jones-steadies-s-p-500-and-nasdaq-reb",
+      "published_at": "2026-02-09T17:45:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-jones-steadies-sp-500-and-nasdaq-rebound-after-wall-streets-volatile-week-143214954.html",
+      "headline": "Stock market today: Dow Jones steadies, S&P 500 and Nasdaq rebound after Wall Street's volatile week",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.168,
+      "severity": 0.492,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "yahoo-finance|2026-02-09|stock-market-today-dow-jones-steadies-s-p-500-and-nasdaq-rebound-after-wall-stre"
+    },
+    {
+      "id": "globe-and-mail-2026-02-09-market-factors-why-it-might-not-be-a-good-time-to-buy-bank-s",
+      "published_at": "2026-02-09T18:18:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/investment-ideas/article-market-factors-why-it-might-not-be-a-good-time-to-buy-bank-stocks/",
+      "headline": "Market Factors: Why it might not be a good time to buy bank stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.087,
+      "severity": 0.372,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:07:00Z",
+      "dedup_key": "globe-and-mail|2026-02-09|market-factors-why-it-might-not-be-a-good-time-to-buy-bank-stocks"
+    }
+  ]
+}

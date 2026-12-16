@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:30:35Z",
+    "collection_window_start": "2026-12-02T00:00:00Z",
+    "collection_window_end": "2026-12-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 151 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-12-02-raja-venkatraman-recommends-three-stocks-for-2-december",
+      "published_at": "2026-12-02T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-2-december-11796141912168.html",
+      "headline": "Raja Venkatraman recommends three stocks for 2 December",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.098,
+      "severity": 0.374,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "mint|2026-12-02|raja-venkatraman-recommends-three-stocks-for-2-december"
+    },
+    {
+      "id": "mint-2026-12-02-stock-recommendations-for-2-december-from-marketsmith-india",
+      "published_at": "2026-12-02T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-2-december-from-marketsmith-india-11796139661565.html",
+      "headline": "Stock recommendations for 2 December from MarketSmith India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.017,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "mint|2026-12-02|stock-recommendations-for-2-december-from-marketsmith-india"
+    },
+    {
+      "id": "hindu-businessline-2026-12-02-buzzing-stocks-tata-steel-choice-international-welspun-corp-",
+      "published_at": "2026-12-02T02:18:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/buzzing-stocks-tata-steel-physicswallah-tata-consumer-paytm-lenskart-and-8-other-stocks-in-focus/article71767669.ece",
+      "headline": "Buzzing stocks: Tata Steel, Choice International, Welspun Corp, Poonawalla Fincorp and others",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.08,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "hindu-businessline|2026-12-02|buzzing-stocks-tata-steel-choice-international-welspun-corp-poonawalla-fincorp-a"
+    },
+    {
+      "id": "hindu-businessline-2026-12-02-tata-capital-takes-cautious-approach-to-gold-loans-amid-fall",
+      "published_at": "2026-12-02T02:26:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/tata-capital-to-go-slow-on-gold-loans-despite-500-branch-expansion-target/article71767681.ece",
+      "headline": "Tata Capital takes cautious approach to gold loans amid falling prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.065,
+      "severity": 0.466,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "hindu-businessline|2026-12-02|tata-capital-takes-cautious-approach-to-gold-loans-amid-falling-prices"
+    },
+    {
+      "id": "motley-fool-2026-12-02-tanger-s-2027-outlook-asset-rotation-strategy-drives-high-re",
+      "published_at": "2026-12-02T02:41:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/moneyball/2026/12/01/tanger-s-2027-outlook-asset-rotation-strategy-drives-high-return-growth/",
+      "headline": "Tanger's 2027 Outlook: Asset Rotation Strategy Drives High-Return Growth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.303,
+      "severity": 0.426,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "motley-fool|2026-12-02|tanger-s-2027-outlook-asset-rotation-strategy-drives-high-return-growth"
+    },
+    {
+      "id": "cnbc-2026-12-02-newell-brands-has-outperformed-rbc-says-shares-will-double-a",
+      "published_at": "2026-12-02T13:14:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/newell-brands-has-lost-steam-rbc-says-shares-will-double-anyway.html",
+      "headline": "Newell Brands has outperformed. RBC says shares will double anyway",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.124,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "cnbc|2026-12-02|newell-brands-has-outperformed-rbc-says-shares-will-double-anyway"
+    },
+    {
+      "id": "cnbc-2026-12-02-private-companies-added-76-000-jobs-in-november-close-to-exp",
+      "published_at": "2026-12-02T13:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html",
+      "headline": "Private companies added 76,000 jobs in November, close to expectations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.043,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "cnbc|2026-12-02|private-companies-added-76-000-jobs-in-november-close-to-expectations"
+    },
+    {
+      "id": "fortune-2026-12-02-the-5-million-question-42-of-wealthy-north-americans-say-the",
+      "published_at": "2026-12-02T14:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/02/wealth-american-dream-chubb-dont-feel-rich-enough/",
+      "headline": "The $5 million question: 42% of wealthy North Americans say they're not rich",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.085,
+      "severity": 0.371,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "fortune|2026-12-02|the-5-million-question-42-of-wealthy-north-americans-say-they-re-not-rich"
+    },
+    {
+      "id": "fortune-2026-12-02-current-price-of-gold-december-2-2026",
+      "published_at": "2026-12-02T14:11:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-price-of-gold-12-02-2026/",
+      "headline": "Current price of gold: December 2, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.334,
+      "severity": 0.533,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "fortune|2026-12-02|current-price-of-gold-december-2-2026"
+    },
+    {
+      "id": "cnbc-2026-12-02-the-price-of-gold-today-dec-2-2026-and-the-best-places-to-bu",
+      "published_at": "2026-12-02T14:22:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-2-2026/",
+      "headline": "The Price of Gold Today, Dec. 2 , 2026 — and the Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.255,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "cnbc|2026-12-02|the-price-of-gold-today-dec-2-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "seeking-alpha-2026-12-02-asana-q3-earnings-beat-fy27-outlook-drives-sharp-share-rally",
+      "published_at": "2026-12-02T15:13:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4678722-asana-q3-earnings-beat-fy27-outlook-drives-sharp-share-rally",
+      "headline": "Asana Q3 earnings beat; FY27 outlook drives sharp share rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.5,
+      "severity": 0.475,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "seeking-alpha|2026-12-02|asana-q3-earnings-beat-fy27-outlook-drives-sharp-share-rally"
+    },
+    {
+      "id": "fortune-2026-12-02-wall-street-is-moving-to-23-5-trading-crypto-proved-it-works",
+      "published_at": "2026-12-02T15:28:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/02/wall-street-is-moving-to-23-5-trading-crypto-proved-it-works/",
+      "headline": "Wall Street is moving to 23/5 trading. Crypto proved it works",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "fortune|2026-12-02|wall-street-is-moving-to-23-5-trading-crypto-proved-it-works"
+    },
+    {
+      "id": "motley-fool-2026-12-02-healthequity-hqy-q3-2027-earnings-call-transcript",
+      "published_at": "2026-12-02T17:09:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/02/healthequity-hqy-q3-2027-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "HealthEquity (HQY) Q3 2027 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.124,
+      "severity": 0.381,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "motley-fool|2026-12-02|healthequity-hqy-q3-2027-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-12-02-stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-i",
+      "published_at": "2026-12-02T17:20:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-stocks/?source=iedfolrf0000001",
+      "headline": "Stock Market Today, Dec. 2: Dow Surges While Nasdaq Slides as Investors Flee Tech Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.157,
+      "severity": 0.489,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "motley-fool|2026-12-02|stock-market-today-dec-2-dow-surges-while-nasdaq-slides-as-investors-flee-tech-s"
+    },
+    {
+      "id": "motley-fool-2026-12-02-donald-trump-s-new-proposed-tariffs-could-make-kevin-warsh-s",
+      "published_at": "2026-12-02T20:56:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/02/donald-trump-s-new-proposed-tariffs-could-make-kevin-warsh-s-job-harder-here-s-what-that-could-mean-for-the-s-and-p-500/?source=iedfolrf0000001",
+      "headline": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.08,
+      "severity": 0.47,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:30:35Z",
+      "dedup_key": "motley-fool|2026-12-02|donald-trump-s-new-proposed-tariffs-could-make-kevin-warsh-s-job-harder-here-s-w"
+    }
+  ]
+}

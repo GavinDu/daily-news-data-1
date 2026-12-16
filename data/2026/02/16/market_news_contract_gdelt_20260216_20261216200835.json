@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:08:35Z",
+    "collection_window_start": "2026-02-16T00:00:00Z",
+    "collection_window_end": "2026-02-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 159 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-02-16-world-shares-mostly-advance-and-japan-falls-ahead-of-lunar-n",
+      "published_at": "2026-02-16T05:05:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asian-shares-trade-higher-ahead-050556446.html",
+      "headline": "World shares mostly advance and Japan falls ahead of Lunar New Year holidays",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.03,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "yahoo-finance|2026-02-16|world-shares-mostly-advance-and-japan-falls-ahead-of-lunar-new-year-holidays"
+    },
+    {
+      "id": "business-insider-2026-02-16-gold-price-rally-isn-t-a-sign-of-commodity-supercycle-goldma",
+      "published_at": "2026-02-16T05:06:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/gold-price-rally-commodity-supercycle-sign-outlook-forecast-goldman-sachs-2026-2",
+      "headline": "Gold Price Rally Isn't a Sign of Commodity Supercycle, Goldman Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS",
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.336,
+      "severity": 0.534,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "business-insider|2026-02-16|gold-price-rally-isn-t-a-sign-of-commodity-supercycle-goldman-says"
+    },
+    {
+      "id": "investing-com-2026-02-16-10-reasons-to-remain-optimistic-about-the-us-economy",
+      "published_at": "2026-02-16T05:20:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/10-reasons-to-remain-optimistic-about-the-us-economy-200675049",
+      "headline": "10 Reasons to Remain Optimistic About the US Economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.072,
+      "severity": 0.368,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "investing-com|2026-02-16|10-reasons-to-remain-optimistic-about-the-us-economy"
+    },
+    {
+      "id": "coindesk-2026-02-16-crypto-market-drowns-in-red-as-bitcoin-falls-to-68-000-xrp-e",
+      "published_at": "2026-02-16T06:48:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/02/16/crypto-market-drowns-in-red-as-bitcoin-falls-to-usd68-000",
+      "headline": "Crypto market drowns in red as bitcoin falls to $68,000, XRP, ETH slide over 5%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.355,
+      "severity": 0.539,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "coindesk|2026-02-16|crypto-market-drowns-in-red-as-bitcoin-falls-to-68-000-xrp-eth-slide-over-5"
+    },
+    {
+      "id": "yahoo-finance-2026-02-16-japan-s-fragile-q4-economic-recovery-poses-early-test-for-ta",
+      "published_at": "2026-02-16T08:02:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/japans-economy-limps-back-scant-020444632.html",
+      "headline": "Japan's fragile Q4 economic recovery poses early test for Takaichi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.057,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "yahoo-finance|2026-02-16|japan-s-fragile-q4-economic-recovery-poses-early-test-for-takaichi"
+    },
+    {
+      "id": "fortune-2026-02-16-top-high-yield-savings-rates-feb-16-2026-up-to-5-00-apy",
+      "published_at": "2026-02-16T12:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/best-savings-account-rates-2-16-2026/",
+      "headline": "Top high-yield savings rates Feb. 16, 2026: Up to 5.00% APY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.34,
+      "severity": 0.435,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "fortune|2026-02-16|top-high-yield-savings-rates-feb-16-2026-up-to-5-00-apy"
+    },
+    {
+      "id": "investing-com-2026-02-16-s-p-500-s-roller-coaster-swings-meet-record-us-debt",
+      "published_at": "2026-02-16T13:33:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/sp-500s-rollercoaster-swings-meet-record-us-debt-200675084",
+      "headline": "S&P 500's Roller-Coaster Swings Meet Record US Debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.108,
+      "severity": 0.477,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "investing-com|2026-02-16|s-p-500-s-roller-coaster-swings-meet-record-us-debt"
+    },
+    {
+      "id": "investing-com-2026-02-16-sector-rotation-intensifies-value-outperforms-growth-in-2026",
+      "published_at": "2026-02-16T14:42:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/sector-rotation-intensifies-value-outperforms-growth-in-2026-market-split-200675093",
+      "headline": "Sector Rotation Intensifies: Value Outperforms Growth in 2026 Market Split",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.103,
+      "severity": 0.376,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "investing-com|2026-02-16|sector-rotation-intensifies-value-outperforms-growth-in-2026-market-split"
+    },
+    {
+      "id": "yahoo-finance-2026-02-16-renew-energy-global-q3-earnings-call-highlights",
+      "published_at": "2026-02-16T15:12:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/renew-energy-global-q3-earnings-151235171.html",
+      "headline": "ReNew Energy Global Q3 Earnings Call Highlights",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "yahoo-finance|2026-02-16|renew-energy-global-q3-earnings-call-highlights"
+    },
+    {
+      "id": "yahoo-finance-2026-02-16-biden-era-doj-threatened-key-witnesses-into-silence-alleges-",
+      "published_at": "2026-02-16T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/biden-era-doj-threatened-key-153133847.html",
+      "headline": "Biden-Era DOJ 'Threatened' Key Witnesses Into Silence, Alleges Sam Bankman-Fried As Jailed Crypto Fraudster Files Request For New FTX Trial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.026,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "yahoo-finance|2026-02-16|biden-era-doj-threatened-key-witnesses-into-silence-alleges-sam-bankman-fried-as"
+    },
+    {
+      "id": "hindu-businessline-2026-02-16-rbi-issues-liberalised-ecb-guidelines-the-hindubusinessline",
+      "published_at": "2026-02-16T15:31:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-issues-liberalised-ecb-guidelines/article70640001.ece",
+      "headline": "RBI issues liberalised ECB guidelines - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.057,
+      "severity": 0.564,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "hindu-businessline|2026-02-16|rbi-issues-liberalised-ecb-guidelines-the-hindubusinessline"
+    },
+    {
+      "id": "globe-and-mail-2026-02-16-trump-committed-to-orban-s-success-in-hungary-rubio-says",
+      "published_at": "2026-02-16T15:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-trump-orban-hungary-rubio-eu/",
+      "headline": "Trump committed to Orban's success in Hungary, Rubio says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "globe-and-mail|2026-02-16|trump-committed-to-orban-s-success-in-hungary-rubio-says"
+    },
+    {
+      "id": "forbes-2026-02-16-all-debt-is-not-created-equal",
+      "published_at": "2026-02-16T16:54:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/forbesbooksauthors/2026/02/16/all-debt-is-not-created-equal/",
+      "headline": "All Debt Is Not Created Equal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.09,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "forbes|2026-02-16|all-debt-is-not-created-equal"
+    },
+    {
+      "id": "morningstar-2026-02-16-nordic-shares-gain-elkem-tops-leaders",
+      "published_at": "2026-02-16T17:21:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202602162562/nordic-shares-gain-elkem-tops-leaders",
+      "headline": "Nordic Shares Gain; Elkem Tops Leaders",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.188,
+      "severity": 0.397,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "morningstar|2026-02-16|nordic-shares-gain-elkem-tops-leaders"
+    },
+    {
+      "id": "forbes-2026-02-16-immigration-policies-are-harming-the-pool-of-apartments",
+      "published_at": "2026-02-16T19:52:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/eriksherman/2026/02/16/immigration-policies-are-harming-the-pool-of-apartments/",
+      "headline": "Immigration Policies Are Harming The Pool Of Apartments",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:35Z",
+      "dedup_key": "forbes|2026-02-16|immigration-policies-are-harming-the-pool-of-apartments"
+    }
+  ]
+}

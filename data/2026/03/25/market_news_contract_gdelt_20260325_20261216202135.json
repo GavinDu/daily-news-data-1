@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:21:35Z",
+    "collection_window_start": "2026-03-25T00:00:00Z",
+    "collection_window_end": "2026-03-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 129 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-03-25-blackrock-boss-larry-fink-oil-at-150-will-trigger-global-rec",
+      "published_at": "2026-03-25T00:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9wqrdkx8ppo",
+      "headline": "BlackRock boss Larry Fink: Oil at $150 will trigger global recession",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.413,
+      "severity": 0.453,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "bbc|2026-03-25|blackrock-boss-larry-fink-oil-at-150-will-trigger-global-recession"
+    },
+    {
+      "id": "cnbc-2026-03-25-gold-price-amid-donald-trump-middle-east-peace-hopes",
+      "published_at": "2026-03-25T02:36:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/25/gold-prices-oil-us-iran-talks-goldman-forecast-trimp-middle-east-inflation.html",
+      "headline": "Gold price amid Donald Trump Middle East peace hopes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.038,
+      "severity": 0.459,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "cnbc|2026-03-25|gold-price-amid-donald-trump-middle-east-peace-hopes"
+    },
+    {
+      "id": "cnbc-2026-03-25-meta-offers-stock-awards-options-for-executives-aggressive-t",
+      "published_at": "2026-03-25T02:44:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/24/meta-offers-stock-awards-options-for-executives-aggressive-timing.html",
+      "headline": "Meta offers stock awards, options for executives, aggressive timing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "META"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.141,
+      "severity": 0.485,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "cnbc|2026-03-25|meta-offers-stock-awards-options-for-executives-aggressive-timing"
+    },
+    {
+      "id": "hindu-businessline-2026-03-25-gold-climbs-more-than-2-on-softer-dollar-easing-expectations",
+      "published_at": "2026-03-25T05:09:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-climbs-more-than-2-on-softer-dollar-easing-expectations-of-higher-rates/article70782713.ece",
+      "headline": "Gold climbs more than 2% on softer dollar, easing expectations of higher rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.05,
+      "severity": 0.462,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "hindu-businessline|2026-03-25|gold-climbs-more-than-2-on-softer-dollar-easing-expectations-of-higher-rates"
+    },
+    {
+      "id": "hindu-businessline-2026-03-25-bpcl-hpcl-ioc-indigo-paint-stocks-gain-as-crude-prices-slide",
+      "published_at": "2026-03-25T05:22:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/bpcl-hpcl-ioc-indigo-paint-stocks-gain-as-crude-prices-slide-below-100-per-barrel/article70782726.ece",
+      "headline": "BPCL, HPCL, IOC, IndiGo & paint stocks gain as crude prices slide below $100 per barrel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.036,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "hindu-businessline|2026-03-25|bpcl-hpcl-ioc-indigo-paint-stocks-gain-as-crude-prices-slide-below-100-per-barre"
+    },
+    {
+      "id": "yahoo-finance-2026-03-25-ftse-100-live-shares-called-higher-as-oil-prices-fall-inflat",
+      "published_at": "2026-03-25T07:40:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-live-shares-called-071600946.html",
+      "headline": "FTSE 100 Live: Shares called higher as oil prices fall, inflation unchanged",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.41,
+      "severity": 0.552,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "yahoo-finance|2026-03-25|ftse-100-live-shares-called-higher-as-oil-prices-fall-inflation-unchanged"
+    },
+    {
+      "id": "yahoo-finance-2026-03-25-stock-market-today-dow-s-p-500-nasdaq-jump-amid-hopes-of-us-",
+      "published_at": "2026-03-25T13:41:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-jump-amid-hopes-of-us-iran-talks-oil-falls-below-100-133140904.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq jump amid hopes of US-Iran talks, oil falls below $100",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.057,
+      "severity": 0.464,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "yahoo-finance|2026-03-25|stock-market-today-dow-s-p-500-nasdaq-jump-amid-hopes-of-us-iran-talks-oil-falls"
+    },
+    {
+      "id": "yahoo-finance-2026-03-25-bitcoin-is-down-around-20-in-2026-here-s-why-things-could-st",
+      "published_at": "2026-03-25T17:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-down-around-20-2026-172000998.html",
+      "headline": "Bitcoin Is Down Around 20% in 2026. Here's Why Things Could Still Get Worse for the Cryptocurrency",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.129,
+      "severity": 0.482,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "yahoo-finance|2026-03-25|bitcoin-is-down-around-20-in-2026-here-s-why-things-could-still-get-worse-for-th"
+    },
+    {
+      "id": "yahoo-finance-2026-03-25-almost-33-of-americans-don-t-have-an-emergency-fund-why-it-m",
+      "published_at": "2026-03-25T17:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/articles/almost-33-americans-don-t-172300916.html",
+      "headline": "Almost 33% of Americans don't have an emergency fund — why it matters and what to do about it",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "yahoo-finance|2026-03-25|almost-33-of-americans-don-t-have-an-emergency-fund-why-it-matters-and-what-to-d"
+    },
+    {
+      "id": "abc-australia-2026-03-25-from-the-gulf-war-of-the-1990s-to-the-2020-pandemic-global-c",
+      "published_at": "2026-03-25T18:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-26/global-crises-generally-follow-predictable-path/106496126",
+      "headline": "From the Gulf War of the 1990s to the 2020 pandemic, global crises generally follow a predictable path",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "abc-australia|2026-03-25|from-the-gulf-war-of-the-1990s-to-the-2020-pandemic-global-crises-generally-foll"
+    },
+    {
+      "id": "abc-australia-2026-03-25-what-we-know-and-don-t-know-about-the-iran-war-negotiations",
+      "published_at": "2026-03-25T18:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-26/what-we-know-about-iran-war-negotiations/106496052",
+      "headline": "What we know and don't know about the Iran war negotiations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.18,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "abc-australia|2026-03-25|what-we-know-and-don-t-know-about-the-iran-war-negotiations"
+    },
+    {
+      "id": "abc-australia-2026-03-25-the-gold-coast-has-transformed-over-50-years-its-growth-deba",
+      "published_at": "2026-03-25T18:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-26/the-gold-coast-has-transformed-over-50-years/106368432",
+      "headline": "The Gold Coast has transformed over 50 years. Its growth debate hasn't",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.329,
+      "severity": 0.532,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "abc-australia|2026-03-25|the-gold-coast-has-transformed-over-50-years-its-growth-debate-hasn-t"
+    },
+    {
+      "id": "abc-australia-2026-03-25-iran-reviews-ceasefire-plan-as-gulf-states-say-middle-east-w",
+      "published_at": "2026-03-25T18:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-26/iran-rejects-ceasefire-plan-as-un-orders-a-stop-to-war-crimes-/106496228",
+      "headline": "Iran reviews ceasefire plan as Gulf states say Middle East war poses 'existential threat'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "abc-australia|2026-03-25|iran-reviews-ceasefire-plan-as-gulf-states-say-middle-east-war-poses-existential"
+    },
+    {
+      "id": "fortune-2026-03-25-don-t-leave-the-remote-work-guru-who-nailed-the-labor-market",
+      "published_at": "2026-03-25T19:22:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/25/remote-work-guru-nicholas-bloom-great-resignation-layoffs-frozen-labor-market-economy/",
+      "headline": "'Don't leave': the remote work guru who nailed the labor market during the Great Resignation offers job advice for 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.191,
+      "severity": 0.398,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "fortune|2026-03-25|don-t-leave-the-remote-work-guru-who-nailed-the-labor-market-during-the-great-re"
+    },
+    {
+      "id": "seeking-alpha-2026-03-25-worthington-signals-continued-market-share-gains-and-expansi",
+      "published_at": "2026-03-25T21:26:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4568959-worthington-signals-continued-market-share-gains-and-expansion-in-data-center-solutions-amid",
+      "headline": "Worthington signals continued market share gains and expansion in data center solutions amid 24% revenue growth (NYSE:WOR)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "WOR"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.25,
+      "severity": 0.512,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:21:35Z",
+      "dedup_key": "seeking-alpha|2026-03-25|worthington-signals-continued-market-share-gains-and-expansion-in-data-center-so"
+    }
+  ]
+}

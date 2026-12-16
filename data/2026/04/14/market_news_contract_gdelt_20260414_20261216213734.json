@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:37:34Z",
+    "collection_window_start": "2026-04-14T00:00:00Z",
+    "collection_window_end": "2026-04-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 150 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-04-14-under-pressure-tracking-the-pain-in-g7-government-debt",
+      "published_at": "2026-04-14T07:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/under-pressure-tracking-pain-g7-072738511.html",
+      "headline": "Under pressure: Tracking the pain in G7 government debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.489,
+      "severity": 0.472,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "yahoo-finance|2026-04-14|under-pressure-tracking-the-pain-in-g7-government-debt"
+    },
+    {
+      "id": "benzinga-2026-04-14-stock-market-today-dow-jones-s-p-500-futures-rise-as-jd-vanc",
+      "published_at": "2026-04-14T09:12:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/04/51797128/stock-market-today-dow-jones-sp-500-futures-rise-as-jd-vance-touts-good-deal-if-iran-meets-us-red-lines-sana-chevron-in-focus",
+      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Rise As JD Vance Touts 'Good Deal' If Iran Meets US 'Red L",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.514,
+      "severity": 0.579,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "benzinga|2026-04-14|stock-market-today-dow-jones-s-p-500-futures-rise-as-jd-vance-touts-good-deal-if"
+    },
+    {
+      "id": "benzinga-2026-04-14-gita-gopinath-calls-out-terribly-flawed-trade-deficit-views-",
+      "published_at": "2026-04-14T11:30:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/economic-data/26/04/51799338/gita-gopinath-calls-out-terribly-flawed-trade-deficit-views-says-blaming-it-on-dollar-is-dead-wrong",
+      "headline": "Gita Gopinath Calls Out 'Terribly Flawed' Trade Deficit Views, Says Blaming It On Dollar Is 'Dead Wrong'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.387,
+      "severity": 0.447,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "benzinga|2026-04-14|gita-gopinath-calls-out-terribly-flawed-trade-deficit-views-says-blaming-it-on-d"
+    },
+    {
+      "id": "benzinga-2026-04-14-war-oil-chaos-still-stocks-climb-jim-cramer-explains-why-sta",
+      "published_at": "2026-04-14T11:44:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/04/51799732/war-oil-chaos-still-stocks-climb-jim-cramer-explains-why",
+      "headline": "War, Oil, Chaos—Still Stocks Climb. Jim Cramer Explains Why - State Street SPDR S&P 500 ETF Trust (ARCA:S",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.112,
+      "severity": 0.478,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "benzinga|2026-04-14|war-oil-chaos-still-stocks-climb-jim-cramer-explains-why-state-street-spdr-s-p-5"
+    },
+    {
+      "id": "yahoo-finance-2026-04-14-what-3-1-million-really-looks-like-when-one-spouse-wants-to-",
+      "published_at": "2026-04-14T13:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/3-1-million-really-looks-132147682.html",
+      "headline": "What $3.1 Million Really Looks Like When One Spouse Wants to Travel and One Wants to Keep Working",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.041,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "yahoo-finance|2026-04-14|what-3-1-million-really-looks-like-when-one-spouse-wants-to-travel-and-one-wants"
+    },
+    {
+      "id": "hindu-businessline-2026-04-14-iran-war-a-test-for-india-s-economic-resilience-the-hindubus",
+      "published_at": "2026-04-14T13:32:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/iran-war-a-test-for-indias-economic-resilience/article70861438.ece",
+      "headline": "Iran war, a test for India's economic resilience - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "hindu-businessline|2026-04-14|iran-war-a-test-for-india-s-economic-resilience-the-hindubusinessline"
+    },
+    {
+      "id": "cnbc-2026-04-14-iran-war-oil-surge-failing-mag-7-trade-how-to-navigate-the-v",
+      "published_at": "2026-04-14T13:49:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/14/iran-war-oil-surge-failing-mag-7-trade-how-to-navigate-the-volatility-at-pro-live.html",
+      "headline": "Iran war, oil surge, failing 'Mag 7' trade — How to navigate the volatility at PRO Live",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.325,
+      "severity": 0.431,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "cnbc|2026-04-14|iran-war-oil-surge-failing-mag-7-trade-how-to-navigate-the-volatility-at-pro-liv"
+    },
+    {
+      "id": "globe-and-mail-2026-04-14-u-s-fed-nominee-kevin-warsh-s-holdings-include-spacex-polyma",
+      "published_at": "2026-04-14T14:12:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-us-fed-kevin-warsh-holdings-spacex-polymarket-crypto-ai/",
+      "headline": "U.S. Fed nominee Kevin Warsh's holdings include SpaceX, Polymarket and dozens of futuristic firms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.083,
+      "severity": 0.571,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "globe-and-mail|2026-04-14|u-s-fed-nominee-kevin-warsh-s-holdings-include-spacex-polymarket-and-dozens-of-f"
+    },
+    {
+      "id": "business-insider-2026-04-14-stock-market-outlook-how-much-pain-trump-will-tolerate-befor",
+      "published_at": "2026-04-14T15:14:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-iran-war-trump-bond-yields-oil-prices-2026-4",
+      "headline": "Stock Market Outlook: How Much Pain Trump Will Tolerate Before Iran War Pivot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.172,
+      "severity": 0.393,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "business-insider|2026-04-14|stock-market-outlook-how-much-pain-trump-will-tolerate-before-iran-war-pivot"
+    },
+    {
+      "id": "cnbc-2026-04-14-we-re-downgrading-wells-fargo-after-back-to-back-quarters-of",
+      "published_at": "2026-04-14T18:17:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/14/were-downgrading-wells-fargo-after-back-to-back-quarters-of-disappointment.html",
+      "headline": "We're downgrading Wells Fargo after back-to-back quarters of disappointment",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.012,
+      "severity": 0.353,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "cnbc|2026-04-14|we-re-downgrading-wells-fargo-after-back-to-back-quarters-of-disappointment"
+    },
+    {
+      "id": "cnbc-2026-04-14-chips-are-emerging-as-market-leaders-once-again-where-the-ch",
+      "published_at": "2026-04-14T18:49:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/14/chips-are-emerging-as-market-leaders-once-again-where-the-charts-signal-they-are-going.html",
+      "headline": "Chips are emerging as market leaders once again. Where the charts signal they are going",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.017,
+      "severity": 0.354,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "cnbc|2026-04-14|chips-are-emerging-as-market-leaders-once-again-where-the-charts-signal-they-are"
+    },
+    {
+      "id": "al-jazeera-2026-04-14-fed-nominee-warsh-s-financial-disclosures-point-to-assets-we",
+      "published_at": "2026-04-14T19:00:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/4/14/fed-nominee-warshs-financial-disclosures-point-to-assets-well-over-100m",
+      "headline": "Fed nominee Warsh's financial disclosures point to assets well over $100m | Business and Economy News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.016,
+      "severity": 0.554,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "al-jazeera|2026-04-14|fed-nominee-warsh-s-financial-disclosures-point-to-assets-well-over-100m-busines"
+    },
+    {
+      "id": "cnbc-2026-04-14-stocks-keep-the-rally-going-and-oil-tumbles-here-s-why-we-ha",
+      "published_at": "2026-04-14T19:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/14/stocks-keep-the-rally-going-and-oil-tumbles-heres-why-we-have-some-trepidation-.html",
+      "headline": "Stocks keep the rally going and oil tumbles. Here's why we have some trepidation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.21,
+      "severity": 0.402,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "cnbc|2026-04-14|stocks-keep-the-rally-going-and-oil-tumbles-here-s-why-we-have-some-trepidation"
+    },
+    {
+      "id": "yahoo-finance-2026-04-14-treasury-s-bessent-sends-a-clear-message-to-the-fed-on-rates",
+      "published_at": "2026-04-14T19:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/treasurys-bessent-sends-clear-message-193449744.html",
+      "headline": "Treasury's Bessent Sends A Clear Message To The Fed On Rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.204,
+      "severity": 0.601,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "yahoo-finance|2026-04-14|treasury-s-bessent-sends-a-clear-message-to-the-fed-on-rates"
+    },
+    {
+      "id": "yahoo-finance-2026-04-14-oil-shock-2-0-inflation-back-rate-cuts-fading",
+      "published_at": "2026-04-14T21:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/oil-shock-2-0-inflation-212016199.html",
+      "headline": "Oil shock 2.0: Inflation back, rate cuts fading",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.228,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:34Z",
+      "dedup_key": "yahoo-finance|2026-04-14|oil-shock-2-0-inflation-back-rate-cuts-fading"
+    }
+  ]
+}

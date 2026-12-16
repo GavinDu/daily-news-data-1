@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:00:53Z",
+    "collection_window_start": "2026-07-23T00:00:00Z",
+    "collection_window_end": "2026-07-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 128 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-07-23-rpm-rpm-q4-2026-earnings-call-transcript",
+      "published_at": "2026-07-23T01:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rpm-rpm-q4-2026-earnings-011510646.html",
+      "headline": "RPM (RPM) Q4 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.075,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "yahoo-finance|2026-07-23|rpm-rpm-q4-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-07-23-donald-trump-s-iran-blockade-announcement-sent-oil-prices-su",
+      "published_at": "2026-07-23T02:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/22/donald-trumps-iran-blockade-announcement-sent-oil/",
+      "headline": "Donald Trump's Iran Blockade Announcement Sent Oil Prices Surging and the Dow Falling",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.009,
+      "severity": 0.452,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "motley-fool|2026-07-23|donald-trump-s-iran-blockade-announcement-sent-oil-prices-surging-and-the-dow-fa"
+    },
+    {
+      "id": "cnbc-2026-07-23-chip-firm-priced-as-most-valuable-china-firm-pre-ipo-on-cryp",
+      "published_at": "2026-07-23T03:28:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/23/chip-firm-priced-as-most-valuable-china-firm-pre-ipo-on-crypto-site.html",
+      "headline": "Chip firm priced as most valuable China firm pre-IPO on crypto site",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "cnbc|2026-07-23|chip-firm-priced-as-most-valuable-china-firm-pre-ipo-on-crypto-site"
+    },
+    {
+      "id": "yahoo-finance-2026-07-23-asian-shares-are-mostly-higher-and-mideast-tensions-push-bre",
+      "published_at": "2026-07-23T05:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mostly-higher-mideast-052537242.html",
+      "headline": "Asian shares are mostly higher and Mideast tensions push Brent crude past $96",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.061,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "yahoo-finance|2026-07-23|asian-shares-are-mostly-higher-and-mideast-tensions-push-brent-crude-past-96"
+    },
+    {
+      "id": "hindu-businessline-2026-07-23-indigo-grants-1-13-lakh-stock-options-at-face-value-amid-sto",
+      "published_at": "2026-07-23T07:05:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/indigo-grants-113-lakh-stock-options-at-face-value-amid-stock-slide/article71256798.ece",
+      "headline": "IndiGo grants 1.13 lakh stock options at face value amid stock slide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "hindu-businessline|2026-07-23|indigo-grants-1-13-lakh-stock-options-at-face-value-amid-stock-slide"
+    },
+    {
+      "id": "hindu-businessline-2026-07-23-indusind-bank-shares-fall-over-6-despite-72-jump-in-q1-profi",
+      "published_at": "2026-07-23T07:23:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/indusind-bank-shares-fall-over-6-despite-72-jump-in-q1-profit-brokerages-divided/article71256855.ece",
+      "headline": "IndusInd Bank shares fall over 6% despite 72% jump in Q1 profit, brokerages divided",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.366,
+      "severity": 0.442,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "hindu-businessline|2026-07-23|indusind-bank-shares-fall-over-6-despite-72-jump-in-q1-profit-brokerages-divided"
+    },
+    {
+      "id": "forbes-2026-07-23-what-job-security-looks-like-today-and-which-careers-offer-i",
+      "published_at": "2026-07-23T10:30:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/cherylrobinson/article/job-security/",
+      "headline": "What Job Security Looks Like Today — And Which Careers Offer It",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "forbes|2026-07-23|what-job-security-looks-like-today-and-which-careers-offer-it"
+    },
+    {
+      "id": "forbes-2026-07-23-refining-stocks-soar-as-crack-spread-hits-record-high-in-202",
+      "published_at": "2026-07-23T12:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/garthfriesen/2026/07/23/refining-stocks-soar-as-crack-spread-hits-record-high-in-2026/",
+      "headline": "Refining Stocks Soar As Crack Spread Hits Record High In 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.379,
+      "severity": 0.445,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "forbes|2026-07-23|refining-stocks-soar-as-crack-spread-hits-record-high-in-2026"
+    },
+    {
+      "id": "forbes-2026-07-23-china-s-japanification-nightmare-isn-t-quite-over",
+      "published_at": "2026-07-23T12:34:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/williampesek/2026/07/23/chinas-japanification-nightmare-isnt-quite-over/",
+      "headline": "China's 'Japanification' Nightmare Isn't Quite Over",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.266,
+      "severity": 0.416,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "forbes|2026-07-23|china-s-japanification-nightmare-isn-t-quite-over"
+    },
+    {
+      "id": "arab-news-2026-07-23-uk-maintained-trade-deal-with-israel-despite-impact-assessme",
+      "published_at": "2026-07-23T13:02:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2652019/middle-east",
+      "headline": "UK maintained trade deal with Israel despite impact assessment",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.142,
+      "severity": 0.385,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "arab-news|2026-07-23|uk-maintained-trade-deal-with-israel-despite-impact-assessment"
+    },
+    {
+      "id": "business-insider-2026-07-23-oil-price-hits-100-and-bond-yields-spike-on-spiraling-us-ira",
+      "published_at": "2026-07-23T14:28:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/oil-prices-bond-yields-stock-market-today-inflation-iran-war-2026-7",
+      "headline": "Oil Price Hits $100 and Bond Yields Spike on Spiraling US-Iran War Tensions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.148,
+      "severity": 0.387,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "business-insider|2026-07-23|oil-price-hits-100-and-bond-yields-spike-on-spiraling-us-iran-war-tensions"
+    },
+    {
+      "id": "cnbc-2026-07-23-401-k-loan-vs-debt-settlement-which-is-better-for-credit-car",
+      "published_at": "2026-07-23T15:23:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/401k-loan-vs-debt-settlement-which-is-better-for-credit-card-debt/",
+      "headline": "401(k) Loan vs. Debt Settlement: Which Is Better for Credit Card Debt?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.261,
+      "severity": 0.415,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "cnbc|2026-07-23|401-k-loan-vs-debt-settlement-which-is-better-for-credit-card-debt"
+    },
+    {
+      "id": "yahoo-finance-2026-07-23-oil-prices-hit-100-for-the-first-time-since-may",
+      "published_at": "2026-07-23T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-hit-100-first-135600066.html",
+      "headline": "Oil prices hit $100 for the first time since May",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.171,
+      "severity": 0.493,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "yahoo-finance|2026-07-23|oil-prices-hit-100-for-the-first-time-since-may"
+    },
+    {
+      "id": "yahoo-finance-2026-07-23-wall-st-falls-as-tech-earnings-spark-ai-spending-worries-oil",
+      "published_at": "2026-07-23T16:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-ease-big-111336570.html",
+      "headline": "Wall St falls as tech earnings spark AI spending worries; oil hits $100",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.14,
+      "severity": 0.385,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "yahoo-finance|2026-07-23|wall-st-falls-as-tech-earnings-spark-ai-spending-worries-oil-hits-100"
+    },
+    {
+      "id": "abc-australia-2026-07-23-small-businesses-shop-around-for-more-credit-as-economic-pre",
+      "published_at": "2026-07-23T18:58:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-24/small-business-credit-economic-pressures-mount/106938926",
+      "headline": "Small businesses shop around for more credit as economic pressures mount",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.08,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:00:53Z",
+      "dedup_key": "abc-australia|2026-07-23|small-businesses-shop-around-for-more-credit-as-economic-pressures-mount"
+    }
+  ]
+}

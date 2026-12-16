@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:19:13Z",
+    "collection_window_start": "2026-03-17T00:00:00Z",
+    "collection_window_end": "2026-03-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 118 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-03-17-oil-shock-s-impact-on-india-s-bop-the-hindubusinessline",
+      "published_at": "2026-03-17T00:45:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/oil-shocks-impact-on-indias-bop/article70750851.ece",
+      "headline": "Oil shock's impact on India's BoP - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.235,
+      "severity": 0.409,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "hindu-businessline|2026-03-17|oil-shock-s-impact-on-india-s-bop-the-hindubusinessline"
+    },
+    {
+      "id": "hindu-businessline-2026-03-17-stock-market-live-updates-mar-17-markets-to-open-flat-to-pos",
+      "published_at": "2026-03-17T01:19:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-market-live-updates-march-17-2026/article70749721.ece",
+      "headline": "Stock Market Live Updates Mar 17: Markets to open flat to positive amid mixed global cues",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "hindu-businessline|2026-03-17|stock-market-live-updates-mar-17-markets-to-open-flat-to-positive-amid-mixed-glo"
+    },
+    {
+      "id": "cnbc-2026-03-17-australia-central-bank-raises-rates-to-a-near-1-year-high-as",
+      "published_at": "2026-03-17T03:34:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/17/australia-central-bank-interest-rates-rise.html",
+      "headline": "Australia central bank raises rates to a near 1-year high as inflation stays elevated",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.083,
+      "severity": 0.371,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "cnbc|2026-03-17|australia-central-bank-raises-rates-to-a-near-1-year-high-as-inflation-stays-ele"
+    },
+    {
+      "id": "nikkei-2026-03-17-australian-central-bank-hikes-rates-amid-geopolitical-uncert",
+      "published_at": "2026-03-17T04:37:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/australian-central-bank-hikes-rates-amid-geopolitical-uncertainty",
+      "headline": "Australian central bank hikes rates amid geopolitical uncertainty",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.278,
+      "severity": 0.419,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "nikkei|2026-03-17|australian-central-bank-hikes-rates-amid-geopolitical-uncertainty"
+    },
+    {
+      "id": "yahoo-finance-2026-03-17-can-the-grids-package-free-the-eu-from-its-energy-dependence",
+      "published_at": "2026-03-17T06:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/grids-package-free-eu-energy-063120876.html",
+      "headline": "Can the Grids Package free the EU from its energy dependence?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "yahoo-finance|2026-03-17|can-the-grids-package-free-the-eu-from-its-energy-dependence"
+    },
+    {
+      "id": "motley-fool-2026-03-17-the-top-2-retail-stocks-to-buy-right-now",
+      "published_at": "2026-03-17T06:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/17/the-top-2-retail-stocks-to-buy-right-now/?source=iedfolrf0000001",
+      "headline": "The Top 2 Retail Stocks to Buy Right Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.089,
+      "severity": 0.372,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "motley-fool|2026-03-17|the-top-2-retail-stocks-to-buy-right-now"
+    },
+    {
+      "id": "motley-fool-2026-03-17-stagflation-is-starting-to-rear-its-ugly-head-but-investors-",
+      "published_at": "2026-03-17T07:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/17/stagflation-starting-investors-dont-need-to-panic/?source=iedfolrf0000001",
+      "headline": "Stagflation Is Starting to Rear Its Ugly Head. But Investors Don't Need to Panic Just Yet.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.28,
+      "severity": 0.42,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "motley-fool|2026-03-17|stagflation-is-starting-to-rear-its-ugly-head-but-investors-don-t-need-to-panic"
+    },
+    {
+      "id": "abc-australia-2026-03-17-shadow-treasurer-says-rate-rise-devastating-abc-news-top-sto",
+      "published_at": "2026-03-17T07:54:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-17/latest-news-just-in-interest-rate-iran-cyclone-narelle/106466086",
+      "headline": "Shadow Treasurer says rate rise 'devastating' | ABC News Top Stories",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.105,
+      "severity": 0.376,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "abc-australia|2026-03-17|shadow-treasurer-says-rate-rise-devastating-abc-news-top-stories"
+    },
+    {
+      "id": "forbes-2026-03-17-the-ecb-is-writing-the-rules-for-a-market-it-plans-to-enter",
+      "published_at": "2026-03-17T09:25:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/jonegilsson/2026/03/17/the-ecb-is-writing-the-rules-for-a-market-it-plans-to-enter/",
+      "headline": "The ECB Is Writing The Rules For A Market It Plans To Enter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.041,
+      "severity": 0.56,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "forbes|2026-03-17|the-ecb-is-writing-the-rules-for-a-market-it-plans-to-enter"
+    },
+    {
+      "id": "yahoo-finance-2026-03-17-how-will-tesla-sales-tsla-stock-be-impacted-by-crude-oil-pri",
+      "published_at": "2026-03-17T13:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/tesla-sales-tsla-stock-impacted-133059109.html",
+      "headline": "How Will Tesla Sales, TSLA Stock Be Impacted By Crude Oil Prices Due To Iran War? Gary Black Says Lays Down The Math",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.269,
+      "severity": 0.517,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "yahoo-finance|2026-03-17|how-will-tesla-sales-tsla-stock-be-impacted-by-crude-oil-prices-due-to-iran-war"
+    },
+    {
+      "id": "yahoo-finance-2026-03-17-stock-market-today-dow-s-p-500-nasdaq-rise-as-oil-tops-100-a",
+      "published_at": "2026-03-17T13:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rise-as-oil-tops-100-again-fed-meeting-kicks-off-133532286.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq rise as oil tops $100 again, Fed meeting kicks off",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.054,
+      "severity": 0.663,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "yahoo-finance|2026-03-17|stock-market-today-dow-s-p-500-nasdaq-rise-as-oil-tops-100-again-fed-meeting-kic"
+    },
+    {
+      "id": "fortune-2026-03-17-stocks-haven-t-hit-bottom-yet-says-the-analyst-who-called-a-",
+      "published_at": "2026-03-17T18:47:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/17/morgan-stanley-mike-wilson-stock-market-correction-rolling-recession/",
+      "headline": "Stocks haven't hit bottom yet, says the analyst who called a 'rolling recession' when everyone else saw a boom",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.537,
+      "severity": 0.484,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "fortune|2026-03-17|stocks-haven-t-hit-bottom-yet-says-the-analyst-who-called-a-rolling-recession-wh"
+    },
+    {
+      "id": "forbes-2026-03-17-iran-war-knowing-the-energy-impacts-a-necessary-q-a",
+      "published_at": "2026-03-17T21:17:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/scottmontgomery/2026/03/17/iran-warknowing-the-energy-impacts-a-necessary-qa/",
+      "headline": "Iran War - Knowing The Energy Impacts, A Necessary Q&A",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.118,
+      "severity": 0.379,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "forbes|2026-03-17|iran-war-knowing-the-energy-impacts-a-necessary-q-a"
+    },
+    {
+      "id": "forbes-2026-03-17-filing-for-a-tax-return-extension-don-t-make-this-common-mis",
+      "published_at": "2026-03-17T21:19:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/kellyphillipserb/2026/03/17/filing-for-a-tax-return-extension-dont-make-this-common-mistake/",
+      "headline": "Filing For A Tax Return Extension? Don't Make This Common Mistake",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.267,
+      "severity": 0.417,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "forbes|2026-03-17|filing-for-a-tax-return-extension-don-t-make-this-common-mistake"
+    },
+    {
+      "id": "yahoo-finance-2026-03-17-bitcoin-at-73-000-is-no-reason-to-get-excited-analyst-warns-",
+      "published_at": "2026-03-17T21:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bitcoin-73-000-no-reason-213030812.html",
+      "headline": "Bitcoin At $73,000 Is No Reason To Get Excited, Analyst Warns—Here's Why",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.17,
+      "severity": 0.492,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:13Z",
+      "dedup_key": "yahoo-finance|2026-03-17|bitcoin-at-73-000-is-no-reason-to-get-excited-analyst-warns-here-s-why"
+    }
+  ]
+}

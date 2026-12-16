@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:05:26Z",
+    "collection_window_start": "2026-02-03T00:00:00Z",
+    "collection_window_end": "2026-02-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 191 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-02-03-india-us-trade-deal-gets-industry-backing-boosts-market-sent",
+      "published_at": "2026-02-03T00:58:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/industry-market-experts-laud-india-us-trade-deal-as-win-win/article70585848.ece",
+      "headline": "India-US trade deal gets industry backing, boosts market sentiment",
+      "summary": "we have both the father and mother of all trade deals! Congratulations Prime Minister! India is unstoppable under your leadership!!#8918|371|| at a much higher level",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.497,
+      "severity": 0.474,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "hindu-businessline|2026-02-03|india-us-trade-deal-gets-industry-backing-boosts-market-sentiment"
+    },
+    {
+      "id": "cointelegraph-2026-02-03-ism-manufacturing-pmi-rise-is-bullish-for-bitcoin",
+      "published_at": "2026-02-03T01:05:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/ism-manufacturing-pmi-rise-bullish-bitcoin",
+      "headline": "ISM Manufacturing PMI Rise is Bullish For Bitcoin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.221,
+      "severity": 0.505,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "cointelegraph|2026-02-03|ism-manufacturing-pmi-rise-is-bullish-for-bitcoin"
+    },
+    {
+      "id": "mint-2026-02-03-mint-quick-edit-government-bond-yields-shot-up-after-india-u",
+      "published_at": "2026-02-03T01:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/bonds/mint-quick-edit-government-bond-yields-india-unveiled-budget-foreign-investors-debt-11770042635928.html",
+      "headline": "Mint Quick Edit | Government bond yields shot up after India unveiled its budget: How much of a worry is this?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.195,
+      "severity": 0.399,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "mint|2026-02-03|mint-quick-edit-government-bond-yields-shot-up-after-india-unveiled-its-budget-h"
+    },
+    {
+      "id": "mint-2026-02-03-india-us-trade-deal-tariff-cut-to-18-russian-oil-claims-500-",
+      "published_at": "2026-02-03T01:49:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/news/world/indiaus-trade-deal-18-per-cent-tariff-russian-oil-claims-500-billion-us-goods-push-key-things-to-know-explained-11770081617101.html",
+      "headline": "India–US Trade Deal: Tariff cut to 18%, Russian oil claims, $500 billion US goods push – Key points explained",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "mint|2026-02-03|india-us-trade-deal-tariff-cut-to-18-russian-oil-claims-500-billion-us-goods-pus"
+    },
+    {
+      "id": "yahoo-finance-2026-02-03-federal-reserve-official-blasts-latest-interest-rate-pause",
+      "published_at": "2026-02-03T03:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/federal-official-blasts-latest-interest-033300195.html",
+      "headline": "Federal Reserve official blasts latest interest-rate pause",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.1,
+      "severity": 0.575,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "yahoo-finance|2026-02-03|federal-reserve-official-blasts-latest-interest-rate-pause"
+    },
+    {
+      "id": "al-jazeera-2026-02-03-jobs-cash-loans-can-bangladesh-s-parties-deliver-on-election",
+      "published_at": "2026-02-03T05:31:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/features/2026/2/3/jobs-cash-loans-can-bangladeshs-parties-deliver-on-election-promises",
+      "headline": "Jobs, cash, loans: Can Bangladesh's parties deliver on election promises? | Bangladesh Election 2026",
+      "summary": "which is why the investment rate is at a standstill#5111|43||in health",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.012,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "al-jazeera|2026-02-03|jobs-cash-loans-can-bangladesh-s-parties-deliver-on-election-promises-bangladesh"
+    },
+    {
+      "id": "cnbc-2026-02-03-treasury-yields-hold-steady-as-investors-weigh-u-s-india-tra",
+      "published_at": "2026-02-03T08:53:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/03/treasury-yields-jobs-india-trade-deal.html",
+      "headline": "Treasury yields hold steady as investors weigh U.S.-India trade deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.373,
+      "severity": 0.643,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "cnbc|2026-02-03|treasury-yields-hold-steady-as-investors-weigh-u-s-india-trade-deal"
+    },
+    {
+      "id": "seeking-alpha-2026-02-03-paypal-stock-sinks-after-q4-earnings-guidance-disappoint-ceo",
+      "published_at": "2026-02-03T12:51:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4546116-paypal-stock-sinks-after-q4-earnings-guidance-disappoint-ceo-exits",
+      "headline": "PayPal stock sinks after Q4 earnings, guidance disappoint; CEO exits (PYPL:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.283,
+      "severity": 0.521,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "seeking-alpha|2026-02-03|paypal-stock-sinks-after-q4-earnings-guidance-disappoint-ceo-exits-pypl-nasdaq"
+    },
+    {
+      "id": "hindu-businessline-2026-02-03-gold-silver-rebound-sharply-on-bargain-hunting-after-histori",
+      "published_at": "2026-02-03T13:08:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-silver-rebound-sharply-on-bargain-hunting-after-historic-selloff/article70587488.ece",
+      "headline": "Gold, Silver rebound sharply on bargain hunting after historic selloff",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.109,
+      "severity": 0.477,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "hindu-businessline|2026-02-03|gold-silver-rebound-sharply-on-bargain-hunting-after-historic-selloff"
+    },
+    {
+      "id": "yahoo-finance-2026-02-03-davita-dva-q4-2025-earnings-call-transcript",
+      "published_at": "2026-02-03T13:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/davita-dva-q4-2025-earnings-132343677.html",
+      "headline": "DaVita (DVA) Q4 2025 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "yahoo-finance|2026-02-03|davita-dva-q4-2025-earnings-call-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-02-03-how-a-weaker-u-s-dollar-might-impact-your-wallet",
+      "published_at": "2026-02-03T15:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/how-a-weaker-us-dollar-might-impact-your-wallet-151447124.html",
+      "headline": "How a weaker U.S. dollar might impact your wallet",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.087,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "yahoo-finance|2026-02-03|how-a-weaker-u-s-dollar-might-impact-your-wallet"
+    },
+    {
+      "id": "coindesk-2026-02-03-bitcoin-price-news-btc-is-falling-again-while-gold-and-silve",
+      "published_at": "2026-02-03T15:34:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/02/03/bitcoin-bounce-fails-with-price-falling-back-below-usd77-000-while-precious-metals-renew-surge",
+      "headline": "Bitcoin price news: BTC is falling again while gold and silver bull markets resume",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.048,
+      "severity": 0.462,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "coindesk|2026-02-03|bitcoin-price-news-btc-is-falling-again-while-gold-and-silver-bull-markets-resum"
+    },
+    {
+      "id": "cnbc-2026-02-03-novo-nordisk-stock-tumbles-after-fy-earnings-sales-forecast",
+      "published_at": "2026-02-03T16:57:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/03/novo-nordisk-2025-earnings-wegovy-ozempic.html",
+      "headline": "Novo Nordisk stock tumbles after FY earnings, sales forecast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.16,
+      "severity": 0.39,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "cnbc|2026-02-03|novo-nordisk-stock-tumbles-after-fy-earnings-sales-forecast"
+    },
+    {
+      "id": "coindesk-2026-02-03-bitcoin-price-news-btc-falls-back-to-75-000-as-nasdaq-sinks-",
+      "published_at": "2026-02-03T17:53:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/02/03/bitcoin-nears-weekend-low-of-usd74-600-as-stock-selloff-adds-to-crypto-s-woes",
+      "headline": "Bitcoin price news: BTC falls back to $75,000 as Nasdaq sinks 2%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.119,
+      "severity": 0.48,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "coindesk|2026-02-03|bitcoin-price-news-btc-falls-back-to-75-000-as-nasdaq-sinks-2"
+    },
+    {
+      "id": "yahoo-finance-2026-02-03-here-s-why-mastercard-stock-is-still-a-buy-despite-cap-and-c",
+      "published_at": "2026-02-03T21:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/heres-why-mastercard-stock-still-213500947.html",
+      "headline": "Here's Why Mastercard Stock Is Still a Buy Despite Cap and Competition Headwinds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.147,
+      "severity": 0.387,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:26Z",
+      "dedup_key": "yahoo-finance|2026-02-03|here-s-why-mastercard-stock-is-still-a-buy-despite-cap-and-competition-headwinds"
+    }
+  ]
+}

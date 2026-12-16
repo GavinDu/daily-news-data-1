@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:06:58Z",
+    "collection_window_start": "2026-08-20T00:00:00Z",
+    "collection_window_end": "2026-08-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 96 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-08-20-the-case-for-tax-free-annuities-the-hindubusinessline",
+      "published_at": "2026-08-20T00:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/the-case-for-tax-free-annuities/article71365022.ece",
+      "headline": "The case for tax-free annuities - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.218,
+      "severity": 0.404,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "hindu-businessline|2026-08-20|the-case-for-tax-free-annuities-the-hindubusinessline"
+    },
+    {
+      "id": "hindu-businessline-2026-08-20-stock-market-today-live-18-stocks-including-bse-lic-hdfc-ban",
+      "published_at": "2026-08-20T01:01:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-20th-august-2026/article71365156.ece",
+      "headline": "Stock Market Today Live: 18 stocks including BSE, LIC, HDFC Bank, Aditya Infotech, Ramco Systems, Titagarh Rail will be in focus today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.018,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "hindu-businessline|2026-08-20|stock-market-today-live-18-stocks-including-bse-lic-hdfc-bank-aditya-infotech-ra"
+    },
+    {
+      "id": "cnbc-2026-08-20-sk-hynix-s-south-korean-shares-surge-over-12-on-stock-buybac",
+      "published_at": "2026-08-20T03:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/20/sk-hynixs-south-korean-shares-surge-stock-buyback-.html",
+      "headline": "SK Hynix's South Korean shares surge over 12% on stock buyback",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.23,
+      "severity": 0.407,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "cnbc|2026-08-20|sk-hynix-s-south-korean-shares-surge-over-12-on-stock-buyback"
+    },
+    {
+      "id": "morningstar-2026-08-20-dow-jones-top-markets-headlines-at-7-pm-et-u-s-to-buy-back-m",
+      "published_at": "2026-08-20T04:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026081910535/dow-jones-top-markets-headlines-at-7-pm-et-us-to-buy-back-more-longer-term-bonds-us",
+      "headline": "Dow Jones Top Markets Headlines at 7 PM ET: U.S. to Buy Back More Longer-Term Bonds | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.077,
+      "severity": 0.469,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "morningstar|2026-08-20|dow-jones-top-markets-headlines-at-7-pm-et-u-s-to-buy-back-more-longer-term-bond"
+    },
+    {
+      "id": "cnbc-2026-08-20-bond-yields-edge-higher-as-traders-digest-treasury-debt-buyb",
+      "published_at": "2026-08-20T08:57:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/20/bond-yields-edge-higher-as-traders-digest-treasury-debt-buyback-plan.html",
+      "headline": "Bond yields edge higher as traders digest Treasury debt buyback plan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.099,
+      "severity": 0.575,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "cnbc|2026-08-20|bond-yields-edge-higher-as-traders-digest-treasury-debt-buyback-plan"
+    },
+    {
+      "id": "fortune-2026-08-20-top-high-yield-savings-rates-aug-20-2026-up-to-4-50-apy",
+      "published_at": "2026-08-20T10:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/best-savings-account-rates-8-20-2026/",
+      "headline": "Top high-yield savings rates Aug. 20, 2026: Up to 4.50% APY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.269,
+      "severity": 0.417,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "fortune|2026-08-20|top-high-yield-savings-rates-aug-20-2026-up-to-4-50-apy"
+    },
+    {
+      "id": "globe-and-mail-2026-08-20-u-s-treasury-buyback-limits-bond-market-pain-but-relief-may-",
+      "published_at": "2026-08-20T10:13:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-us-treasury-buyback-limits-bond-market-pain-but-relief-may-be-brief/",
+      "headline": "U.S. Treasury buyback limits bond market pain, but relief may be brief",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.075,
+      "severity": 0.569,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "globe-and-mail|2026-08-20|u-s-treasury-buyback-limits-bond-market-pain-but-relief-may-be-brief"
+    },
+    {
+      "id": "globe-and-mail-2026-08-20-business-brief-trade-talks-and-the-bond-pickle",
+      "published_at": "2026-08-20T10:20:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-business-brief-trade-talks-and-the-bond-pickle/",
+      "headline": "Business Brief: Trade talks and the bond pickle",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "globe-and-mail|2026-08-20|business-brief-trade-talks-and-the-bond-pickle"
+    },
+    {
+      "id": "arab-news-2026-08-20-morocco-s-inflation-falls-0-6-in-july-as-food-prices-decline",
+      "published_at": "2026-08-20T11:24:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2655317/business-economy",
+      "headline": "Morocco's inflation falls 0.6% in July as food prices decline",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.378,
+      "severity": 0.445,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "arab-news|2026-08-20|morocco-s-inflation-falls-0-6-in-july-as-food-prices-decline"
+    },
+    {
+      "id": "yahoo-finance-2026-08-20-bitcoin-could-extend-rally-as-etf-inflows-hit-517m-expert",
+      "published_at": "2026-08-20T14:48:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-could-extend-rally-etf-144800080.html",
+      "headline": "Bitcoin Could Extend Rally as ETF Inflows Hit $517M: Expert",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.278,
+      "severity": 0.519,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "yahoo-finance|2026-08-20|bitcoin-could-extend-rally-as-etf-inflows-hit-517m-expert"
+    },
+    {
+      "id": "yahoo-finance-2026-08-20-bond-relief-ebbs-stocks-fall-as-investors-question-treasury-",
+      "published_at": "2026-08-20T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/bonds-recover-after-us-treasury-comes-to-the-rescue-054757285.html",
+      "headline": "Bond relief ebbs, stocks fall as investors question Treasury's rescue efforts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.282,
+      "severity": 0.621,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "yahoo-finance|2026-08-20|bond-relief-ebbs-stocks-fall-as-investors-question-treasury-s-rescue-efforts"
+    },
+    {
+      "id": "yahoo-finance-2026-08-20-gold-prices-today-thursday-august-20-2026-gold-rallies-after",
+      "published_at": "2026-08-20T15:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-thursday-august-20-2026-gold-rallies-after-treasury-announcement-fomc-meeting-minutes-153323375.html",
+      "headline": "Gold prices today, Thursday, August 20, 2026: Gold rallies after Treasury announcement, FOMC meeting minutes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.379,
+      "severity": 0.745,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "yahoo-finance|2026-08-20|gold-prices-today-thursday-august-20-2026-gold-rallies-after-treasury-announceme"
+    },
+    {
+      "id": "motley-fool-2026-08-20-a-rare-u-s-sales-miss-for-walmart-is-concerning-for-the-econ",
+      "published_at": "2026-08-20T16:58:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/20/a-rare-u-s-sales-miss-for-walmart-is-concerning-for-the-economy-but-it-could-also-prove-to-be-a-bad-news-is-good-news-event-for-the-fed/",
+      "headline": "A Rare U.S. Sales Miss for Walmart Is Concerning for the Economy. But It Could Also Prove to Be a \"Bad News Is Good News\" Event for the Fed.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "WMT"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.272,
+      "severity": 0.718,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "motley-fool|2026-08-20|a-rare-u-s-sales-miss-for-walmart-is-concerning-for-the-economy-but-it-could-als"
+    },
+    {
+      "id": "motley-fool-2026-08-20-2-midstream-dividend-stocks-actually-worth-the-yield-right-n",
+      "published_at": "2026-08-20T17:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/20/2-midstream-dividend-stocks-actually-worth-the-yie/",
+      "headline": "2 Midstream Dividend Stocks Actually Worth the Yield Right Now, Led By Energy Transfer",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.061,
+      "severity": 0.365,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "motley-fool|2026-08-20|2-midstream-dividend-stocks-actually-worth-the-yield-right-now-led-by-energy-tra"
+    },
+    {
+      "id": "yahoo-finance-2026-08-20-us-stocks-fall-as-bond-yields-rebound-despite-treasury-moves",
+      "published_at": "2026-08-20T19:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rally-us-treasury-075232951.html",
+      "headline": "US stocks fall as bond yields rebound despite Treasury moves, oil rises",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.057,
+      "severity": 0.564,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:58Z",
+      "dedup_key": "yahoo-finance|2026-08-20|us-stocks-fall-as-bond-yields-rebound-despite-treasury-moves-oil-rises"
+    }
+  ]
+}

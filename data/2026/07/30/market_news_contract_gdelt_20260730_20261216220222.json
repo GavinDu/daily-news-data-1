@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:02:22Z",
+    "collection_window_start": "2026-07-30T00:00:00Z",
+    "collection_window_end": "2026-07-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 147 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-07-30-inflation-down-but-rba-could-still-raise-rates",
+      "published_at": "2026-07-30T00:14:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/am/inflation-down-but-rba-could-still-raise-rates/106974750",
+      "headline": "Inflation down but RBA could still raise rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "abc-australia|2026-07-30|inflation-down-but-rba-could-still-raise-rates"
+    },
+    {
+      "id": "yahoo-finance-2026-07-30-dollar-steadies-as-fed-holds-rates-us-strikes-iran",
+      "published_at": "2026-07-30T01:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/dollar-steadies-fed-holds-rates-011317418.html",
+      "headline": "Dollar steadies as Fed holds rates, US strikes Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.084,
+      "severity": 0.571,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "yahoo-finance|2026-07-30|dollar-steadies-as-fed-holds-rates-us-strikes-iran"
+    },
+    {
+      "id": "coindesk-2026-07-30-ether-xrp-flat-as-chip-stocks-steady-on-samsung-s-250-fold-p",
+      "published_at": "2026-07-30T05:19:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/07/30/ether-xrp-flat-as-chip-stocks-steady-on-samsung-s-250-fold-profit-surge",
+      "headline": "Ether, XRP flat as chip stocks steady on Samsung's 250-fold profit surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.404,
+      "severity": 0.451,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "coindesk|2026-07-30|ether-xrp-flat-as-chip-stocks-steady-on-samsung-s-250-fold-profit-surge"
+    },
+    {
+      "id": "coindesk-2026-07-30-bitcoin-analysts-divided-on-what-comes-next-after-fed-s-hawk",
+      "published_at": "2026-07-30T06:28:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/07/30/bitcoin-analysts-agree-the-fed-s-hold-was-hawkish-they-don-t-agree-on-what-happens-next",
+      "headline": "Bitcoin analysts divided on what comes next after Fed's hawkish hold",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.166,
+      "severity": 0.692,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "coindesk|2026-07-30|bitcoin-analysts-divided-on-what-comes-next-after-fed-s-hawkish-hold"
+    },
+    {
+      "id": "fortune-2026-07-30-trump-s-dollar-d-j-vu-what-an-uncanny-chart-about-the-greenb",
+      "published_at": "2026-07-30T07:03:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/07/30/why-is-the-dollar-strong-under-trump-same-pattern-first-term/",
+      "headline": "Trump's dollar déjà vu: what an uncanny chart about the greenback shows about American exceptionalism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.052,
+      "severity": 0.363,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "fortune|2026-07-30|trump-s-dollar-d-j-vu-what-an-uncanny-chart-about-the-greenback-shows-about-amer"
+    },
+    {
+      "id": "yahoo-finance-2026-07-30-housing-is-the-collateral-damage-in-fed-s-fight-on-inflation",
+      "published_at": "2026-07-30T09:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/housing-collateral-damage-fed-fight-093000440.html",
+      "headline": "Housing is the 'collateral damage' in Fed's fight on inflation — what to know to give yourself an edge in today's market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.13,
+      "severity": 0.583,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "yahoo-finance|2026-07-30|housing-is-the-collateral-damage-in-fed-s-fight-on-inflation-what-to-know-to-giv"
+    },
+    {
+      "id": "morningstar-2026-07-30-as-semiconductor-stocks-slide-these-chip-startup-ipos-go-on-",
+      "published_at": "2026-07-30T10:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/semiconductor-stocks-slide-these-chip-startup-ipos-go-hold",
+      "headline": "As Semiconductor Stocks Slide, These Chip Startup IPOs Go On Hold",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.26,
+      "severity": 0.415,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "morningstar|2026-07-30|as-semiconductor-stocks-slide-these-chip-startup-ipos-go-on-hold"
+    },
+    {
+      "id": "fortune-2026-07-30-wall-street-reacts-brutally-to-fed-chair-warsh-s-interest-ra",
+      "published_at": "2026-07-30T10:45:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/07/30/wall-street-fed-chair-warsh-interest-rate-bond-market-puked/",
+      "headline": "Wall Street reacts brutally to Fed chair Warsh's interest rate hold: 'the bond market puked on him'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.115,
+      "severity": 0.579,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "fortune|2026-07-30|wall-street-reacts-brutally-to-fed-chair-warsh-s-interest-rate-hold-the-bond-mar"
+    },
+    {
+      "id": "yahoo-finance-2026-07-30-bitcoin-and-ethereum-prices-today-thursday-july-30-2026-pric",
+      "published_at": "2026-07-30T13:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/bitcoin-and-ethereum-prices-today-thursday-july-30-2026-prices-rise-after-fed-leaves-rates-unchanged-132340233.html",
+      "headline": "Bitcoin and ethereum prices today, Thursday, July 30, 2026: Prices rise after Fed leaves rates unchanged",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.405,
+      "severity": 0.751,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "yahoo-finance|2026-07-30|bitcoin-and-ethereum-prices-today-thursday-july-30-2026-prices-rise-after-fed-le"
+    },
+    {
+      "id": "al-jazeera-2026-07-30-us-gdp-growth-dips-as-inflation-and-trade-deficits-pressure-",
+      "published_at": "2026-07-30T15:52:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/7/30/us-gdp-growth-dips-as-inflation-and-trade-deficits-pressure-economy",
+      "headline": "US GDP growth dips as inflation and trade deficits pressure economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.223,
+      "severity": 0.606,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "al-jazeera|2026-07-30|us-gdp-growth-dips-as-inflation-and-trade-deficits-pressure-economy"
+    },
+    {
+      "id": "morningstar-2026-07-30-wall-street-just-suffered-a-historic-crash-in-high-flying-st",
+      "published_at": "2026-07-30T16:22:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260730116/wall-street-just-suffered-a-historic-crash-in-high-flying-stocks-here-is-why-a-quick-tech-rebound-could-be-a-trap",
+      "headline": "Wall Street just suffered a historic crash in high-flying stocks. Here is why a quick tech rebound could be a trap.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.069,
+      "severity": 0.367,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "morningstar|2026-07-30|wall-street-just-suffered-a-historic-crash-in-high-flying-stocks-here-is-why-a-q"
+    },
+    {
+      "id": "yahoo-finance-2026-07-30-blackstone-mortgage-trust-inc-q2-2026-earnings-call-summary",
+      "published_at": "2026-07-30T16:52:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/blackstone-mortgage-trust-inc-q2-165225764.html",
+      "headline": "Blackstone Mortgage Trust, Inc. Q2 2026 Earnings Call Summary",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.047,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "yahoo-finance|2026-07-30|blackstone-mortgage-trust-inc-q2-2026-earnings-call-summary"
+    },
+    {
+      "id": "globe-and-mail-2026-07-30-canadian-dollar-rises-to-six-week-high-as-greenback-slides",
+      "published_at": "2026-07-30T18:55:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-rises-to-six-week-high-as-greenback-slides/",
+      "headline": "Canadian dollar rises to six-week high as greenback slides",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.015,
+      "severity": 0.354,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "globe-and-mail|2026-07-30|canadian-dollar-rises-to-six-week-high-as-greenback-slides"
+    },
+    {
+      "id": "motley-fool-2026-07-30-robinhood-is-now-making-more-money-from-prediction-markets-t",
+      "published_at": "2026-07-30T20:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/30/robinhood-is-now-making-more-money-from-prediction-markets-than-crypto-trading-heres-what-that-means-for-crypto-investors/",
+      "headline": "Robinhood Is Now Making More Money From Prediction Markets Than Crypto Trading. Here's What That Means For Crypto Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.057,
+      "severity": 0.364,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "motley-fool|2026-07-30|robinhood-is-now-making-more-money-from-prediction-markets-than-crypto-trading-h"
+    },
+    {
+      "id": "motley-fool-2026-07-30-the-fed-s-preferred-inflation-metric-slowed-in-june-but-inve",
+      "published_at": "2026-07-30T20:40:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/30/the-feds-preferred-inflation-metric-slowed-in-june-but-investors-shouldnt-get-too-excited-yet/",
+      "headline": "The Fed's Preferred Inflation Metric Slowed in June -- but Investors Shouldn't Get Too Excited Yet",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.041,
+      "severity": 0.56,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:02:22Z",
+      "dedup_key": "motley-fool|2026-07-30|the-fed-s-preferred-inflation-metric-slowed-in-june-but-investors-shouldn-t-get"
+    }
+  ]
+}

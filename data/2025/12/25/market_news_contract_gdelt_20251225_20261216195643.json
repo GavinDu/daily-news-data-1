@@ -1,0 +1,263 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:56:43Z",
+    "collection_window_start": "2025-12-25T00:00:00Z",
+    "collection_window_end": "2025-12-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 14,
+    "unique_dedup_keys": 14,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 14,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 45 articles; top 14 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2025-12-25-how-the-ai-market-could-splinter-in-2026",
+      "published_at": "2025-12-25T05:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/25/how-the-ai-market-could-splinter-in-2026-.html",
+      "headline": "How the AI market could splinter in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "cnbc|2025-12-25|how-the-ai-market-could-splinter-in-2026"
+    },
+    {
+      "id": "yahoo-finance-2025-12-25-stora-enso-hlse-sterv-has-the-recent-share-price-recovery-le",
+      "published_at": "2025-12-25T07:11:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/stora-enso-hlse-sterv-recent-071154342.html",
+      "headline": "Stora Enso (HLSE:STERV): Has the Recent Share Price Recovery Left the Stock Undervalued?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.407,
+      "severity": 0.452,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "yahoo-finance|2025-12-25|stora-enso-hlse-sterv-has-the-recent-share-price-recovery-left-the-stock-underva"
+    },
+    {
+      "id": "yahoo-finance-2025-12-25-hope-bancorp-hope-assessing-valuation-after-recent-pullback-",
+      "published_at": "2025-12-25T07:12:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/hope-bancorp-hope-assessing-valuation-071248511.html",
+      "headline": "Hope Bancorp (HOPE): Assessing Valuation After Recent Pullback and Gradual Share Price Recovery",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.325,
+      "severity": 0.431,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "yahoo-finance|2025-12-25|hope-bancorp-hope-assessing-valuation-after-recent-pullback-and-gradual-share-pr"
+    },
+    {
+      "id": "yahoo-finance-2025-12-25-schloss-wachenheim-etr-swa-has-some-way-to-go-to-become-a-mu",
+      "published_at": "2025-12-25T07:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/schloss-wachenheim-etr-swa-way-072159289.html",
+      "headline": "Schloss Wachenheim (ETR:SWA) Has Some Way To Go To Become A Multi-Bagger",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.036,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "yahoo-finance|2025-12-25|schloss-wachenheim-etr-swa-has-some-way-to-go-to-become-a-multi-bagger"
+    },
+    {
+      "id": "investing-com-2025-12-25-lululemon-is-a-good-fit-for-2026-limited-downside-ample-upsi",
+      "published_at": "2025-12-25T08:47:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/lululemon-is-a-good-fit-for-2026-limited-downside-ample-upside-200672346",
+      "headline": "Lululemon Is a Good Fit for 2026: Limited Downside, Ample Upside",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.126,
+      "severity": 0.381,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "investing-com|2025-12-25|lululemon-is-a-good-fit-for-2026-limited-downside-ample-upside"
+    },
+    {
+      "id": "mint-2025-12-25-this-navratna-psu-stock-tanks-18-in-2025-poised-for-first-an",
+      "published_at": "2025-12-25T09:16:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/this-navratna-psu-stock-tanks-18-in-2025-poised-for-first-annual-fall-since-2019-are-you-holding-11766653122703.html",
+      "headline": "This Navratna PSU stock tanks 18% in 2025, poised for first annual fall since 2019. Are you holding?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.23,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "mint|2025-12-25|this-navratna-psu-stock-tanks-18-in-2025-poised-for-first-annual-fall-since-2019"
+    },
+    {
+      "id": "yahoo-finance-2025-12-25-golden-era-prices-surge-as-rally-heads-towards-us-5-000-in-2",
+      "published_at": "2025-12-25T09:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/golden-era-prices-surge-rally-093000015.html",
+      "headline": "Golden era: prices surge as rally heads towards US$5,000 in 2026, analysts forecast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.601,
+      "severity": 0.5,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "yahoo-finance|2025-12-25|golden-era-prices-surge-as-rally-heads-towards-us-5-000-in-2026-analysts-forecas"
+    },
+    {
+      "id": "mint-2025-12-25-from-a-wobbly-economy-to-an-ai-powerhouse-why-the-world-misj",
+      "published_at": "2025-12-25T09:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/columns/wobbly-economy-ai-powerhouse-world-west-china-donald-trump-xi-jinping-deepseek-arms-race-productivity-11766577850857.html",
+      "headline": "From a wobbly economy to an AI powerhouse: Why the world misjudged China's strengths yet again",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.024,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "mint|2025-12-25|from-a-wobbly-economy-to-an-ai-powerhouse-why-the-world-misjudged-china-s-streng"
+    },
+    {
+      "id": "investing-com-2025-12-25-from-bdcs-to-cefs-here-s-how-to-get-8-dividends-in-2026",
+      "published_at": "2025-12-25T10:38:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/from-bdcs-to-cefs-heres-how-to-get-8-dividends-in-2026-200672352",
+      "headline": "From BDCs to CEFs: Here's How to Get 8% Dividends in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.05,
+      "severity": 0.362,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "investing-com|2025-12-25|from-bdcs-to-cefs-here-s-how-to-get-8-dividends-in-2026"
+    },
+    {
+      "id": "investing-com-2025-12-25-we-are-not-as-wealthy-as-we-thought-we-were",
+      "published_at": "2025-12-25T10:57:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/we-are-not-as-wealthy-as-we-thought-we-were-200672353",
+      "headline": "We Are Not as Wealthy as We Thought We Were",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "investing-com|2025-12-25|we-are-not-as-wealthy-as-we-thought-we-were"
+    },
+    {
+      "id": "benzinga-2025-12-25-natural-gas-week-52-withdrawal-deepens-to-158-bcf-as-winter-",
+      "published_at": "2025-12-25T16:00:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/25/12/49589698/natural-gas-week-52-withdrawal-deepens-to-158-bcf-as-winter-demand-bites",
+      "headline": "Natural Gas Week 52: Withdrawal Deepens To 158-BCF As Winter Demand Bites",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.09,
+      "severity": 0.372,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "benzinga|2025-12-25|natural-gas-week-52-withdrawal-deepens-to-158-bcf-as-winter-demand-bites"
+    },
+    {
+      "id": "benzinga-2025-12-25-he-took-out-500-apr-payday-loans-dave-ramsey-says-teach-your",
+      "published_at": "2025-12-25T16:01:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/personal-finance/management/25/12/49589720/he-took-out-500-apr-payday-loans-dave-ramsey-says-teach-your-children-teach-your-grandchildren-teach-everyones-children-to-stay-away",
+      "headline": "He Took Out 500% APR Payday Loans. Dave Ramsey Says, 'Teach Your Children, Teach Your Grandchildren, Teach Everyone's Children To Stay Away'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.122,
+      "severity": 0.38,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "benzinga|2025-12-25|he-took-out-500-apr-payday-loans-dave-ramsey-says-teach-your-children-teach-your"
+    },
+    {
+      "id": "benzinga-2025-12-25-china-s-rerouting-boom-how-major-firms-are-bypassing-us-tari",
+      "published_at": "2025-12-25T16:10:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/25/12/49589741/chinas-rerouting-boom-how-major-firms-are-bypassing-us-tariffs-impact",
+      "headline": "China's Rerouting Boom: How Major Firms Are Bypassing US Tariffs Impact",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.121,
+      "severity": 0.38,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "benzinga|2025-12-25|china-s-rerouting-boom-how-major-firms-are-bypassing-us-tariffs-impact"
+    },
+    {
+      "id": "cnbc-2025-12-25-brazil-s-bolsonaro-endorses-son-for-presidency-before-more-s",
+      "published_at": "2025-12-25T16:42:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/25/brazils-bolsonaro-endorses-son-for-presidency-before-more-surgery.html",
+      "headline": "Brazil's Bolsonaro endorses son for presidency before more surgery",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.201,
+      "severity": 0.4,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:56:43Z",
+      "dedup_key": "cnbc|2025-12-25|brazil-s-bolsonaro-endorses-son-for-presidency-before-more-surgery"
+    }
+  ]
+}

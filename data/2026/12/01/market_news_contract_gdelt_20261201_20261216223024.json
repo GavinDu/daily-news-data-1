@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:30:24Z",
+    "collection_window_start": "2026-12-01T00:00:00Z",
+    "collection_window_end": "2026-12-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 87 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-12-01-greens-back-eu-free-trade-deal-abc-listen",
+      "published_at": "2026-12-01T02:19:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/greens-back-eu-free-trade-deal/107447014",
+      "headline": "Greens back EU Free Trade deal - ABC listen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.713,
+      "severity": 0.528,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "abc-australia|2026-12-01|greens-back-eu-free-trade-deal-abc-listen"
+    },
+    {
+      "id": "motley-fool-2026-12-01-what-wall-street-is-getting-wrong-about-s-p-global-spgi-stoc",
+      "published_at": "2026-12-01T05:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/01/what-wall-street-is-getting-wrong-about-spgi/",
+      "headline": "What Wall Street Is Getting Wrong About S&P Global (SPGI) Stock",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.008,
+      "severity": 0.352,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "motley-fool|2026-12-01|what-wall-street-is-getting-wrong-about-s-p-global-spgi-stock"
+    },
+    {
+      "id": "motley-fool-2026-12-01-move-over-nvidia-this-top-wall-street-bank-thinks-this-is-th",
+      "published_at": "2026-12-01T05:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/01/move-over-nvidia-this-top-wall-street-bank-thinks-this-is-the-best-ai-stock-to-buy-now/",
+      "headline": "Move Over, Nvidia. This Top Wall Street Bank Thinks This Is the Best AI Stock To Buy Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.046,
+      "severity": 0.461,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "motley-fool|2026-12-01|move-over-nvidia-this-top-wall-street-bank-thinks-this-is-the-best-ai-stock-to-b"
+    },
+    {
+      "id": "abc-australia-2026-12-01-real-estate-downturn-takes-bite-out-of-wa-s-budget-balance",
+      "published_at": "2026-12-01T05:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-01/real-estate-downturn-takes-bite-out-of-wa-budget-balance/107446804",
+      "headline": "Real estate downturn takes bite out of WA's budget balance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "abc-australia|2026-12-01|real-estate-downturn-takes-bite-out-of-wa-s-budget-balance"
+    },
+    {
+      "id": "hindu-businessline-2026-12-01-tata-group-stocks-rally-up-to-13-as-tata-sons-moves-towards-",
+      "published_at": "2026-12-01T07:09:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/tata-group-stocks-rally-up-to-13-as-tata-sons-moves-towards-stock-market-listing/article71764219.ece",
+      "headline": "Tata Group stocks rally up to 13% as Tata Sons moves towards stock market listing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.215,
+      "severity": 0.404,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "hindu-businessline|2026-12-01|tata-group-stocks-rally-up-to-13-as-tata-sons-moves-towards-stock-market-listing"
+    },
+    {
+      "id": "hindu-businessline-2026-12-01-gold-slides-31-from-january-peak-as-us-yields-rise-wise-fins",
+      "published_at": "2026-12-01T07:47:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-slides-31-from-january-peak-as-us-yields-rise-wise-finserv/article71764317.ece",
+      "headline": "Gold slides 31% from January peak as US yields rise: Wise Finserv",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.308,
+      "severity": 0.527,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "hindu-businessline|2026-12-01|gold-slides-31-from-january-peak-as-us-yields-rise-wise-finserv"
+    },
+    {
+      "id": "seeking-alpha-2026-12-01-stock-futures-rise-as-wall-street-looks-to-open-december-on-",
+      "published_at": "2026-12-01T09:04:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4677752-sp500-nasdaq-dow-jones-outlook-stock-market",
+      "headline": "Stock futures rise as Wall Street looks to open December on a strong footing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.414,
+      "severity": 0.453,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "seeking-alpha|2026-12-01|stock-futures-rise-as-wall-street-looks-to-open-december-on-a-strong-footing"
+    },
+    {
+      "id": "fortune-2026-12-01-the-ceo-running-ben-jerry-s-while-its-cofounder-campaigns-ag",
+      "published_at": "2026-12-01T10:40:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/01/ben-jerrys-ceo-jochanan-senf-cofounder-cohen-campaign-owner-magnum/",
+      "headline": "The CEO running Ben & Jerry's while its cofounder campaigns against the owner",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.037,
+      "severity": 0.359,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "fortune|2026-12-01|the-ceo-running-ben-jerry-s-while-its-cofounder-campaigns-against-the-owner"
+    },
+    {
+      "id": "fortune-2026-12-01-top-high-yield-savings-rates-dec-1-2026-up-to-4-70-apy",
+      "published_at": "2026-12-01T11:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/best-savings-account-rates-12-1-2026/",
+      "headline": "Top high-yield savings rates Dec. 1, 2026: Up to 4.70% APY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.264,
+      "severity": 0.416,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "fortune|2026-12-01|top-high-yield-savings-rates-dec-1-2026-up-to-4-70-apy"
+    },
+    {
+      "id": "fortune-2026-12-01-anthropic-warns-it-has-found-a-way-to-undo-extremely-complex",
+      "published_at": "2026-12-01T11:12:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/01/anthropic-warns-it-has-found-a-way-to-undo-extremely-complex-encryption/",
+      "headline": "Anthropic warns it has found a way to undo \"extremely complex encryption\"",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.016,
+      "severity": 0.354,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "fortune|2026-12-01|anthropic-warns-it-has-found-a-way-to-undo-extremely-complex-encryption"
+    },
+    {
+      "id": "morningstar-2026-12-01-do-donor-advised-funds-still-make-sense-under-2026-tax-rules",
+      "published_at": "2026-12-01T12:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/personal-finance/do-donor-advised-funds-still-make-sense-under-2026-tax-rules",
+      "headline": "Do Donor-Advised Funds Still Make Sense Under 2026 Tax Rules?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.139,
+      "severity": 0.385,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "morningstar|2026-12-01|do-donor-advised-funds-still-make-sense-under-2026-tax-rules"
+    },
+    {
+      "id": "morningstar-2026-12-01-boe-s-breeden-says-another-rate-rise-isn-t-assured",
+      "published_at": "2026-12-01T13:36:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612014002/boes-breeden-says-another-rate-rise-isnt-assured",
+      "headline": "BOE's Breeden Says Another Rate Rise Isn't Assured",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.193,
+      "severity": 0.398,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "morningstar|2026-12-01|boe-s-breeden-says-another-rate-rise-isn-t-assured"
+    },
+    {
+      "id": "forbes-2026-12-01-the-hidden-value-of-real-estate-that-traditional-appraisals-",
+      "published_at": "2026-12-01T14:45:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbesbusinesscouncil/2026/12/01/the-hidden-value-of-real-estate-that-traditional-appraisals-miss/",
+      "headline": "The Hidden Value Of Real Estate That Traditional Appraisals Miss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "forbes|2026-12-01|the-hidden-value-of-real-estate-that-traditional-appraisals-miss"
+    },
+    {
+      "id": "bbc-2026-12-01-theodosia-okoh-bank-of-ghana-to-change-50-cedi-note-after-co",
+      "published_at": "2026-12-01T16:44:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo",
+      "headline": "Theodosia Okoh: Bank of Ghana to change 50 cedi note after complaints it featured wrong sister",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.031,
+      "severity": 0.358,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "bbc|2026-12-01|theodosia-okoh-bank-of-ghana-to-change-50-cedi-note-after-complaints-it-featured"
+    },
+    {
+      "id": "business-insider-2026-12-01-michael-burry-ranks-the-stock-generals-investors-rely-on-for",
+      "published_at": "2026-12-01T18:01:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/michael-burry-ranks-safe-defensive-stocks-ai-cybersecurity-banks-aapl-2026-12",
+      "headline": "Michael Burry Ranks the Stock 'Generals' Investors Rely on for Safety",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:30:24Z",
+      "dedup_key": "business-insider|2026-12-01|michael-burry-ranks-the-stock-generals-investors-rely-on-for-safety"
+    }
+  ]
+}

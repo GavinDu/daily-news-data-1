@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:21:13Z",
+    "collection_window_start": "2026-10-08T00:00:00Z",
+    "collection_window_end": "2026-10-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 75 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-10-08-premarket-global-stocks-decline-as-oil-prices-surge",
+      "published_at": "2026-10-08T09:02:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-decline-as-oil-prices-surge/",
+      "headline": "Premarket: Global stocks decline as oil prices surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.102,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "globe-and-mail|2026-10-08|premarket-global-stocks-decline-as-oil-prices-surge"
+    },
+    {
+      "id": "globe-and-mail-2026-10-08-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-10-08T09:06:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1577/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.174,
+      "severity": 0.393,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "globe-and-mail|2026-10-08|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "cnbc-2026-10-08-u-s-treasury-yields-investors-await-30-year-bond-auction",
+      "published_at": "2026-10-08T09:19:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/08/us-treasury-yields-30-year-bond-auction.html",
+      "headline": "U.S. Treasury yields: investors await 30-year bond auction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "cnbc|2026-10-08|u-s-treasury-yields-investors-await-30-year-bond-auction"
+    },
+    {
+      "id": "seeking-alpha-2026-10-08-year-ahead-u-s-inflation-expectations-hit-highest-since-may-",
+      "published_at": "2026-10-08T09:20:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4651241-year-ahead-us-inflation-expectations-hit-highest-since-may-2023",
+      "headline": "Year-ahead U.S. inflation expectations hit highest since May 2023 (SP500:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "seeking-alpha|2026-10-08|year-ahead-u-s-inflation-expectations-hit-highest-since-may-2023-sp500"
+    },
+    {
+      "id": "cnbc-2026-10-08-china-s-real-estate-market-may-be-set-for-a-turnaround-s-p-s",
+      "published_at": "2026-10-08T09:25:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/08/chinas-real-estate-market-may-be-set-for-a-turnaround-sp-says.html",
+      "headline": "China's real estate market may be set for a turnaround, S&P says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.041,
+      "severity": 0.36,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "cnbc|2026-10-08|china-s-real-estate-market-may-be-set-for-a-turnaround-s-p-says"
+    },
+    {
+      "id": "globe-and-mail-2026-10-08-oil-jumps-nearly-4-as-middle-east-supply-concerns-persist-am",
+      "published_at": "2026-10-08T09:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-oil-jumps-nearly-4-as-middle-east-supply-concerns-persist-amid/",
+      "headline": "Oil jumps nearly 4% as Middle East supply concerns persist amid shipping attacks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.253,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "globe-and-mail|2026-10-08|oil-jumps-nearly-4-as-middle-east-supply-concerns-persist-amid-shipping-attacks"
+    },
+    {
+      "id": "hindu-businessline-2026-10-08-ai-bubble-risks-worst-s-p-500-crash-since-2008-strategist-sa",
+      "published_at": "2026-10-08T11:34:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/ai-bubble-risks-worst-sp-500-crash-since-2008-strategist-says/article71558695.ece",
+      "headline": "AI bubble risks worst S&P 500 crash since 2008, strategist says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.274,
+      "severity": 0.518,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "hindu-businessline|2026-10-08|ai-bubble-risks-worst-s-p-500-crash-since-2008-strategist-says"
+    },
+    {
+      "id": "cnbc-2026-10-08-without-tariffs-inflation-on-goods-would-have-fallen-new-yor",
+      "published_at": "2026-10-08T12:05:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/08/inflation-tariffs-trump-fed-consumer-goods.html",
+      "headline": "Without tariffs, inflation on goods would have fallen: New York Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.012,
+      "severity": 0.553,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "cnbc|2026-10-08|without-tariffs-inflation-on-goods-would-have-fallen-new-york-fed"
+    },
+    {
+      "id": "hindu-businessline-2026-10-08-cost-of-education-msme-housing-loans-softened-the-most-since",
+      "published_at": "2026-10-08T12:08:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/data-stories/data-focus/cost-of-education-msme-housing-loans-softened-the-most-since-february-2025/article71559532.ece",
+      "headline": "Cost of education, MSME, housing loans softened the most since February 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.063,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "hindu-businessline|2026-10-08|cost-of-education-msme-housing-loans-softened-the-most-since-february-2025"
+    },
+    {
+      "id": "business-insider-2026-10-08-stock-market-today-stocks-drop-further-from-records-as-oil-b",
+      "published_at": "2026-10-08T12:56:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-bond-yields-oil-prices-iran-war-trump-spcx-2026-10",
+      "headline": "Stock Market Today: Stocks Drop Further From Records As Oil, Bond Yields Surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.092,
+      "severity": 0.373,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "business-insider|2026-10-08|stock-market-today-stocks-drop-further-from-records-as-oil-bond-yields-surge"
+    },
+    {
+      "id": "cnbc-2026-10-08-the-price-of-gold-today-oct-8-2026-and-the-best-places-to-bu",
+      "published_at": "2026-10-08T13:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-oct-8-2026/",
+      "headline": "The Price of Gold Today, Oct. 8, 2026 — And The Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.255,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "cnbc|2026-10-08|the-price-of-gold-today-oct-8-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "coindesk-2026-10-08-crypto-for-advisors-digital-assets-outran-stocks-and-gold-in",
+      "published_at": "2026-10-08T15:11:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/10/08/crypto-for-advisors-digital-assets-outran-stocks-and-gold-in-q3",
+      "headline": "Crypto for Advisors: Digital assets outran stocks and gold in Q3",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.044,
+      "severity": 0.461,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "coindesk|2026-10-08|crypto-for-advisors-digital-assets-outran-stocks-and-gold-in-q3"
+    },
+    {
+      "id": "coindesk-2026-10-08-bitcoin-price-news-btc-falls-to-80-000-nearly-one-year-after",
+      "published_at": "2026-10-08T18:14:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/08/crypto-crumbles-as-anniversary-of-flash-crash-nears",
+      "headline": "Bitcoin price news: BTC falls to $80,000 nearly one year after October 2025 crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.337,
+      "severity": 0.534,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "coindesk|2026-10-08|bitcoin-price-news-btc-falls-to-80-000-nearly-one-year-after-october-2025-crash"
+    },
+    {
+      "id": "morningstar-2026-10-08-dow-jones-top-markets-headlines-at-3-pm-et-u-s-stocks-slip-o",
+      "published_at": "2026-10-08T19:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610087638/dow-jones-top-markets-headlines-at-3-pm-et-us-stocks-slip-oil-rises-on-fresh-tanker-attack-tanker",
+      "headline": "Dow Jones Top Markets Headlines at 3 PM ET: U.S. Stocks Slip, Oil Rises on Fresh Tanker Attack | Tanker ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.245,
+      "severity": 0.511,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "morningstar|2026-10-08|dow-jones-top-markets-headlines-at-3-pm-et-u-s-stocks-slip-oil-rises-on-fresh-ta"
+    },
+    {
+      "id": "morningstar-2026-10-08-soybean-futures-drop-with-chinese-demand-seen-as-lacking-dai",
+      "published_at": "2026-10-08T19:35:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610087734/soybean-futures-drop-with-chinese-demand-seen-as-lacking-daily-grain-highlights",
+      "headline": "Soybean Futures Drop With Chinese Demand Seen as Lacking — Daily Grain Highlights",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.284,
+      "severity": 0.421,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:21:13Z",
+      "dedup_key": "morningstar|2026-10-08|soybean-futures-drop-with-chinese-demand-seen-as-lacking-daily-grain-highlights"
+    }
+  ]
+}

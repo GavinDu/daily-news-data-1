@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:23:30Z",
+    "collection_window_start": "2026-04-01T00:00:00Z",
+    "collection_window_end": "2026-04-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 194 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-04-01-jpmorgan-chase-jpm-stock-is-up-what-you-need-to-know",
+      "published_at": "2026-04-01T03:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jpmorgan-chase-jpm-stock-know-032519697.html",
+      "headline": "JPMorgan Chase (JPM) Stock Is Up, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.011,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "yahoo-finance|2026-04-01|jpmorgan-chase-jpm-stock-is-up-what-you-need-to-know"
+    },
+    {
+      "id": "abc-australia-2026-04-01-regional-victorian-businesses-struggling-to-stay-afloat-amid",
+      "published_at": "2026-04-01T05:37:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-01/regional-victorian-businesses-doing-it-tough-petrol-rates/106520414",
+      "headline": "Regional Victorian businesses struggling to stay afloat amid rate rise, petrol prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.155,
+      "severity": 0.389,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "abc-australia|2026-04-01|regional-victorian-businesses-struggling-to-stay-afloat-amid-rate-rise-petrol-pr"
+    },
+    {
+      "id": "motley-fool-2026-04-01-the-best-financial-etf-to-buy-before-the-next-rate-decision",
+      "published_at": "2026-04-01T06:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/01/best-financial-etf-buy-before-next-rate-decision/?source=iedfolrf0000001",
+      "headline": "The Best Financial ETF to Buy Before the Next Rate Decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.088,
+      "severity": 0.372,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "motley-fool|2026-04-01|the-best-financial-etf-to-buy-before-the-next-rate-decision"
+    },
+    {
+      "id": "motley-fool-2026-04-01-crypto-is-crashing-again-here-s-what-to-do-with-your-portfol",
+      "published_at": "2026-04-01T06:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/01/crypto-crashing-again-what-to-do-with-portfolio/?source=iedfolrf0000001",
+      "headline": "Crypto Is Crashing Again. Here's What to Do With Your Portfolio.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "motley-fool|2026-04-01|crypto-is-crashing-again-here-s-what-to-do-with-your-portfolio"
+    },
+    {
+      "id": "yahoo-finance-2026-04-01-stocks-rally-oil-dives-as-trump-says-war-to-end-very-soon",
+      "published_at": "2026-04-01T07:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rally-trump-says-025035937.html",
+      "headline": "Stocks rally, oil dives as Trump says war to end 'very soon'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.138,
+      "severity": 0.384,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "yahoo-finance|2026-04-01|stocks-rally-oil-dives-as-trump-says-war-to-end-very-soon"
+    },
+    {
+      "id": "benzinga-2026-04-01-exclusive-treasury-sell-off-mounts-expert-says-scott-bessent",
+      "published_at": "2026-04-01T07:37:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/economic-data/26/04/51591095/expert-says-scott-bessent-can-hold-off-bond-vigilantes",
+      "headline": "Exclusive: Treasury Sell-Off Mounts—Expert Says Scott Bessent Can Hold Off 'Bond Vigilantes' - Invesco DB",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.08,
+      "severity": 0.57,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "benzinga|2026-04-01|exclusive-treasury-sell-off-mounts-expert-says-scott-bessent-can-hold-off-bond-v"
+    },
+    {
+      "id": "business-insider-2026-04-01-stock-market-investing-outlook-3-reasons-to-keep-buying-the-",
+      "published_at": "2026-04-01T09:50:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-why-buy-the-dip-now-iran-war-sp500-2026-3",
+      "headline": "Stock Market Investing Outlook: 3 Reasons to Keep Buying the Dip",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.137,
+      "severity": 0.384,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "business-insider|2026-04-01|stock-market-investing-outlook-3-reasons-to-keep-buying-the-dip"
+    },
+    {
+      "id": "hindu-businessline-2026-04-01-it-stocks-likely-to-rebound-in-april-on-improved-earnings-vk",
+      "published_at": "2026-04-01T11:27:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/it-sector-set-for-april-rebound-on-better-earnings-vk-vijayakumar/article70810744.ece",
+      "headline": "IT stocks likely to rebound in April on improved earnings: VK Vijayakumar",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.028,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "hindu-businessline|2026-04-01|it-stocks-likely-to-rebound-in-april-on-improved-earnings-vk-vijayakumar"
+    },
+    {
+      "id": "yahoo-finance-2026-04-01-stock-market-today-dow-s-p-500-nasdaq-futures-climb-as-de-es",
+      "published_at": "2026-04-01T11:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-climb-as-de-escalation-talk-in-iran-sparks-rally-to-close-out-q1-224325839.html",
+      "headline": "Stock market today: Dow S&P 500, Nasdaq futures climb as de-escalation talk in Iran sparks rally to close out Q1",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.345,
+      "severity": 0.536,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "yahoo-finance|2026-04-01|stock-market-today-dow-s-p-500-nasdaq-futures-climb-as-de-escalation-talk-in-ira"
+    },
+    {
+      "id": "motley-fool-2026-04-01-greystone-ghi-q4-2025-earnings-call-transcript",
+      "published_at": "2026-04-01T12:38:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/01/greystone-ghi-q4-2025-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Greystone (GHI) Q4 2025 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.003,
+      "severity": 0.351,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "motley-fool|2026-04-01|greystone-ghi-q4-2025-earnings-call-transcript"
+    },
+    {
+      "id": "benzinga-2026-04-01-what-s-going-on-with-applovin-stock-wednesday-applovin-nasda",
+      "published_at": "2026-04-01T12:53:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/04/51596745/whats-going-on-with-applovin-stock-wednesday",
+      "headline": "What's Going On With AppLovin Stock Wednesday? - AppLovin (NASDAQ:APP)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "APP",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "benzinga|2026-04-01|what-s-going-on-with-applovin-stock-wednesday-applovin-nasdaq-app"
+    },
+    {
+      "id": "hindu-businessline-2026-04-01-countdown-to-a-global-stage-thailand-fully-prepares-to-host-",
+      "published_at": "2026-04-01T13:26:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/brandhub/pr-release/countdown-to-a-global-stage-thailand-fully-prepares-to-hostthe-2026-imfworld-bank-annual-meetings/article70810310.ece",
+      "headline": "Countdown to a Global Stage: Thailand Fully Prepares to Host the 2026 IMF–World Bank Annual Meetings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.277,
+      "severity": 0.619,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "hindu-businessline|2026-04-01|countdown-to-a-global-stage-thailand-fully-prepares-to-host-the-2026-imf-world-b"
+    },
+    {
+      "id": "yahoo-finance-2026-04-01-stock-market-today-dow-s-p-500-nasdaq-climb-as-deescalation-",
+      "published_at": "2026-04-01T13:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-climb-as-deescalation-talk-in-iran-extends-rally-133208948.html",
+      "headline": "Stock market today: Dow S&P 500, Nasdaq climb as deescalation talk in Iran extends rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.335,
+      "severity": 0.534,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "yahoo-finance|2026-04-01|stock-market-today-dow-s-p-500-nasdaq-climb-as-deescalation-talk-in-iran-extends"
+    },
+    {
+      "id": "benzinga-2026-04-01-fed-s-barr-warns-stablecoins-could-trigger-financial-instabi",
+      "published_at": "2026-04-01T14:53:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/04/51601943/feds-barr-warns-stablecoins-could-trigger-financial-instability-as-clarity-act-stalls-in-co",
+      "headline": "Fed's Barr Warns Stablecoins Could Trigger Financial Instability As Clarity Act Stalls In Congress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.028,
+      "severity": 0.557,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "benzinga|2026-04-01|fed-s-barr-warns-stablecoins-could-trigger-financial-instability-as-clarity-act"
+    },
+    {
+      "id": "business-insider-2026-04-01-4-reasons-why-goldman-sachs-thinks-fed-rate-hike-odds-are-to",
+      "published_at": "2026-04-01T16:19:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/fed-rate-hike-cut-outlook-stock-market-investing-federal-reserve-2026-4",
+      "headline": "4 Reasons Why Goldman Sachs Thinks Fed Rate-Hike Odds Are Too High",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.27,
+      "severity": 0.718,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:23:30Z",
+      "dedup_key": "business-insider|2026-04-01|4-reasons-why-goldman-sachs-thinks-fed-rate-hike-odds-are-too-high"
+    }
+  ]
+}

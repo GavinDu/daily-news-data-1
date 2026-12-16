@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:24:40Z",
+    "collection_window_start": "2026-10-21T00:00:00Z",
+    "collection_window_end": "2026-10-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 74 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-10-21-final-inflation-figures-before-the-budget-set-to-be-released",
+      "published_at": "2026-10-21T05:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/ck1l3dvvqm85t",
+      "headline": "Final inflation figures before the Budget set to be released",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.102,
+      "severity": 0.376,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "bbc|2026-10-21|final-inflation-figures-before-the-budget-set-to-be-released"
+    },
+    {
+      "id": "motley-fool-2026-10-21-trumpflation-is-evolving-and-there-s-a-new-twist-that-threat",
+      "published_at": "2026-10-21T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/21/trumpflation-is-evolving-new-twist-threatens-to-sink-stocks/?source=iedfolrf0000001",
+      "headline": "Trumpflation Is Evolving, and There's a New Twist That Threatens to Sink Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.068,
+      "severity": 0.367,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "motley-fool|2026-10-21|trumpflation-is-evolving-and-there-s-a-new-twist-that-threatens-to-sink-stocks"
+    },
+    {
+      "id": "dw-2026-10-21-can-iran-rail-links-replace-sea-trade-and-offset-sanctions",
+      "published_at": "2026-10-21T09:21:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-sanctions-target-irans-rail-sector-as-tehran-shifts-cargo-from-sea-routes-to-overland-corridors/a-79681413",
+      "headline": "Can Iran rail links replace sea trade and offset sanctions?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.08,
+      "severity": 0.37,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "dw|2026-10-21|can-iran-rail-links-replace-sea-trade-and-offset-sanctions"
+    },
+    {
+      "id": "globe-and-mail-2026-10-21-b-c-election-2026-what-to-know-about-the-parties-leaders-and",
+      "published_at": "2026-10-21T10:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-bc-election-2026-parties-platforms-leaders-ndp-conservatives-greens/",
+      "headline": "B.C. election 2026: What to know about the parties, leaders and platforms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.098,
+      "severity": 0.374,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "globe-and-mail|2026-10-21|b-c-election-2026-what-to-know-about-the-parties-leaders-and-platforms"
+    },
+    {
+      "id": "globe-and-mail-2026-10-21-wednesday-s-analyst-upgrades-and-downgrades-the-globe-and-ma",
+      "published_at": "2026-10-21T10:51:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-wednesdays-analyst-upgrades-and-downgrades-324/",
+      "headline": "Wednesday's analyst upgrades and downgrades - The Globe and Mail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": 0.068,
+      "severity": 0.367,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "globe-and-mail|2026-10-21|wednesday-s-analyst-upgrades-and-downgrades-the-globe-and-mail"
+    },
+    {
+      "id": "globe-and-mail-2026-10-21-super-micro-stock-soars-after-upbeat-revenue-forecast-shows-",
+      "published_at": "2026-10-21T11:03:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-super-micro-stock-quarterly-forecast-ai-demand/",
+      "headline": "Super Micro stock soars after upbeat revenue forecast shows robust AI demand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.122,
+      "severity": 0.38,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "globe-and-mail|2026-10-21|super-micro-stock-soars-after-upbeat-revenue-forecast-shows-robust-ai-demand"
+    },
+    {
+      "id": "globe-and-mail-2026-10-21-euro-zone-banks-positioned-to-weather-doom-loop-amid-bond-se",
+      "published_at": "2026-10-21T11:22:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-euro-zone-banks-positioned-to-weather-doom-loop-amid-bond-selloff/",
+      "headline": "Euro zone banks positioned to weather 'doom loop' amid bond selloff",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.471,
+      "severity": 0.468,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "globe-and-mail|2026-10-21|euro-zone-banks-positioned-to-weather-doom-loop-amid-bond-selloff"
+    },
+    {
+      "id": "arab-news-2026-10-21-arab-news-the-three-key-challenges-facing-lebanon",
+      "published_at": "2026-10-21T12:36:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/opinion/the-three-key-challenges-facing-lebanon-3006259",
+      "headline": "Arab News | The three key challenges facing Lebanon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.2,
+      "severity": 0.4,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "arab-news|2026-10-21|arab-news-the-three-key-challenges-facing-lebanon"
+    },
+    {
+      "id": "motley-fool-2026-10-21-prediction-tsmc-stock-is-going-to-1-200-by-2030",
+      "published_at": "2026-10-21T12:48:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/21/prediction-tsmc-stock-is-going-to-usd1-200-by-2030/?source=iedfolrf0000001",
+      "headline": "Prediction: TSMC Stock Is Going to $1,200 by 2030",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSM"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.108,
+      "severity": 0.477,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "motley-fool|2026-10-21|prediction-tsmc-stock-is-going-to-1-200-by-2030"
+    },
+    {
+      "id": "arab-news-2026-10-21-arab-news-the-troops-have-left-but-has-iraq-become-independe",
+      "published_at": "2026-10-21T12:56:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/opinion/the-troops-have-left-but-has-iraq-become-independent-3005751",
+      "headline": "Arab News | The troops have left but has Iraq become independent?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.16,
+      "severity": 0.39,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "arab-news|2026-10-21|arab-news-the-troops-have-left-but-has-iraq-become-independent"
+    },
+    {
+      "id": "motley-fool-2026-10-21-inflation-for-urban-wage-earners-hit-3-9-in-september-here-s",
+      "published_at": "2026-10-21T13:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/21/inflation-for-urban-wage-earners-hit-35-in-august/?source=iedfolrf0000001",
+      "headline": "Inflation for Urban Wage Earners Hit 3.9% in September. Here's What That Means for Social Security and Your Portfolio.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.012,
+      "severity": 0.353,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "motley-fool|2026-10-21|inflation-for-urban-wage-earners-hit-3-9-in-september-here-s-what-that-means-for"
+    },
+    {
+      "id": "motley-fool-2026-10-21-if-a-bear-market-is-coming-this-unstoppable-growth-stock-cou",
+      "published_at": "2026-10-21T13:42:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/21/if-bear-market-coming-growth-stock-be-huge-winner/?source=iedfolrf0000001",
+      "headline": "If a Bear Market Is Coming, This Unstoppable Growth Stock Could be a Huge Winner",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.273,
+      "severity": 0.418,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "motley-fool|2026-10-21|if-a-bear-market-is-coming-this-unstoppable-growth-stock-could-be-a-huge-winner"
+    },
+    {
+      "id": "morningstar-2026-10-21-colleges-raced-to-build-massive-computer-science-departments",
+      "published_at": "2026-10-21T14:46:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261021197/colleges-raced-to-build-massive-computer-science-departments-now-the-boom-is-turning-to-bust",
+      "headline": "Colleges raced to build massive computer-science departments. Now the boom is turning to bust.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.033,
+      "severity": 0.358,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "morningstar|2026-10-21|colleges-raced-to-build-massive-computer-science-departments-now-the-boom-is-tur"
+    },
+    {
+      "id": "morningstar-2026-10-21-money-saving-habits-to-cope-with-higher-prices-from-our-read",
+      "published_at": "2026-10-21T14:49:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261021202/money-saving-habits-to-cope-with-higher-prices-from-our-readers",
+      "headline": "Money-saving habits to cope with higher prices - from our readers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.079,
+      "severity": 0.37,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "morningstar|2026-10-21|money-saving-habits-to-cope-with-higher-prices-from-our-readers"
+    },
+    {
+      "id": "seeking-alpha-2026-10-21-sl-green-rises-despite-q3-miss-after-boosting-2026-earnings-",
+      "published_at": "2026-10-21T21:27:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4655622-sl-green-rises-despite-q3-miss-after-boosting-2026-earnings-guidance-on-one-off-incremental-income",
+      "headline": "SL Green rises despite Q3 miss after boosting 2026 earnings guidance on one-off incremental income (SLG:NYSE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.169,
+      "severity": 0.392,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:24:40Z",
+      "dedup_key": "seeking-alpha|2026-10-21|sl-green-rises-despite-q3-miss-after-boosting-2026-earnings-guidance-on-one-off"
+    }
+  ]
+}

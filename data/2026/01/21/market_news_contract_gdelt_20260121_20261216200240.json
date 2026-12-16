@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:02:40Z",
+    "collection_window_start": "2026-01-21T00:00:00Z",
+    "collection_window_end": "2026-01-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 150 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "benzinga-2026-01-21-trump-signs-order-curbing-wall-street-firms-from-buying-sing",
+      "published_at": "2026-01-21T01:39:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/real-estate/26/01/50025922/trump-signs-order-curbing-wall-street-firms-from-buying-single-family-homes-says-its-to-protect-the-american-dream",
+      "headline": "Trump Signs Order Curbing Wall Street Firms From Buying Single-Family Homes, Says It's To Protect The 'American Dream' - BlackRock (NYSE:BLK)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BLK"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.053,
+      "severity": 0.463,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "benzinga|2026-01-21|trump-signs-order-curbing-wall-street-firms-from-buying-single-family-homes-says"
+    },
+    {
+      "id": "morningstar-2026-01-21-dow-jones-top-markets-headlines-at-9-pm-et-tensions-over-gre",
+      "published_at": "2026-01-21T02:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026012010782/dow-jones-top-markets-headlines-at-9-pm-et-tensions-over-greenland-rattle-wall-street-greenland",
+      "headline": "Dow Jones Top Markets Headlines at 9 PM ET: Tensions Over Greenland Rattle Wall Street | Greenland ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.175,
+      "severity": 0.494,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "morningstar|2026-01-21|dow-jones-top-markets-headlines-at-9-pm-et-tensions-over-greenland-rattle-wall-s"
+    },
+    {
+      "id": "morningstar-2026-01-21-boj-likely-to-take-a-breather-as-it-gauges-impact-of-last-hi",
+      "published_at": "2026-01-21T03:14:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026012010862/boj-likely-to-take-a-breather-as-it-gauges-impact-of-last-hike",
+      "headline": "BOJ Likely to Take a Breather as It Gauges Impact of Last Hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.187,
+      "severity": 0.597,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "morningstar|2026-01-21|boj-likely-to-take-a-breather-as-it-gauges-impact-of-last-hike"
+    },
+    {
+      "id": "abc-australia-2026-01-21-wa-gold-companies-floating-on-a-sea-of-cash-as-the-commodity",
+      "published_at": "2026-01-21T07:02:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-21/gold-price-continues-to-smash-historic-records/106252736",
+      "headline": "WA gold companies 'floating on a sea of cash' as the commodity hits new price record",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.062,
+      "severity": 0.465,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "abc-australia|2026-01-21|wa-gold-companies-floating-on-a-sea-of-cash-as-the-commodity-hits-new-price-reco"
+    },
+    {
+      "id": "yahoo-finance-2026-01-21-uk-inflation-rises-to-3-4-driven-by-tobacco-and-airfares",
+      "published_at": "2026-01-21T07:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/uk-inflation-rises-3-4-071954191.html",
+      "headline": "UK inflation rises to 3.4%, driven by tobacco and airfares",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "yahoo-finance|2026-01-21|uk-inflation-rises-to-3-4-driven-by-tobacco-and-airfares"
+    },
+    {
+      "id": "japan-times-2026-01-21-bank-of-japan-expected-to-keep-rates-steady-ahead-of-februar",
+      "published_at": "2026-01-21T08:24:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/01/21/markets/boj-preview-jan-2026/",
+      "headline": "Bank of Japan expected to keep rates steady ahead of February election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.054,
+      "severity": 0.564,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "japan-times|2026-01-21|bank-of-japan-expected-to-keep-rates-steady-ahead-of-february-election"
+    },
+    {
+      "id": "mint-2026-01-21-greenland-clash-risks-undermining-america-s-place-in-world-e",
+      "published_at": "2026-01-21T08:51:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/greenland-clash-risks-undermining-america-s-place-in-world-economic-order-11768984911403.html",
+      "headline": "Greenland clash risks undermining America's place in world economic order",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.112,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "mint|2026-01-21|greenland-clash-risks-undermining-america-s-place-in-world-economic-order"
+    },
+    {
+      "id": "mint-2026-01-21-govt-must-prioritise-fiscal-prudence-in-budget-even-if-it-me",
+      "published_at": "2026-01-21T09:23:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/govt-must-prioritise-fiscal-prudence-in-budget-even-if-it-means-curbing-revenue-spend-nitin-agarwal-of-incred-money-11768985320713.html",
+      "headline": "Govt must prioritise fiscal prudence in Budget, even if it means curbing revenue spend: Nitin Agarwal of InCred Money",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.078,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "mint|2026-01-21|govt-must-prioritise-fiscal-prudence-in-budget-even-if-it-means-curbing-revenue"
+    },
+    {
+      "id": "morningstar-2026-01-21-indonesia-s-central-bank-holds-as-rupiah-policy-worries-moun",
+      "published_at": "2026-01-21T10:37:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202601212306/indonesias-central-bank-holds-as-rupiah-policy-worries-mountupdate",
+      "headline": "Indonesia's Central Bank Holds as Rupiah, Policy Worries Mount—Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "morningstar|2026-01-21|indonesia-s-central-bank-holds-as-rupiah-policy-worries-mount-update"
+    },
+    {
+      "id": "forbes-2026-01-21-2-gold-stocks-to-watch-today",
+      "published_at": "2026-01-21T12:49:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/sasirekhasubramanian/2026/01/21/2-gold-stocks-to-watch-today/",
+      "headline": "2 Gold Stocks To Watch Today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.236,
+      "severity": 0.509,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "forbes|2026-01-21|2-gold-stocks-to-watch-today"
+    },
+    {
+      "id": "business-insider-2026-01-21-trump-s-greenland-threats-could-force-treasury-investors-to-",
+      "published_at": "2026-01-21T15:45:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/trump-greenland-takeover-threat-tariffs-treasury-bond-yields-vigilantes-2026-1",
+      "headline": "Trump's Greenland Threats Could Force Treasury Investors to 'Quiet Quit'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.127,
+      "severity": 0.582,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "business-insider|2026-01-21|trump-s-greenland-threats-could-force-treasury-investors-to-quiet-quit"
+    },
+    {
+      "id": "business-insider-2026-01-21-trump-briefly-lays-out-housing-affordability-in-davos-invest",
+      "published_at": "2026-01-21T15:50:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/trump-housing-davos-401k-retirement-homeownership-mortgage-interest-rates-powell-2026-1",
+      "headline": "Trump Briefly Lays Out Housing Affordability in Davos; Investors, 401(k)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.077,
+      "severity": 0.369,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "business-insider|2026-01-21|trump-briefly-lays-out-housing-affordability-in-davos-investors-401-k"
+    },
+    {
+      "id": "yahoo-finance-2026-01-21-supreme-court-seems-inclined-to-keep-lisa-cook-on-fed-board-",
+      "published_at": "2026-01-21T17:04:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/supreme-court-seems-inclined-keep-170445396.html",
+      "headline": "Supreme Court seems inclined to keep Lisa Cook on Fed board despite Trump attempt to fire her",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.224,
+      "severity": 0.606,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "yahoo-finance|2026-01-21|supreme-court-seems-inclined-to-keep-lisa-cook-on-fed-board-despite-trump-attemp"
+    },
+    {
+      "id": "investing-com-2026-01-21-inflation-is-not-a-problem-for-the-stock-market",
+      "published_at": "2026-01-21T19:25:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/inflation-is-not-a-problem-for-the-stock-market-200673638",
+      "headline": "Inflation Is Not a Problem for the Stock Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.078,
+      "severity": 0.369,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "investing-com|2026-01-21|inflation-is-not-a-problem-for-the-stock-market"
+    },
+    {
+      "id": "benzinga-2026-01-21-the-math-behind-strategy-s-3-38-bitcoin-purchases-that-mstr-",
+      "published_at": "2026-01-21T19:26:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/01/50050070/the-math-behind-strategys-3-38-bitcoin-purchases-that-mstr-holders-missed",
+      "headline": "The Math Behind Strategy's $3.38 Bitcoin Purchases That MSTR Holders Missed - Strategy (NASDAQ:MSTR)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSTR",
+        "BTC",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.303,
+      "severity": 0.526,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:02:40Z",
+      "dedup_key": "benzinga|2026-01-21|the-math-behind-strategy-s-3-38-bitcoin-purchases-that-mstr-holders-missed-strat"
+    }
+  ]
+}

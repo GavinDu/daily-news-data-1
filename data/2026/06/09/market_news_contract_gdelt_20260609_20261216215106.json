@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:51:06Z",
+    "collection_window_start": "2026-06-09T00:00:00Z",
+    "collection_window_end": "2026-06-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 176 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-06-09-mint-quick-edit-ai-stocks-led-market-slides-across-america-a",
+      "published_at": "2026-06-09T01:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/mint-quick-edit-ai-stocks-market-slides-nasdaq-kospi-investors-asml-sk-hynix-samsung-fed-11780931176174.html",
+      "headline": "Mint Quick Edit | AI stocks led market slides across America, Asia and Europe: what explains investor unease?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.122,
+      "severity": 0.38,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "mint|2026-06-09|mint-quick-edit-ai-stocks-led-market-slides-across-america-asia-and-europe-what"
+    },
+    {
+      "id": "mint-2026-06-09-is-the-stock-market-close-to-a-bottom-blip-in-global-ai-play",
+      "published_at": "2026-06-09T02:25:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/nifty-fpi-foreign-portfolio-investors-market-bottom-nifty-futures-bank-nifty-futures-short-covering-long-short-ratio-11780941852871.html",
+      "headline": "Is the stock market close to a bottom? Blip in global AI play along with bearish bets suggest so",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "mint|2026-06-09|is-the-stock-market-close-to-a-bottom-blip-in-global-ai-play-along-with-bearish"
+    },
+    {
+      "id": "hindu-businessline-2026-06-09-banking-stocks-rise-on-forex-swap-facility-for-overseas-borr",
+      "published_at": "2026-06-09T04:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/banking-stocks-rise-on-forex-swap-facility-for-overseas-borrowings/article71079205.ece",
+      "headline": "Banking stocks rise on forex swap facility for overseas borrowings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.361,
+      "severity": 0.44,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "hindu-businessline|2026-06-09|banking-stocks-rise-on-forex-swap-facility-for-overseas-borrowings"
+    },
+    {
+      "id": "yahoo-finance-2026-06-09-boj-to-consider-pausing-bond-taper-next-fiscal-year-sources-",
+      "published_at": "2026-06-09T05:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/boj-consider-pausing-bond-taper-053926598.html",
+      "headline": "BOJ to consider pausing bond taper next fiscal year, sources say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.063,
+      "severity": 0.566,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "yahoo-finance|2026-06-09|boj-to-consider-pausing-bond-taper-next-fiscal-year-sources-say"
+    },
+    {
+      "id": "hindu-businessline-2026-06-09-rbi-offers-discounted-fx-swaps-at-1-5-to-draw-inflows-the-hi",
+      "published_at": "2026-06-09T05:42:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/forex/rbi-offers-discounted-fx-swaps-at-15-to-draw-inflows/article71079309.ece",
+      "headline": "RBI offers discounted FX swaps at 1.5% to draw inflows - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.106,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "hindu-businessline|2026-06-09|rbi-offers-discounted-fx-swaps-at-1-5-to-draw-inflows-the-hindubusinessline"
+    },
+    {
+      "id": "yahoo-finance-2026-06-09-european-shares-steady-middle-east-tensions-in-focus",
+      "published_at": "2026-06-09T07:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-steady-middle-east-072136836.html",
+      "headline": "European shares steady; Middle East tensions in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "yahoo-finance|2026-06-09|european-shares-steady-middle-east-tensions-in-focus"
+    },
+    {
+      "id": "cnbc-2026-06-09-stocks-recover-from-sell-off-but-even-bulls-warn-of-more-vol",
+      "published_at": "2026-06-09T11:29:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/09/stock-market-sell-off-sp-500-nasdaq-tech-chips-fed-hikes.html",
+      "headline": "Stocks recover from sell-off, but even bulls warn of more volatility",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.352,
+      "severity": 0.438,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "cnbc|2026-06-09|stocks-recover-from-sell-off-but-even-bulls-warn-of-more-volatility"
+    },
+    {
+      "id": "yahoo-finance-2026-06-09-oil-prices-fall-on-iran-deal-s-p-500-nasdaq-futures-rise",
+      "published_at": "2026-06-09T11:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oil-prices-fall-iran-deal-113203413.html",
+      "headline": "Oil prices fall on Iran deal; S&P 500, Nasdaq futures rise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.157,
+      "severity": 0.489,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "yahoo-finance|2026-06-09|oil-prices-fall-on-iran-deal-s-p-500-nasdaq-futures-rise"
+    },
+    {
+      "id": "cbc-2026-06-09-calgary-considering-new-property-tax-levy-to-support-aging-i",
+      "published_at": "2026-06-09T12:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/property-tax-levy-infrastructure-9.7227849",
+      "headline": "Calgary considering new property tax levy to support aging infrastructure",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.072,
+      "severity": 0.368,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "cbc|2026-06-09|calgary-considering-new-property-tax-levy-to-support-aging-infrastructure"
+    },
+    {
+      "id": "yahoo-finance-2026-06-09-gold-is-well-off-the-record-high-it-hit-in-january-is-it-tim",
+      "published_at": "2026-06-09T15:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-well-off-record-high-152000256.html",
+      "headline": "Gold Is Well Off the Record High It Hit in January. Is It Time to Buy the Dip?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.218,
+      "severity": 0.504,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "yahoo-finance|2026-06-09|gold-is-well-off-the-record-high-it-hit-in-january-is-it-time-to-buy-the-dip"
+    },
+    {
+      "id": "morningstar-2026-06-09-a-rush-to-stockpile-oil-will-keep-prices-higher-for-longer-c",
+      "published_at": "2026-06-09T15:24:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606095093/a-rush-to-stockpile-oil-will-keep-prices-higher-for-longer-commodities-roundup",
+      "headline": "A Rush to Stockpile Oil Will Keep Prices Higher for Longer — Commodities Roundup",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.024,
+      "severity": 0.356,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "morningstar|2026-06-09|a-rush-to-stockpile-oil-will-keep-prices-higher-for-longer-commodities-roundup"
+    },
+    {
+      "id": "motley-fool-2026-06-09-stock-market-today-june-9-chipmakers-drag-nasdaq-down-at-mid",
+      "published_at": "2026-06-09T16:55:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/06/09/stock-market-today-june-9-chipmakers-drag-nasdaq-down-at-midday/?source=iedfolrf0000001",
+      "headline": "Stock Market Today, June 9: Chipmakers Drag Nasdaq Down at Midday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.197,
+      "severity": 0.499,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "motley-fool|2026-06-09|stock-market-today-june-9-chipmakers-drag-nasdaq-down-at-midday"
+    },
+    {
+      "id": "motley-fool-2026-06-09-gold-is-down-23-from-the-peak-to-4-330-an-ounce-time-to-buy-",
+      "published_at": "2026-06-09T17:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/09/gold-is-down-x-from-the-peak-to-x-an-ounce-time-to/?source=iedfolrf0000001",
+      "headline": "Gold is Down 23% from the Peak to $4,330 an Ounce. Time to Buy This Top Gold ETF?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.126,
+      "severity": 0.481,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "motley-fool|2026-06-09|gold-is-down-23-from-the-peak-to-4-330-an-ounce-time-to-buy-this-top-gold-etf"
+    },
+    {
+      "id": "motley-fool-2026-06-09-silver-has-tumbled-46-from-its-peak-to-66-an-ounce-is-this-t",
+      "published_at": "2026-06-09T17:02:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/09/silver-has-tumbled-x-from-its-peak-to-x-an-ounce-i/?source=iedfolrf0000001",
+      "headline": "Silver Has Tumbled 46% From its Peak to $66 an Ounce. Is This Top Silver ETF Still a Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "motley-fool|2026-06-09|silver-has-tumbled-46-from-its-peak-to-66-an-ounce-is-this-top-silver-etf-still"
+    },
+    {
+      "id": "motley-fool-2026-06-09-limoneira-lmnr-q2-2026-earnings-transcript",
+      "published_at": "2026-06-09T21:14:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/06/09/limoneira-lmnr-q2-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Limoneira (LMNR) Q2 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.08,
+      "severity": 0.37,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:51:06Z",
+      "dedup_key": "motley-fool|2026-06-09|limoneira-lmnr-q2-2026-earnings-transcript"
+    }
+  ]
+}

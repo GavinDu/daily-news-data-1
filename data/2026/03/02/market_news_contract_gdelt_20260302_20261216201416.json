@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:14:16Z",
+    "collection_window_start": "2026-03-02T00:00:00Z",
+    "collection_window_end": "2026-03-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 150 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "benzinga-2026-03-02-dow-futures-plunge-over-580-points-oil-surges-7-as-trump-say",
+      "published_at": "2026-03-02T01:16:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/03/50955672/dow-futures-plunge-over-580-points-oil-surges-7-as-trump-says-more-american-casualties-expected-in-iran-war-thats-the-way-it-is",
+      "headline": "Dow Futures Plunge Over 580 Points, Oil Surges 7% As Trump Says More American Casualties Expected In Iran War: 'That's The Way It Is'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.372,
+      "severity": 0.443,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "benzinga|2026-03-02|dow-futures-plunge-over-580-points-oil-surges-7-as-trump-says-more-american-casu"
+    },
+    {
+      "id": "cointelegraph-2026-03-02-hayes-fed-will-print-money-for-iran-war-boosting-crypto",
+      "published_at": "2026-03-02T05:44:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/fed-print-money-support-us-conflict-iran-hayes",
+      "headline": "Hayes: Fed Will Print Money for Iran War, Boosting Crypto",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.105,
+      "severity": 0.576,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "cointelegraph|2026-03-02|hayes-fed-will-print-money-for-iran-war-boosting-crypto"
+    },
+    {
+      "id": "cointelegraph-2026-03-02-ai-could-be-turbulent-but-also-boost-bitcoin-nydig",
+      "published_at": "2026-03-02T06:22:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-tailwinds-ai-prompts-easier-monetary-policy-nydig",
+      "headline": "AI Could Be Turbulent but Also Boost Bitcoin, NYDIG",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.013,
+      "severity": 0.453,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "cointelegraph|2026-03-02|ai-could-be-turbulent-but-also-boost-bitcoin-nydig"
+    },
+    {
+      "id": "yahoo-finance-2026-03-02-ftse-100-live-stocks-sell-off-in-asia-as-markets-react-to-ir",
+      "published_at": "2026-03-02T07:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ftse-100-live-stocks-sell-071500501.html",
+      "headline": "FTSE 100 Live: Stocks sell off in Asia as markets react to Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "yahoo-finance|2026-03-02|ftse-100-live-stocks-sell-off-in-asia-as-markets-react-to-iran-war"
+    },
+    {
+      "id": "yahoo-finance-2026-03-02-defense-stocks-jump-airlines-slide-as-iran-attack-jolts-mark",
+      "published_at": "2026-03-02T08:52:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/energy-focus-global-equity-traders-233426918.html",
+      "headline": "Defense Stocks Jump, Airlines Slide as Iran Attack Jolts Markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.152,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "yahoo-finance|2026-03-02|defense-stocks-jump-airlines-slide-as-iran-attack-jolts-markets"
+    },
+    {
+      "id": "al-jazeera-2026-03-02-oil-prices-rise-sharply-after-us-israeli-attacks-on-iran",
+      "published_at": "2026-03-02T09:27:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/3/2/oil-prices-rise-sharply-after-us-israeli-attacks-on-iran",
+      "headline": "Oil prices rise sharply after US, Israeli attacks on Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.15,
+      "severity": 0.487,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "al-jazeera|2026-03-02|oil-prices-rise-sharply-after-us-israeli-attacks-on-iran"
+    },
+    {
+      "id": "benzinga-2026-03-02-kratos-defense-surges-over-10-while-lmt-l3harris-other-defen",
+      "published_at": "2026-03-02T10:53:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/03/50958670/kratos-defense-surges-over-10-lmt-l3harris-other-defense-stocks-climb-in-pre-market-amid-us-iran",
+      "headline": "Kratos Defense Surges Over 10%, While LMT, L3Harris, Other Defense Stocks Climb In Pre-Market: What's Going On? - Kratos Defense & Security (NASDAQ:KTOS)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "KTOS",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.041,
+      "severity": 0.46,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "benzinga|2026-03-02|kratos-defense-surges-over-10-while-lmt-l3harris-other-defense-stocks-climb-in-p"
+    },
+    {
+      "id": "yahoo-finance-2026-03-02-bank-of-ireland-group-q4-earnings-call-highlights",
+      "published_at": "2026-03-02T11:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bank-ireland-group-q4-earnings-112613831.html",
+      "headline": "Bank of Ireland Group Q4 Earnings Call Highlights",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.133,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "yahoo-finance|2026-03-02|bank-of-ireland-group-q4-earnings-call-highlights"
+    },
+    {
+      "id": "yahoo-finance-2026-03-02-trump-tariffs-live-updates-trump-s-10-tariffs-in-effect-as-r",
+      "published_at": "2026-03-02T13:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/trump-tariffs-live-updates-trumps-10-tariffs-in-effect-as-refunds-remain-an-open-question-130538043.html",
+      "headline": "Trump tariffs live updates: Trump's 10% tariffs in effect as refunds remain an open question",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "yahoo-finance|2026-03-02|trump-tariffs-live-updates-trump-s-10-tariffs-in-effect-as-refunds-remain-an-ope"
+    },
+    {
+      "id": "morningstar-2026-03-02-nordic-shares-drop-icelandic-salmon-falls-furthest",
+      "published_at": "2026-03-02T17:22:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202603027648/nordic-shares-drop-icelandic-salmon-falls-furthest",
+      "headline": "Nordic Shares Drop; Icelandic Salmon Falls Furthest",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.353,
+      "severity": 0.438,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "morningstar|2026-03-02|nordic-shares-drop-icelandic-salmon-falls-furthest"
+    },
+    {
+      "id": "forbes-2026-03-02-iran-war-hotel-and-airline-stocks-fall-as-strikes-pummel-mid",
+      "published_at": "2026-03-02T17:44:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/suzannerowankelleher/2026/03/02/iran-war-traveiran-war-travel-stocks-fall-gas-price-surge/",
+      "headline": "Iran War: Hotel And Airline Stocks Fall As Strikes Pummel Middle East",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.427,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "forbes|2026-03-02|iran-war-hotel-and-airline-stocks-fall-as-strikes-pummel-middle-east"
+    },
+    {
+      "id": "forbes-2026-03-02-number-goes-up-iran-conflict-has-bitcoin-bulls-eyeing-500k",
+      "published_at": "2026-03-02T18:25:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/boazsobrado/2026/03/02/number-goes-up-iran-conflict-has-bitcoin-bulls-eyeing-500k/",
+      "headline": "'Number Goes Up'—Iran Conflict Has Bitcoin Bulls Eyeing $500K",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.218,
+      "severity": 0.504,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "forbes|2026-03-02|number-goes-up-iran-conflict-has-bitcoin-bulls-eyeing-500k"
+    },
+    {
+      "id": "abc-australia-2026-03-02-strikes-on-iran-throw-spanner-in-the-works-for-inflation-as-",
+      "published_at": "2026-03-02T18:43:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-03/iran-strikes-throw-spanner-in-works-for-rba-on-inflation-oil/106405930",
+      "headline": "Strikes on Iran throw spanner in the works for inflation as oil price surges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.214,
+      "severity": 0.403,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "abc-australia|2026-03-02|strikes-on-iran-throw-spanner-in-the-works-for-inflation-as-oil-price-surges"
+    },
+    {
+      "id": "cointelegraph-2026-03-02-northern-trust-launches-tokenized-treasury-money-market-fund",
+      "published_at": "2026-03-02T18:44:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/northern-trust-enters-tokenized-fund-race-with-blockchain-based-treasury-money-market-share-class",
+      "headline": "Northern Trust Launches Tokenized Treasury Money Market Fund Share Class",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.125,
+      "severity": 0.581,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "cointelegraph|2026-03-02|northern-trust-launches-tokenized-treasury-money-market-fund-share-class"
+    },
+    {
+      "id": "cointelegraph-2026-03-02-bitcoin-altcoins-shake-off-war-worries-by-rallying-toward-ra",
+      "published_at": "2026-03-02T19:00:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/price-predictions-3-2-spx-dxy-btc-eth-xrp-bnb-sol-doge-bch-ada",
+      "headline": "Bitcoin, Altcoins Shake Off War Worries By Rallying Toward Range Highs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.029,
+      "severity": 0.457,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:14:16Z",
+      "dedup_key": "cointelegraph|2026-03-02|bitcoin-altcoins-shake-off-war-worries-by-rallying-toward-range-highs"
+    }
+  ]
+}

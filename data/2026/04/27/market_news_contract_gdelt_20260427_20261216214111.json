@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:41:11Z",
+    "collection_window_start": "2026-04-27T00:00:00Z",
+    "collection_window_end": "2026-04-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 94 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-04-27-stock-market-live-apr-27-stock-to-buy-today-pvr-inox-995-25",
+      "published_at": "2026-04-27T01:00:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-market-nifty-sensex-live-updates-27th-april-2026/article70908560.ece",
+      "headline": "Stock Market Live Apr 27: Stock to buy today: PVR Inox (₹995.25)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "hindu-businessline|2026-04-27|stock-market-live-apr-27-stock-to-buy-today-pvr-inox-995-25"
+    },
+    {
+      "id": "motley-fool-2026-04-27-is-the-vanguard-total-stock-market-etf-the-best-buy-for-long",
+      "published_at": "2026-04-27T01:04:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/26/vanguard-stock-etf-best-buy-long-term-investor/?source=iedfolrf0000001",
+      "headline": "Is the Vanguard Total Stock Market ETF the Best Buy for Long-Term Investors Right Now?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.097,
+      "severity": 0.374,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "motley-fool|2026-04-27|is-the-vanguard-total-stock-market-etf-the-best-buy-for-long-term-investors-righ"
+    },
+    {
+      "id": "motley-fool-2026-04-27-the-smartest-dividend-stocks-to-buy-with-1-000-right-now",
+      "published_at": "2026-04-27T01:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/26/the-smartest-dividend-stocks-to-buy-with-1000/?source=iedfolrf0000001",
+      "headline": "The Smartest Dividend Stocks to Buy With $1,000 Right Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.038,
+      "severity": 0.359,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "motley-fool|2026-04-27|the-smartest-dividend-stocks-to-buy-with-1-000-right-now"
+    },
+    {
+      "id": "hindu-businessline-2026-04-27-how-to-retire-financially-secure-the-hindubusinessline",
+      "published_at": "2026-04-27T01:07:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/specials/current-account/how-to-retire-financially-secure/article70909288.ece",
+      "headline": "How to retire financially secure - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "hindu-businessline|2026-04-27|how-to-retire-financially-secure-the-hindubusinessline"
+    },
+    {
+      "id": "abc-australia-2026-04-27-data-and-decisions-are-coming-abc-listen",
+      "published_at": "2026-04-27T04:15:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-business-daily/data-and-decisions-are-coming/106602206",
+      "headline": "Data and decisions are coming - ABC listen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.067,
+      "severity": 0.367,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "abc-australia|2026-04-27|data-and-decisions-are-coming-abc-listen"
+    },
+    {
+      "id": "straits-times-2026-04-27-travelling-down-under-spending-could-be-hit-as-aussie-dollar",
+      "published_at": "2026-04-27T04:30:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/banking/travelling-down-under-spending-could-be-hit-as-aussie-dollar-nears-one-year-high-against-singdollar",
+      "headline": "Travelling Down Under? Spending could be hit as Aussie dollar nears one-year high against Singdollar",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.071,
+      "severity": 0.368,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "straits-times|2026-04-27|travelling-down-under-spending-could-be-hit-as-aussie-dollar-nears-one-year-high"
+    },
+    {
+      "id": "al-jazeera-2026-04-27-from-australia-to-vietnam-the-iran-war-is-fuelling-demand-fo",
+      "published_at": "2026-04-27T04:46:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/4/27/from-australia-to-vietnam-the-iran-war-is-fuelling-demand-for-evs",
+      "headline": "From Australia to Vietnam, the Iran war is fuelling demand for EVs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "al-jazeera|2026-04-27|from-australia-to-vietnam-the-iran-war-is-fuelling-demand-for-evs"
+    },
+    {
+      "id": "motley-fool-2026-04-27-michael-burry-has-soured-on-palantir-and-is-betting-on-this-",
+      "published_at": "2026-04-27T07:21:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/27/michael-burry-has-soured-on-palantir-and-is-bettin/",
+      "headline": "Michael Burry Has Soured on Palantir and Is Betting on This Other Beaten-Down Artificial Intelligence (AI) Software Stock Instead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "PLTR"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.042,
+      "severity": 0.46,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "motley-fool|2026-04-27|michael-burry-has-soured-on-palantir-and-is-betting-on-this-other-beaten-down-ar"
+    },
+    {
+      "id": "yahoo-finance-2026-04-27-european-markets-open-higher-despite-us-iran-negotiations-st",
+      "published_at": "2026-04-27T07:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-markets-set-open-higher-062745027.html",
+      "headline": "European markets open higher despite US-Iran negotiations stalling",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "yahoo-finance|2026-04-27|european-markets-open-higher-despite-us-iran-negotiations-stalling"
+    },
+    {
+      "id": "yahoo-finance-2026-04-27-oil-rises-stocks-swing-as-peace-talk-hopes-wobble",
+      "published_at": "2026-04-27T07:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-rises-stocks-swing-peace-025942729.html",
+      "headline": "Oil rises, stocks swing as peace talk hopes wobble",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "yahoo-finance|2026-04-27|oil-rises-stocks-swing-as-peace-talk-hopes-wobble"
+    },
+    {
+      "id": "yahoo-finance-2026-04-27-the-federal-reserve-s-april-inflation-forecast-has-been-upda",
+      "published_at": "2026-04-27T09:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/federal-reserves-april-inflation-forecast-092600581.html",
+      "headline": "The Federal Reserve's April Inflation Forecast Has Been Updated, and It's a Good News-Bad News Scenario for Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.123,
+      "severity": 0.581,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "yahoo-finance|2026-04-27|the-federal-reserve-s-april-inflation-forecast-has-been-updated-and-it-s-a-good"
+    },
+    {
+      "id": "arab-news-2026-04-27-saudi-banks-post-record-quarterly-profits-of-6-4bn",
+      "published_at": "2026-04-27T10:53:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2641439/business-economy",
+      "headline": "Saudi banks post record quarterly profits of $6.4bn",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.226,
+      "severity": 0.406,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "arab-news|2026-04-27|saudi-banks-post-record-quarterly-profits-of-6-4bn"
+    },
+    {
+      "id": "yahoo-finance-2026-04-27-what-are-today-s-mortgage-and-mortgage-refinance-interest-ra",
+      "published_at": "2026-04-27T13:09:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/todays-mortgage-mortgage-refinance-interest-140026257.html",
+      "headline": "What are today's mortgage and mortgage refinance interest rates?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.094,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "yahoo-finance|2026-04-27|what-are-today-s-mortgage-and-mortgage-refinance-interest-rates"
+    },
+    {
+      "id": "al-jazeera-2026-04-27-canada-s-carney-announces-a-sovereign-wealth-fund-business-a",
+      "published_at": "2026-04-27T15:52:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/4/27/canadas-carney-announces-a-sovereign-wealth-fund",
+      "headline": "Canada's Carney announces a sovereign wealth fund | Business and Economy News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.082,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "al-jazeera|2026-04-27|canada-s-carney-announces-a-sovereign-wealth-fund-business-and-economy-news"
+    },
+    {
+      "id": "cnbc-2026-04-27-levels-to-watch-ahead-of-tech-earnings-according-to-katie-st",
+      "published_at": "2026-04-27T18:16:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/27/levels-to-watch-ahead-of-tech-earnings-according-to-katie-stockton.html",
+      "headline": "Levels to watch ahead of tech earnings, according to Katie Stockton",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.086,
+      "severity": 0.371,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:41:11Z",
+      "dedup_key": "cnbc|2026-04-27|levels-to-watch-ahead-of-tech-earnings-according-to-katie-stockton"
+    }
+  ]
+}

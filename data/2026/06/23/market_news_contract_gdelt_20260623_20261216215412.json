@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:54:12Z",
+    "collection_window_start": "2026-06-23T00:00:00Z",
+    "collection_window_end": "2026-06-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 70 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-06-23-3-dividend-stocks-to-buy-right-now-and-hold-forever",
+      "published_at": "2026-06-23T05:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/23/3-dividend-stocks-to-buy-right-now-and-hold-foreve/",
+      "headline": "3 Dividend Stocks to Buy Right Now and Hold Forever",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.05,
+      "severity": 0.362,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "motley-fool|2026-06-23|3-dividend-stocks-to-buy-right-now-and-hold-forever"
+    },
+    {
+      "id": "yahoo-finance-2026-06-23-mortgage-loan-professionals-are-paid-to-close-not-to-get-you",
+      "published_at": "2026-06-23T10:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/mortgage-loan-professionals-paid-close-101500684.html",
+      "headline": "Mortgage loan professionals are paid to close — not to get you the best rate and terms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.02,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "yahoo-finance|2026-06-23|mortgage-loan-professionals-are-paid-to-close-not-to-get-you-the-best-rate-and-t"
+    },
+    {
+      "id": "yahoo-finance-2026-06-23-local-bounti-stack-flow-retail-demand-and-sku-breadth-initia",
+      "published_at": "2026-06-23T11:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/local-bounti-stack-flow-retail-110034846.html",
+      "headline": "Local Bounti: Stack & Flow, Retail Demand, and SKU Breadth – Initiation Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.105,
+      "severity": 0.376,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "yahoo-finance|2026-06-23|local-bounti-stack-flow-retail-demand-and-sku-breadth-initiation-report"
+    },
+    {
+      "id": "cnbc-2026-06-23-morgan-stanley-says-investors-should-scoop-up-this-strugglin",
+      "published_at": "2026-06-23T11:10:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/23/morgan-stanley-says-investors-should-scoop-up-this-struggling-tech-stock.html",
+      "headline": "Morgan Stanley says investors should scoop up this struggling tech stock",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.049,
+      "severity": 0.462,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "cnbc|2026-06-23|morgan-stanley-says-investors-should-scoop-up-this-struggling-tech-stock"
+    },
+    {
+      "id": "yahoo-finance-2026-06-23-dollar-rises-to-one-year-high-on-fed-hike-bets-yen-hovers-ne",
+      "published_at": "2026-06-23T11:11:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-firms-hawkish-fed-bets-014832057.html",
+      "headline": "Dollar rises to one-year high on Fed hike bets; yen hovers near 40-year low",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.042,
+      "severity": 0.56,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "yahoo-finance|2026-06-23|dollar-rises-to-one-year-high-on-fed-hike-bets-yen-hovers-near-40-year-low"
+    },
+    {
+      "id": "nikkei-2026-06-23-nippon-steel-shares-slump-as-debt-outweighs-fruits-of-u-s-st",
+      "published_at": "2026-06-23T12:36:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/materials/nippon-steel-shares-slump-as-debt-outweighs-fruits-of-u.s.-steel-revival",
+      "headline": "Nippon Steel shares slump as debt outweighs fruits of U.S. Steel revival",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.333,
+      "severity": 0.433,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "nikkei|2026-06-23|nippon-steel-shares-slump-as-debt-outweighs-fruits-of-u-s-steel-revival"
+    },
+    {
+      "id": "cnbc-2026-06-23-fund-manager-names-stocks-for-investors-looking-beyond-ai",
+      "published_at": "2026-06-23T13:33:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/23/fund-manager-names-stocks-for-investors-looking-beyond-ai.html",
+      "headline": "Fund manager names stocks for investors looking beyond AI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.09,
+      "severity": 0.372,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "cnbc|2026-06-23|fund-manager-names-stocks-for-investors-looking-beyond-ai"
+    },
+    {
+      "id": "yahoo-finance-2026-06-23-global-tech-rout-nvidia-tesla-more-hits-markets-here-s-what-",
+      "published_at": "2026-06-23T13:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/global-tech-rout-nvidia-tesla-133410115.html",
+      "headline": "Global Tech Rout—Nvidia, Tesla, More—Hits Markets: Here's What Fueled The Selloff",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "TSLA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.443,
+      "severity": 0.561,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "yahoo-finance|2026-06-23|global-tech-rout-nvidia-tesla-more-hits-markets-here-s-what-fueled-the-selloff"
+    },
+    {
+      "id": "cnbc-2026-06-23-the-price-of-gold-today-june-23-2026-and-the-best-places-to-",
+      "published_at": "2026-06-23T14:16:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-june-23-2026/",
+      "headline": "The Price of Gold Today, June 23, 2026 — and the Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.243,
+      "severity": 0.511,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "cnbc|2026-06-23|the-price-of-gold-today-june-23-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "cnbc-2026-06-23-factory-job-cuts-in-june-neared-financial-crisis-and-covid-l",
+      "published_at": "2026-06-23T14:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/23/factory-job-cuts-reported-around-financial-crisis-and-covid-levels-for-june-sp-says.html",
+      "headline": "Factory job cuts in June neared financial crisis and Covid levels, S&P says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.495,
+      "severity": 0.474,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "cnbc|2026-06-23|factory-job-cuts-in-june-neared-financial-crisis-and-covid-levels-s-p-says"
+    },
+    {
+      "id": "motley-fool-2026-06-23-did-fed-chair-kevin-warsh-just-send-the-stock-market-a-6-wor",
+      "published_at": "2026-06-23T15:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/23/fed-chair-kevin-warsh-send-stock-market-warning/?source=iedfolrf0000001",
+      "headline": "Did Fed Chair Kevin Warsh Just Send the Stock Market a 6-Word Warning?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.277,
+      "severity": 0.619,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "motley-fool|2026-06-23|did-fed-chair-kevin-warsh-just-send-the-stock-market-a-6-word-warning"
+    },
+    {
+      "id": "motley-fool-2026-06-23-tariffs-uncertainty-chaos-these-2-stocks-don-t-care",
+      "published_at": "2026-06-23T16:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/23/tariffs-uncertainty-chaos-these-2-stocks-dont-care/?source=iedfolrf0000001",
+      "headline": "Tariffs, Uncertainty, Chaos -- These 2 Stocks Don't Care",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.089,
+      "severity": 0.372,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "motley-fool|2026-06-23|tariffs-uncertainty-chaos-these-2-stocks-don-t-care"
+    },
+    {
+      "id": "motley-fool-2026-06-23-interest-rates-are-likely-to-rise-this-year-here-s-what-that",
+      "published_at": "2026-06-23T16:59:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/23/interest-rates-are-likely-to-rise-this-year-heres/?source=iedfolrf0000001",
+      "headline": "Interest Rates Are Likely to Rise This Year. Here's What That Could Mean for the S&P 500",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.091,
+      "severity": 0.473,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "motley-fool|2026-06-23|interest-rates-are-likely-to-rise-this-year-here-s-what-that-could-mean-for-the"
+    },
+    {
+      "id": "morningstar-2026-06-23-dow-jones-top-markets-headlines-at-1-pm-et-ai-spending-jitte",
+      "published_at": "2026-06-23T17:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606235534/dow-jones-top-markets-headlines-at-1-pm-et-ai-spending-jitters-drag-stocks-lower-us",
+      "headline": "Dow Jones Top Markets Headlines at 1 PM ET: AI Spending Jitters Drag Stocks Lower | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.087,
+      "severity": 0.472,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "morningstar|2026-06-23|dow-jones-top-markets-headlines-at-1-pm-et-ai-spending-jitters-drag-stocks-lower"
+    },
+    {
+      "id": "morningstar-2026-06-23-may-pce-expected-to-show-rising-inflation",
+      "published_at": "2026-06-23T17:21:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/economy/may-pce-expected-show-rising-inflation",
+      "headline": "May PCE Expected to Show Rising Inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:54:12Z",
+      "dedup_key": "morningstar|2026-06-23|may-pce-expected-to-show-rising-inflation"
+    }
+  ]
+}

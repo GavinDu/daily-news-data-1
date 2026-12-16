@@ -1,0 +1,313 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:07:16Z",
+    "collection_window_start": "2026-02-10T00:00:00Z",
+    "collection_window_end": "2026-02-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 114 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "dw-2026-02-10-us-cuts-bangladesh-tariffs-to-19-in-trade-deal",
+      "published_at": "2026-02-10T01:21:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-cuts-bangladesh-tariffs-to-19-in-trade-deal/a-75887230",
+      "headline": "US cuts Bangladesh tariffs to 19% in trade deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.377,
+      "severity": 0.444,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "dw|2026-02-10|us-cuts-bangladesh-tariffs-to-19-in-trade-deal"
+    },
+    {
+      "id": "benzinga-2026-02-10-trump-weighs-broad-chip-tariffs-but-plans-to-shield-big-tech",
+      "published_at": "2026-02-10T03:28:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/02/50500182/trump-weighs-broad-chip-tariffs-but-plans-to-shield-big-tech-companies-like-amazon-microsoft-and-goo",
+      "headline": "Trump Weighs Broad Chip Tariffs But Plans To Shield Big Tech Companies Like Amazon, Microsoft And Google Through TSMC-Linked Exemptions: Report - Advanced Micro Devices (NASDAQ:AMD), Amazon.com (NASDAQ:AMZN)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMD",
+        "AMZN",
+        "MSFT",
+        "GOOGL",
+        "TSM",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.013,
+      "severity": 0.453,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "benzinga|2026-02-10|trump-weighs-broad-chip-tariffs-but-plans-to-shield-big-tech-companies-like-amaz"
+    },
+    {
+      "id": "globe-and-mail-2026-02-10-nervy-clients-are-resorting-to-cash-but-where-to-put-it",
+      "published_at": "2026-02-10T09:40:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-etfs/article-nervy-clients-are-resorting-to-cash-but-where-to-put-it/",
+      "headline": "Nervy clients are resorting to cash, but where to put it?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.03,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "globe-and-mail|2026-02-10|nervy-clients-are-resorting-to-cash-but-where-to-put-it"
+    },
+    {
+      "id": "morningstar-2026-02-10-4-bond-funds-to-protect-your-portfolio-from-inflation",
+      "published_at": "2026-02-10T12:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/bonds/4-bond-funds-protect-your-portfolio-inflation",
+      "headline": "4 Bond Funds to Protect Your Portfolio from Inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "morningstar|2026-02-10|4-bond-funds-to-protect-your-portfolio-from-inflation"
+    },
+    {
+      "id": "yahoo-finance-2026-02-10-warren-and-hawley-team-up-to-try-to-break-up-big-medicine",
+      "published_at": "2026-02-10T13:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/warren-hawley-team-try-break-130014197.html",
+      "headline": "Warren and Hawley team up to try to break up \"Big Medicine\"",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.122,
+      "severity": 0.38,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "yahoo-finance|2026-02-10|warren-and-hawley-team-up-to-try-to-break-up-big-medicine"
+    },
+    {
+      "id": "benzinga-2026-02-10-fed-governor-stephen-miran-slams-narrative-that-americans-be",
+      "published_at": "2026-02-10T13:23:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/macro-economic-events/26/02/50507688/fed-governor-stephen-miran-slams-narrative-that-americans-bear-tariff-costs-entirel",
+      "headline": "Fed Governor Stephen Miran Slams Narrative That Americans Bear Tariff Costs— 'Entirely Inappropriate' - Amazon.com (NASDAQ:AMZN)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMZN",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.174,
+      "severity": 0.694,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "benzinga|2026-02-10|fed-governor-stephen-miran-slams-narrative-that-americans-bear-tariff-costs-enti"
+    },
+    {
+      "id": "morningstar-2026-02-10-cvs-health-s-stock-gains-3-as-execs-reassure-investors-about",
+      "published_at": "2026-02-10T15:20:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026021076/cvs-healths-stock-gains-3-as-execs-reassure-investors-about-year-ahead",
+      "headline": "CVS Health's stock gains 3% as execs reassure investors about year ahead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.12,
+      "severity": 0.38,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "morningstar|2026-02-10|cvs-health-s-stock-gains-3-as-execs-reassure-investors-about-year-ahead"
+    },
+    {
+      "id": "yahoo-finance-2026-02-10-livewire-lvwr-q2-2025-earnings-call-transcript",
+      "published_at": "2026-02-10T15:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/livewire-lvwr-q2-2025-earnings-153450719.html",
+      "headline": "LiveWire (LVWR) Q2 2025 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.087,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "yahoo-finance|2026-02-10|livewire-lvwr-q2-2025-earnings-call-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-02-10-a-big-mistake-trump-just-admitted-the-1-decision-he-now-regr",
+      "published_at": "2026-02-10T15:51:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/big-mistake-trump-just-admitted-155118192.html",
+      "headline": "'A big mistake': Trump just admitted the 1 decision he now regrets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.049,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "yahoo-finance|2026-02-10|a-big-mistake-trump-just-admitted-the-1-decision-he-now-regrets"
+    },
+    {
+      "id": "cointelegraph-2026-02-10-bitcoin-trades-like-growth-stock-not-gold-grayscale",
+      "published_at": "2026-02-10T17:13:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-trading-growth-asset-not-digital-gold-grayscale",
+      "headline": "Bitcoin Trades Like Growth Stock, Not Gold: Grayscale",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.133,
+      "severity": 0.483,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "cointelegraph|2026-02-10|bitcoin-trades-like-growth-stock-not-gold-grayscale"
+    },
+    {
+      "id": "investing-com-2026-02-10-all-you-need-to-know-about-kevin-warsh",
+      "published_at": "2026-02-10T17:18:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/all-you-need-to-know-about-kevin-warsh-200674756",
+      "headline": "All You Need to Know About Kevin Warsh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.069,
+      "severity": 0.367,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "investing-com|2026-02-10|all-you-need-to-know-about-kevin-warsh"
+    },
+    {
+      "id": "cnbc-2026-02-10-new-york-fed-credit-card-debt-tops-1-28-trillion",
+      "published_at": "2026-02-10T17:28:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/10/new-york-fed-credit-card-debt-tops-1point28-trillion.html",
+      "headline": "New York Fed: Credit card debt tops $1.28 trillion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.172,
+      "severity": 0.593,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "cnbc|2026-02-10|new-york-fed-credit-card-debt-tops-1-28-trillion"
+    },
+    {
+      "id": "fortune-2026-02-10-economists-surprised-by-consumer-spending-s-screeching-halt-",
+      "published_at": "2026-02-10T18:19:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/10/retail-sales-flat-december-surprise-economists-expectations/",
+      "headline": "Economists surprised by consumer spending's screeching halt in December",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.331,
+      "severity": 0.433,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "fortune|2026-02-10|economists-surprised-by-consumer-spending-s-screeching-halt-in-december"
+    },
+    {
+      "id": "abc-australia-2026-02-10-how-capacity-constraints-are-linked-to-inflation-and-your-hi",
+      "published_at": "2026-02-10T19:15:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-11/what-are-capacity-constraints-economic-growth-inflation-rba/106322390",
+      "headline": "How 'capacity constraints' are linked to inflation and your hip pocket",
+      "summary": "that is the difference between actual GDP and 'potential' GDP",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.027,
+      "severity": 0.357,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "abc-australia|2026-02-10|how-capacity-constraints-are-linked-to-inflation-and-your-hip-pocket"
+    },
+    {
+      "id": "yahoo-finance-2026-02-10-trump-says-he-was-right-about-everything-credits-tariffs-for",
+      "published_at": "2026-02-10T19:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/trump-says-everything-credits-tariffs-193104611.html",
+      "headline": "Trump Says He 'Was Right About Everything,' Credits Tariffs For Dow Jones At 50,000, Predicts It Will Reach 100,000 By This Time",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.122,
+      "severity": 0.48,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:07:16Z",
+      "dedup_key": "yahoo-finance|2026-02-10|trump-says-he-was-right-about-everything-credits-tariffs-for-dow-jones-at-50-000"
+    }
+  ]
+}

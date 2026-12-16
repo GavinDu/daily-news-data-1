@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:52:58Z",
+    "collection_window_start": "2026-06-17T00:00:00Z",
+    "collection_window_end": "2026-06-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 78 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-06-17-stock-market-live-june-17-stock-to-buy-today-mahanagar-gas",
+      "published_at": "2026-06-17T01:01:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-june-2026/article71108765.ece",
+      "headline": "Stock Market Live June 17: Stock to buy today: Mahanagar Gas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.004,
+      "severity": 0.351,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "hindu-businessline|2026-06-17|stock-market-live-june-17-stock-to-buy-today-mahanagar-gas"
+    },
+    {
+      "id": "bbc-2026-06-17-uk-inflation-live-slowest-food-price-rises-in-nearly-a-year-",
+      "published_at": "2026-06-17T04:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/c1jydjr821nt",
+      "headline": "UK inflation live: Slowest food price rises in nearly a year and a half help keep UK inflation at 2.8%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "bbc|2026-06-17|uk-inflation-live-slowest-food-price-rises-in-nearly-a-year-and-a-half-help-keep"
+    },
+    {
+      "id": "nikkei-2026-06-17-china-makes-new-push-to-take-yuan-global-vows-vigilance-on-f",
+      "published_at": "2026-06-17T06:10:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/finance/china-makes-new-push-to-take-yuan-global-vows-vigilance-on-financial-risks",
+      "headline": "China makes new push to take yuan global, vows vigilance on financial risks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.047,
+      "severity": 0.362,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "nikkei|2026-06-17|china-makes-new-push-to-take-yuan-global-vows-vigilance-on-financial-risks"
+    },
+    {
+      "id": "globe-and-mail-2026-06-17-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-06-17T09:03:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1500/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "globe-and-mail|2026-06-17|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "globe-and-mail-2026-06-17-oil-steadies-as-investors-weigh-peace-deal-iea-forecasts-202",
+      "published_at": "2026-06-17T09:09:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-oil-steadies-as-investors-weigh-peace-deal-iea-forecasts-2027-glut/",
+      "headline": "Oil steadies as investors weigh peace deal, IEA forecasts 2027 glut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.191,
+      "severity": 0.398,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "globe-and-mail|2026-06-17|oil-steadies-as-investors-weigh-peace-deal-iea-forecasts-2027-glut"
+    },
+    {
+      "id": "globe-and-mail-2026-06-17-premarket-wall-street-futures-point-to-a-rebound-in-tech-aft",
+      "published_at": "2026-06-17T09:12:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-wall-street-futures-point-to-a-rebound-in-tech-after-chip/",
+      "headline": "Premarket: Wall Street futures point to a rebound in tech after chip stock selloff",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.074,
+      "severity": 0.368,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "globe-and-mail|2026-06-17|premarket-wall-street-futures-point-to-a-rebound-in-tech-after-chip-stock-sellof"
+    },
+    {
+      "id": "morningstar-2026-06-17-european-midday-briefing-stocks-down-ahead-of-first-fed-deci",
+      "published_at": "2026-06-17T09:17:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606171868/european-midday-briefing-stocks-down-ahead-of-first-fed-decision-under-warsh",
+      "headline": "European Midday Briefing: Stocks Down Ahead of First Fed Decision Under Warsh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.579,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "morningstar|2026-06-17|european-midday-briefing-stocks-down-ahead-of-first-fed-decision-under-warsh"
+    },
+    {
+      "id": "yahoo-finance-2026-06-17-chile-central-bank-trims-gdp-growth-estimate-raises-inflatio",
+      "published_at": "2026-06-17T13:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/chile-central-bank-trims-gdp-132845710.html",
+      "headline": "Chile central bank trims GDP growth estimate, raises inflation forecast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.131,
+      "severity": 0.583,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "yahoo-finance|2026-06-17|chile-central-bank-trims-gdp-growth-estimate-raises-inflation-forecast"
+    },
+    {
+      "id": "yahoo-finance-2026-06-17-us-fed-set-to-hold-rates-steady-at-warsh-s-first-meeting-in-",
+      "published_at": "2026-06-17T13:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-fed-set-hold-rates-012103774.html",
+      "headline": "US Fed set to hold rates steady at Warsh's first meeting in charge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.131,
+      "severity": 0.583,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "yahoo-finance|2026-06-17|us-fed-set-to-hold-rates-steady-at-warsh-s-first-meeting-in-charge"
+    },
+    {
+      "id": "cnbc-2026-06-17-iran-to-define-hormuz-future-with-oman-gulf-states-u-s-offic",
+      "published_at": "2026-06-17T19:31:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/17/iran-mou-deal-strait-hormuz-oman-toll.html",
+      "headline": "Iran to define Hormuz future with Oman, Gulf states: U.S. officials",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "cnbc|2026-06-17|iran-to-define-hormuz-future-with-oman-gulf-states-u-s-officials"
+    },
+    {
+      "id": "morningstar-2026-06-17-dow-jones-top-markets-headlines-at-5-pm-et-fed-holds-rates-s",
+      "published_at": "2026-06-17T21:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606177977/dow-jones-top-markets-headlines-at-5-pm-et-fed-holds-rates-steady-but-more-officials-see-higher-rates-as-next-move-stocks",
+      "headline": "Dow Jones Top Markets Headlines at 5 PM ET: Fed Holds Rates Steady, But More Officials See Higher Rates as Next Move | Stocks ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.018,
+      "severity": 0.654,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "morningstar|2026-06-17|dow-jones-top-markets-headlines-at-5-pm-et-fed-holds-rates-steady-but-more-offic"
+    },
+    {
+      "id": "morningstar-2026-06-17-the-fed-threw-investors-a-curve-ball-on-wednesday-here-s-how",
+      "published_at": "2026-06-17T21:25:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260617525/the-fed-threw-investors-a-curve-ball-on-wednesday-heres-how-stocks-bonds-gold-and-the-dollar-reacted",
+      "headline": "The Fed threw investors a curve ball on Wednesday. Here's how stocks, bonds, gold and the dollar reacted.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.663,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "morningstar|2026-06-17|the-fed-threw-investors-a-curve-ball-on-wednesday-here-s-how-stocks-bonds-gold-a"
+    },
+    {
+      "id": "morningstar-2026-06-17-here-s-how-stocks-performed-under-different-fed-chairs-and-h",
+      "published_at": "2026-06-17T21:26:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260617532/heres-how-stocks-performed-under-different-fed-chairs-and-how-much-influence-warsh-really-has",
+      "headline": "Here's how stocks performed under different Fed chairs - and how much influence Warsh really has",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.071,
+      "severity": 0.568,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "morningstar|2026-06-17|here-s-how-stocks-performed-under-different-fed-chairs-and-how-much-influence-wa"
+    },
+    {
+      "id": "yahoo-finance-2026-06-17-stock-market-today-june-17-stocks-slide-on-fed-rate-hike-fea",
+      "published_at": "2026-06-17T21:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-june-17-212951273.html",
+      "headline": "Stock Market Today, June 17: Stocks Slide on Fed Rate Hike Fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.272,
+      "severity": 0.618,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "yahoo-finance|2026-06-17|stock-market-today-june-17-stocks-slide-on-fed-rate-hike-fears"
+    },
+    {
+      "id": "yahoo-finance-2026-06-17-federal-reserve-holds-interest-rates-steady-but-leaves-door-",
+      "published_at": "2026-06-17T21:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/federal-holds-interest-rates-steady-181753680.html",
+      "headline": "Federal Reserve holds interest rates steady but leaves door open to hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.046,
+      "severity": 0.561,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:58Z",
+      "dedup_key": "yahoo-finance|2026-06-17|federal-reserve-holds-interest-rates-steady-but-leaves-door-open-to-hike"
+    }
+  ]
+}

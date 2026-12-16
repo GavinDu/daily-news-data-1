@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:14:35Z",
+    "collection_window_start": "2026-09-16T00:00:00Z",
+    "collection_window_end": "2026-09-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 112 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-09-16-never-say-never-jefferies-keeps-wealth-asset-management-entr",
+      "published_at": "2026-09-16T00:31:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/jefferies-aashish-agarwal-fpi-flows-rupee-yield-gap-india-stocks-11789464646260.html",
+      "headline": "Never say never: Jefferies keeps wealth, asset management entry open",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.004,
+      "severity": 0.351,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "mint|2026-09-16|never-say-never-jefferies-keeps-wealth-asset-management-entry-open"
+    },
+    {
+      "id": "mint-2026-09-16-the-fed-is-ready-to-raise-rates-but-some-say-it-s-a-mistake",
+      "published_at": "2026-09-16T01:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/the-fed-is-ready-to-raise-rates-but-some-say-it-s-a-mistake-11789520393946.html",
+      "headline": "The Fed is ready to raise rates but some say it's a mistake",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.126,
+      "severity": 0.582,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "mint|2026-09-16|the-fed-is-ready-to-raise-rates-but-some-say-it-s-a-mistake"
+    },
+    {
+      "id": "motley-fool-2026-09-16-3-high-yield-financial-stocks-to-buy-for-income-that-doesn-t",
+      "published_at": "2026-09-16T03:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/15/3-high-yield-financial-stocks-to-buy-for-income-th/?source=iedfolrf0000001",
+      "headline": "3 High-Yield Financial Stocks to Buy for Income That Doesn't Depend on Rate Cuts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "motley-fool|2026-09-16|3-high-yield-financial-stocks-to-buy-for-income-that-doesn-t-depend-on-rate-cuts"
+    },
+    {
+      "id": "yahoo-finance-2026-09-16-bank-of-japan-set-to-raise-rates-under-pressure-from-inflati",
+      "published_at": "2026-09-16T05:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-set-raise-rates-052654410.html",
+      "headline": "Bank of Japan set to raise rates under pressure from inflation, US",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.011,
+      "severity": 0.553,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "yahoo-finance|2026-09-16|bank-of-japan-set-to-raise-rates-under-pressure-from-inflation-us"
+    },
+    {
+      "id": "business-insider-2026-09-16-one-of-the-bond-market-s-biggest-fears-isn-t-showing-up-gold",
+      "published_at": "2026-09-16T05:34:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/us-bonds-treasury-yield-rates-foreign-demand-goldman-sachs-2026-9",
+      "headline": "One of the Bond Market's Biggest Fears Isn't Showing up, Goldman Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.052,
+      "severity": 0.463,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "business-insider|2026-09-16|one-of-the-bond-market-s-biggest-fears-isn-t-showing-up-goldman-says"
+    },
+    {
+      "id": "coindesk-2026-09-16-the-fed-rate-decision-is-shaping-up-to-be-a-nightmare-for-wa",
+      "published_at": "2026-09-16T06:42:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/09/16/fed-meeting-is-shaping-up-to-be-a-nightmare-for-warsh-bitcoin-might-still-shine",
+      "headline": "The Fed rate decision is shaping up to be a nightmare for Warsh. Bitcoin might still shine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.168,
+      "severity": 0.692,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "coindesk|2026-09-16|the-fed-rate-decision-is-shaping-up-to-be-a-nightmare-for-warsh-bitcoin-might-st"
+    },
+    {
+      "id": "globe-and-mail-2026-09-16-trade-tensions-likely-to-hold-back-aspiring-home-buyers-this",
+      "published_at": "2026-09-16T12:01:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/real-estate/toronto/article-trade-tensions-likely-to-hold-back-aspiring-home-buyers-in-fall/",
+      "headline": "Trade tensions likely to hold back aspiring home buyers this fall",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.323,
+      "severity": 0.431,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "globe-and-mail|2026-09-16|trade-tensions-likely-to-hold-back-aspiring-home-buyers-this-fall"
+    },
+    {
+      "id": "yahoo-finance-2026-09-16-rate-hike-shock-can-the-s-p-hold",
+      "published_at": "2026-09-16T13:11:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/rate-hike-shock-p-hold-131112069.html",
+      "headline": "Rate Hike Shock: Can the S&P Hold?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "yahoo-finance|2026-09-16|rate-hike-shock-can-the-s-p-hold"
+    },
+    {
+      "id": "yahoo-finance-2026-09-16-wall-street-bets-on-a-rate-hike-but-the-fed-decision-could-b",
+      "published_at": "2026-09-16T17:12:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/wall-street-bets-on-a-rate-hike-but-the-fed-decision-could-be-a-close-call-171212149.html",
+      "headline": "Wall Street bets on a rate hike, but the Fed decision could be a close call",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.124,
+      "severity": 0.581,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "yahoo-finance|2026-09-16|wall-street-bets-on-a-rate-hike-but-the-fed-decision-could-be-a-close-call"
+    },
+    {
+      "id": "yahoo-finance-2026-09-16-us-central-bank-expected-to-raise-interest-rates-for-first-t",
+      "published_at": "2026-09-16T17:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-central-bank-expected-raise-164317386.html",
+      "headline": "US central bank expected to raise interest rates for first time since 2023",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "yahoo-finance|2026-09-16|us-central-bank-expected-to-raise-interest-rates-for-first-time-since-2023"
+    },
+    {
+      "id": "motley-fool-2026-09-16-worried-about-a-market-crash-this-dividend-stock-outperforme",
+      "published_at": "2026-09-16T18:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/16/worried-about-a-market-crash-this-dividend-stock-s/?source=iedfolrf0000001",
+      "headline": "Worried About a Market Crash? This Dividend Stock Outperformed as the S&P 500 Sank in Both 2008 and 2022",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.322,
+      "severity": 0.53,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "motley-fool|2026-09-16|worried-about-a-market-crash-this-dividend-stock-outperformed-as-the-s-p-500-san"
+    },
+    {
+      "id": "motley-fool-2026-09-16-1-of-wall-street-s-most-bullish-market-strategists-just-slas",
+      "published_at": "2026-09-16T18:07:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/16/1-of-wall-street-s-most-bullish-market-strategists-just-slashed-his-2026-s-and-p-500-price-target-by-500-points/?source=iedfolrf0000001",
+      "headline": "1 of Wall Street's Most Bullish Market Strategists Just Slashed His 2026 S&P 500 Price Target by 500 Points",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.134,
+      "severity": 0.483,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "motley-fool|2026-09-16|1-of-wall-street-s-most-bullish-market-strategists-just-slashed-his-2026-s-p-500"
+    },
+    {
+      "id": "nikkei-2026-09-16-fed-hikes-rates-for-first-time-under-warsh-sees-more-tighten",
+      "published_at": "2026-09-16T19:03:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/fed-hikes-rates-for-first-time-under-warsh-sees-more-tightening-ahead",
+      "headline": "Fed hikes rates for first time under Warsh, sees more tightening ahead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.012,
+      "severity": 0.553,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "nikkei|2026-09-16|fed-hikes-rates-for-first-time-under-warsh-sees-more-tightening-ahead"
+    },
+    {
+      "id": "bbc-2026-09-16-us-interest-rates-raised-for-first-time-in-three-years",
+      "published_at": "2026-09-16T21:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw4gmlyvj422o",
+      "headline": "US interest rates raised for first time in three years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.026,
+      "severity": 0.356,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "bbc|2026-09-16|us-interest-rates-raised-for-first-time-in-three-years"
+    },
+    {
+      "id": "business-insider-2026-09-16-trump-tells-warsh-to-lower-interest-rates-to-1-or-less",
+      "published_at": "2026-09-16T21:09:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/trump-tells-warsh-to-lower-interest-rates-to-1-fomc-2026-9",
+      "headline": "Trump Tells Warsh to Lower Interest Rates to 1% or Less",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:14:35Z",
+      "dedup_key": "business-insider|2026-09-16|trump-tells-warsh-to-lower-interest-rates-to-1-or-less"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:07:36Z",
+    "collection_window_start": "2026-08-24T00:00:00Z",
+    "collection_window_end": "2026-08-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 136 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-08-24-stock-market-today-highlights-stock-markets-end-lower-amid-s",
+      "published_at": "2026-08-24T01:10:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-highlights-24-august-2026/article71380598.ece",
+      "headline": "Stock Market Today Highlights: Stock markets end lower amid simmering geopolitical tensions, elevated crude oil prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.035,
+      "severity": 0.459,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "hindu-businessline|2026-08-24|stock-market-today-highlights-stock-markets-end-lower-amid-simmering-geopolitica"
+    },
+    {
+      "id": "abc-australia-2026-08-24-rents-increase-to-more-than-half-median-take-home-pay-across",
+      "published_at": "2026-08-24T01:13:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-24/everybodys-home-rental-increases-half-average-income/107070036",
+      "headline": "Rents increase to more than half median take-home pay across capitals",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.006,
+      "severity": 0.351,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "abc-australia|2026-08-24|rents-increase-to-more-than-half-median-take-home-pay-across-capitals"
+    },
+    {
+      "id": "yahoo-finance-2026-08-24-a-new-sec-filing-reveals-exactly-how-many-shares-of-spacex-e",
+      "published_at": "2026-08-24T01:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sec-filing-reveals-exactly-many-012000845.html",
+      "headline": "A New SEC Filing Reveals Exactly How Many Shares of SpaceX Elon Musk Owns. Here's Why It Matters.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.04,
+      "severity": 0.56,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "yahoo-finance|2026-08-24|a-new-sec-filing-reveals-exactly-how-many-shares-of-spacex-elon-musk-owns-here-s"
+    },
+    {
+      "id": "motley-fool-2026-08-24-the-30-year-treasury-yield-just-touched-5-33-a-19-year-high-",
+      "published_at": "2026-08-24T01:21:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/23/the-30-year-treasury-yield-just-touched-5-33-a-19-year-high-here-s-what-history-says-about-the-last-time-long-rates-sat-above-5/",
+      "headline": "The 30-Year Treasury Yield Just Touched 5.33%, a 19-Year High. Here's What History Says About the Last Time Long Rates Sat Above 5%.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.081,
+      "severity": 0.57,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "motley-fool|2026-08-24|the-30-year-treasury-yield-just-touched-5-33-a-19-year-high-here-s-what-history"
+    },
+    {
+      "id": "morningstar-2026-08-24-stock-futures-flat-as-u-s-and-canada-appear-headed-for-trade",
+      "published_at": "2026-08-24T04:03:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026082326/stock-futures-flat-as-us-and-canada-appear-headed-for-trade-war",
+      "headline": "Stock futures flat as U.S. and Canada appear headed for trade war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "morningstar|2026-08-24|stock-futures-flat-as-u-s-and-canada-appear-headed-for-trade-war"
+    },
+    {
+      "id": "hindu-businessline-2026-08-24-sbi-research-flags-possibility-of-rbi-rate-hike-as-mpc-minut",
+      "published_at": "2026-08-24T05:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/sbi-research-flags-possibility-of-rbi-rate-hike-as-mpc-minutes-turn-increasingly-hawkish/article71383271.ece",
+      "headline": "SBI Research flags possibility of RBI rate hike as MPC minutes turn increasingly hawkish",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.264,
+      "severity": 0.416,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "hindu-businessline|2026-08-24|sbi-research-flags-possibility-of-rbi-rate-hike-as-mpc-minutes-turn-increasingly"
+    },
+    {
+      "id": "mint-2026-08-24-ajit-ranade-rising-interest-payments-on-government-debt-isn-",
+      "published_at": "2026-08-24T07:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/ajit-ranade-rising-interest-payments-government-debt-bad-news-uneven-impact-11787491031203.html",
+      "headline": "Ajit Ranade: Rising interest payments on government debt isn't equally bad news for everyone",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.327,
+      "severity": 0.432,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "mint|2026-08-24|ajit-ranade-rising-interest-payments-on-government-debt-isn-t-equally-bad-news-f"
+    },
+    {
+      "id": "mint-2026-08-24-welspun-corp-s-euphoric-investor-reaction-to-us-order-comes-",
+      "published_at": "2026-08-24T08:25:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/welspun-corp-us-pipeline-order-investor-reaction-stock-price-11787556166277.html",
+      "headline": "Welspun Corp's euphoric investor reaction to US order comes with risks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "mint|2026-08-24|welspun-corp-s-euphoric-investor-reaction-to-us-order-comes-with-risks"
+    },
+    {
+      "id": "yahoo-finance-2026-08-24-strategy-earmarks-1-6-billion-cash-pool-for-treasury-operati",
+      "published_at": "2026-08-24T13:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-earmarks-1-6-billion-132902331.html",
+      "headline": "Strategy earmarks $1.6 billion cash pool for treasury operations, buybacks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.075,
+      "severity": 0.569,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "yahoo-finance|2026-08-24|strategy-earmarks-1-6-billion-cash-pool-for-treasury-operations-buybacks"
+    },
+    {
+      "id": "yahoo-finance-2026-08-24-1-new-way-to-invest-in-cryptocurrency-that-could-turn-your-c",
+      "published_at": "2026-08-24T15:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/1-way-invest-cryptocurrency-could-152500940.html",
+      "headline": "1 New Way to Invest in Cryptocurrency That Could Turn Your Crypto Portfolio Around in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "yahoo-finance|2026-08-24|1-new-way-to-invest-in-cryptocurrency-that-could-turn-your-crypto-portfolio-arou"
+    },
+    {
+      "id": "business-insider-2026-08-24-smart-people-react-to-trump-s-new-canadian-trade-war",
+      "published_at": "2026-08-24T19:12:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/smart-people-trump-canadian-trade-war-tariffs-reactions-2026-8",
+      "headline": "Smart People React to Trump's New Canadian Trade War",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.158,
+      "severity": 0.389,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "business-insider|2026-08-24|smart-people-react-to-trump-s-new-canadian-trade-war"
+    },
+    {
+      "id": "business-insider-2026-08-24-how-trump-s-newest-trade-war-with-canada-affects-the-economy",
+      "published_at": "2026-08-24T19:32:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/new-tariffs-trade-war-us-canada-economy-2026-8",
+      "headline": "How Trump's Newest Trade War With Canada Affects the Economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.105,
+      "severity": 0.376,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "business-insider|2026-08-24|how-trump-s-newest-trade-war-with-canada-affects-the-economy"
+    },
+    {
+      "id": "yahoo-finance-2026-08-24-toast-s-chief-revenue-officer-sells-nearly-14-000-shares-as-",
+      "published_at": "2026-08-24T19:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/toasts-chief-revenue-officer-sells-193519164.html",
+      "headline": "Toast's Chief Revenue Officer Sells Nearly 14,000 Shares as the Stock Rises Over 50% in the Past 3 Months",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.051,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "yahoo-finance|2026-08-24|toast-s-chief-revenue-officer-sells-nearly-14-000-shares-as-the-stock-rises-over"
+    },
+    {
+      "id": "nikkei-2026-08-24-us-unveils-economic-d-day-of-sanctions-to-isolate-iran",
+      "published_at": "2026-08-24T19:41:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/iran-tensions/iran-war/us-unveils-economic-d-day-of-sanctions-to-isolate-iran",
+      "headline": "US unveils 'economic D-Day' of sanctions to isolate Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.255,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "nikkei|2026-08-24|us-unveils-economic-d-day-of-sanctions-to-isolate-iran"
+    },
+    {
+      "id": "bbc-2026-08-24-us-canada-trade-war-heats-up-as-trump-threatens-to-hike-auto",
+      "published_at": "2026-08-24T21:17:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c93vpd60654o",
+      "headline": "US-Canada trade war heats up as Trump threatens to hike auto tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.23,
+      "severity": 0.407,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:07:36Z",
+      "dedup_key": "bbc|2026-08-24|us-canada-trade-war-heats-up-as-trump-threatens-to-hike-auto-tariffs"
+    }
+  ]
+}

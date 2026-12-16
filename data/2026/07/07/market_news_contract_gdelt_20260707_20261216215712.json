@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:57:12Z",
+    "collection_window_start": "2026-07-07T00:00:00Z",
+    "collection_window_end": "2026-07-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 97 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-07-07-oracle-stock-is-down-58-from-its-peak-but-revenue-is-still-g",
+      "published_at": "2026-07-07T02:03:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/06/oracle-stock-is-down-58-from-its-peak-but-revenue/",
+      "headline": "Oracle Stock Is Down 58% From Its Peak -- but Revenue Is Still Growing by Double Digits. Time to Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.114,
+      "severity": 0.478,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "motley-fool|2026-07-07|oracle-stock-is-down-58-from-its-peak-but-revenue-is-still-growing-by-double-dig"
+    },
+    {
+      "id": "coindesk-2026-07-07-bitcoin-s-btc-recent-macro-relief-faces-a-challenge-from-jap",
+      "published_at": "2026-07-07T07:50:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/07/07/btc-s-recent-macro-relief-faces-a-challenge-from-japanese-interest-rates",
+      "headline": "Bitcoin's (BTC) recent macro relief faces a challenge from Japanese interest rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.072,
+      "severity": 0.468,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "coindesk|2026-07-07|bitcoin-s-btc-recent-macro-relief-faces-a-challenge-from-japanese-interest-rates"
+    },
+    {
+      "id": "morningstar-2026-07-07-gold-miners-we-update-our-near-term-price-assumptions-as-gol",
+      "published_at": "2026-07-07T10:06:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/gold-miners-we-update-our-near-term-price-assumptions-gold-enters-bear-market",
+      "headline": "Gold Miners: We Update Our Near-Term Price Assumptions as Gold Enters a Bear Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.105,
+      "severity": 0.476,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "morningstar|2026-07-07|gold-miners-we-update-our-near-term-price-assumptions-as-gold-enters-a-bear-mark"
+    },
+    {
+      "id": "morningstar-2026-07-07-dow-jones-top-markets-headlines-at-7-am-et-samsung-sparks-te",
+      "published_at": "2026-07-07T11:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202607072608/dow-jones-top-markets-headlines-at-7-am-et-samsung-sparks-tech-selloff-despite-strong-results-boe",
+      "headline": "Dow Jones Top Markets Headlines at 7 AM ET: Samsung Sparks Tech Selloff Despite Strong Results | BOE ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.088,
+      "severity": 0.472,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "morningstar|2026-07-07|dow-jones-top-markets-headlines-at-7-am-et-samsung-sparks-tech-selloff-despite-s"
+    },
+    {
+      "id": "yahoo-finance-2026-07-07-samsung-q2-2026-earnings-record-profit-stock-falls-7",
+      "published_at": "2026-07-07T11:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-q2-2026-earnings-record-112138779.html",
+      "headline": "Samsung Q2 2026 earnings: Record profit, stock falls 7%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.305,
+      "severity": 0.426,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "yahoo-finance|2026-07-07|samsung-q2-2026-earnings-record-profit-stock-falls-7"
+    },
+    {
+      "id": "globe-and-mail-2026-07-07-trading-surge-helped-by-spacex-ipo-seen-boosting-u-s-bank-ea",
+      "published_at": "2026-07-07T11:35:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-trading-surge-helped-by-spacex-ipo-seen-boosting-us-bank-earnings/",
+      "headline": "Trading surge, helped by SpaceX IPO, seen boosting U.S. bank earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.304,
+      "severity": 0.426,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "globe-and-mail|2026-07-07|trading-surge-helped-by-spacex-ipo-seen-boosting-u-s-bank-earnings"
+    },
+    {
+      "id": "cnbc-2026-07-07-jim-cramer-s-top-10-things-to-watch-in-the-stock-market-tues",
+      "published_at": "2026-07-07T12:48:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/07/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.073,
+      "severity": 0.368,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "cnbc|2026-07-07|jim-cramer-s-top-10-things-to-watch-in-the-stock-market-tuesday"
+    },
+    {
+      "id": "cnbc-2026-07-07-the-price-of-gold-today-july-7-2026-and-the-best-places-to-b",
+      "published_at": "2026-07-07T13:03:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-july-7-2026/",
+      "headline": "The price of gold today, July 7, 2026 — and the best places to buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.25,
+      "severity": 0.512,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "cnbc|2026-07-07|the-price-of-gold-today-july-7-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "yahoo-finance-2026-07-07-tech-stocks-live-chip-stocks-sell-off-spacex-joins-nasdaq-10",
+      "published_at": "2026-07-07T13:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/live/tech-stocks-live-chip-stocks-sell-off-spacex-joins-nasdaq-100-131003284.html",
+      "headline": "Tech stocks live: Chip stocks sell off, SpaceX joins Nasdaq-100",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "yahoo-finance|2026-07-07|tech-stocks-live-chip-stocks-sell-off-spacex-joins-nasdaq-100"
+    },
+    {
+      "id": "yahoo-finance-2026-07-07-rivian-stock-drops-as-company-launches-1-5-billion-share-sal",
+      "published_at": "2026-07-07T13:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/rivian-stock-drops-company-launches-132424208.html",
+      "headline": "Rivian stock drops as company launches $1.5 billion share sale",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.037,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "yahoo-finance|2026-07-07|rivian-stock-drops-as-company-launches-1-5-billion-share-sale"
+    },
+    {
+      "id": "yahoo-finance-2026-07-07-strategy-coinbase-circle-stocks-rally-after-bitcoin-breaks-a",
+      "published_at": "2026-07-07T13:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-coinbase-circle-stocks-rally-133954327.html",
+      "headline": "Strategy, Coinbase, Circle Stocks Rally After Bitcoin Breaks Above $63,000",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COIN",
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.336,
+      "severity": 0.534,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "yahoo-finance|2026-07-07|strategy-coinbase-circle-stocks-rally-after-bitcoin-breaks-above-63-000"
+    },
+    {
+      "id": "cnbc-2026-07-07-supreme-court-justices-kagan-barrett-to-testify-to-house-sub",
+      "published_at": "2026-07-07T17:14:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/07/supreme-court-kagan-barrett-house-appropriations-testify.html",
+      "headline": "Supreme Court justices Kagan, Barrett to testify to House subcommittee",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "cnbc|2026-07-07|supreme-court-justices-kagan-barrett-to-testify-to-house-subcommittee"
+    },
+    {
+      "id": "cnbc-2026-07-07-the-implications-of-amazon-s-25b-bond-sale-and-microsoft-s-e",
+      "published_at": "2026-07-07T18:48:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/07/the-implications-of-amazons-25b-bond-sale-and-microsofts-evolving-ai-model-strategy.html",
+      "headline": "The implications of Amazon's $25B bond sale, and Microsoft's evolving AI model strategy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSFT",
+        "AMZN"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.019,
+      "severity": 0.455,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "cnbc|2026-07-07|the-implications-of-amazon-s-25b-bond-sale-and-microsoft-s-evolving-ai-model-str"
+    },
+    {
+      "id": "abc-australia-2026-07-07-queensland-government-on-track-to-make-almost-5-billion-a-ye",
+      "published_at": "2026-07-07T19:46:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-08/qld-government-on-track-for-land-tax-billions/106888238",
+      "headline": "Queensland government on track to make almost $5 billion a year from land tax as revenue grows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.142,
+      "severity": 0.385,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "abc-australia|2026-07-07|queensland-government-on-track-to-make-almost-5-billion-a-year-from-land-tax-as"
+    },
+    {
+      "id": "motley-fool-2026-07-07-nervous-about-the-stock-market-these-7-words-from-warren-buf",
+      "published_at": "2026-07-07T21:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/07/nervous-about-stock-market-7-words-warren-buffett/?source=iedfolrf0000001",
+      "headline": "Nervous About the Stock Market? These 7 Words From Warren Buffett Might Change Your Mind.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.129,
+      "severity": 0.382,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:57:12Z",
+      "dedup_key": "motley-fool|2026-07-07|nervous-about-the-stock-market-these-7-words-from-warren-buffett-might-change-yo"
+    }
+  ]
+}

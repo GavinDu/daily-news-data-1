@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:01:35Z",
+    "collection_window_start": "2026-01-15T00:00:00Z",
+    "collection_window_end": "2026-01-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 154 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-01-15-jamie-dimon-seemed-to-have-trump-figured-out-until-this-week",
+      "published_at": "2026-01-15T06:01:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/jamie-dimon-seemed-to-have-trump-figured-out-until-this-week-11768456771451.html",
+      "headline": "Jamie Dimon seemed to have Trump figured out—until this week",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "mint|2026-01-15|jamie-dimon-seemed-to-have-trump-figured-out-until-this-week"
+    },
+    {
+      "id": "mint-2026-01-15-trump-tariffs-uncertainty-looms-how-us-supreme-court-s-move-",
+      "published_at": "2026-01-15T09:07:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/trumps-tariffs-uncertainty-looms-how-us-supreme-court-s-move-could-impact-indian-stock-market-gold-and-silver-prices-11768467108691.html",
+      "headline": "Trump Tariffs uncertainty looms: How US Supreme Court's move could impact Indian stock market, gold and silver prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.083,
+      "severity": 0.471,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "mint|2026-01-15|trump-tariffs-uncertainty-looms-how-us-supreme-court-s-move-could-impact-indian"
+    },
+    {
+      "id": "seeking-alpha-2026-01-15-stock-index-futures-rise-as-trump-pauses-critical-minerals-t",
+      "published_at": "2026-01-15T09:35:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4539311-sp500-nasdaq-dow-jones-outlook-stock-market",
+      "headline": "Stock index futures rise as Trump pauses critical minerals tariffs, backs Powell's tenure (SPX:) (SPX:) (SPX:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "seeking-alpha|2026-01-15|stock-index-futures-rise-as-trump-pauses-critical-minerals-tariffs-backs-powell"
+    },
+    {
+      "id": "seeking-alpha-2026-01-15-european-chip-stocks-rise-after-taiwan-semiconductor-results",
+      "published_at": "2026-01-15T09:40:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4539306-european-chip-stocks-rise-after-taiwan-semiconductor-results",
+      "headline": "European chip stocks rise after Taiwan Semiconductor results (ASML:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ASML",
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.354,
+      "severity": 0.538,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "seeking-alpha|2026-01-15|european-chip-stocks-rise-after-taiwan-semiconductor-results-asml-nasdaq"
+    },
+    {
+      "id": "benzinga-2026-01-15-trump-s-tussle-with-fed-firing-of-bls-head-lack-of-coherent-",
+      "published_at": "2026-01-15T10:03:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/01/49927802/trumps-tussle-with-fed-firing-of-bls-head-lack-of-coherent-strategy-leave-americans-more-worried-th",
+      "headline": "Trump's Tussle With Fed, Firing Of BLS Head, Lack Of 'Coherent' Strategy Leave Americans More Worried Than Covid, 2008 Financial Crisis - SPDR S&P 500 (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.572,
+      "severity": 0.793,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "benzinga|2026-01-15|trump-s-tussle-with-fed-firing-of-bls-head-lack-of-coherent-strategy-leave-ameri"
+    },
+    {
+      "id": "cnbc-2026-01-15-u-s-treasury-yields-investors-monitor-geopolitical-uncertain",
+      "published_at": "2026-01-15T10:16:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/15/us-treasury-yields-investors-monitor-geopolitical-uncertainty-.html",
+      "headline": "U.S. Treasury yields: investors monitor geopolitical uncertainty",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.246,
+      "severity": 0.612,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "cnbc|2026-01-15|u-s-treasury-yields-investors-monitor-geopolitical-uncertainty"
+    },
+    {
+      "id": "business-insider-2026-01-15-gold-has-no-fair-price-no-store-of-value-billionaire-howard-",
+      "published_at": "2026-01-15T10:30:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/gold-price-rally-bullion-store-of-value-howard-marks-2026-1",
+      "headline": "Gold Has No Fair Price, No Store of Value: Billionaire Howard Marks",
+      "summary": "nothing but the object of mass hysteria like that exhibited in 'The Emperor New Clothes",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.108,
+      "severity": 0.477,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "business-insider|2026-01-15|gold-has-no-fair-price-no-store-of-value-billionaire-howard-marks"
+    },
+    {
+      "id": "business-insider-2026-01-15-trump-s-affordability-push-could-be-strengthened-by-reviving",
+      "published_at": "2026-01-15T10:45:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/donald-trump-affordability-mortgage-rates-credit-card-interest-paul-krugman-2026-1",
+      "headline": "Trump's Affordability Push Could Be Strengthened by Reviving CFPB: Krugman",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.15,
+      "severity": 0.387,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "business-insider|2026-01-15|trump-s-affordability-push-could-be-strengthened-by-reviving-cfpb-krugman"
+    },
+    {
+      "id": "benzinga-2026-01-15-breaking-down-lattice-semiconductor-8-analysts-share-their-v",
+      "published_at": "2026-01-15T13:01:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/insights/analyst-ratings/26/01/49931685/breaking-down-lattice-semiconductor-8-analysts-share-their-views",
+      "headline": "Breaking Down Lattice Semiconductor: 8 Analysts Share Their Views - Lattice Semiconductor (NASDAQ:LSCC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "LSCC",
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.126,
+      "severity": 0.481,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "benzinga|2026-01-15|breaking-down-lattice-semiconductor-8-analysts-share-their-views-lattice-semicon"
+    },
+    {
+      "id": "benzinga-2026-01-15-fed-s-kashkari-says-inflation-still-too-high-but-moving-righ",
+      "published_at": "2026-01-15T13:10:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/macro-economic-events/26/01/49932185/feds-kashkari-says-inflation-still-too-high-but-moving-right-way-warns-of-another-t",
+      "headline": "Fed's Kashkari Says Inflation Still 'Too High' But Moving Right Way, Warns Of Another Tariff-Related 'Price Bump'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.108,
+      "severity": 0.577,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "benzinga|2026-01-15|fed-s-kashkari-says-inflation-still-too-high-but-moving-right-way-warns-of-anoth"
+    },
+    {
+      "id": "yahoo-finance-2026-01-15-trump-slams-jamie-dimon-s-comments-on-fed-independence-and-c",
+      "published_at": "2026-01-15T13:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/trump-slams-jamie-dimons-comments-133104866.html",
+      "headline": "Trump Slams Jamie Dimon's Comments On Fed Independence And Credit Card Rate Cap: 'Maybe He Makes More Money...'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.028,
+      "severity": 0.557,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "yahoo-finance|2026-01-15|trump-slams-jamie-dimon-s-comments-on-fed-independence-and-credit-card-rate-cap"
+    },
+    {
+      "id": "morningstar-2026-01-15-nordic-shares-gain-bonesupport-holding-climbs-highest",
+      "published_at": "2026-01-15T17:21:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202601156194/nordic-shares-gain-bonesupport-holding-climbs-highest",
+      "headline": "Nordic Shares Gain; BoneSupport Holding Climbs Highest",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.19,
+      "severity": 0.397,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "morningstar|2026-01-15|nordic-shares-gain-bonesupport-holding-climbs-highest"
+    },
+    {
+      "id": "yahoo-finance-2026-01-15-how-summit-group-founder-aziz-khan-built-institutional-trust",
+      "published_at": "2026-01-15T19:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/summit-group-founder-aziz-khan-193512477.html",
+      "headline": "How Summit Group Founder Aziz Khan Built Institutional Trust Through Financial Discipline",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.17,
+      "severity": 0.392,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "yahoo-finance|2026-01-15|how-summit-group-founder-aziz-khan-built-institutional-trust-through-financial-d"
+    },
+    {
+      "id": "benzinga-2026-01-15-12-information-technology-stocks-moving-in-thursday-s-after-",
+      "published_at": "2026-01-15T21:05:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/insights/movers/26/01/49952304/12-information-technology-stocks-moving-in-thursdays-after-market-session",
+      "headline": "12 Information Technology Stocks Moving In Thursday's After-Market Session - XIAO-I (NASDAQ:AIXI), Sphere 3D (NASDAQ:ANY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AIXI",
+        "ANY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.016,
+      "severity": 0.454,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "benzinga|2026-01-15|12-information-technology-stocks-moving-in-thursday-s-after-market-session-xiao"
+    },
+    {
+      "id": "yahoo-finance-2026-01-15-under-a-federal-buzzsaw-mckee-pitches-affordability-in-nearl",
+      "published_at": "2026-01-15T21:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/under-federal-buzzsaw-mckee-pitches-213138763.html",
+      "headline": "Under a federal buzzsaw, McKee pitches affordability in nearly $15 billion budget",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.024,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "yahoo-finance|2026-01-15|under-a-federal-buzzsaw-mckee-pitches-affordability-in-nearly-15-billion-budget"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:02:55Z",
+    "collection_window_start": "2026-08-03T00:00:00Z",
+    "collection_window_end": "2026-08-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 81 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-08-03-yen-s-sudden-jump-puts-traders-on-alert-for-further-interven",
+      "published_at": "2026-08-03T01:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/yens-sudden-jump-puts-traders-011311074.html",
+      "headline": "Yen's sudden jump puts traders on alert for further intervention",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.185,
+      "severity": 0.396,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "yahoo-finance|2026-08-03|yen-s-sudden-jump-puts-traders-on-alert-for-further-intervention"
+    },
+    {
+      "id": "al-jazeera-2026-08-03-japan-and-us-confirm-rare-joint-intervention-to-prop-up-yen",
+      "published_at": "2026-08-03T01:34:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/8/3/japan-and-us-confirm-rare-joint-intervention-to-prop-up-yen",
+      "headline": "Japan and US confirm rare joint intervention to prop up yen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.059,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "al-jazeera|2026-08-03|japan-and-us-confirm-rare-joint-intervention-to-prop-up-yen"
+    },
+    {
+      "id": "arab-news-2026-08-03-us-dollar-weakens-sharply-against-the-japanese-yen-after-mar",
+      "published_at": "2026-08-03T02:40:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2653183/business-economy",
+      "headline": "US dollar weakens sharply against the Japanese yen after market interventions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "arab-news|2026-08-03|us-dollar-weakens-sharply-against-the-japanese-yen-after-market-interventions"
+    },
+    {
+      "id": "straits-times-2026-08-03-hackers-target-bitcoin-s-safest-hiding-place-in-ongoing-cold",
+      "published_at": "2026-08-03T05:35:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/invest/hackers-target-bitcoins-safest-hiding-place-in-ongoing-attack",
+      "headline": "Hackers target Bitcoin's safest hiding place in ongoing Coldcard attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.232,
+      "severity": 0.508,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "straits-times|2026-08-03|hackers-target-bitcoin-s-safest-hiding-place-in-ongoing-coldcard-attack"
+    },
+    {
+      "id": "arab-news-2026-08-03-oil-tumbles-as-trump-cancels-attack-on-iran-to-reach-nuclear",
+      "published_at": "2026-08-03T07:02:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2653197/business-economy",
+      "headline": "Oil tumbles as Trump cancels attack on Iran to reach nuclear deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.049,
+      "severity": 0.362,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "arab-news|2026-08-03|oil-tumbles-as-trump-cancels-attack-on-iran-to-reach-nuclear-deal"
+    },
+    {
+      "id": "yahoo-finance-2026-08-03-factories-faced-weaker-demand-higher-costs-in-july-as-iran-w",
+      "published_at": "2026-08-03T11:07:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/factories-faced-weaker-demand-higher-110721936.html",
+      "headline": "Factories faced weaker demand, higher costs in July as Iran war grinds on",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.101,
+      "severity": 0.375,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "yahoo-finance|2026-08-03|factories-faced-weaker-demand-higher-costs-in-july-as-iran-war-grinds-on"
+    },
+    {
+      "id": "hindu-businessline-2026-08-03-dhanuka-agritech-q1-profit-falls-35-to-36-cr-to-invest-up-to",
+      "published_at": "2026-08-03T11:25:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/agri-business/dhanuka-agritech-q1-profit-falls-35-to-36-cr-to-invest-up-to-200-cr-on-new-plant-in-nagpur/article71300775.ece",
+      "headline": "Dhanuka Agritech Q1 profit falls 35% to ₹36 cr, to invest up to ₹200 cr on new plant in Nagpur",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.214,
+      "severity": 0.403,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "hindu-businessline|2026-08-03|dhanuka-agritech-q1-profit-falls-35-to-36-cr-to-invest-up-to-200-cr-on-new-plant"
+    },
+    {
+      "id": "yahoo-finance-2026-08-03-this-overlooked-metals-stock-pays-you-without-the-mining-ris",
+      "published_at": "2026-08-03T15:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/overlooked-metals-stock-pays-without-152000752.html",
+      "headline": "This Overlooked Metals Stock Pays You Without the Mining Risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.191,
+      "severity": 0.398,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "yahoo-finance|2026-08-03|this-overlooked-metals-stock-pays-you-without-the-mining-risk"
+    },
+    {
+      "id": "motley-fool-2026-08-03-the-top-vanguard-etf-outpacing-the-s-p-500-in-2026-and-it-s-",
+      "published_at": "2026-08-03T18:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/03/top-vanguard-etf-outpacing-sp-500-2026-vtwv/?source=iedfolrf0000001",
+      "headline": "The Top Vanguard ETF Outpacing the S&P 500 in 2026 (and It's Not The One You Think!)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.083,
+      "severity": 0.471,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "motley-fool|2026-08-03|the-top-vanguard-etf-outpacing-the-s-p-500-in-2026-and-it-s-not-the-one-you-thin"
+    },
+    {
+      "id": "globe-and-mail-2026-08-03-astrazeneca-investors-punish-firm-over-reports-of-400-billio",
+      "published_at": "2026-08-03T19:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-astrazeneca-investors-bristol-myers-pharma-deal/",
+      "headline": "AstraZeneca investors punish firm over reports of $400-billion Bristol Myers pharma deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.277,
+      "severity": 0.419,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "globe-and-mail|2026-08-03|astrazeneca-investors-punish-firm-over-reports-of-400-billion-bristol-myers-phar"
+    },
+    {
+      "id": "motley-fool-2026-08-03-ionis-pharmaceuticals-director-hayden-buys-1-1-million-share",
+      "published_at": "2026-08-03T19:17:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/08/03/ionis-pharmaceuticals-director-hayden-buys-usd1-1-million-shares-what-does-this-mean-for-investors/?source=iedfolrf0000001",
+      "headline": "Ionis Pharmaceuticals Director Hayden Buys $1.1 Million Shares. What Does This Mean for Investors?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.04,
+      "severity": 0.36,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "motley-fool|2026-08-03|ionis-pharmaceuticals-director-hayden-buys-1-1-million-shares-what-does-this-mea"
+    },
+    {
+      "id": "yahoo-finance-2026-08-03-which-financial-stock-would-hold-up-better-in-a-recession-pa",
+      "published_at": "2026-08-03T19:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/financial-stock-hold-better-recession-193000751.html",
+      "headline": "Which Financial Stock Would Hold Up Better in a Recession: PayPal or American Express?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.285,
+      "severity": 0.421,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "yahoo-finance|2026-08-03|which-financial-stock-would-hold-up-better-in-a-recession-paypal-or-american-exp"
+    },
+    {
+      "id": "globe-and-mail-2026-08-03-group-of-25-democratic-led-u-s-states-challenge-trump-s-late",
+      "published_at": "2026-08-03T19:36:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-trump-tariffs-25-us-states-challenge-legal/",
+      "headline": "Group of 25 Democratic-led U.S. states challenge Trump's latest tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.223,
+      "severity": 0.406,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "globe-and-mail|2026-08-03|group-of-25-democratic-led-u-s-states-challenge-trump-s-latest-tariffs"
+    },
+    {
+      "id": "motley-fool-2026-08-03-realty-income-has-paid-a-monthly-dividend-for-673-straight-m",
+      "published_at": "2026-08-03T21:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/03/realty-income-has-paid-a-monthly-dividend-for-673/",
+      "headline": "Realty Income Has Paid a Monthly Dividend for 673 Straight Months. Here's What That Means for Income Investors.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.025,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "motley-fool|2026-08-03|realty-income-has-paid-a-monthly-dividend-for-673-straight-months-here-s-what-th"
+    },
+    {
+      "id": "motley-fool-2026-08-03-sweetgreen-s-next-earnings-report-on-aug-6-could-send-the-st",
+      "published_at": "2026-08-03T21:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/03/sweetgreens-next-earnings-report-on-aug-6-could-send-the-stock-soaring-heres-why/",
+      "headline": "Sweetgreen's Next Earnings Report on Aug. 6 Could Send the Stock Soaring. 3 Reasons Why.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.008,
+      "severity": 0.352,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:02:55Z",
+      "dedup_key": "motley-fool|2026-08-03|sweetgreen-s-next-earnings-report-on-aug-6-could-send-the-stock-soaring-3-reason"
+    }
+  ]
+}

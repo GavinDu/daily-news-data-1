@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:37:31Z",
+    "collection_window_start": "2026-04-13T00:00:00Z",
+    "collection_window_end": "2026-04-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 181 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "business-insider-2026-04-13-imf-director-says-shock-from-us-iran-war-is-baked-into-the-e",
+      "published_at": "2026-04-13T01:00:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/imf-director-shock-from-us-iran-war-baked-into-economy-2026-4",
+      "headline": "IMF Director Says Shock From US-Iran War Is 'Baked' Into the Economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.179,
+      "severity": 0.595,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "business-insider|2026-04-13|imf-director-says-shock-from-us-iran-war-is-baked-into-the-economy"
+    },
+    {
+      "id": "mint-2026-04-13-america-s-next-fed-chair-is-caught-in-a-vice",
+      "published_at": "2026-04-13T01:03:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/americas-next-fed-chair-is-caught-in-a-vice-11776041914680.html",
+      "headline": "America's next Fed chair is caught in a vice",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.123,
+      "severity": 0.581,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "mint|2026-04-13|america-s-next-fed-chair-is-caught-in-a-vice"
+    },
+    {
+      "id": "yahoo-finance-2026-04-13-softbank-s-first-euro-bond-tests-ai-ambitions-and-debt-risks",
+      "published_at": "2026-04-13T03:12:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/softbank-first-euro-bond-tests-031222036.html",
+      "headline": "SoftBank's First Euro Bond Tests AI Ambitions And Debt Risks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.074,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "yahoo-finance|2026-04-13|softbank-s-first-euro-bond-tests-ai-ambitions-and-debt-risks"
+    },
+    {
+      "id": "yahoo-finance-2026-04-13-3-bank-stocks-we-steer-clear-of",
+      "published_at": "2026-04-13T07:16:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-bank-stocks-steer-clear-071601479.html",
+      "headline": "3 Bank Stocks We Steer Clear Of",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.067,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "yahoo-finance|2026-04-13|3-bank-stocks-we-steer-clear-of"
+    },
+    {
+      "id": "motley-fool-2026-04-13-the-federal-reserve-s-april-inflation-forecast-is-in-and-it-",
+      "published_at": "2026-04-13T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/13/fed-april-inflation-forecast-is-in-worse-wall-st/?source=iedfolrf0000001",
+      "headline": "The Federal Reserve's April Inflation Forecast Is In -- and It Just Keeps Getting Worse for Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.126,
+      "severity": 0.582,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "motley-fool|2026-04-13|the-federal-reserve-s-april-inflation-forecast-is-in-and-it-just-keeps-getting-w"
+    },
+    {
+      "id": "benzinga-2026-04-13-stock-market-today-dow-futures-fall-as-trump-announces-strai",
+      "published_at": "2026-04-13T09:28:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/04/51773375/stock-market-today-dow-futures-fall-as-trump-announces-strait-of-hormuz-blockade-goldman-sachs-fastenal-in-focus",
+      "headline": "Stock Market Today: Dow Futures Fall As Trump Announces Strait Of Hormuz Blockade—Goldman Sachs, Fastenal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.377,
+      "severity": 0.544,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "benzinga|2026-04-13|stock-market-today-dow-futures-fall-as-trump-announces-strait-of-hormuz-blockade"
+    },
+    {
+      "id": "motley-fool-2026-04-13-holding-some-bitcoin-just-helped-me-sleep-better-at-night-he",
+      "published_at": "2026-04-13T10:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/13/holding-some-bitcoin-just-helped-me-sleep-better-a/?source=iedfolrf0000001",
+      "headline": "Holding Some Bitcoin Just Helped Me Sleep Better At Night. Here's How",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.18,
+      "severity": 0.495,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "motley-fool|2026-04-13|holding-some-bitcoin-just-helped-me-sleep-better-at-night-here-s-how"
+    },
+    {
+      "id": "benzinga-2026-04-13-imf-s-kristalina-georgieva-says-iran-war-shock-is-baked-into",
+      "published_at": "2026-04-13T10:23:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/04/51774153/imfs-kristalina-georgieva-says-iran-war-shock-is-baked-into-global-economy-as-oil-prices-surge-on-strait-of-hormuz-tensions",
+      "headline": "IMF's Kristalina Georgieva Says Iran War Shock Is 'Baked' Into Global Economy As Oil Prices Surge On Stra",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.016,
+      "severity": 0.654,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "benzinga|2026-04-13|imf-s-kristalina-georgieva-says-iran-war-shock-is-baked-into-global-economy-as-o"
+    },
+    {
+      "id": "motley-fool-2026-04-13-fb-financial-fbk-q4-2024-earnings-transcript",
+      "published_at": "2026-04-13T13:11:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/13/fb-financial-fbk-q4-2024-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "FB Financial (FBK) Q4 2024 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.085,
+      "severity": 0.371,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "motley-fool|2026-04-13|fb-financial-fbk-q4-2024-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-04-13-fb-financial-fbk-q1-2025-earnings-transcript",
+      "published_at": "2026-04-13T13:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/04/13/fb-financial-fbk-q1-2025-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "FB Financial (FBK) Q1 2025 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.078,
+      "severity": 0.369,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "motley-fool|2026-04-13|fb-financial-fbk-q1-2025-earnings-transcript"
+    },
+    {
+      "id": "mint-2026-04-13-goldman-sets-tone-for-q1-earnings-season-how-markets-react-i",
+      "published_at": "2026-04-13T15:06:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/goldman-sets-tone-for-q1-earnings-season-how-markets-react-is-key-11776092679128.html",
+      "headline": "Goldman sets tone for Q1 earnings season. How markets react is key.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.071,
+      "severity": 0.468,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "mint|2026-04-13|goldman-sets-tone-for-q1-earnings-season-how-markets-react-is-key"
+    },
+    {
+      "id": "yahoo-finance-2026-04-13-skip-the-treasury-ladder-these-4-etfs-deliver-double-digit-y",
+      "published_at": "2026-04-13T17:09:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/skip-treasury-ladder-4-etfs-170955646.html",
+      "headline": "Skip the Treasury Ladder: These 4 ETFs Deliver Double-Digit Yields in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.101,
+      "severity": 0.575,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "yahoo-finance|2026-04-13|skip-the-treasury-ladder-these-4-etfs-deliver-double-digit-yields-in-2026"
+    },
+    {
+      "id": "cnbc-2026-04-13-wells-fargo-says-now-is-the-time-to-lock-in-5-yields-on-thes",
+      "published_at": "2026-04-13T19:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/13/wells-fargo-says-now-is-the-time-to-lock-in-5percent-yields-on-these-bonds.html",
+      "headline": "Wells Fargo says now is the time to lock in 5% yields on these bonds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.069,
+      "severity": 0.367,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "cnbc|2026-04-13|wells-fargo-says-now-is-the-time-to-lock-in-5-yields-on-these-bonds"
+    },
+    {
+      "id": "morningstar-2026-04-13-utilities-stocks-keep-rallying-as-investors-bet-on-power-dem",
+      "published_at": "2026-04-13T20:44:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/utilities-stocks-keep-rallying-investors-bet-power-demand-growth",
+      "headline": "Utilities Stocks Keep Rallying as Investors Bet on Power Demand Growth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.372,
+      "severity": 0.443,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "morningstar|2026-04-13|utilities-stocks-keep-rallying-as-investors-bet-on-power-demand-growth"
+    },
+    {
+      "id": "yahoo-finance-2026-04-13-white-house-releases-2026-economic-report-detailing-key-trum",
+      "published_at": "2026-04-13T21:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/white-house-releases-2026-economic-212920864.html",
+      "headline": "White House releases 2026 economic report detailing key Trump policies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.005,
+      "severity": 0.351,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:37:31Z",
+      "dedup_key": "yahoo-finance|2026-04-13|white-house-releases-2026-economic-report-detailing-key-trump-policies"
+    }
+  ]
+}

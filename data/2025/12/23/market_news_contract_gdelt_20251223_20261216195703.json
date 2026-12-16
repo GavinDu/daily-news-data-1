@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:57:03Z",
+    "collection_window_start": "2025-12-23T00:00:00Z",
+    "collection_window_end": "2025-12-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 137 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2025-12-23-top-middle-eastern-dividend-stocks-for-december-2025",
+      "published_at": "2025-12-23T03:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/top-middle-eastern-dividend-stocks-033142882.html",
+      "headline": "Top Middle Eastern Dividend Stocks For December 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.049,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "yahoo-finance|2025-12-23|top-middle-eastern-dividend-stocks-for-december-2025"
+    },
+    {
+      "id": "yahoo-finance-2025-12-23-us-stocks-rose-again-in-2025-after-overcoming-turbulence-fro",
+      "published_at": "2025-12-23T11:10:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/us-stocks-rose-again-2025-111006817.html",
+      "headline": "US stocks rose again in 2025 after overcoming turbulence from tariffs and Trump's fight with the Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.183,
+      "severity": 0.596,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "yahoo-finance|2025-12-23|us-stocks-rose-again-in-2025-after-overcoming-turbulence-from-tariffs-and-trump"
+    },
+    {
+      "id": "benzinga-2025-12-23-3-gold-linked-stocks-log-momentum-gains-as-precious-metal-hi",
+      "published_at": "2025-12-23T11:22:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/25/12/49556553/3-gold-linked-stocks-log-momentum-gains-as-precious-metal-hits-fresh-all-time-high-nearing-4500-",
+      "headline": "3 Gold-Linked Stocks Log Momentum Gains As Precious Metal Hits Fresh All-Time High Nearing $4,500 Mark - Alamos Gold (NYSE:AGI), OR Royalties (NYSE:OR)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AGI",
+        "OR",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.179,
+      "severity": 0.495,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "benzinga|2025-12-23|3-gold-linked-stocks-log-momentum-gains-as-precious-metal-hits-fresh-all-time-hi"
+    },
+    {
+      "id": "cointelegraph-2025-12-23-okx-reports-53x-surge-in-regulated-trading-after-us-eu-expan",
+      "published_at": "2025-12-23T12:00:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/okx-reports-sharp-trading-growth-us-eu-expansion",
+      "headline": "OKX Reports 53x Surge in Regulated Trading After US, EU Expansion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.363,
+      "severity": 0.441,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "cointelegraph|2025-12-23|okx-reports-53x-surge-in-regulated-trading-after-us-eu-expansion"
+    },
+    {
+      "id": "forbes-2025-12-23-who-s-included-in-we-the-people-taxes-and-the-fight-for-demo",
+      "published_at": "2025-12-23T12:56:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/taxnotes/2025/12/23/whos-included-in-we-the-people-taxes-and-the-fight-for-democracy/",
+      "headline": "Who's Included In 'We The People'? Taxes And The Fight For Democracy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.166,
+      "severity": 0.391,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "forbes|2025-12-23|who-s-included-in-we-the-people-taxes-and-the-fight-for-democracy"
+    },
+    {
+      "id": "cointelegraph-2025-12-23-south-korea-s-bc-card-completes-stablecoin-payments-pilot-fo",
+      "published_at": "2025-12-23T13:10:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/south-korea-bc-card-tests-stablecoin-spending-at-local-merchants",
+      "headline": "South Korea's BC Card Completes Stablecoin Payments Pilot for Foreigners",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "cointelegraph|2025-12-23|south-korea-s-bc-card-completes-stablecoin-payments-pilot-for-foreigners"
+    },
+    {
+      "id": "forbes-2025-12-23-the-biggest-merger-in-history-u-s-treasury-secretary-reveals",
+      "published_at": "2025-12-23T13:15:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2025/12/23/the-biggest-merger-in-history-us-treasury-secretary-reveals-price-game-changer-as-wall-street-leans-into-bitcoin-and-crypto/",
+      "headline": "'The Biggest Merger In History'—U.S. Treasury Secretary Reveals Price Game-Changer As Wall Street Leans Into Bitcoin And Crypto",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.65,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "forbes|2025-12-23|the-biggest-merger-in-history-u-s-treasury-secretary-reveals-price-game-changer"
+    },
+    {
+      "id": "yahoo-finance-2025-12-23-as-car-prices-rises-auto-loans-stretch-to-10-years-or-more",
+      "published_at": "2025-12-23T13:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/car-prices-rises-auto-loans-133054447.html",
+      "headline": "As car prices rises, auto loans stretch to 10 years or more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.19,
+      "severity": 0.397,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "yahoo-finance|2025-12-23|as-car-prices-rises-auto-loans-stretch-to-10-years-or-more"
+    },
+    {
+      "id": "cointelegraph-2025-12-23-russia-s-central-bank-signals-shift-toward-retail-crypto-acc",
+      "published_at": "2025-12-23T13:52:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/russia-central-bank-proposes-crypto-widening-non-qualified-investors",
+      "headline": "Russia's Central Bank Signals Shift Toward Retail Crypto Access",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.013,
+      "severity": 0.353,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "cointelegraph|2025-12-23|russia-s-central-bank-signals-shift-toward-retail-crypto-access"
+    },
+    {
+      "id": "cointelegraph-2025-12-23-how-bhutan-is-using-hydropower-to-build-a-green-bitcoin-econ",
+      "published_at": "2025-12-23T14:44:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/how-bhutan-is-building-a-green-bitcoin-economy-from-the-ground-up",
+      "headline": "How Bhutan Is Using Hydropower to Build a Green Bitcoin Economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.019,
+      "severity": 0.455,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "cointelegraph|2025-12-23|how-bhutan-is-using-hydropower-to-build-a-green-bitcoin-economy"
+    },
+    {
+      "id": "mint-2025-12-23-wall-street-edges-lower-as-gdp-data-pushes-treasury-yields-h",
+      "published_at": "2025-12-23T14:46:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/wall-street-edges-lower-as-gdp-data-pushes-treasury-yields-higher-11766500521745.html",
+      "headline": "Wall Street edges lower as GDP data pushes Treasury ⁠yields higher",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "mint|2025-12-23|wall-street-edges-lower-as-gdp-data-pushes-treasury-yields-higher"
+    },
+    {
+      "id": "yahoo-finance-2025-12-23-sun-communities-sui-q3-2025-earnings-transcript",
+      "published_at": "2025-12-23T17:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/sun-communities-sui-q3-2025-173001868.html",
+      "headline": "Sun Communities (SUI) Q3 2025 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.131,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "yahoo-finance|2025-12-23|sun-communities-sui-q3-2025-earnings-transcript"
+    },
+    {
+      "id": "benzinga-2025-12-23-xrp-s-2025-was-a-letdown-while-silver-nailed-a-145-rally-her",
+      "published_at": "2025-12-23T17:35:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/25/12/49567945/xrps-2025-was-a-letdown-while-silver-nailed-a-145-rally-heres-why",
+      "headline": "XRP's 2025 Was A Letdown While Silver Nailed A 145% Rally: Here's Why",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.21,
+      "severity": 0.402,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "benzinga|2025-12-23|xrp-s-2025-was-a-letdown-while-silver-nailed-a-145-rally-here-s-why"
+    },
+    {
+      "id": "globe-and-mail-2025-12-23-u-s-consumer-confidence-plummets-to-lowest-level-since-trump",
+      "published_at": "2025-12-23T18:52:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-consumer-confidence-trump-april-tariffs-economy-inflation/",
+      "headline": "U.S. consumer confidence plummets to lowest level since Trump's April tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.176,
+      "severity": 0.394,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "globe-and-mail|2025-12-23|u-s-consumer-confidence-plummets-to-lowest-level-since-trump-s-april-tariffs"
+    },
+    {
+      "id": "globe-and-mail-2025-12-23-canada-s-economy-to-end-year-on-weak-footing-after-tariff-tu",
+      "published_at": "2025-12-23T19:21:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-economy-gdp-growth-tariff-canada-us-trump-tariff-lumber/",
+      "headline": "Canada's economy to end year on weak footing after tariff turmoil",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.374,
+      "severity": 0.444,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:57:03Z",
+      "dedup_key": "globe-and-mail|2025-12-23|canada-s-economy-to-end-year-on-weak-footing-after-tariff-turmoil"
+    }
+  ]
+}

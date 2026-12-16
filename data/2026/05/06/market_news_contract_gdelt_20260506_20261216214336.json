@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:43:36Z",
+    "collection_window_start": "2026-05-06T00:00:00Z",
+    "collection_window_end": "2026-05-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 227 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-05-06-india-to-hurt-if-iran-war-stretches-in-may-kotak-s-sanjeev-p",
+      "published_at": "2026-05-06T02:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/india-oil-100-barrel-sectors-unhurt-iran-war-mid-may-macro-impact-sanjeev-prasad-kotak-11777962471512.html",
+      "headline": "India to hurt if Iran War stretches in May—Kotak's Sanjeev Prasad on macro impact, unhurt sectors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.038,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "mint|2026-05-06|india-to-hurt-if-iran-war-stretches-in-may-kotak-s-sanjeev-prasad-on-macro-impac"
+    },
+    {
+      "id": "abc-australia-2026-05-06-iran-war-spiked-fuel-prices-but-not-largest-driver-of-living",
+      "published_at": "2026-05-06T07:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-06/abs-living-costs-data-iran-war-fuel/106648818",
+      "headline": "Iran war spiked fuel prices but not largest driver of living cost pressures in first quarter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "abc-australia|2026-05-06|iran-war-spiked-fuel-prices-but-not-largest-driver-of-living-cost-pressures-in-f"
+    },
+    {
+      "id": "motley-fool-2026-05-06-the-stock-market-may-have-a-federal-reserve-problem-with-kev",
+      "published_at": "2026-05-06T08:48:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/06/stock-market-federal-reserve-problem-kevin-warsh/",
+      "headline": "The Stock Market May Have a Federal Reserve Problem with Kevin Warsh Replacing Jerome Powell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.15,
+      "severity": 0.588,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "motley-fool|2026-05-06|the-stock-market-may-have-a-federal-reserve-problem-with-kevin-warsh-replacing-j"
+    },
+    {
+      "id": "fortune-2026-05-06-trump-s-tariffs-have-done-significant-damage-to-the-u-s-econ",
+      "published_at": "2026-05-06T11:17:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/06/liberation-day-trump-tariffs-damage-economy-moody-zandi/",
+      "headline": "Trump's tariffs have done 'significant damage' to the U.S. economy, says Moody's chief economist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.097,
+      "severity": 0.374,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "fortune|2026-05-06|trump-s-tariffs-have-done-significant-damage-to-the-u-s-economy-says-moody-s-chi"
+    },
+    {
+      "id": "motley-fool-2026-05-06-3-financial-stocks-to-watch-after-the-fed-held-rates-steady",
+      "published_at": "2026-05-06T11:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/06/3-financial-stocks-to-watch-after-the-fed-held-rat/?source=iedfolrf0000001",
+      "headline": "3 Financial Stocks to Watch After the Fed Held Rates Steady",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.005,
+      "severity": 0.551,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "motley-fool|2026-05-06|3-financial-stocks-to-watch-after-the-fed-held-rates-steady"
+    },
+    {
+      "id": "cnbc-2026-05-06-private-payrolls-rose-by-109-000-in-april-topping-expectatio",
+      "published_at": "2026-05-06T12:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/06/private-payrolls-rose-by-109000-in-april-topping-expectations-adp-says.html",
+      "headline": "Private payrolls rose by 109,000 in April, topping expectations, ADP says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.27,
+      "severity": 0.618,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "cnbc|2026-05-06|private-payrolls-rose-by-109-000-in-april-topping-expectations-adp-says"
+    },
+    {
+      "id": "cnbc-2026-05-06-5-things-to-know-before-the-market-opens-wednesday",
+      "published_at": "2026-05-06T12:24:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/06/5-things-to-know-before-the-market-opens.html",
+      "headline": "5 things to know before the market opens Wednesday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.016,
+      "severity": 0.354,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "cnbc|2026-05-06|5-things-to-know-before-the-market-opens-wednesday"
+    },
+    {
+      "id": "yahoo-finance-2026-05-06-fed-s-musalem-risks-have-shifted-towards-higher-inflation",
+      "published_at": "2026-05-06T15:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/feds-musalem-risks-shifted-towards-153404522.html",
+      "headline": "Fed's Musalem: Risks have shifted towards higher inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.26,
+      "severity": 0.615,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "yahoo-finance|2026-05-06|fed-s-musalem-risks-have-shifted-towards-higher-inflation"
+    },
+    {
+      "id": "motley-fool-2026-05-06-efc-q1-2026-earnings-transcript-the-motley-fool",
+      "published_at": "2026-05-06T16:17:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/efc-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "EFC Q1 2026 Earnings Transcript | The Motley Fool",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "motley-fool|2026-05-06|efc-q1-2026-earnings-transcript-the-motley-fool"
+    },
+    {
+      "id": "motley-fool-2026-05-06-deluxe-dlx-q1-2026-earnings-transcript",
+      "published_at": "2026-05-06T16:47:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/06/deluxe-dlx-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Deluxe (DLX) Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.119,
+      "severity": 0.38,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "motley-fool|2026-05-06|deluxe-dlx-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-05-06-is-the-spdr-gold-shares-etf-becoming-a-crowded-trade-that-sm",
+      "published_at": "2026-05-06T17:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/spdr-gold-shares-etf-becoming-172500835.html",
+      "headline": "Is The SPDR Gold Shares ETF Becoming a Crowded Trade That Smart Investors Should Avoid?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.161,
+      "severity": 0.49,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "yahoo-finance|2026-05-06|is-the-spdr-gold-shares-etf-becoming-a-crowded-trade-that-smart-investors-should"
+    },
+    {
+      "id": "globe-and-mail-2026-05-06-canadian-dollar-dips-as-oil-price-drop-crimps-boc-rate-cut-b",
+      "published_at": "2026-05-06T18:57:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-dips-as-oil-price-drop-crimps-boc-rate-cut-bets/",
+      "headline": "Canadian dollar dips as oil price drop crimps BoC rate cut bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.529,
+      "severity": 0.482,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "globe-and-mail|2026-05-06|canadian-dollar-dips-as-oil-price-drop-crimps-boc-rate-cut-bets"
+    },
+    {
+      "id": "forbes-2026-05-06-as-stocks-hit-highs-investors-reconsider-cash-holdings",
+      "published_at": "2026-05-06T19:30:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/robertdaugherty/2026/05/06/as-stocks-hit-highs-investors-reconsider-cash-holdings/",
+      "headline": "As Stocks Hit Highs, Investors Reconsider Cash Holdings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.047,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "forbes|2026-05-06|as-stocks-hit-highs-investors-reconsider-cash-holdings"
+    },
+    {
+      "id": "fortune-2026-05-06-iran-war-is-hitting-low-income-americans-the-hardest-at-the-",
+      "published_at": "2026-05-06T20:11:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/06/iran-war-low-income-americans-gas-prices-new-york-fed/",
+      "headline": "Iran War is hitting low-income Americans the hardest at the gas pump, the New York Fed says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.124,
+      "severity": 0.581,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "fortune|2026-05-06|iran-war-is-hitting-low-income-americans-the-hardest-at-the-gas-pump-the-new-yor"
+    },
+    {
+      "id": "forbes-2026-05-06-national-debt-is-now-bigger-than-the-economy-what-it-means",
+      "published_at": "2026-05-06T21:32:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/eriksherman/2026/05/06/national-debt-is-now-bigger-than-the-economy-what-it-means/",
+      "headline": "National Debt Is Now Bigger Than The Economy: What It Means",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.254,
+      "severity": 0.413,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:36Z",
+      "dedup_key": "forbes|2026-05-06|national-debt-is-now-bigger-than-the-economy-what-it-means"
+    }
+  ]
+}

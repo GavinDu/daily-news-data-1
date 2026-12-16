@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:29:40Z",
+    "collection_window_start": "2026-11-30T00:00:00Z",
+    "collection_window_end": "2026-11-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 91 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-11-30-victorian-premier-jess-wilson-officially-sworn-in-as-one-nat",
+      "published_at": "2026-11-30T06:22:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-11-30/victorian-election-premier-jess-wilson-sworn-in/107442778",
+      "headline": "Victorian Premier Jess Wilson officially sworn in, as One Nation names new state leader",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.023,
+      "severity": 0.356,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "abc-australia|2026-11-30|victorian-premier-jess-wilson-officially-sworn-in-as-one-nation-names-new-state"
+    },
+    {
+      "id": "cnbc-2026-11-30-chinese-banks-to-cut-rate-on-interbank-demand-deposits-reute",
+      "published_at": "2026-11-30T07:11:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/china-banks-rates-cut-demand-federal-reserve.html",
+      "headline": "Chinese banks to cut rate on interbank demand deposits: Reuters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "cnbc|2026-11-30|chinese-banks-to-cut-rate-on-interbank-demand-deposits-reuters"
+    },
+    {
+      "id": "cnbc-2026-11-30-oil-prices-brent-wti-set-for-first-monthly-decline-since-jun",
+      "published_at": "2026-11-30T09:24:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+      "headline": "Oil prices: Brent, WTI set for first monthly decline since June",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.437,
+      "severity": 0.559,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "cnbc|2026-11-30|oil-prices-brent-wti-set-for-first-monthly-decline-since-june"
+    },
+    {
+      "id": "business-insider-2026-11-30-fights-for-student-debt-relief-are-brewing-in-court",
+      "published_at": "2026-11-30T10:00:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/what-are-student-debt-relief-lawsuits-pslf-save-repayment-overhaul-2026-11",
+      "headline": "Fights for Student-Debt Relief Are Brewing in Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.08,
+      "severity": 0.37,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "business-insider|2026-11-30|fights-for-student-debt-relief-are-brewing-in-court"
+    },
+    {
+      "id": "motley-fool-2026-11-30-prediction-dec-1-will-be-a-massive-day-for-the-stock-market",
+      "published_at": "2026-11-30T10:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/30/prediction-dec-1-will-be-a-massive-day-for-the-stock-market/?source=iedfolrf0000001",
+      "headline": "Prediction: Dec. 1 Will Be a Massive Day for the Stock Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.033,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "motley-fool|2026-11-30|prediction-dec-1-will-be-a-massive-day-for-the-stock-market"
+    },
+    {
+      "id": "bbc-2026-11-30-senegal-s-diomaye-faye-threatens-to-dissolve-ousmane-sonko-l",
+      "published_at": "2026-11-30T11:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckge3rzjv0wvo",
+      "headline": "Senegal's Diomaye Faye threatens to dissolve Ousmane Sonko-led parliament amid budget row",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.314,
+      "severity": 0.428,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "bbc|2026-11-30|senegal-s-diomaye-faye-threatens-to-dissolve-ousmane-sonko-led-parliament-amid-b"
+    },
+    {
+      "id": "motley-fool-2026-11-30-2-beaten-down-stocks-with-massive-upside-potential-to-buy-an",
+      "published_at": "2026-11-30T11:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/30/2-beaten-down-stocks-with-massive-upside-potential-to-buy-and-hold/?source=iedfolrf0000001",
+      "headline": "2 Beaten-Down Stocks With Massive Upside Potential to Buy and Hold",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.09,
+      "severity": 0.372,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "motley-fool|2026-11-30|2-beaten-down-stocks-with-massive-upside-potential-to-buy-and-hold"
+    },
+    {
+      "id": "motley-fool-2026-11-30-prediction-this-is-what-will-happen-to-amd-stock-in-december",
+      "published_at": "2026-11-30T12:14:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/30/prediction-this-is-what-will-happen-to-amd-stock-in-december/?source=iedfolrf0000001",
+      "headline": "Prediction: This Is What Will Happen to AMD Stock in December",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.094,
+      "severity": 0.473,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "motley-fool|2026-11-30|prediction-this-is-what-will-happen-to-amd-stock-in-december"
+    },
+    {
+      "id": "bbc-2026-11-30-ghana-cyber-attack-central-bank-limits-withdrawals-as-attack",
+      "published_at": "2026-11-30T12:45:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckj05e7gzq6go",
+      "headline": "Ghana cyber-attack: Central bank limits withdrawals as attackers target financial system",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.455,
+      "severity": 0.464,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "bbc|2026-11-30|ghana-cyber-attack-central-bank-limits-withdrawals-as-attackers-target-financial"
+    },
+    {
+      "id": "mint-2026-11-30-street-roars-back-in-november-but-will-the-rally-survive-dec",
+      "published_at": "2026-11-30T13:04:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/indian-markets-roar-back-in-november-investors-fpi-gdp-ai-11796038311551.html",
+      "headline": "Street roars back in November, but will the rally survive December?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.263,
+      "severity": 0.416,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "mint|2026-11-30|street-roars-back-in-november-but-will-the-rally-survive-december"
+    },
+    {
+      "id": "business-insider-2026-11-30-forbes-releases-new-30-under-30-hall-of-shame-and-gets-peopl",
+      "published_at": "2026-11-30T13:14:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/forbes-releases-new-30-under-30-hall-of-shame-opinions-2026-11",
+      "headline": "Forbes Releases New 30 Under 30 'Hall of Shame, and Gets People Talking",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.315,
+      "severity": 0.429,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "business-insider|2026-11-30|forbes-releases-new-30-under-30-hall-of-shame-and-gets-people-talking"
+    },
+    {
+      "id": "cbc-2026-11-30-canada-s-real-gdp-beat-expectations-in-3rd-quarter-statcan-s",
+      "published_at": "2026-11-30T14:35:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/business/canada-gdp-q3-2026-9.7441555",
+      "headline": "Canada's real GDP beat expectations in 3rd quarter, StatCan says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.278,
+      "severity": 0.62,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "cbc|2026-11-30|canada-s-real-gdp-beat-expectations-in-3rd-quarter-statcan-says"
+    },
+    {
+      "id": "motley-fool-2026-11-30-the-latest-inflation-data-all-but-seals-the-deal-interest-ra",
+      "published_at": "2026-11-30T15:28:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/30/the-latest-inflation-data-all-but-seals-the-deal-interest-rates-are-likely-going-up-in-december/?source=iedfolrf0000001",
+      "headline": "The Latest Inflation Data all but Seals the Deal: Interest Rates Are Likely Going Up in December",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.195,
+      "severity": 0.399,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "motley-fool|2026-11-30|the-latest-inflation-data-all-but-seals-the-deal-interest-rates-are-likely-going"
+    },
+    {
+      "id": "cnbc-2026-11-30-this-boring-staples-stock-is-breaking-out-td-cowen-says-keep",
+      "published_at": "2026-11-30T15:36:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/this-boring-staple-stock-is-breaking-out-td-cowen-says-keep-buying.html",
+      "headline": "This boring staples stock is breaking out. TD Cowen says keep buying",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.09,
+      "severity": 0.372,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "cnbc|2026-11-30|this-boring-staples-stock-is-breaking-out-td-cowen-says-keep-buying"
+    },
+    {
+      "id": "cnbc-2026-11-30-this-chip-stock-could-grow-revenue-to-90-billion-by-2031-i-m",
+      "published_at": "2026-11-30T16:48:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/11/30/this-chip-stock-could-grow-revenue-to-90-billion-by-2031-im-buying-it-on-sale.html",
+      "headline": "This chip stock could grow revenue to $90 billion by 2031. I'm buying it on sale",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.123,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:29:40Z",
+      "dedup_key": "cnbc|2026-11-30|this-chip-stock-could-grow-revenue-to-90-billion-by-2031-i-m-buying-it-on-sale"
+    }
+  ]
+}

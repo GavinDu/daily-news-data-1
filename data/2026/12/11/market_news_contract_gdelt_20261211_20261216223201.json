@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:32:01Z",
+    "collection_window_start": "2026-12-11T00:00:00Z",
+    "collection_window_end": "2026-12-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 48 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-12-11-dow-jones-top-markets-headlines-at-7-pm-et-inflation-was-3-7",
+      "published_at": "2026-12-11T00:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026121010656/dow-jones-top-markets-headlines-at-7-pm-et-inflation-was-37-in-november-helped-by-falling-gas-prices-us",
+      "headline": "Dow Jones Top Markets Headlines at 7 PM ET: Inflation Was 3.7% in November, Helped by Falling Gas Prices | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.236,
+      "severity": 0.509,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "morningstar|2026-12-11|dow-jones-top-markets-headlines-at-7-pm-et-inflation-was-3-7-in-november-helped"
+    },
+    {
+      "id": "morningstar-2026-12-11-taiwan-stocks-tumble-as-ai-funding-fears-resurface",
+      "published_at": "2026-12-11T04:17:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026121011664/taiwan-stocks-tumble-as-ai-funding-fears-resurface",
+      "headline": "Taiwan Stocks Tumble as AI Funding Fears Resurface",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.313,
+      "severity": 0.428,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "morningstar|2026-12-11|taiwan-stocks-tumble-as-ai-funding-fears-resurface"
+    },
+    {
+      "id": "morningstar-2026-12-11-dow-jones-top-financial-services-headlines-at-12-am-et-the-f",
+      "published_at": "2026-12-11T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026121116/dow-jones-top-financial-services-headlines-at-12-am-et-the-fed-finalizes-bank-capital-rules-over-rare-dissent-principal",
+      "headline": "Dow Jones Top Financial Services Headlines at 12 AM ET: The Fed Finalizes Bank Capital Rules Over Rare Dissent | Principal ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.087,
+      "severity": 0.672,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "morningstar|2026-12-11|dow-jones-top-financial-services-headlines-at-12-am-et-the-fed-finalizes-bank-ca"
+    },
+    {
+      "id": "morningstar-2026-12-11-european-morning-briefing-markets-spooked-by-fed",
+      "published_at": "2026-12-11T05:18:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026121126/european-morning-briefing-markets-spooked-by-fed",
+      "headline": "European Morning Briefing: Markets Spooked by Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.062,
+      "severity": 0.566,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "morningstar|2026-12-11|european-morning-briefing-markets-spooked-by-fed"
+    },
+    {
+      "id": "cnbc-2026-12-11-indian-investors-pull-out-from-domestic-market-as-foreign-ca",
+      "published_at": "2026-12-11T07:02:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/india-nifty-50-foreign-capital-ai.html",
+      "headline": "Indian investors pull out from domestic market as foreign capital return",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.081,
+      "severity": 0.37,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "cnbc|2026-12-11|indian-investors-pull-out-from-domestic-market-as-foreign-capital-return"
+    },
+    {
+      "id": "cointelegraph-2026-12-11-bitcoin-falls-below-47k-as-ai-fears-hit-asian-stocks",
+      "published_at": "2026-12-11T07:58:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks",
+      "headline": "Bitcoin Falls Below $47K as AI Fears Hit Asian Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.184,
+      "severity": 0.496,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "cointelegraph|2026-12-11|bitcoin-falls-below-47k-as-ai-fears-hit-asian-stocks"
+    },
+    {
+      "id": "cbc-2026-12-11-dollarama-sees-sales-boom-as-shoppers-in-canada-cut-back-at-",
+      "published_at": "2026-12-11T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/business/dollarama-groceries-inflation-shoppers-9.7456364",
+      "headline": "Dollarama sees sales boom as shoppers in Canada cut back at major grocers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.357,
+      "severity": 0.439,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "cbc|2026-12-11|dollarama-sees-sales-boom-as-shoppers-in-canada-cut-back-at-major-grocers"
+    },
+    {
+      "id": "seeking-alpha-2026-12-11-stock-futures-turn-higher-even-as-inflation-worries-linger",
+      "published_at": "2026-12-11T11:08:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4681532-sp500-nasdaq-dow-jones-outlook-stock-market",
+      "headline": "Stock futures turn higher even as inflation worries linger",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.098,
+      "severity": 0.374,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "seeking-alpha|2026-12-11|stock-futures-turn-higher-even-as-inflation-worries-linger"
+    },
+    {
+      "id": "cnbc-2026-12-11-stock-trading-ban-tops-voter-priorities-in-cnbc-survey",
+      "published_at": "2026-12-11T13:20:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/government-stock-trading-ban-cnbc-survey.html",
+      "headline": "Stock-trading ban tops voter priorities in CNBC survey",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.301,
+      "severity": 0.425,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "cnbc|2026-12-11|stock-trading-ban-tops-voter-priorities-in-cnbc-survey"
+    },
+    {
+      "id": "cnbc-2026-12-11-the-price-of-gold-today-dec-11-2026-and-the-best-places-to-b",
+      "published_at": "2026-12-11T15:14:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-11-2026/",
+      "headline": "The Price of Gold Today, Dec. 11, 2026 — and the Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.255,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "cnbc|2026-12-11|the-price-of-gold-today-dec-11-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "cnbc-2026-12-11-what-the-10-year-treasury-yield-is-telling-us-about-interest",
+      "published_at": "2026-12-11T17:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027.html",
+      "headline": "What the 10-year Treasury yield is telling us about interest rates in 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.02,
+      "severity": 0.555,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "cnbc|2026-12-11|what-the-10-year-treasury-yield-is-telling-us-about-interest-rates-in-2027"
+    },
+    {
+      "id": "yahoo-finance-2026-12-11-lisa-cook-s-lawyers-say-white-house-is-laying-groundwork-to-",
+      "published_at": "2026-12-11T17:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/lisa-cooks-lawyers-say-white-house-is-laying-groundwork-to-prosecute-her-172923640.html",
+      "headline": "Lisa Cook's lawyers say White House is laying groundwork to prosecute her",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.121,
+      "severity": 0.38,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "yahoo-finance|2026-12-11|lisa-cook-s-lawyers-say-white-house-is-laying-groundwork-to-prosecute-her"
+    },
+    {
+      "id": "abc-australia-2026-12-11-how-the-home-battery-rebate-is-changing-after-the-mid-year-b",
+      "published_at": "2026-12-11T19:11:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366",
+      "headline": "How the home battery rebate is changing after the mid-year budget update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "abc-australia|2026-12-11|how-the-home-battery-rebate-is-changing-after-the-mid-year-budget-update"
+    },
+    {
+      "id": "abc-australia-2026-12-11-society-changes-and-budgets-change-what-myefo-actually-means",
+      "published_at": "2026-12-11T19:16:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-12/myefo-economy-recession-inflation-government-spending/107491006",
+      "headline": "'Society changes and budgets change': What MYEFO actually means for economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.183,
+      "severity": 0.396,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "abc-australia|2026-12-11|society-changes-and-budgets-change-what-myefo-actually-means-for-economy"
+    },
+    {
+      "id": "seeking-alpha-2026-12-11-ai-cited-as-top-risk-to-financial-stability-fed-s-lisa-cook",
+      "published_at": "2026-12-11T19:38:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4681802-ai-cited-as-top-risk-to-financial-stability-feds-lisa-cook",
+      "headline": "AI cited as top risk to financial stability: Fed's Lisa Cook",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.613,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:32:01Z",
+      "dedup_key": "seeking-alpha|2026-12-11|ai-cited-as-top-risk-to-financial-stability-fed-s-lisa-cook"
+    }
+  ]
+}

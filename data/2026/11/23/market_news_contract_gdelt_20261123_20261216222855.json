@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:28:55Z",
+    "collection_window_start": "2026-11-23T00:00:00Z",
+    "collection_window_end": "2026-11-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "financial-post": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 64 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-11-23-india-bonds-give-up-marginal-opening-gains-as-profit-booking",
+      "published_at": "2026-11-23T05:46:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/india-bonds-give-up-marginal-opening-gains-as-profit-booking-takes-over/article71733485.ece",
+      "headline": "India bonds give up marginal opening gains as profit booking takes over",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.179,
+      "severity": 0.395,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "hindu-businessline|2026-11-23|india-bonds-give-up-marginal-opening-gains-as-profit-booking-takes-over"
+    },
+    {
+      "id": "motley-fool-2026-11-23-nvidia-just-reported-its-first-quarter-without-jensen-huang-",
+      "published_at": "2026-11-23T06:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/23/nvidia-just-reported-its-first-quarter-without-jensen-huang-if-the-ai-trade-is-cracking-warren-buffett-s-advice-comes-down-to-1-move/?source=iedfolrf0000001",
+      "headline": "Nvidia Just Reported Its First Quarter Without Jensen Huang. If the AI Trade Is Cracking, Warren Buffett's Advice Comes Down to 1 Move.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.017,
+      "severity": 0.454,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "motley-fool|2026-11-23|nvidia-just-reported-its-first-quarter-without-jensen-huang-if-the-ai-trade-is-c"
+    },
+    {
+      "id": "motley-fool-2026-11-23-xerox-3-key-takeaways-for-long-term-investors",
+      "published_at": "2026-11-23T06:16:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/takeaways/2026/11/23/xerox-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "headline": "Xerox: 3 Key Takeaways for Long-Term Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.024,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "motley-fool|2026-11-23|xerox-3-key-takeaways-for-long-term-investors"
+    },
+    {
+      "id": "motley-fool-2026-11-23-2-semiconductor-stocks-to-buy-no-matter-who-wins-the-ai-chip",
+      "published_at": "2026-11-23T06:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/23/2-semiconductor-stocks-to-buy-no-matter-who-wins-the-ai-chip-race/?source=iedfolrf0000001",
+      "headline": "2 Semiconductor Stocks to Buy No Matter Who Wins the AI Chip Race",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "motley-fool|2026-11-23|2-semiconductor-stocks-to-buy-no-matter-who-wins-the-ai-chip-race"
+    },
+    {
+      "id": "motley-fool-2026-11-23-the-national-debt-rose-2-4-trillion-in-a-year-to-40-6-trilli",
+      "published_at": "2026-11-23T07:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/11/23/national-debt-rose-usd2-4-trillion-in-a-year-to-usd40-6-trillion-the-s-and-p-500-gained-9-anyway/?source=iedfolrf0000001",
+      "headline": "The National Debt Rose $2.4 Trillion in a Year to $40.6 Trillion. The S&P 500 Gained 9% Anyway.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.489,
+      "severity": 0.572,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "motley-fool|2026-11-23|the-national-debt-rose-2-4-trillion-in-a-year-to-40-6-trillion-the-s-p-500-gaine"
+    },
+    {
+      "id": "hindu-businessline-2026-11-23-bitcoin-etf-exodus-gathers-pace-removing-key-source-of-suppo",
+      "published_at": "2026-11-23T08:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-etf-exodus-gathers-pace-removing-key-source-of-support/article71733608.ece",
+      "headline": "Bitcoin ETF exodus gathers pace, removing key source of support",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.216,
+      "severity": 0.504,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "hindu-businessline|2026-11-23|bitcoin-etf-exodus-gathers-pace-removing-key-source-of-support"
+    },
+    {
+      "id": "yahoo-finance-2026-11-23-stock-market-today-dow-s-p-500-nasdaq-surge-as-jensen-huang-",
+      "published_at": "2026-11-23T09:11:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-surge-after-nvidia-reinstates-jensen-huang-182039397.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq surge as Jensen Huang's reinstatement at Nvidia sparks stunning rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.442,
+      "severity": 0.56,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "yahoo-finance|2026-11-23|stock-market-today-dow-s-p-500-nasdaq-surge-as-jensen-huang-s-reinstatement-at-n"
+    },
+    {
+      "id": "globe-and-mail-2026-11-23-mortgage-arrears-in-ontario-approaching-levels-last-seen-in-",
+      "published_at": "2026-11-23T11:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-mortgage-arrears-ontario-approaching-2008-financial-crisis-levels/",
+      "headline": "Mortgage arrears in Ontario approaching levels last seen in 2008 financial crisis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.452,
+      "severity": 0.463,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "globe-and-mail|2026-11-23|mortgage-arrears-in-ontario-approaching-levels-last-seen-in-2008-financial-crisi"
+    },
+    {
+      "id": "cbc-2026-11-23-u-s-futures-climb-as-technology-recovers-from-brutal-sell-of",
+      "published_at": "2026-11-23T14:02:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/business/stock-market-latest-9.7432277",
+      "headline": "U.S. futures climb as technology recovers from brutal sell-off last week",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.15,
+      "severity": 0.387,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "cbc|2026-11-23|u-s-futures-climb-as-technology-recovers-from-brutal-sell-off-last-week"
+    },
+    {
+      "id": "cbc-2026-11-23-n-l-wipes-out-688m-deficit-brings-in-78m-surplus-but-finance",
+      "published_at": "2026-11-23T14:16:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/nl-fiscal-update-9.7432338",
+      "headline": "N.L. wipes out $688M deficit, brings in $78M surplus but finance minister warns challenges ahead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.122,
+      "severity": 0.38,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "cbc|2026-11-23|n-l-wipes-out-688m-deficit-brings-in-78m-surplus-but-finance-minister-warns-chal"
+    },
+    {
+      "id": "business-insider-2026-11-23-ai-stocks-roar-back-as-jensen-huang-is-reinstated-as-nvidia-",
+      "published_at": "2026-11-23T14:51:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/ai-stock-rally-jensen-huang-nvidia-reinstated-ceo-2026-11",
+      "headline": "AI Stocks Roar Back As Jensen Huang Is Reinstated As Nvidia CEO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.138,
+      "severity": 0.484,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "business-insider|2026-11-23|ai-stocks-roar-back-as-jensen-huang-is-reinstated-as-nvidia-ceo"
+    },
+    {
+      "id": "seeking-alpha-2026-11-23-fed-jedi-central-banking-won-t-stop-inflation-ts-lombard-s-d",
+      "published_at": "2026-11-23T15:31:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4675650-fed-jedi-central-banking-wont-stop-inflation-ts-lombard-s-dario-perkins",
+      "headline": "Fed 'Jedi central banking' won't stop inflation - TS Lombard's Dario Perkins",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.288,
+      "severity": 0.622,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "seeking-alpha|2026-11-23|fed-jedi-central-banking-won-t-stop-inflation-ts-lombard-s-dario-perkins"
+    },
+    {
+      "id": "financial-post-2026-11-23-greenland-resources-provides-update-and-invites-for-live-inv",
+      "published_at": "2026-11-23T17:57:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/business-wire/greenland-resources-provides-update-and-invites-for-live-investor-webinar/",
+      "headline": "Greenland Resources Provides Update and Invites for Live Investor Webinar",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.032,
+      "severity": 0.358,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "financial-post|2026-11-23|greenland-resources-provides-update-and-invites-for-live-investor-webinar"
+    },
+    {
+      "id": "financial-post-2026-11-23-canada-needs-a-patent-strategy-for-innovation",
+      "published_at": "2026-11-23T19:01:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/technology/canada-needs-patent-strategy-pays-for-innovation/",
+      "headline": "Canada needs a patent strategy for innovation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.172,
+      "severity": 0.393,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "financial-post|2026-11-23|canada-needs-a-patent-strategy-for-innovation"
+    },
+    {
+      "id": "bbc-2026-11-23-uk-sanctions-top-myanmar-military-leaders-after-rohingya-gen",
+      "published_at": "2026-11-23T21:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6wy4ng1rznxo",
+      "headline": "UK sanctions top Myanmar military leaders after Rohingya genocide ruling",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.299,
+      "severity": 0.425,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:28:55Z",
+      "dedup_key": "bbc|2026-11-23|uk-sanctions-top-myanmar-military-leaders-after-rohingya-genocide-ruling"
+    }
+  ]
+}

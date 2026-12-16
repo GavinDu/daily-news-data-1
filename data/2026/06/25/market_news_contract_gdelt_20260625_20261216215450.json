@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:54:50Z",
+    "collection_window_start": "2026-06-25T00:00:00Z",
+    "collection_window_end": "2026-06-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 143 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-06-25-braze-and-paylocity-shares-skyrocket-what-you-need-to-know",
+      "published_at": "2026-06-25T01:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/braze-paylocity-shares-skyrocket-know-012025366.html",
+      "headline": "Braze and Paylocity Shares Skyrocket, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "yahoo-finance|2026-06-25|braze-and-paylocity-shares-skyrocket-what-you-need-to-know"
+    },
+    {
+      "id": "hindu-businessline-2026-06-25-us-fed-says-large-banks-well-positioned-to-weather-hypotheti",
+      "published_at": "2026-06-25T03:01:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/us-fed-says-large-banks-well-positioned-to-weather-hypothetical-downturn-several-raise-dividends/article71144590.ece",
+      "headline": "US Fed says large banks well-positioned to weather hypothetical downturn, several raise dividends",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.152,
+      "severity": 0.588,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "hindu-businessline|2026-06-25|us-fed-says-large-banks-well-positioned-to-weather-hypothetical-downturn-several"
+    },
+    {
+      "id": "yahoo-finance-2026-06-25-european-shares-gain-as-upbeat-micron-forecast-revives-ai-ra",
+      "published_at": "2026-06-25T07:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-gain-upbeat-micron-072325645.html",
+      "headline": "European shares gain as upbeat Micron forecast revives AI rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.52,
+      "severity": 0.58,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "yahoo-finance|2026-06-25|european-shares-gain-as-upbeat-micron-forecast-revives-ai-rally"
+    },
+    {
+      "id": "yahoo-finance-2026-06-25-nasdaq-futures-jump-2-as-micron-qualcomm-forecasts-relieve-i",
+      "published_at": "2026-06-25T07:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-jump-2-micron-073003123.html",
+      "headline": "Nasdaq futures jump 2% as Micron, Qualcomm forecasts relieve investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.224,
+      "severity": 0.506,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "yahoo-finance|2026-06-25|nasdaq-futures-jump-2-as-micron-qualcomm-forecasts-relieve-investors"
+    },
+    {
+      "id": "motley-fool-2026-06-25-the-newest-federal-reserve-june-inflation-forecast-is-a-good",
+      "published_at": "2026-06-25T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/25/fed-june-inflation-forecast-good-bad-news-wall-st/?source=iedfolrf0000001",
+      "headline": "The Newest Federal Reserve June Inflation Forecast Is a Good News-Bad News Scenario for Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.121,
+      "severity": 0.58,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "motley-fool|2026-06-25|the-newest-federal-reserve-june-inflation-forecast-is-a-good-news-bad-news-scena"
+    },
+    {
+      "id": "globe-and-mail-2026-06-25-premarket-tech-stocks-surge-as-micron-earnings-ease-ai-fears",
+      "published_at": "2026-06-25T09:12:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-tech-stocks-surge-as-micron-earnings-ease-ai-fears-oil-falls/",
+      "headline": "Premarket: Tech stocks surge as Micron earnings ease AI fears, oil falls further",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.243,
+      "severity": 0.511,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "globe-and-mail|2026-06-25|premarket-tech-stocks-surge-as-micron-earnings-ease-ai-fears-oil-falls-further"
+    },
+    {
+      "id": "fortune-2026-06-25-micron-drives-global-rally-tech-stock-rally-as-traders-aband",
+      "published_at": "2026-06-25T09:59:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/06/25/micron-tech-stock-rally-ai-bubble/",
+      "headline": "Micron drives global rally tech stock rally as traders abandon their fear of an AI bubble",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.194,
+      "severity": 0.498,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "fortune|2026-06-25|micron-drives-global-rally-tech-stock-rally-as-traders-abandon-their-fear-of-an"
+    },
+    {
+      "id": "forbes-2026-06-25-spooked-by-tech-stock-volatility-diversify-with-these-defens",
+      "published_at": "2026-06-25T11:42:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/catherinebrock/2026/06/25/spooked-by-tech-stock-volatility-diversify-with-these-defensive-plays/",
+      "headline": "Spooked By Tech Stock Volatility? Diversify With These Defensive Plays",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.012,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "forbes|2026-06-25|spooked-by-tech-stock-volatility-diversify-with-these-defensive-plays"
+    },
+    {
+      "id": "forbes-2026-06-25-forbes-daily-ai-chip-giant-sk-hynix-plans-a-29-billion-nasda",
+      "published_at": "2026-06-25T11:43:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/daniellechemtob/2026/06/25/forbes-daily-ai-chip-giant-sk-hynix-plans-a-29-billion-nasdaq-debut/",
+      "headline": "Forbes Daily: AI Chip Giant SK Hynix Plans A $29 Billion Nasdaq Debut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.012,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "forbes|2026-06-25|forbes-daily-ai-chip-giant-sk-hynix-plans-a-29-billion-nasdaq-debut"
+    },
+    {
+      "id": "cnbc-2026-06-25-pce-inflation-report-may-2026",
+      "published_at": "2026-06-25T12:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/25/pce-inflation-report-may-2026-.html",
+      "headline": "PCE inflation report May 2026:",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.04,
+      "severity": 0.36,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "cnbc|2026-06-25|pce-inflation-report-may-2026"
+    },
+    {
+      "id": "globe-and-mail-2026-06-25-b-c-pension-manager-bci-gains-6-7-and-puts-money-to-work-in-",
+      "published_at": "2026-06-25T13:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-bci-pension-manager-results-private-markets/",
+      "headline": "B.C. pension manager BCI gains 6.7% and puts money to work in private markets facing pressure",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.058,
+      "severity": 0.364,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "globe-and-mail|2026-06-25|b-c-pension-manager-bci-gains-6-7-and-puts-money-to-work-in-private-markets-faci"
+    },
+    {
+      "id": "globe-and-mail-2026-06-25-u-s-pce-inflation-measure-tops-4-in-may-consumer-spending-st",
+      "published_at": "2026-06-25T13:05:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-pce-inflation-measure-tops-4-in-may-consumer-spending-strong/",
+      "headline": "U.S. PCE inflation measure tops 4% in May; consumer spending strong",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.196,
+      "severity": 0.399,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "globe-and-mail|2026-06-25|u-s-pce-inflation-measure-tops-4-in-may-consumer-spending-strong"
+    },
+    {
+      "id": "forbes-2026-06-25-you-now-own-spacex-and-you-didn-t-even-choose-it",
+      "published_at": "2026-06-25T13:10:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/06/25/you-now-own-spacex-and-you-didnt-even-choose-it/",
+      "headline": "You Now Own SpaceX And You Didn't Even Choose It",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "forbes|2026-06-25|you-now-own-spacex-and-you-didn-t-even-choose-it"
+    },
+    {
+      "id": "globe-and-mail-2026-06-25-don-t-confuse-turbulence-with-decline-this-market-has-legs",
+      "published_at": "2026-06-25T13:24:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-dont-confuse-turbulence-with-decline-this-market-has-legs/",
+      "headline": "Don't confuse turbulence with decline. This market has legs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.405,
+      "severity": 0.451,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "globe-and-mail|2026-06-25|don-t-confuse-turbulence-with-decline-this-market-has-legs"
+    },
+    {
+      "id": "yahoo-finance-2026-06-25-stock-market-today-dow-s-p-500-nasdaq-rise-as-micron-eases-a",
+      "published_at": "2026-06-25T13:41:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-micron-eases-ai-fears-pce-comes-in-hot-232650645.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq rise as Micron eases AI fears, PCE comes in hot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU",
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.2,
+      "severity": 0.5,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:54:50Z",
+      "dedup_key": "yahoo-finance|2026-06-25|stock-market-today-dow-s-p-500-nasdaq-rise-as-micron-eases-ai-fears-pce-comes-in"
+    }
+  ]
+}

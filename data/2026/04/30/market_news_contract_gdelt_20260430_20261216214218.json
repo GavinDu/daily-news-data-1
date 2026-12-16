@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:42:18Z",
+    "collection_window_start": "2026-04-30T00:00:00Z",
+    "collection_window_end": "2026-04-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 181 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-04-30-jerome-powell-is-staying-at-the-fed-that-isn-t-kevin-warsh-s",
+      "published_at": "2026-04-30T02:19:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/jerome-powell-is-staying-at-the-fed-that-isn-t-kevin-warsh-s-biggest-problemstory-11777515464011.html",
+      "headline": "Jerome Powell is staying at the Fed. That isn't Kevin Warsh's biggest problem.Story",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.157,
+      "severity": 0.589,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "mint|2026-04-30|jerome-powell-is-staying-at-the-fed-that-isn-t-kevin-warsh-s-biggest-problem-sto"
+    },
+    {
+      "id": "yahoo-finance-2026-04-30-gold-steadies-after-three-day-fall-as-fed-signals-inflation-",
+      "published_at": "2026-04-30T05:12:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-edges-higher-dip-buyers-015732433.html",
+      "headline": "Gold Steadies After Three-day Fall as Fed Signals Inflation Risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.59,
+      "severity": 0.797,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "yahoo-finance|2026-04-30|gold-steadies-after-three-day-fall-as-fed-signals-inflation-risk"
+    },
+    {
+      "id": "morningstar-2026-04-30-dow-jones-top-markets-headlines-at-1-am-et-powell-won-t-leav",
+      "published_at": "2026-04-30T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260430930/dow-jones-top-markets-headlines-at-1-am-et-powell-wont-leave-the-fed-wont-cut-warsh-will-have-to-deal-with-both-as",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Powell Won't Leave. The Fed Won't Cut. Warsh Will Have to Deal With Both. | As ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.146,
+      "severity": 0.686,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "morningstar|2026-04-30|dow-jones-top-markets-headlines-at-1-am-et-powell-won-t-leave-the-fed-won-t-cut"
+    },
+    {
+      "id": "cnbc-2026-04-30-israel-s-economy-and-financial-markets-are-booming-despite-i",
+      "published_at": "2026-04-30T05:31:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/30/israel-economy-stock-market-tel-aviv-trump-netanyahu-gdp-us-inflation.html",
+      "headline": "Israel's economy and financial markets are booming despite Iran war",
+      "summary": "Israel recorded its two largest ever foreign investment deals",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "cnbc|2026-04-30|israel-s-economy-and-financial-markets-are-booming-despite-iran-war"
+    },
+    {
+      "id": "coindesk-2026-04-30-bitcoin-btc-price-analysis-crash-risk-rises-as-bond-yields-s",
+      "published_at": "2026-04-30T06:31:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/04/30/ouch-the-u-s-30-year-treasury-yield-just-hit-5-and-bitcoin-may-pay-the-price",
+      "headline": "Bitcoin (BTC) price analysis: Crash risk rises as bond yields surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.294,
+      "severity": 0.523,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "coindesk|2026-04-30|bitcoin-btc-price-analysis-crash-risk-rises-as-bond-yields-surge"
+    },
+    {
+      "id": "motley-fool-2026-04-30-18-words-from-fed-chair-nominee-kevin-warsh-that-can-reshape",
+      "published_at": "2026-04-30T09:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/30/18-words-fed-chair-nominee-kevin-warsh-wall-street/?source=iedfolrf0000001",
+      "headline": "18 Words From Fed Chair Nominee Kevin Warsh That Can Reshape Monetary Policy and Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.098,
+      "severity": 0.575,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "motley-fool|2026-04-30|18-words-from-fed-chair-nominee-kevin-warsh-that-can-reshape-monetary-policy-and"
+    },
+    {
+      "id": "fortune-2026-04-30-the-665-billion-question-will-big-tech-s-ai-gamble-pay-off",
+      "published_at": "2026-04-30T09:33:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/04/30/big-tech-ai-earnings-cap-ex-spending/",
+      "headline": "The $665 billion question: Will Big Tech's AI gamble pay off?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.057,
+      "severity": 0.364,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "fortune|2026-04-30|the-665-billion-question-will-big-tech-s-ai-gamble-pay-off"
+    },
+    {
+      "id": "hindu-businessline-2026-04-30-gold-price-rises-over-1-to-1-5-lakh-10g-on-fed-pause-geopoli",
+      "published_at": "2026-04-30T09:45:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-price-rises-over-1-to-15-lakh10g-on-fed-pause-geopolitical-worries/article70923961.ece",
+      "headline": "Gold price rises over 1% to ₹1.5 lakh/10g on Fed pause, geopolitical worries",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.663,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "hindu-businessline|2026-04-30|gold-price-rises-over-1-to-1-5-lakh-10g-on-fed-pause-geopolitical-worries"
+    },
+    {
+      "id": "cbc-2026-04-30-oil-prices-rise-amid-new-u-s-threat-few-signs-of-breaking-st",
+      "published_at": "2026-04-30T11:27:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/iran-war-oil-price-markets-9.7182448",
+      "headline": "Oil prices rise amid new U.S. threat, few signs of breaking stalemate with Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.06,
+      "severity": 0.465,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "cbc|2026-04-30|oil-prices-rise-amid-new-u-s-threat-few-signs-of-breaking-stalemate-with-iran"
+    },
+    {
+      "id": "yahoo-finance-2026-04-30-annual-us-inflation-posts-biggest-gain-in-nearly-three-years",
+      "published_at": "2026-04-30T13:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/annual-us-inflation-posts-biggest-132329471.html",
+      "headline": "Annual US inflation posts biggest gain in nearly three years in March",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.17,
+      "severity": 0.392,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "yahoo-finance|2026-04-30|annual-us-inflation-posts-biggest-gain-in-nearly-three-years-in-march"
+    },
+    {
+      "id": "forbes-2026-04-30-what-the-fed-s-most-divided-vote-in-decades-means-for-rates-",
+      "published_at": "2026-04-30T14:02:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/eriksherman/2026/04/30/the-fed-faces-more-turmoil-with-end-of-powells-term-as-chair/",
+      "headline": "What The Fed's Most Divided Vote In Decades Means For Rates, Markets And Powell's Future",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.148,
+      "severity": 0.587,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "forbes|2026-04-30|what-the-fed-s-most-divided-vote-in-decades-means-for-rates-markets-and-powell-s"
+    },
+    {
+      "id": "yahoo-finance-2026-04-30-big-central-banks-say-rate-hikes-are-getting-closer",
+      "published_at": "2026-04-30T15:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/big-central-banks-rate-hikes-151519851.html",
+      "headline": "Big central banks say rate hikes are getting closer",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.051,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "yahoo-finance|2026-04-30|big-central-banks-say-rate-hikes-are-getting-closer"
+    },
+    {
+      "id": "morningstar-2026-04-30-dow-jones-top-markets-headlines-at-3-pm-et-iran-war-lifts-fe",
+      "published_at": "2026-04-30T19:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026043014770/dow-jones-top-markets-headlines-at-3-pm-et-iran-war-lifts-feds-targeted-inflation-metric-ai",
+      "headline": "Dow Jones Top Markets Headlines at 3 PM ET: Iran War Lifts Fed's Targeted Inflation Metric | AI ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.335,
+      "severity": 0.734,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "morningstar|2026-04-30|dow-jones-top-markets-headlines-at-3-pm-et-iran-war-lifts-fed-s-targeted-inflati"
+    },
+    {
+      "id": "cnbc-2026-04-30-inside-the-fed-powell-and-warsh-set-to-clash",
+      "published_at": "2026-04-30T19:25:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/30/inside-the-fed-powell-and-warsh-set-to-clash.html",
+      "headline": "Inside the Fed: Powell and Warsh set to clash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.144,
+      "severity": 0.586,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "cnbc|2026-04-30|inside-the-fed-powell-and-warsh-set-to-clash"
+    },
+    {
+      "id": "yahoo-finance-2026-04-30-wells-fargo-ceo-puts-blunt-label-on-u-s-economy",
+      "published_at": "2026-04-30T21:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/wells-fargo-ceo-puts-blunt-213300371.html",
+      "headline": "Wells Fargo CEO puts blunt label on U.S. economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.227,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:18Z",
+      "dedup_key": "yahoo-finance|2026-04-30|wells-fargo-ceo-puts-blunt-label-on-u-s-economy"
+    }
+  ]
+}

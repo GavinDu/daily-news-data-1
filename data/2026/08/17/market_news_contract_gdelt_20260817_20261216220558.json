@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:05:58Z",
+    "collection_window_start": "2026-08-17T00:00:00Z",
+    "collection_window_end": "2026-08-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 89 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-08-17-cnbc-daily-open-trump-iran-oil-hormuz-china-berkshire-anthro",
+      "published_at": "2026-08-17T01:11:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/17/cnbc-daily-open-trump-iran-oil-hormuz-china-berkshire-anthropic.html",
+      "headline": "CNBC Daily Open: trump, iran, oil, hormuz, china, berkshire, anthropic",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BRK.B"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.093,
+      "severity": 0.473,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "cnbc|2026-08-17|cnbc-daily-open-trump-iran-oil-hormuz-china-berkshire-anthropic"
+    },
+    {
+      "id": "yahoo-finance-2026-08-17-asian-shares-mark-time-as-gulf-war-keeps-oil-prices-up",
+      "published_at": "2026-08-17T01:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/asian-shares-mark-time-gulf-011925462.html",
+      "headline": "Asian shares mark time as Gulf war keeps oil prices up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.093,
+      "severity": 0.473,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "yahoo-finance|2026-08-17|asian-shares-mark-time-as-gulf-war-keeps-oil-prices-up"
+    },
+    {
+      "id": "motley-fool-2026-08-17-sk-hynix-s-stock-trades-at-around-5-times-next-year-s-earnin",
+      "published_at": "2026-08-17T02:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/16/sk-hynixs-stock-trades-at-around-5-times-next-year/?source=iedfolrf0000001",
+      "headline": "SK Hynix's Stock Trades at Around 5 Times Next Year's Earnings Even After Revenue Grew 257%. Here's What a Multiple That Low Usually Signals About a Cyclical Business.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.049,
+      "severity": 0.362,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "motley-fool|2026-08-17|sk-hynix-s-stock-trades-at-around-5-times-next-year-s-earnings-even-after-revenu"
+    },
+    {
+      "id": "motley-fool-2026-08-17-2-best-nuclear-power-stocks-right-now-the-motley-fool",
+      "published_at": "2026-08-17T02:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/16/2-best-nuclear-power-stocks-right-now/?source=iedfolrf0000001",
+      "headline": "2 Best Nuclear Power Stocks Right Now | The Motley Fool",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "motley-fool|2026-08-17|2-best-nuclear-power-stocks-right-now-the-motley-fool"
+    },
+    {
+      "id": "motley-fool-2026-08-17-jensen-huang-doubled-nvidia-s-own-sales-forecast-to-1-trilli",
+      "published_at": "2026-08-17T03:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/16/jensen-huang-doubled-nvidias-own-sales-forecast-to/?source=iedfolrf0000001",
+      "headline": "Jensen Huang Doubled Nvidia's Own Sales Forecast to $1 Trillion Through 2027. Here's What That Guidance Means for the Stock's Valuation.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.064,
+      "severity": 0.466,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "motley-fool|2026-08-17|jensen-huang-doubled-nvidia-s-own-sales-forecast-to-1-trillion-through-2027-here"
+    },
+    {
+      "id": "coindesk-2026-08-17-good-news-for-bitcoin-goldman-says-september-fed-rate-hike-i",
+      "published_at": "2026-08-17T08:16:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/17/september-fed-interest-rate-increase-is-very-unlikely-goldman-sachs-says",
+      "headline": "Good news for bitcoin: Goldman says September Fed rate hike is 'very unlikely.'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS",
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.098,
+      "severity": 0.674,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "coindesk|2026-08-17|good-news-for-bitcoin-goldman-says-september-fed-rate-hike-is-very-unlikely"
+    },
+    {
+      "id": "coindesk-2026-08-17-live-updates-bitcoin-flat-near-63-500-lapsing-us-iran-ceasef",
+      "published_at": "2026-08-17T08:38:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/17/live-updates-bitcoin-flat-near-usd63-500-but-the-flows-have-quietly-turned",
+      "headline": "Live updates: Bitcoin flat near $63,500; lapsing US-Iran ceasefire revives the oil threat",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.059,
+      "severity": 0.465,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "coindesk|2026-08-17|live-updates-bitcoin-flat-near-63-500-lapsing-us-iran-ceasefire-revives-the-oil"
+    },
+    {
+      "id": "hindu-businessline-2026-08-17-yes-bank-makes-bond-market-comeback-years-after-at1-write-of",
+      "published_at": "2026-08-17T08:44:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/yes-bank-makes-bond-market-comeback-years-after-at1-write-off/article71355464.ece",
+      "headline": "Yes Bank makes bond market comeback years after AT1 write-off",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.159,
+      "severity": 0.39,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "hindu-businessline|2026-08-17|yes-bank-makes-bond-market-comeback-years-after-at1-write-off"
+    },
+    {
+      "id": "cbc-2026-08-17-private-schools-praise-pc-candidate-s-tax-credit-pitch",
+      "published_at": "2026-08-17T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/new-brunswick/private-schools-praise-pc-school-tax-credit-9.7307272",
+      "headline": "Private schools praise PC candidate's tax-credit pitch",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "cbc|2026-08-17|private-schools-praise-pc-candidate-s-tax-credit-pitch"
+    },
+    {
+      "id": "yahoo-finance-2026-08-17-regional-banks-stocks-q2-in-review-fifth-third-bancorp-nasda",
+      "published_at": "2026-08-17T09:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/regional-banks-stocks-q2-review-093420720.html",
+      "headline": "Regional Banks Stocks Q2 In Review: Fifth Third Bancorp (NASDAQ:FITB) Vs Peers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "FITB",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.079,
+      "severity": 0.47,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "yahoo-finance|2026-08-17|regional-banks-stocks-q2-in-review-fifth-third-bancorp-nasdaq-fitb-vs-peers"
+    },
+    {
+      "id": "globe-and-mail-2026-08-17-zhu-rongji-was-mythical-and-also-a-man-who-did-the-work",
+      "published_at": "2026-08-17T10:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/opinion/article-zhu-rongji-was-mythical-and-also-a-man-who-did-the-work/",
+      "headline": "Zhu Rongji was mythical – and also a man who did the work",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.015,
+      "severity": 0.354,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "globe-and-mail|2026-08-17|zhu-rongji-was-mythical-and-also-a-man-who-did-the-work"
+    },
+    {
+      "id": "forbes-2026-08-17-what-every-taxpayer-should-know-about-irs-form-433",
+      "published_at": "2026-08-17T11:15:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbesfinancecouncil/2026/08/17/what-every-taxpayer-should-know-about-irs-form-433/",
+      "headline": "What Every Taxpayer Should Know About IRS Form 433",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "forbes|2026-08-17|what-every-taxpayer-should-know-about-irs-form-433"
+    },
+    {
+      "id": "yahoo-finance-2026-08-17-stocks-steady-as-investors-weigh-us-rate-path",
+      "published_at": "2026-08-17T11:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/most-stocks-rise-us-data-072725261.html",
+      "headline": "Stocks steady as investors weigh US rate path",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.012,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "yahoo-finance|2026-08-17|stocks-steady-as-investors-weigh-us-rate-path"
+    },
+    {
+      "id": "yahoo-finance-2026-08-17-s-p-500-hits-all-time-high-wall-street-futures-slip-monday",
+      "published_at": "2026-08-17T11:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-hits-time-high-113532385.html",
+      "headline": "S&P 500 hits all-time high; Wall Street futures slip Monday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.04,
+      "severity": 0.46,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "yahoo-finance|2026-08-17|s-p-500-hits-all-time-high-wall-street-futures-slip-monday"
+    },
+    {
+      "id": "cnbc-2026-08-17-the-price-of-gold-today-august-17-2026-and-the-best-places-t",
+      "published_at": "2026-08-17T13:02:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-august-17-2026/",
+      "headline": "The Price of Gold Today, August 17, 2026 — and the Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.257,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:05:58Z",
+      "dedup_key": "cnbc|2026-08-17|the-price-of-gold-today-august-17-2026-and-the-best-places-to-buy"
+    }
+  ]
+}

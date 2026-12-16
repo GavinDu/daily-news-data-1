@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:58:58Z",
+    "collection_window_start": "2026-07-15T00:00:00Z",
+    "collection_window_end": "2026-07-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 119 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-07-15-a-japanese-wake-up-call-for-america-the-hindubusinessline",
+      "published_at": "2026-07-15T00:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/a-japanese-wake-up-call-for-america/article71222293.ece",
+      "headline": "A Japanese wake-up call for America - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.301,
+      "severity": 0.425,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "hindu-businessline|2026-07-15|a-japanese-wake-up-call-for-america-the-hindubusinessline"
+    },
+    {
+      "id": "yahoo-finance-2026-07-15-ecb-s-kocher-sees-currently-no-second-round-effects-from-ira",
+      "published_at": "2026-07-15T05:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ecbs-kocher-sees-currently-no-052833555.html",
+      "headline": "ECB's Kocher sees currently no second-round effects from Iran war, but bank is ready to act",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.162,
+      "severity": 0.591,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "yahoo-finance|2026-07-15|ecb-s-kocher-sees-currently-no-second-round-effects-from-iran-war-but-bank-is-re"
+    },
+    {
+      "id": "cnbc-2026-07-15-treasury-yields-rise-ahead-of-latest-producer-price-inflatio",
+      "published_at": "2026-07-15T09:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/15/treasury-yields-investors-producer-price-inflation-data.html",
+      "headline": "Treasury yields rise ahead of latest producer price inflation data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.338,
+      "severity": 0.635,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "cnbc|2026-07-15|treasury-yields-rise-ahead-of-latest-producer-price-inflation-data"
+    },
+    {
+      "id": "yahoo-finance-2026-07-15-next-israel-government-must-halt-rise-in-debt-burden-central",
+      "published_at": "2026-07-15T09:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/next-israel-government-must-halt-093215169.html",
+      "headline": "Next Israel government must halt rise in debt burden, central bank  chief says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "yahoo-finance|2026-07-15|next-israel-government-must-halt-rise-in-debt-burden-central-bank-chief-says"
+    },
+    {
+      "id": "abc-australia-2026-07-15-oil-reserves-eased-iran-war-price-shock-but-now-they-are-spe",
+      "published_at": "2026-07-15T10:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-15/oil-reserves-spent-imf-us-iran-war/106918074",
+      "headline": "Oil reserves eased Iran war price shock, but now they are 'spent', IMF says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.138,
+      "severity": 0.585,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "abc-australia|2026-07-15|oil-reserves-eased-iran-war-price-shock-but-now-they-are-spent-imf-says"
+    },
+    {
+      "id": "morningstar-2026-07-15-3-leading-active-fixed-income-etfs",
+      "published_at": "2026-07-15T11:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/funds/3-leading-active-fixed-income-etfs-2",
+      "headline": "3 Leading Active Fixed-Income ETFs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.138,
+      "severity": 0.384,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "morningstar|2026-07-15|3-leading-active-fixed-income-etfs"
+    },
+    {
+      "id": "motley-fool-2026-07-15-these-are-the-only-2-cryptocurrencies-i-want-to-buy-in-july",
+      "published_at": "2026-07-15T11:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/15/these-are-the-only-2-cryptocurrencies-i-want-to-bu/",
+      "headline": "These Are the Only 2 Cryptocurrencies I Want to Buy in July",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.039,
+      "severity": 0.36,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "motley-fool|2026-07-15|these-are-the-only-2-cryptocurrencies-i-want-to-buy-in-july"
+    },
+    {
+      "id": "yahoo-finance-2026-07-15-u-s-futures-point-higher-as-softer-inflation-boosts-sentimen",
+      "published_at": "2026-07-15T13:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-futures-point-higher-softer-131850550.html",
+      "headline": "U.S. futures point higher as softer inflation boosts sentiment: Dow Jones, S&P, Nasdaq, Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ",
+        "DIA"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.09,
+      "severity": 0.472,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "yahoo-finance|2026-07-15|u-s-futures-point-higher-as-softer-inflation-boosts-sentiment-dow-jones-s-p-nasd"
+    },
+    {
+      "id": "globe-and-mail-2026-07-15-boc-holds-interest-rate-steady-amid-oil-volatility-improving",
+      "published_at": "2026-07-15T14:20:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/economy/article-bank-of-canada-interest-rate-decision-july-15/",
+      "headline": "BoC holds interest rate steady amid oil volatility, improving economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.133,
+      "severity": 0.383,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "globe-and-mail|2026-07-15|boc-holds-interest-rate-steady-amid-oil-volatility-improving-economy"
+    },
+    {
+      "id": "business-insider-2026-07-15-5-safe-havens-for-investors-as-the-momentum-trade-breaks-dow",
+      "published_at": "2026-07-15T14:32:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/where-to-invest-stock-picks-sell-off-safe-havens-goldman-2026-7",
+      "headline": "5 Safe Havens for Investors As the Momentum Trade Breaks Down: Goldman",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.045,
+      "severity": 0.461,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "business-insider|2026-07-15|5-safe-havens-for-investors-as-the-momentum-trade-breaks-down-goldman"
+    },
+    {
+      "id": "globe-and-mail-2026-07-15-does-the-bank-of-canada-need-to-stimulate-the-economy",
+      "published_at": "2026-07-15T14:51:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-bank-of-canada-rate-hold-inflation-jeremy-kronick-steve-ambler-economy/",
+      "headline": "Does the Bank of Canada need to stimulate the economy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "globe-and-mail|2026-07-15|does-the-bank-of-canada-need-to-stimulate-the-economy"
+    },
+    {
+      "id": "hindu-businessline-2026-07-15-letters-to-the-editor-dated-july-15-2026-the-hindubusinessli",
+      "published_at": "2026-07-15T15:18:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/letters/letters-to-editor/article71226648.ece",
+      "headline": "Letters to the Editor dated July 15, 2026 - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.123,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "hindu-businessline|2026-07-15|letters-to-the-editor-dated-july-15-2026-the-hindubusinessline"
+    },
+    {
+      "id": "cnbc-2026-07-15-fed-s-warsh-says-he-meets-often-with-trump-administration",
+      "published_at": "2026-07-15T17:16:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/15/feds-warsh-says-he-meets-often-with-trump-administration.html",
+      "headline": "Fed's Warsh says he meets 'often' with Trump administration",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.048,
+      "severity": 0.562,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "cnbc|2026-07-15|fed-s-warsh-says-he-meets-often-with-trump-administration"
+    },
+    {
+      "id": "bbc-2026-07-15-spacex-share-price-drops-below-stock-market-debut",
+      "published_at": "2026-07-15T17:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/clyl33q0yl0o",
+      "headline": "SpaceX share price drops below stock market debut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.091,
+      "severity": 0.373,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "bbc|2026-07-15|spacex-share-price-drops-below-stock-market-debut"
+    },
+    {
+      "id": "yahoo-finance-2026-07-15-what-the-fed-s-no-bailout-warning-really-means-for-bitcoin-e",
+      "published_at": "2026-07-15T21:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/fed-no-bailout-warning-really-213113425.html",
+      "headline": "What the Fed's No-Bailout Warning Really Means for Bitcoin, Ethereum, and XRP",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.291,
+      "severity": 0.723,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:58:58Z",
+      "dedup_key": "yahoo-finance|2026-07-15|what-the-fed-s-no-bailout-warning-really-means-for-bitcoin-ethereum-and-xrp"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:02:04Z",
+    "collection_window_start": "2026-07-29T00:00:00Z",
+    "collection_window_end": "2026-07-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 117 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-07-29-india-bonds-tiptoe-along-ahead-of-fed-meet-oil-prices-weigh",
+      "published_at": "2026-07-29T06:29:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/india-bonds-tiptoe-along-ahead-of-fed-meet-oil-prices-weigh/article71280056.ece",
+      "headline": "India bonds tiptoe along ahead of Fed meet; oil prices weigh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.049,
+      "severity": 0.662,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "hindu-businessline|2026-07-29|india-bonds-tiptoe-along-ahead-of-fed-meet-oil-prices-weigh"
+    },
+    {
+      "id": "yahoo-finance-2026-07-29-despite-high-inflation-fed-expected-to-hold-rates-steady-for",
+      "published_at": "2026-07-29T07:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/despite-high-inflation-fed-expected-072909884.html",
+      "headline": "Despite high inflation, Fed expected to hold rates steady for now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.15,
+      "severity": 0.588,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "yahoo-finance|2026-07-29|despite-high-inflation-fed-expected-to-hold-rates-steady-for-now"
+    },
+    {
+      "id": "morningstar-2026-07-29-dow-jones-top-markets-headlines-at-1-am-et-iran-launches-sur",
+      "published_at": "2026-07-29T10:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260729493/dow-jones-top-markets-headlines-at-1-am-et-iran-launches-surprise-missile-attack-on-us-forces-what",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Iran Launches Surprise Missile Attack on U.S. Forces | What ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.115,
+      "severity": 0.479,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "morningstar|2026-07-29|dow-jones-top-markets-headlines-at-1-am-et-iran-launches-surprise-missile-attack"
+    },
+    {
+      "id": "yahoo-finance-2026-07-29-caterpillar-cat-shrugs-off-tariff-hit-as-demand-heats-up",
+      "published_at": "2026-07-29T13:01:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/caterpillar-cat-shrugs-off-tariff-130130811.html",
+      "headline": "Caterpillar (CAT) Shrugs Off Tariff Hit as Demand 'Heats Up'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "yahoo-finance|2026-07-29|caterpillar-cat-shrugs-off-tariff-hit-as-demand-heats-up"
+    },
+    {
+      "id": "cnbc-2026-07-29-it-s-a-big-48-hours-for-the-bull-market-starting-now",
+      "published_at": "2026-07-29T13:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/29/its-a-big-48-hours-for-the-bull-market-starting-now.html",
+      "headline": "It's a big 48 hours for the bull market starting now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.014,
+      "severity": 0.353,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "cnbc|2026-07-29|it-s-a-big-48-hours-for-the-bull-market-starting-now"
+    },
+    {
+      "id": "fortune-2026-07-29-foreign-buyers-seem-to-be-following-zohran-mamdani-s-cue-and",
+      "published_at": "2026-07-29T14:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/07/29/foreign-homebuying-near-record-low-mamdani-new-york/",
+      "headline": "Foreign buyers seem to be following Zohran Mamdani's cue — and fleeing American real estate",
+      "summary": "that I hear U S. clients wanted to book their assets outside of the U S.#5398|42||stable",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.041,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "fortune|2026-07-29|foreign-buyers-seem-to-be-following-zohran-mamdani-s-cue-and-fleeing-american-re"
+    },
+    {
+      "id": "cnbc-2026-07-29-warsh-s-plan-for-a-more-opaque-fed-put-to-the-test-by-market",
+      "published_at": "2026-07-29T14:31:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/29/fed-kevin-warsh-markets.html",
+      "headline": "Warsh's plan for a more opaque Fed put to the test by markets on edge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.025,
+      "severity": 0.556,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "cnbc|2026-07-29|warsh-s-plan-for-a-more-opaque-fed-put-to-the-test-by-markets-on-edge"
+    },
+    {
+      "id": "seeking-alpha-2026-07-29-the-us10y-is-above-75-of-its-three-year-range-this-is-what-i",
+      "published_at": "2026-07-29T15:09:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4620486-the-us10y-is-above-75-percent-of-its-three-year-range-this-is-what-it-means-for-the-s-and-p",
+      "headline": "The US10Y is above 75% of its three-year range – this is what it means for the S&P 500",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.167,
+      "severity": 0.492,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "seeking-alpha|2026-07-29|the-us10y-is-above-75-of-its-three-year-range-this-is-what-it-means-for-the-s-p"
+    },
+    {
+      "id": "cnbc-2026-07-29-warren-schiff-urge-sec-to-probe-trump-media-api-service",
+      "published_at": "2026-07-29T15:41:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/29/trump-media-djt-warren-schiff-wall-street-api.html",
+      "headline": "Warren, Schiff urge SEC to probe Trump Media API service",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.291,
+      "severity": 0.623,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "cnbc|2026-07-29|warren-schiff-urge-sec-to-probe-trump-media-api-service"
+    },
+    {
+      "id": "al-jazeera-2026-07-29-fuel-prices-soar-on-back-of-iran-war-leaving-yemeni-labourer",
+      "published_at": "2026-07-29T17:16:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/7/29/yemen-construction-fuel-iran",
+      "headline": "Fuel prices soar on back of Iran war, leaving Yemeni labourers with no work",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.14,
+      "severity": 0.385,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "al-jazeera|2026-07-29|fuel-prices-soar-on-back-of-iran-war-leaving-yemeni-labourers-with-no-work"
+    },
+    {
+      "id": "bbc-2026-07-29-us-interest-rates-held-as-fed-boss-says-no-magic-wand-to-tac",
+      "published_at": "2026-07-29T18:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cy07wgqjv08o",
+      "headline": "US interest rates held as Fed boss says 'no magic wand' to tackle high prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.096,
+      "severity": 0.574,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "bbc|2026-07-29|us-interest-rates-held-as-fed-boss-says-no-magic-wand-to-tackle-high-prices"
+    },
+    {
+      "id": "yahoo-finance-2026-07-29-oil-prices-surge-after-trump-vows-retaliation-for-iranian-at",
+      "published_at": "2026-07-29T19:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/politics/articles/oil-prices-surge-trump-vows-153805122.html",
+      "headline": "Oil prices surge after Trump vows retaliation for Iranian attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.066,
+      "severity": 0.466,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "yahoo-finance|2026-07-29|oil-prices-surge-after-trump-vows-retaliation-for-iranian-attack"
+    },
+    {
+      "id": "yahoo-finance-2026-07-29-siteone-landscape-supply-inc-q2-2026-earnings-call-summary",
+      "published_at": "2026-07-29T21:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/siteone-landscape-supply-inc-q2-213142073.html",
+      "headline": "SiteOne Landscape Supply, Inc. Q2 2026 Earnings Call Summary",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "yahoo-finance|2026-07-29|siteone-landscape-supply-inc-q2-2026-earnings-call-summary"
+    },
+    {
+      "id": "morningstar-2026-07-29-the-dollar-s-rally-matters-but-it-still-won-t-help-fed-s-war",
+      "published_at": "2026-07-29T22:12:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260729166/the-dollars-rally-matters-but-it-still-wont-help-feds-warsh-win-the-inflation-fight",
+      "headline": "The dollar's rally matters - but it still won't help Fed's Warsh win the inflation fight",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.236,
+      "severity": 0.609,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "morningstar|2026-07-29|the-dollar-s-rally-matters-but-it-still-won-t-help-fed-s-warsh-win-the-inflation"
+    },
+    {
+      "id": "morningstar-2026-07-29-dow-jones-top-markets-headlines-at-1-pm-et-stocks-fall-on-mi",
+      "published_at": "2026-07-29T22:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202607299971/dow-jones-top-markets-headlines-at-1-pm-et-stocks-fall-on-mideast-escalation-ahead-of-fed-rate-decision-iran",
+      "headline": "Dow Jones Top Markets Headlines at 1 PM ET: Stocks Fall on Mideast Escalation Ahead of Fed Rate Decision | Iran ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.397,
+      "severity": 0.749,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:02:04Z",
+      "dedup_key": "morningstar|2026-07-29|dow-jones-top-markets-headlines-at-1-pm-et-stocks-fall-on-mideast-escalation-ahe"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:42:59Z",
+    "collection_window_start": "2026-05-04T00:00:00Z",
+    "collection_window_end": "2026-05-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 114 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "coindesk-2026-05-04-morgan-stanley-s-oldenburg-bitcoin-on-u-s-bank-balance-sheet",
+      "published_at": "2026-05-04T00:30:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/05/03/morgan-stanley-s-oldenburg-bitcoin-on-u-s-bank-balance-sheets-is-coming-just-not-yet",
+      "headline": "Morgan Stanley's Oldenburg: Bitcoin on U.S. bank balance sheets is coming, just not yet",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MS",
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.04,
+      "severity": 0.46,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "coindesk|2026-05-04|morgan-stanley-s-oldenburg-bitcoin-on-u-s-bank-balance-sheets-is-coming-just-not"
+    },
+    {
+      "id": "hindu-businessline-2026-05-04-stocks-gain-in-asia-oil-flat-amid-new-gulf-proposals-the-hin",
+      "published_at": "2026-05-04T04:41:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/stocks-gain-in-asia-oil-flat-amid-new-gulf-proposals/article70937345.ece",
+      "headline": "Stocks gain in Asia, oil flat amid new Gulf proposals - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.233,
+      "severity": 0.408,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "hindu-businessline|2026-05-04|stocks-gain-in-asia-oil-flat-amid-new-gulf-proposals-the-hindubusinessline"
+    },
+    {
+      "id": "hindu-businessline-2026-05-04-indian-bonds-gain-as-higher-yields-lure-value-investors-stat",
+      "published_at": "2026-05-04T04:56:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/indian-bonds-gain-as-higher-yields-lure-value-investors-states-poll-results-eyed/article70937362.ece",
+      "headline": "Indian bonds gain as higher yields lure value investors; states' poll results eyed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.207,
+      "severity": 0.402,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "hindu-businessline|2026-05-04|indian-bonds-gain-as-higher-yields-lure-value-investors-states-poll-results-eyed"
+    },
+    {
+      "id": "cnbc-2026-05-04-cnbc-daily-open-as-gulf-fatigue-sets-in-earnings-take-center",
+      "published_at": "2026-05-04T06:53:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/04/cnbc-daily-open-as-gulf-fatigue-sets-in-earnings-take-center-stage-.html",
+      "headline": "CNBC Daily Open: As Gulf fatigue sets in, earnings take center stage",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.088,
+      "severity": 0.372,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "cnbc|2026-05-04|cnbc-daily-open-as-gulf-fatigue-sets-in-earnings-take-center-stage"
+    },
+    {
+      "id": "morningstar-2026-05-04-dow-jones-top-financial-services-headlines-at-7-am-et-how-vi",
+      "published_at": "2026-05-04T11:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202605042225/dow-jones-top-financial-services-headlines-at-7-am-et-how-visa-keeps-silencing-its-doubters-five",
+      "headline": "Dow Jones Top Financial Services Headlines at 7 AM ET: How Visa Keeps Silencing Its Doubters | Five ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.181,
+      "severity": 0.495,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "morningstar|2026-05-04|dow-jones-top-financial-services-headlines-at-7-am-et-how-visa-keeps-silencing-i"
+    },
+    {
+      "id": "morningstar-2026-05-04-we-re-all-worried-the-honey-pot-will-run-dry-does-the-u-s-go",
+      "published_at": "2026-05-04T11:21:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026050435/were-all-worried-the-honey-pot-will-run-dry-does-the-us-government-borrow-from-my-social-security-to-fund-federal-programs",
+      "headline": "'We're all worried the honey pot will run dry': Does the U.S. government borrow from my Social Security to fund federal programs?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.055,
+      "severity": 0.364,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "morningstar|2026-05-04|we-re-all-worried-the-honey-pot-will-run-dry-does-the-u-s-government-borrow-from"
+    },
+    {
+      "id": "yahoo-finance-2026-05-04-u-s-senate-resolves-issue-of-stablecoin-yield",
+      "published_at": "2026-05-04T13:02:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/u-senate-resolves-issue-stablecoin-130200817.html",
+      "headline": "U.S. Senate Resolves Issue Of Stablecoin Yield",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "yahoo-finance|2026-05-04|u-s-senate-resolves-issue-of-stablecoin-yield"
+    },
+    {
+      "id": "yahoo-finance-2026-05-04-u-s-equity-fund-inflows-ease-to-a-six-week-low",
+      "published_at": "2026-05-04T13:03:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-equity-fund-inflows-ease-130351729.html",
+      "headline": "U.S. equity fund inflows ease to a six-week low",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "yahoo-finance|2026-05-04|u-s-equity-fund-inflows-ease-to-a-six-week-low"
+    },
+    {
+      "id": "fortune-2026-05-04-current-price-of-ethereum-for-may-4-2026",
+      "published_at": "2026-05-04T13:04:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-ethereum-05-04-2026/",
+      "headline": "Current price of Ethereum for May 4, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.457,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "fortune|2026-05-04|current-price-of-ethereum-for-may-4-2026"
+    },
+    {
+      "id": "cnbc-2026-05-04-last-man-standing-there-s-only-one-software-stock-left-on-jo",
+      "published_at": "2026-05-04T14:59:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/04/last-man-standing-theres-only-one-software-stock-left-on-josh-browns-best-stocks-list.html",
+      "headline": "Last man standing: There's only one software stock left on Josh Brown's Best Stocks list",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "cnbc|2026-05-04|last-man-standing-there-s-only-one-software-stock-left-on-josh-brown-s-best-stoc"
+    },
+    {
+      "id": "yahoo-finance-2026-05-04-trump-threatened-european-cars-with-a-25-tariff-again",
+      "published_at": "2026-05-04T15:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-threatened-european-cars-25-152155934.html",
+      "headline": "Trump Threatened European Cars With a 25% Tariff. Again.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.205,
+      "severity": 0.401,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "yahoo-finance|2026-05-04|trump-threatened-european-cars-with-a-25-tariff-again"
+    },
+    {
+      "id": "yahoo-finance-2026-05-04-marzetti-mzti-q3-2026-earnings-transcript",
+      "published_at": "2026-05-04T17:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/marzetti-mzti-q3-2026-earnings-151811151.html",
+      "headline": "Marzetti (MZTI) Q3 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.12,
+      "severity": 0.38,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "yahoo-finance|2026-05-04|marzetti-mzti-q3-2026-earnings-transcript"
+    },
+    {
+      "id": "abc-australia-2026-05-04-government-pledges-to-review-sentencing-laws-in-upcoming-sta",
+      "published_at": "2026-05-04T19:16:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-05/victorian-budget-surplus-allan-government/106639596",
+      "headline": "Government pledges to review sentencing laws in upcoming state budget",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.112,
+      "severity": 0.378,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "abc-australia|2026-05-04|government-pledges-to-review-sentencing-laws-in-upcoming-state-budget"
+    },
+    {
+      "id": "abc-australia-2026-05-04-rba-s-decision-on-interest-rates-a-choice-between-two-evils-",
+      "published_at": "2026-05-04T19:38:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-05/reserve-bank-interest-rate-decision-recession-or-inflation/105964714",
+      "headline": "RBA's decision on interest rates a choice between two evils: recession or inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.432,
+      "severity": 0.458,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "abc-australia|2026-05-04|rba-s-decision-on-interest-rates-a-choice-between-two-evils-recession-or-inflati"
+    },
+    {
+      "id": "fortune-2026-05-04-you-could-say-the-ceasefire-has-ceased-iran-is-back-on-wall-",
+      "published_at": "2026-05-04T21:25:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/04/iran-ceasefire-oil-brent-crude-stock-project-freedom-strait-of-hormuz/",
+      "headline": "'You could say the ceasefire has ceased': Iran is back on Wall Street's radar as oil prices spike 6%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.034,
+      "severity": 0.458,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:59Z",
+      "dedup_key": "fortune|2026-05-04|you-could-say-the-ceasefire-has-ceased-iran-is-back-on-wall-street-s-radar-as-oi"
+    }
+  ]
+}

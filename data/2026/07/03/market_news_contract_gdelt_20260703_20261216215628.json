@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:56:28Z",
+    "collection_window_start": "2026-07-03T00:00:00Z",
+    "collection_window_end": "2026-07-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 97 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-07-03-asian-markets-choppy-as-us-jobs-data-douse-fed-rate-hike-bet",
+      "published_at": "2026-07-03T01:09:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-choppy-us-jobs-010944781.html",
+      "headline": "Asian markets choppy as US jobs data douse Fed rate hike bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.02,
+      "severity": 0.555,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "yahoo-finance|2026-07-03|asian-markets-choppy-as-us-jobs-data-douse-fed-rate-hike-bets"
+    },
+    {
+      "id": "hindu-businessline-2026-07-03-gold-heads-for-first-weekly-rise-in-five-on-easing-fed-rate-",
+      "published_at": "2026-07-03T05:11:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-heads-for-first-weekly-rise-in-five-on-easing-fed-rate-hike-bets/article71177375.ece",
+      "headline": "Gold heads for first weekly rise in five on easing Fed rate-hike bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.29,
+      "severity": 0.723,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "hindu-businessline|2026-07-03|gold-heads-for-first-weekly-rise-in-five-on-easing-fed-rate-hike-bets"
+    },
+    {
+      "id": "globe-and-mail-2026-07-03-rbc-piloting-new-ai-tools-to-help-advisors-save-time-build-b",
+      "published_at": "2026-07-03T05:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-rbc-piloting-new-ai-tools-to-help-advisors-save-time-build-business/",
+      "headline": "RBC piloting new AI tools to help advisors save time, build business",
+      "summary": "'What is the best prompt that has been written to do these generic tasks",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.106,
+      "severity": 0.377,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "globe-and-mail|2026-07-03|rbc-piloting-new-ai-tools-to-help-advisors-save-time-build-business"
+    },
+    {
+      "id": "hindu-businessline-2026-07-03-icici-bank-mulls-first-benchmark-dollar-bond-sale-since-2017",
+      "published_at": "2026-07-03T06:54:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/icici-bank-mulls-first-benchmark-dollar-bond-sale-since-2017/article71177655.ece",
+      "headline": "ICICI Bank mulls first benchmark dollar bond sale since 2017",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.034,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "hindu-businessline|2026-07-03|icici-bank-mulls-first-benchmark-dollar-bond-sale-since-2017"
+    },
+    {
+      "id": "morningstar-2026-07-03-dow-jones-top-markets-headlines-at-3-am-et-the-rotation-trad",
+      "published_at": "2026-07-03T07:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202607031169/dow-jones-top-markets-headlines-at-3-am-et-the-rotation-trade-is-back-on-wall-street-trump",
+      "headline": "Dow Jones Top Markets Headlines at 3 AM ET: The Rotation Trade Is Back on Wall Street | Trump ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.204,
+      "severity": 0.501,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "morningstar|2026-07-03|dow-jones-top-markets-headlines-at-3-am-et-the-rotation-trade-is-back-on-wall-st"
+    },
+    {
+      "id": "morningstar-2026-07-03-ecb-s-lagarde-doesn-t-rule-out-leaving-post-early-to-enter-f",
+      "published_at": "2026-07-03T07:29:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202607031222/ecbs-lagarde-doesnt-rule-out-leaving-post-early-to-enter-french-political-fray",
+      "headline": "ECB's Lagarde Doesn't Rule Out Leaving Post Early to Enter French Political Fray",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.1,
+      "severity": 0.575,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "morningstar|2026-07-03|ecb-s-lagarde-doesn-t-rule-out-leaving-post-early-to-enter-french-political-fray"
+    },
+    {
+      "id": "motley-fool-2026-07-03-members-of-congress-are-loading-up-on-johnson-johnson-and-un",
+      "published_at": "2026-07-03T08:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/03/congress-members-are-loading-up-on-johnson-johnson/?source=iedfolrf0000001",
+      "headline": "Members of Congress Are Loading Up on Johnson & Johnson and UnitedHealth. Here's Why Retail Investors Should Pay Attention.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.025,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "motley-fool|2026-07-03|members-of-congress-are-loading-up-on-johnson-johnson-and-unitedhealth-here-s-wh"
+    },
+    {
+      "id": "cnbc-2026-07-03-christine-lagarde-says-early-ecb-exit-possible-as-election-l",
+      "published_at": "2026-07-03T09:24:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/03/christine-lagarde-ecb-france-election.html",
+      "headline": "Christine Lagarde says early ECB exit 'possible' as election looms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.014,
+      "severity": 0.553,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "cnbc|2026-07-03|christine-lagarde-says-early-ecb-exit-possible-as-election-looms"
+    },
+    {
+      "id": "yahoo-finance-2026-07-03-a-minnesota-jury-just-ruled-that-shariah-compliant-home-deal",
+      "published_at": "2026-07-03T11:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/minnesota-jury-just-ruled-shariah-113000049.html",
+      "headline": "A Minnesota jury just ruled that 'Shariah compliant' home deals were a scheme to defraud Muslim homebuyers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.296,
+      "severity": 0.424,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "yahoo-finance|2026-07-03|a-minnesota-jury-just-ruled-that-shariah-compliant-home-deals-were-a-scheme-to-d"
+    },
+    {
+      "id": "yahoo-finance-2026-07-03-palantir-s-business-is-booming-so-why-has-the-stock-dropped-",
+      "published_at": "2026-07-03T11:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/palantirs-business-booming-why-stock-113000583.html",
+      "headline": "Palantir's Business Is Booming. So Why Has the Stock Dropped by More Than a Third?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "PLTR"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.274,
+      "severity": 0.518,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "yahoo-finance|2026-07-03|palantir-s-business-is-booming-so-why-has-the-stock-dropped-by-more-than-a-third"
+    },
+    {
+      "id": "motley-fool-2026-07-03-moderna-is-up-more-than-70-in-a-month-after-a-9-0-fda-vote-w",
+      "published_at": "2026-07-03T17:07:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/03/moderna-is-up-more-than-70-in-a-month-after-a-9-0/?source=iedfolrf0000001",
+      "headline": "Moderna Is Up More Than 70% in a Month After a 9-0 FDA Vote. Wall Street's Average Price Target Says It Should Fall 44%. What Gives?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.286,
+      "severity": 0.421,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "motley-fool|2026-07-03|moderna-is-up-more-than-70-in-a-month-after-a-9-0-fda-vote-wall-street-s-average"
+    },
+    {
+      "id": "yahoo-finance-2026-07-03-two-treasury-income-etfs-retirees-are-quietly-loading-up-on-",
+      "published_at": "2026-07-03T17:11:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/two-treasury-income-etfs-retirees-171156550.html",
+      "headline": "Two Treasury Income ETFs Retirees Are Quietly Loading Up On as the 2 Year Yield Climbs Above 4 Percent",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.136,
+      "severity": 0.584,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "yahoo-finance|2026-07-03|two-treasury-income-etfs-retirees-are-quietly-loading-up-on-as-the-2-year-yield"
+    },
+    {
+      "id": "motley-fool-2026-07-03-cerebras-stock-is-up-11-since-its-ipo-is-it-a-buy",
+      "published_at": "2026-07-03T18:19:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/03/cerebras-stock-is-up-11-since-its-ipo-is-it-a-buy/?source=iedfolrf0000001",
+      "headline": "Cerebras Stock Is Up 11% Since Its IPO. Is It a Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "motley-fool|2026-07-03|cerebras-stock-is-up-11-since-its-ipo-is-it-a-buy"
+    },
+    {
+      "id": "motley-fool-2026-07-03-how-safe-is-agnc-s-13-dividend-right-now",
+      "published_at": "2026-07-03T18:24:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/03/how-safe-is-agnc-stock-dividend-right-now/?source=iedfolrf0000001",
+      "headline": "How Safe Is AGNC's 13% Dividend Right Now?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.018,
+      "severity": 0.354,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "motley-fool|2026-07-03|how-safe-is-agnc-s-13-dividend-right-now"
+    },
+    {
+      "id": "abc-australia-2026-07-03-australia-has-strengthened-ties-with-indonesia-but-our-asia-",
+      "published_at": "2026-07-03T19:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-04/indonesia-economy-china-asian-languages-region/106875164",
+      "headline": "Australia has strengthened ties with Indonesia but our Asia capability is in decline",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.299,
+      "severity": 0.425,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:56:28Z",
+      "dedup_key": "abc-australia|2026-07-03|australia-has-strengthened-ties-with-indonesia-but-our-asia-capability-is-in-dec"
+    }
+  ]
+}

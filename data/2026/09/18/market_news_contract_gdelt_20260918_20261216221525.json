@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:15:25Z",
+    "collection_window_start": "2026-09-18T00:00:00Z",
+    "collection_window_end": "2026-09-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 61 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-09-18-fed-hike-tests-domestic-muscle-can-markets-hold-the-line",
+      "published_at": "2026-09-18T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/us-fed-rate-hike-impact-india-stock-market-sensex-nifty-11789636477904.html",
+      "headline": "Fed hike tests domestic muscle. Can markets hold the line?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.017,
+      "severity": 0.554,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "mint|2026-09-18|fed-hike-tests-domestic-muscle-can-markets-hold-the-line"
+    },
+    {
+      "id": "mint-2026-09-18-stock-recommendations-for-18-september-from-marketsmith-indi",
+      "published_at": "2026-09-18T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-18-september-from-marketsmith-india-11789649089348.html",
+      "headline": "Stock recommendations for 18 September from MarketSmith India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "mint|2026-09-18|stock-recommendations-for-18-september-from-marketsmith-india"
+    },
+    {
+      "id": "motley-fool-2026-09-18-planet-labs-ceo-s-stake-in-the-company-drops-by-over-100-000",
+      "published_at": "2026-09-18T05:03:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/09/18/planet-labs-ceo-s-stake-in-the-company-drops-by-over-100-000-shares-worth-usd2-2-million/",
+      "headline": "Planet Labs CEO's Stake in the Company Drops by Over 100,000 Shares Worth $2.2 Million",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "motley-fool|2026-09-18|planet-labs-ceo-s-stake-in-the-company-drops-by-over-100-000-shares-worth-2-2-mi"
+    },
+    {
+      "id": "morningstar-2026-09-18-japan-s-central-bank-picks-up-pace-of-tightening-with-rate-h",
+      "published_at": "2026-09-18T05:07:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260918136/japans-central-bank-picks-up-pace-of-tightening-with-rate-hikeupdate",
+      "headline": "Japan's Central Bank Picks Up Pace of Tightening With Rate Hike—Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.05,
+      "severity": 0.362,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "morningstar|2026-09-18|japan-s-central-bank-picks-up-pace-of-tightening-with-rate-hike-update"
+    },
+    {
+      "id": "morningstar-2026-09-18-dow-jones-top-markets-headlines-at-1-am-et-investors-come-ba",
+      "published_at": "2026-09-18T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260918315/dow-jones-top-markets-headlines-at-1-am-et-investors-come-back-to-ai-stocks-snapping-market-out-of-inflation-gloom-japans",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Investors Come Back to AI Stocks, Snapping Market Out of Inflation Gloom | Japan's ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.144,
+      "severity": 0.486,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "morningstar|2026-09-18|dow-jones-top-markets-headlines-at-1-am-et-investors-come-back-to-ai-stocks-snap"
+    },
+    {
+      "id": "morningstar-2026-09-18-asian-stocks-rise-bond-yields-fall-as-oil-prices-ease-update",
+      "published_at": "2026-09-18T05:18:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260918419/asian-stocks-rise-bond-yields-fall-as-oil-prices-ease-update",
+      "headline": "Asian Stocks Rise, Bond Yields Fall as Oil Prices Ease — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.035,
+      "severity": 0.459,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "morningstar|2026-09-18|asian-stocks-rise-bond-yields-fall-as-oil-prices-ease-update"
+    },
+    {
+      "id": "cointelegraph-2026-09-18-binance-responds-to-reported-ecb-role-in-mica-bid",
+      "published_at": "2026-09-18T08:50:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/binance-cites-speculation-report-ecb-chief-mica-intervention",
+      "headline": "Binance Responds to Reported ECB Role in MiCA Bid",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.068,
+      "severity": 0.567,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "cointelegraph|2026-09-18|binance-responds-to-reported-ecb-role-in-mica-bid"
+    },
+    {
+      "id": "dw-2026-09-18-germany-news-merz-government-approves-fuel-price-discount",
+      "published_at": "2026-09-18T11:30:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-news-merz-government-approves-fuel-price-discount/live-79324526",
+      "headline": "Germany news: Merz government approves fuel-price discount",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.124,
+      "severity": 0.381,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "dw|2026-09-18|germany-news-merz-government-approves-fuel-price-discount"
+    },
+    {
+      "id": "motley-fool-2026-09-18-applovin-vs-trade-desk-which-technology-stock-is-a-better-bu",
+      "published_at": "2026-09-18T14:20:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/09/18/applovin-vs-trade-desk-which-technology-stock-is-a-better-buy-in-2026/",
+      "headline": "AppLovin vs. Trade Desk: Which Technology Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "motley-fool|2026-09-18|applovin-vs-trade-desk-which-technology-stock-is-a-better-buy-in-2026"
+    },
+    {
+      "id": "motley-fool-2026-09-18-executive-dumps-nearly-2-000-shares-of-energy-stock-valued-a",
+      "published_at": "2026-09-18T14:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/09/18/executive-dumps-nearly-2-000-shares-of-energy-stock-valued-at-almost-usd120-000/",
+      "headline": "Executive Dumps Nearly 2,000 Shares of Energy Stock, Valued at Almost $120,000",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.026,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "motley-fool|2026-09-18|executive-dumps-nearly-2-000-shares-of-energy-stock-valued-at-almost-120-000"
+    },
+    {
+      "id": "motley-fool-2026-09-18-addressing-the-retirement-fear-no-one-wants-to-say-out-loud-",
+      "published_at": "2026-09-18T15:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/18/addressing-the-retirement-fear-no-one-wants-to-say/",
+      "headline": "Addressing the Retirement Fear No One Wants to Say Out Loud: Running Out of Money",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.474,
+      "severity": 0.468,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "motley-fool|2026-09-18|addressing-the-retirement-fear-no-one-wants-to-say-out-loud-running-out-of-money"
+    },
+    {
+      "id": "yahoo-finance-2026-09-18-bitcoin-blasts-past-80k-and-a-fresh-short-squeeze-is-on",
+      "published_at": "2026-09-18T15:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-blasts-past-80k-fresh-152249505.html",
+      "headline": "Bitcoin Blasts Past $80K and a Fresh Short Squeeze Is On",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.105,
+      "severity": 0.476,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "yahoo-finance|2026-09-18|bitcoin-blasts-past-80k-and-a-fresh-short-squeeze-is-on"
+    },
+    {
+      "id": "globe-and-mail-2026-09-18-widespread-sexual-violence-in-ukraine-war-with-most-cases-ti",
+      "published_at": "2026-09-18T16:35:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-sexual-violence-ukraine-war-un-report/",
+      "headline": "Widespread sexual violence in Ukraine war with most cases tied to Russia, UN report says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "globe-and-mail|2026-09-18|widespread-sexual-violence-in-ukraine-war-with-most-cases-tied-to-russia-un-repo"
+    },
+    {
+      "id": "yahoo-finance-2026-09-18-the-dow-is-down-for-a-third-straight-week-and-the-nasdaq-is-",
+      "published_at": "2026-09-18T17:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-down-third-straight-week-172517564.html",
+      "headline": "The Dow Is Down for a Third Straight Week and the Nasdaq Is Somehow Up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.059,
+      "severity": 0.465,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "yahoo-finance|2026-09-18|the-dow-is-down-for-a-third-straight-week-and-the-nasdaq-is-somehow-up"
+    },
+    {
+      "id": "cnbc-2026-09-18-stock-market-next-week-outlook-for-sept-21-25-2026",
+      "published_at": "2026-09-18T19:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/18/stock-market-next-week-outlook-for-sept-21-25-2026.html",
+      "headline": "Stock market next week: Outlook for Sept. 21-25, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.006,
+      "severity": 0.351,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:15:25Z",
+      "dedup_key": "cnbc|2026-09-18|stock-market-next-week-outlook-for-sept-21-25-2026"
+    }
+  ]
+}

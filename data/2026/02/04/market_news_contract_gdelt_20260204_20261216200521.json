@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:05:21Z",
+    "collection_window_start": "2026-02-04T00:00:00Z",
+    "collection_window_end": "2026-02-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 138 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-02-04-wall-street-falls-as-ai-competition-hits-software-stocks-ahe",
+      "published_at": "2026-02-04T00:21:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/wall-street-slides-as-ai-competition-rattles-software-stocks/article70590013.ece",
+      "headline": "Wall Street falls as AI competition hits software stocks ahead of big tech earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.107,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "hindu-businessline|2026-02-04|wall-street-falls-as-ai-competition-hits-software-stocks-ahead-of-big-tech-earni"
+    },
+    {
+      "id": "hindu-businessline-2026-02-04-stock-market-live-feb-4-wall-street-slides-as-ai-competition",
+      "published_at": "2026-02-04T01:12:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-market-live-february-4-2026/article70588713.ece",
+      "headline": "Stock Market Live Feb 4: Wall Street slides as AI competition hits software stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.066,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "hindu-businessline|2026-02-04|stock-market-live-feb-4-wall-street-slides-as-ai-competition-hits-software-stock"
+    },
+    {
+      "id": "mint-2026-02-04-three-stocks-to-watch-as-crude-oil-prices-increase",
+      "published_at": "2026-02-04T01:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/indian-oil-stocks-profit-crude-rally-geopolitical-risk-sensex-nifty-ongc-oil-hpcl-11770117957391.html",
+      "headline": "Three stocks to watch as crude oil prices increase",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.035,
+      "severity": 0.459,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "mint|2026-02-04|three-stocks-to-watch-as-crude-oil-prices-increase"
+    },
+    {
+      "id": "investing-com-2026-02-04-nasdaq-100-weakness-spills-into-s-p-500-as-valuation-pressur",
+      "published_at": "2026-02-04T06:46:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/nasdaq-100-weakness-spills-into-sp-500-as-valuation-pressure-builds-200674394",
+      "headline": "Nasdaq 100 Weakness Spills Into S&P 500 as Valuation Pressure Builds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.035,
+      "severity": 0.459,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "investing-com|2026-02-04|nasdaq-100-weakness-spills-into-s-p-500-as-valuation-pressure-builds"
+    },
+    {
+      "id": "yahoo-finance-2026-02-04-stocks-mostly-rise-as-traders-ignore-ai-fuelled-sell-off-on-",
+      "published_at": "2026-02-04T07:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/stocks-swing-following-latest-ai-030913425.html",
+      "headline": "Stocks mostly rise as traders ignore AI-fuelled sell-off on Wall St",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.094,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "yahoo-finance|2026-02-04|stocks-mostly-rise-as-traders-ignore-ai-fuelled-sell-off-on-wall-st"
+    },
+    {
+      "id": "cnbc-2026-02-04-what-gold-s-past-bull-runs-tell-us-about-where-price-could-g",
+      "published_at": "2026-02-04T08:47:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/04/gold-price-silver-bull-run-sell-off-fall-bear-market-cycle.html",
+      "headline": "What gold's past bull runs tell us about where price could go next",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.045,
+      "severity": 0.461,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "cnbc|2026-02-04|what-gold-s-past-bull-runs-tell-us-about-where-price-could-go-next"
+    },
+    {
+      "id": "cnbc-2026-02-04-u-s-treasury-yields-investors-look-ahead-to-further-economic",
+      "published_at": "2026-02-04T09:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/04/us-treasury-yields-investors-look-ahead-to-further-economic-data-.html",
+      "headline": "U.S. Treasury yields: investors look ahead to further economic data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.026,
+      "severity": 0.556,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "cnbc|2026-02-04|u-s-treasury-yields-investors-look-ahead-to-further-economic-data"
+    },
+    {
+      "id": "mint-2026-02-04-yuan-vs-dollar-can-chinese-yuan-dethrone-us-dollar-as-world-",
+      "published_at": "2026-02-04T09:41:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/yuan-vs-dollar-can-chinese-yuan-dethrone-us-dollar-as-world-s-reserve-currency-peter-schiff-explains-11770196439907.html",
+      "headline": "Yuan vs dollar: Can Chinese yuan dethrone US dollar as world's reserve currency? Peter Schiff explains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.151,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "mint|2026-02-04|yuan-vs-dollar-can-chinese-yuan-dethrone-us-dollar-as-world-s-reserve-currency-p"
+    },
+    {
+      "id": "business-insider-2026-02-04-bitcoin-s-price-has-plummeted-now-strategy-is-key-to-the-cry",
+      "published_at": "2026-02-04T10:35:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/bitcoin-price-crash-bear-market-outlook-strategy-trust-crypto-selloff-2026-2",
+      "headline": "Bitcoin's Price Has Plummeted. Now Strategy Is Key to the Crypto's Future.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.052,
+      "severity": 0.463,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "business-insider|2026-02-04|bitcoin-s-price-has-plummeted-now-strategy-is-key-to-the-crypto-s-future"
+    },
+    {
+      "id": "yahoo-finance-2026-02-04-gold-rebounds-above-5-000-after-us-downs-iran-drone",
+      "published_at": "2026-02-04T11:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/gold-rebounds-above-5-000-101214568.html",
+      "headline": "Gold rebounds above $5,000 after US downs Iran drone",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.083,
+      "severity": 0.471,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "yahoo-finance|2026-02-04|gold-rebounds-above-5-000-after-us-downs-iran-drone"
+    },
+    {
+      "id": "forbes-2026-02-04-how-gartner-stock-rises-to-200",
+      "published_at": "2026-02-04T16:52:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/02/04/how-gartner-stock-rises-to-200/",
+      "headline": "How Gartner Stock Rises To $200",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.012,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "forbes|2026-02-04|how-gartner-stock-rises-to-200"
+    },
+    {
+      "id": "forbes-2026-02-04-meds-and-eds-prop-up-a-sputtering-economy",
+      "published_at": "2026-02-04T18:56:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/danirvine/2026/02/04/meds-and-eds-prop-up-a-sputtering-economy/",
+      "headline": "Meds And Eds Prop Up A Sputtering Economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.402,
+      "severity": 0.451,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "forbes|2026-02-04|meds-and-eds-prop-up-a-sputtering-economy"
+    },
+    {
+      "id": "yahoo-finance-2026-02-04-black-hills-corp-reports-2025-fourth-quarter-and-full-year-r",
+      "published_at": "2026-02-04T21:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/black-hills-corp-reports-2025-211500173.html",
+      "headline": "Black Hills Corp. Reports 2025 Fourth-Quarter and Full-Year Results and Initiates 2026 Earnings Guidance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.029,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "yahoo-finance|2026-02-04|black-hills-corp-reports-2025-fourth-quarter-and-full-year-results-and-initiates"
+    },
+    {
+      "id": "morningstar-2026-02-04-powell-probe-will-get-resolved-clearing-the-way-for-warsh-s-",
+      "published_at": "2026-02-04T21:17:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260204177/powell-probe-will-get-resolved-clearing-the-way-for-warshs-confirmation-key-republican-senator-says",
+      "headline": "Powell probe will get resolved, clearing the way for Warsh's confirmation, key Republican senator says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.332,
+      "severity": 0.433,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "morningstar|2026-02-04|powell-probe-will-get-resolved-clearing-the-way-for-warsh-s-confirmation-key-rep"
+    },
+    {
+      "id": "yahoo-finance-2026-02-04-fed-opts-to-keep-bank-capital-buffers-steady-until-2027-as-i",
+      "published_at": "2026-02-04T21:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/fed-opts-keep-bank-capital-213211732.html",
+      "headline": "Fed opts to keep bank capital buffers steady until 2027 as it mulls stress test tweaks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.074,
+      "severity": 0.569,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:21Z",
+      "dedup_key": "yahoo-finance|2026-02-04|fed-opts-to-keep-bank-capital-buffers-steady-until-2027-as-it-mulls-stress-test"
+    }
+  ]
+}

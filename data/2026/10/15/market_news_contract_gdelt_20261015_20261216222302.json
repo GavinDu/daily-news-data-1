@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:23:02Z",
+    "collection_window_start": "2026-10-15T00:00:00Z",
+    "collection_window_end": "2026-10-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 74 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-10-15-raja-venkatraman-recommends-three-stocks-for-15-october",
+      "published_at": "2026-10-15T01:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-15-october-11792024961360.html",
+      "headline": "Raja Venkatraman recommends three stocks for 15 October",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.065,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "mint|2026-10-15|raja-venkatraman-recommends-three-stocks-for-15-october"
+    },
+    {
+      "id": "mint-2026-10-15-what-the-fed-s-latest-beige-book-says-about-inflation-the-ec",
+      "published_at": "2026-10-15T01:08:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/what-the-fed-s-latest-beige-book-says-about-inflation-the-economy-and-jobs-11792026440603.html",
+      "headline": "What the Fed's latest Beige Book says about inflation, the economy, and jobs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.088,
+      "severity": 0.572,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "mint|2026-10-15|what-the-fed-s-latest-beige-book-says-about-inflation-the-economy-and-jobs"
+    },
+    {
+      "id": "motley-fool-2026-10-15-the-bond-market-just-reached-a-dangerous-milestone-here-s-wh",
+      "published_at": "2026-10-15T03:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/14/bond-market-dangerous-milestone-stock-invest/",
+      "headline": "The Bond Market Just Reached a Dangerous Milestone. Here's What It Means for Stock Investors.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.005,
+      "severity": 0.351,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "motley-fool|2026-10-15|the-bond-market-just-reached-a-dangerous-milestone-here-s-what-it-means-for-stoc"
+    },
+    {
+      "id": "fortune-2026-10-15-current-refi-mortgage-rates-report-for-oct-15-2026",
+      "published_at": "2026-10-15T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-10-15-2026/",
+      "headline": "Current refi mortgage rates report for Oct. 15, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.009,
+      "severity": 0.352,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "fortune|2026-10-15|current-refi-mortgage-rates-report-for-oct-15-2026"
+    },
+    {
+      "id": "fortune-2026-10-15-american-dream-will-continue-to-exist-warren-buffett-s-succe",
+      "published_at": "2026-10-15T07:54:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/15/berkshire-hathaway-greg-abel-lennar-taylor-morrison-housing-american-dream/",
+      "headline": "'American dream will continue to exist': Warren Buffett's successor is betting big on U.S. housing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.071,
+      "severity": 0.368,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "fortune|2026-10-15|american-dream-will-continue-to-exist-warren-buffett-s-successor-is-betting-big"
+    },
+    {
+      "id": "cbc-2026-10-15-in-unreliable-boyfriend-chrystia-freeland-details-the-rift-b",
+      "published_at": "2026-10-15T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/chrystia-freeland-unreliable-boyfriend-memoir-9.7380824",
+      "headline": "In Unreliable Boyfriend, Chrystia Freeland details the rift between her and Trudeau",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.055,
+      "severity": 0.364,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "cbc|2026-10-15|in-unreliable-boyfriend-chrystia-freeland-details-the-rift-between-her-and-trude"
+    },
+    {
+      "id": "cnbc-2026-10-15-the-twin-challenge-of-2-trillion-deficits-and-5-treasurys-an",
+      "published_at": "2026-10-15T09:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/15/treasury-yields-deficit-national-debt-ai.html",
+      "headline": "The twin challenge of $2 trillion deficits and 5% Treasurys — analysis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.21,
+      "severity": 0.603,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "cnbc|2026-10-15|the-twin-challenge-of-2-trillion-deficits-and-5-treasurys-analysis"
+    },
+    {
+      "id": "coindesk-2026-10-15-bitcoin-rebounds-from-near-80-000-as-kospi-plunges-8-with-al",
+      "published_at": "2026-10-15T10:52:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/15/bitcoin-holds-above-usd80-000-as-an-asian-stock-rout-drags-altcoins-lower",
+      "headline": "Bitcoin rebounds from near $80,000 as Kospi plunges 8%, with altcoins falling harder",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.145,
+      "severity": 0.486,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "coindesk|2026-10-15|bitcoin-rebounds-from-near-80-000-as-kospi-plunges-8-with-altcoins-falling-harde"
+    },
+    {
+      "id": "coindesk-2026-10-15-bitcoin-copper-stocks-yields-all-fall-gold-rises",
+      "published_at": "2026-10-15T11:15:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/10/15/bitcoin-copper-stocks-yields-all-fall-gold-rises",
+      "headline": "Bitcoin, copper, stocks, yields all fall; gold rises",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.347,
+      "severity": 0.537,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "coindesk|2026-10-15|bitcoin-copper-stocks-yields-all-fall-gold-rises"
+    },
+    {
+      "id": "yahoo-finance-2026-10-15-wholesale-inflation-jumped-last-month-by-most-in-four-years-",
+      "published_at": "2026-10-15T12:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/us-wholesale-inflation-jumped-last-123425998.html",
+      "headline": "Wholesale inflation jumped last month by most in four years as gas prices soared",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "yahoo-finance|2026-10-15|wholesale-inflation-jumped-last-month-by-most-in-four-years-as-gas-prices-soared"
+    },
+    {
+      "id": "cointelegraph-2026-10-15-bitcoin-risks-sub-80-000-volatile-retest-after-us-ppi-oversh",
+      "published_at": "2026-10-15T15:10:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-price-breaks-under-80k-after-us-ppi-gains-most-in-over-4-years",
+      "headline": "Bitcoin Risks Sub-$80,000 'Volatile Retest' After US PPI Overshoot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.07,
+      "severity": 0.667,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "cointelegraph|2026-10-15|bitcoin-risks-sub-80-000-volatile-retest-after-us-ppi-overshoot"
+    },
+    {
+      "id": "cnbc-2026-10-15-cramer-how-to-weather-the-current-ai-stock-storm-that-we-wer",
+      "published_at": "2026-10-15T17:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/10/15/cramer-how-to-weather-the-current-ai-stock-storm-that-we-were-all-dreading.html",
+      "headline": "Cramer: How to weather the current AI stock storm that we were all dreading",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "cnbc|2026-10-15|cramer-how-to-weather-the-current-ai-stock-storm-that-we-were-all-dreading"
+    },
+    {
+      "id": "abc-australia-2026-10-15-economists-are-talking-about-a-boomcession-in-the-us-is-it-h",
+      "published_at": "2026-10-15T18:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-16/what-is-the-boomcession-is-australia-experiencing-one/107259770",
+      "headline": "Economists are talking about a 'boomcession' in the US. Is it happening in Australia, too?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.052,
+      "severity": 0.363,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "abc-australia|2026-10-15|economists-are-talking-about-a-boomcession-in-the-us-is-it-happening-in-australi"
+    },
+    {
+      "id": "motley-fool-2026-10-15-meet-the-dividend-etf-with-big-stakes-in-these-3-blue-chip-s",
+      "published_at": "2026-10-15T18:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/15/meet-the-dividend-etf-with-big-stakes-in-these-3/?source=iedfolrf0000001",
+      "headline": "Meet the Dividend ETF With Big Stakes in These 3 Blue Chip Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "motley-fool|2026-10-15|meet-the-dividend-etf-with-big-stakes-in-these-3-blue-chip-stocks"
+    },
+    {
+      "id": "motley-fool-2026-10-15-pnc-pnc-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-15T19:38:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/15/pnc-pnc-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "PNC (PNC) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.062,
+      "severity": 0.365,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:02Z",
+      "dedup_key": "motley-fool|2026-10-15|pnc-pnc-q3-2026-earnings-call-transcript"
+    }
+  ]
+}

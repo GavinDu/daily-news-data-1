@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:22:30Z",
+    "collection_window_start": "2026-03-27T00:00:00Z",
+    "collection_window_end": "2026-03-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 100 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "forbes-2026-03-27-the-upcoming-global-intelligence-gap",
+      "published_at": "2026-03-27T00:50:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/vineerbhansali/2026/03/26/the-upcoming-global-intelligence-gap/",
+      "headline": "The Upcoming Global Intelligence Gap",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.013,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "forbes|2026-03-27|the-upcoming-global-intelligence-gap"
+    },
+    {
+      "id": "cnbc-2026-03-27-private-credit-s-cracks-spark-a-new-tug-of-war-with-wall-str",
+      "published_at": "2026-03-27T04:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/27/wall-street-banks-private-credit-market-share-leveraged-loans.html",
+      "headline": "Private credit's cracks spark a new tug of war with Wall Street banks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "cnbc|2026-03-27|private-credit-s-cracks-spark-a-new-tug-of-war-with-wall-street-banks"
+    },
+    {
+      "id": "abc-australia-2026-03-27-treasurer-jim-chalmers-says-budget-will-include-tax-reform-b",
+      "published_at": "2026-03-27T04:51:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-27/treasurer-jim-chalmers-speaks-with-alan-kohler/106501226",
+      "headline": "Treasurer Jim Chalmers says budget will include tax reform, but no decision yet on capital gains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.19,
+      "severity": 0.397,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "abc-australia|2026-03-27|treasurer-jim-chalmers-says-budget-will-include-tax-reform-but-no-decision-yet-o"
+    },
+    {
+      "id": "yahoo-finance-2026-03-27-is-the-stock-market-going-to-crash-this-year-history-could-n",
+      "published_at": "2026-03-27T05:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-going-crash-history-052000576.html",
+      "headline": "Is the Stock Market Going to Crash This Year? History Could Not Be Any Clearer on What Should Happen in 2026.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.392,
+      "severity": 0.448,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "yahoo-finance|2026-03-27|is-the-stock-market-going-to-crash-this-year-history-could-not-be-any-clearer-on"
+    },
+    {
+      "id": "morningstar-2026-03-27-dow-jones-top-markets-headlines-at-3-am-et-middle-east-confl",
+      "published_at": "2026-03-27T07:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202603271532/dow-jones-top-markets-headlines-at-3-am-et-middle-east-conflict-drags-nasdaq-into-a-correction-trump",
+      "headline": "Dow Jones Top Markets Headlines at 3 AM ET: Middle East Conflict Drags Nasdaq Into a Correction | Trump ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.266,
+      "severity": 0.516,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "morningstar|2026-03-27|dow-jones-top-markets-headlines-at-3-am-et-middle-east-conflict-drags-nasdaq-int"
+    },
+    {
+      "id": "mint-2026-03-27-trump-s-jawboning-helps-keep-oil-prices-in-check-but-markets",
+      "published_at": "2026-03-27T08:31:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/trump-jawboning-oil-prices-markets-test-gulf-war-white-house-stock-brent-crude-futures-11774559448448.html",
+      "headline": "Trump's jawboning helps keep oil prices in check—but markets may test it soon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.208,
+      "severity": 0.502,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "mint|2026-03-27|trump-s-jawboning-helps-keep-oil-prices-in-check-but-markets-may-test-it-soon"
+    },
+    {
+      "id": "cnbc-2026-03-27-iran-to-economic-risks-market-s-ability-to-forecast-world-in",
+      "published_at": "2026-03-27T11:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/27/iran-to-economic-risks-markets-ability-to-forecast-world-in-question.html",
+      "headline": "Iran to economic risks: Market's ability to forecast world in question",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.069,
+      "severity": 0.367,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "cnbc|2026-03-27|iran-to-economic-risks-market-s-ability-to-forecast-world-in-question"
+    },
+    {
+      "id": "hindu-businessline-2026-03-27-war-of-words-between-congress-cpi-m-in-kerala-the-hindubusin",
+      "published_at": "2026-03-27T11:31:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/war-of-words-between-congress-cpi-m-in-kerala/article70792264.ece",
+      "headline": "War of words between Congress, CPI (M) in Kerala - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.356,
+      "severity": 0.639,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "hindu-businessline|2026-03-27|war-of-words-between-congress-cpi-m-in-kerala-the-hindubusinessline"
+    },
+    {
+      "id": "hindu-businessline-2026-03-27-gold-rises-on-dip-buying-but-heads-for-fourth-weekly-loss",
+      "published_at": "2026-03-27T11:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-rises-on-dip-buying-but-heads-for-fourth-weekly-loss/article70792216.ece",
+      "headline": "Gold rises on dip-buying but heads for fourth weekly loss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.275,
+      "severity": 0.519,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "hindu-businessline|2026-03-27|gold-rises-on-dip-buying-but-heads-for-fourth-weekly-loss"
+    },
+    {
+      "id": "cnbc-2026-03-27-the-key-to-this-stock-market-is-oil-what-investors-need-to-c",
+      "published_at": "2026-03-27T14:49:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/27/the-key-to-this-stock-market-is-oil-what-investors-need-to-consider.html",
+      "headline": "The key to this stock market is oil — what investors need to consider",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.182,
+      "severity": 0.395,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "cnbc|2026-03-27|the-key-to-this-stock-market-is-oil-what-investors-need-to-consider"
+    },
+    {
+      "id": "cnbc-2026-03-27-here-are-our-top-and-bottom-stocks-over-the-past-month-not-m",
+      "published_at": "2026-03-27T15:21:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/27/here-are-our-top-and-bottom-stocks-over-the-past-month-not-much-green-on-the-board.html",
+      "headline": "Here are our top and bottom stocks over the past month. Not much green on the board",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.161,
+      "severity": 0.39,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "cnbc|2026-03-27|here-are-our-top-and-bottom-stocks-over-the-past-month-not-much-green-on-the-boa"
+    },
+    {
+      "id": "benzinga-2026-03-27-citrini-s-election-trade-unwinds-as-longs-and-shorts-converg",
+      "published_at": "2026-03-27T15:28:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/03/51513235/citrinis-election-trade-unwinds-as-longs-and-shorts-converge-trump-alpha-wiped-out",
+      "headline": "Citrini's Election Trade Unwinds As Longs And Shorts Converge — Trump Alpha Wiped Out - Tesla (NASDAQ:TSL",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.025,
+      "severity": 0.456,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "benzinga|2026-03-27|citrini-s-election-trade-unwinds-as-longs-and-shorts-converge-trump-alpha-wiped"
+    },
+    {
+      "id": "yahoo-finance-2026-03-27-s-p-500-nasdaq-slide-as-iran-conflict-keeps-oil-prices-eleva",
+      "published_at": "2026-03-27T17:11:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-slide-iran-171108466.html",
+      "headline": "S&P 500, Nasdaq Slide as Iran Conflict Keeps Oil Prices Elevated",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.393,
+      "severity": 0.548,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "yahoo-finance|2026-03-27|s-p-500-nasdaq-slide-as-iran-conflict-keeps-oil-prices-elevated"
+    },
+    {
+      "id": "yahoo-finance-2026-03-27-zillow-doomscrolling-might-actually-help-you-win-the-housing",
+      "published_at": "2026-03-27T17:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://creators.yahoo.com/lifestyle/story/zillow-doomscrolling-might-actually-help-you-win-the-housing-market-172645163.html",
+      "headline": "Zillow Doomscrolling Might Actually Help You Win the Housing Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.008,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "yahoo-finance|2026-03-27|zillow-doomscrolling-might-actually-help-you-win-the-housing-market"
+    },
+    {
+      "id": "yahoo-finance-2026-03-27-magnificent-7-stocks-wipe-more-than-850-billion-in-value-as-",
+      "published_at": "2026-03-27T21:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/magnificent-7-stocks-wipe-more-than-850-billion-in-value-as-stock-market-sell-off-hits-ai-winners-hard-213921360.html",
+      "headline": "'Magnificent 7' stocks wipe more than $850 billion in value as stock market sell-off hits AI winners hard",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.151,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:22:30Z",
+      "dedup_key": "yahoo-finance|2026-03-27|magnificent-7-stocks-wipe-more-than-850-billion-in-value-as-stock-market-sell-of"
+    }
+  ]
+}
