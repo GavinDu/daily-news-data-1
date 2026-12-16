@@ -1,0 +1,92 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:40:00Z",
+    "collection_window_start": "2026-02-20T00:00:00Z",
+    "collection_window_end": "2026-02-21T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "TradingView News and Unusual Whales did not yield additional separately timestamp-verified unique rows in this pass.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "us-stocks-weaker-gdp-higher-inflation-tariff-ruling-feb20",
+      "published_at": "2026-02-20T13:55:00Z",
+      "source": "Reuters",
+      "url": "https://za.investing.com/news/economy-news/us-stock-futures-muted-ahead-of-economic-data-4123467",
+      "headline": "U.S. stocks dip as weaker GDP and firmer inflation cloud outlook",
+      "summary": "U.S. stocks initially slipped after data showed fourth-quarter economic growth slowed more than expected and a separate inflation measure accelerated in December. Investors also awaited a Supreme Court decision on the legality of the administration's broad tariffs.",
+      "entities": [
+        "U.S. GDP",
+        "PCE inflation",
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "U.S. Supreme Court",
+        "Tariffs"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.55,
+      "severity": 0.88,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-20|us-stocks-weaker-gdp-higher-inflation-tariff-ruling-feb20",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    },
+    {
+      "id": "supreme-court-strikes-down-emergency-tariffs-markets-rally-feb20",
+      "published_at": "2026-02-20T15:00:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-02-20/",
+      "headline": "U.S. stocks rise after Supreme Court strikes down sweeping tariffs",
+      "summary": "U.S. and European shares advanced after the Supreme Court ruled that the president lacked authority to impose sweeping tariffs under the emergency-powers law used. Investors also weighed slower U.S. GDP growth and higher inflation; Treasury yields rose and uncertainty persisted after the administration signalled it would pursue tariffs through other means.",
+      "entities": [
+        "U.S. Supreme Court",
+        "Donald Trump",
+        "S&P 500",
+        "Dow Jones",
+        "Nasdaq",
+        "Treasury yields",
+        "Tariffs",
+        "GDP",
+        "Inflation"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.62,
+      "severity": 0.95,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-20|supreme-court-strikes-down-emergency-tariffs-markets-rally-feb20",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    }
+  ]
+}
