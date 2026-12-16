@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:00:21Z",
+    "collection_window_start": "2026-01-09T00:00:00Z",
+    "collection_window_end": "2026-01-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 157 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-01-09-busting-myths-about-re-weakness-the-hindubusinessline",
+      "published_at": "2026-01-09T00:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/busting-myths-about-re-weakness/article70487603.ece",
+      "headline": "Busting myths about Re weakness - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "hindu-businessline|2026-01-09|busting-myths-about-re-weakness-the-hindubusinessline"
+    },
+    {
+      "id": "mint-2026-01-09-ireda-share-price-in-focus-ahead-of-q3-fy26-results-here-s-w",
+      "published_at": "2026-01-09T02:40:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/ireda-share-price-in-focus-ahead-of-q3-fy26-results-heres-what-experts-expect-from-the-psu-s-earnings-11767924929992.html",
+      "headline": "IREDA share price in focus ahead of Q3 FY26 results: Here's what experts expect from the PSU's earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.113,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "mint|2026-01-09|ireda-share-price-in-focus-ahead-of-q3-fy26-results-here-s-what-experts-expect-f"
+    },
+    {
+      "id": "straits-times-2026-01-09-the-rise-and-fall-of-accused-cambodian-scam-kingpin-chen-zhi",
+      "published_at": "2026-01-09T05:54:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/the-rise-and-fall-of-accused-cambodian-scam-kingpin-chen-zhi",
+      "headline": "The rise and fall of accused Cambodian scam kingpin Chen Zhi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.244,
+      "severity": 0.411,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "straits-times|2026-01-09|the-rise-and-fall-of-accused-cambodian-scam-kingpin-chen-zhi"
+    },
+    {
+      "id": "mint-2026-01-09-no-need-to-waste-bullet-when-growth-high-inflation-low-pwc-o",
+      "published_at": "2026-01-09T09:14:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/focus/no-need-to-waste-bullet-when-growth-high-inflation-low-pwc-on-rbi-rate-cut-11767950071377.html",
+      "headline": "No need to waste bullet when growth high, inflation low:PwC on RBI rate cut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.169,
+      "severity": 0.392,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "mint|2026-01-09|no-need-to-waste-bullet-when-growth-high-inflation-low-pwc-on-rbi-rate-cut"
+    },
+    {
+      "id": "yahoo-finance-2026-01-09-74-of-the-317-billion-portfolio-warren-buffett-left-for-berk",
+      "published_at": "2026-01-09T09:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/74-317-billion-portfolio-warren-092600208.html",
+      "headline": "74% of the $317 Billion Portfolio Warren Buffett Left for Berkshire Hathaway's New CEO, Greg Abel, Is Invested in These 8 Unstoppable Stocks in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BRK.B"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.041,
+      "severity": 0.46,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-09|74-of-the-317-billion-portfolio-warren-buffett-left-for-berkshire-hathaway-s-new"
+    },
+    {
+      "id": "fortune-2026-01-09-stocks-wall-street-has-written-off-a-fed-cut-this-month-as-i",
+      "published_at": "2026-01-09T10:36:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/01/09/stocks-fed-cut-tariffs-jobs-nonfarm-payrolls/",
+      "headline": "Stocks: Wall Street has written off a Fed cut this month as it awaits 2 market-moving events today",
+      "summary": "which have rescued our Economy and National Security. I hope the Supreme Court is aware of these Historic",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.304,
+      "severity": 0.626,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "fortune|2026-01-09|stocks-wall-street-has-written-off-a-fed-cut-this-month-as-it-awaits-2-market-mo"
+    },
+    {
+      "id": "benzinga-2026-01-09-gold-s-2025-performance-shifts-ground-in-etfs-central-banks-",
+      "published_at": "2026-01-09T12:42:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/commodities/26/01/49809590/golds-2025-performance-shifts-ground-in-etfs-central-banks",
+      "headline": "Gold's 2025 Performance Shifts Ground In ETFs, Central Banks - VanEck Gold Miners ETF (ARCA:GDX), SPDR Gold Shares (ARCA:GLD)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GDX",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.191,
+      "severity": 0.498,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-09|gold-s-2025-performance-shifts-ground-in-etfs-central-banks-vaneck-gold-miners-e"
+    },
+    {
+      "id": "cnbc-2026-01-09-jobs-report-december-2025",
+      "published_at": "2026-01-09T13:31:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/09/jobs-report-december-2025.html",
+      "headline": "Jobs report December 2025:",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.087,
+      "severity": 0.572,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "cnbc|2026-01-09|jobs-report-december-2025"
+    },
+    {
+      "id": "hindu-businessline-2026-01-09-us-job-growth-slows-in-december-but-lower-unemployment-eases",
+      "published_at": "2026-01-09T15:44:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/us-job-growth-slows-sharply-in-december-unemployment-rate-dips-to-44/article70491892.ece",
+      "headline": "US job growth slows in December, but lower unemployment eases Fed concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.11,
+      "severity": 0.578,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "hindu-businessline|2026-01-09|us-job-growth-slows-in-december-but-lower-unemployment-eases-fed-concerns"
+    },
+    {
+      "id": "benzinga-2026-01-09-tilray-stock-jumps-after-revenue-earnings-beat-tilray-brands",
+      "published_at": "2026-01-09T16:43:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/01/49817598/tilray-stock-jumps-after-revenue-earnings-beat",
+      "headline": "Tilray Stock Jumps After Revenue, Earnings Beat - Tilray Brands (NASDAQ:TLRY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TLRY",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.302,
+      "severity": 0.525,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-09|tilray-stock-jumps-after-revenue-earnings-beat-tilray-brands-nasdaq-tlry"
+    },
+    {
+      "id": "yahoo-finance-2026-01-09-bernstein-expects-bitcoin-to-rise-strategy-mstr-buys-more-bi",
+      "published_at": "2026-01-09T17:08:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bernstein-expects-bitcoin-rise-strategy-170840095.html",
+      "headline": "Bernstein expects Bitcoin to Rise, Strategy (MSTR) Buys More Bitcoin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.4,
+      "severity": 0.55,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-09|bernstein-expects-bitcoin-to-rise-strategy-mstr-buys-more-bitcoin"
+    },
+    {
+      "id": "benzinga-2026-01-09-rocket-stock-surges-after-trump-floats-200b-mortgage-bond-pl",
+      "published_at": "2026-01-09T17:09:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/01/49818562/rocket-stock-surges-after-trump-floats-200b-mortgage-bond-plan",
+      "headline": "Rocket Stock Surges After Trump Floats $200B Mortgage Bond Plan - Rocket Companies (NYSE:RKT)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "RKT"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "benzinga|2026-01-09|rocket-stock-surges-after-trump-floats-200b-mortgage-bond-plan-rocket-companies"
+    },
+    {
+      "id": "cnbc-2026-01-09-bank-of-america-says-extreme-sentiment-indicators-all-scream",
+      "published_at": "2026-01-09T17:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/09/bank-of-america-says-extreme-sentiment-indicators-all-scream-sell-.html",
+      "headline": "Bank of America says extreme sentiment indicators 'all scream sell'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.052,
+      "severity": 0.463,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "cnbc|2026-01-09|bank-of-america-says-extreme-sentiment-indicators-all-scream-sell"
+    },
+    {
+      "id": "business-insider-2026-01-09-how-banning-big-investors-from-buying-homes-could-affect-pri",
+      "published_at": "2026-01-09T17:22:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/trump-ban-wall-street-buying-houses-not-solution-home-prices-2026-1",
+      "headline": "How Banning Big Investors From Buying Homes Could Affect Prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.072,
+      "severity": 0.368,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "business-insider|2026-01-09|how-banning-big-investors-from-buying-homes-could-affect-prices"
+    },
+    {
+      "id": "yahoo-finance-2026-01-09-nvidia-ceo-jensen-huang-envisioned-compressing-excess-energy",
+      "published_at": "2026-01-09T21:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/nvidia-ceo-jensen-huang-envisioned-213108932.html",
+      "headline": "Nvidia CEO Jensen Huang Envisioned Compressing 'Excess Energy' Into AI Models — Grayscale Touts This Crypto As Right Match",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.187,
+      "severity": 0.497,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:00:21Z",
+      "dedup_key": "yahoo-finance|2026-01-09|nvidia-ceo-jensen-huang-envisioned-compressing-excess-energy-into-ai-models-gray"
+    }
+  ]
+}

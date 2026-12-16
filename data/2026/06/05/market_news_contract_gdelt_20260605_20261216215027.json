@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:50:27Z",
+    "collection_window_start": "2026-06-05T00:00:00Z",
+    "collection_window_end": "2026-06-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 102 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-06-05-one-of-wall-street-s-most-bullish-market-strategists-sees-a-",
+      "published_at": "2026-06-05T04:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/05/one-of-wall-streets-most-bullish-market-strategist/",
+      "headline": "One of Wall Street's Most Bullish Market Strategists Sees a 3-Phased Market Coming That Includes a Correction or Bear Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "motley-fool|2026-06-05|one-of-wall-street-s-most-bullish-market-strategists-sees-a-3-phased-market-comi"
+    },
+    {
+      "id": "morningstar-2026-06-05-asian-stocks-fall-as-israel-lebanon-ceasefire-shows-strains-",
+      "published_at": "2026-06-05T06:06:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606051049/asian-stocks-fall-as-israel-lebanon-ceasefire-shows-strains-update",
+      "headline": "Asian Stocks Fall as Israel-Lebanon Ceasefire Shows Strains — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.306,
+      "severity": 0.426,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "morningstar|2026-06-05|asian-stocks-fall-as-israel-lebanon-ceasefire-shows-strains-update"
+    },
+    {
+      "id": "fortune-2026-06-05-current-refi-mortgage-rates-report-for-june-5-2026",
+      "published_at": "2026-06-05T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-06-05-2026/",
+      "headline": "Current refi mortgage rates report for June 5, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "fortune|2026-06-05|current-refi-mortgage-rates-report-for-june-5-2026"
+    },
+    {
+      "id": "morningstar-2026-06-05-dow-jones-top-markets-headlines-at-3-am-et-dow-notches-fresh",
+      "published_at": "2026-06-05T07:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606051486/dow-jones-top-markets-headlines-at-3-am-et-dow-notches-fresh-record-buoyed-by-healthcare-financial-stocks-fitch",
+      "headline": "Dow Jones Top Markets Headlines at 3 AM ET: Dow Notches Fresh Record, Buoyed by Healthcare, Financial Stocks | Fitch ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.173,
+      "severity": 0.493,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "morningstar|2026-06-05|dow-jones-top-markets-headlines-at-3-am-et-dow-notches-fresh-record-buoyed-by-he"
+    },
+    {
+      "id": "morningstar-2026-06-05-india-s-central-bank-holds-rates-as-iran-crisis-keeps-risks-",
+      "published_at": "2026-06-05T07:25:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606051564/indias-central-bank-holds-rates-as-iran-crisis-keeps-risks-high-update",
+      "headline": "India's Central Bank Holds Rates as Iran Crisis Keeps Risks High — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.471,
+      "severity": 0.468,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "morningstar|2026-06-05|india-s-central-bank-holds-rates-as-iran-crisis-keeps-risks-high-update"
+    },
+    {
+      "id": "globe-and-mail-2026-06-05-teachers-invested-early-in-spacex-it-could-produce-an-11-bil",
+      "published_at": "2026-06-05T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-ontario-teachers-pension-plan-spacex-ipo-investment/",
+      "headline": "Teachers invested early in SpaceX. It could produce an $11-billion windfall upon IPO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.016,
+      "severity": 0.354,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "globe-and-mail|2026-06-05|teachers-invested-early-in-spacex-it-could-produce-an-11-billion-windfall-upon-i"
+    },
+    {
+      "id": "globe-and-mail-2026-06-05-how-close-is-carney-to-achieving-his-top-promises-here-s-a-s",
+      "published_at": "2026-06-05T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-mark-carney-top-promises-status-report/",
+      "headline": "How close is Carney to achieving his top promises? Here's a status report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "globe-and-mail|2026-06-05|how-close-is-carney-to-achieving-his-top-promises-here-s-a-status-report"
+    },
+    {
+      "id": "globe-and-mail-2026-06-05-premarket-nasdaq-s-p-futures-decline-as-semiconductors-slip-",
+      "published_at": "2026-06-05T09:03:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-stocks-drop-as-us-iran-peace-talks-stall-ai-rally-cools/",
+      "headline": "Premarket: Nasdaq, S&P futures decline as semiconductors slip; payrolls in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.322,
+      "severity": 0.731,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "globe-and-mail|2026-06-05|premarket-nasdaq-s-p-futures-decline-as-semiconductors-slip-payrolls-in-focus"
+    },
+    {
+      "id": "hindu-businessline-2026-06-05-forex-reserve-at-healthy-682-billion-adequate-to-provide-imp",
+      "published_at": "2026-06-05T11:31:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/forex-reserve-at-healthy-682-billion-adequate-to-provide-import-cover-for-11-months-rbi-guv/article71064489.ece",
+      "headline": "Forex reserve at healthy $682 billion, adequate to provide import cover for 11 months: RBI Guv",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.013,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "hindu-businessline|2026-06-05|forex-reserve-at-healthy-682-billion-adequate-to-provide-import-cover-for-11-mon"
+    },
+    {
+      "id": "globe-and-mail-2026-06-05-u-s-jobs-data-expected-to-show-85-000-roles-added-in-may-no-",
+      "published_at": "2026-06-05T11:32:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/economy/article-us-jobs-data-unemployment-rate-may-2026-kevin-warsh/",
+      "headline": "U.S. jobs data expected to show 85,000 roles added in May, no changed in unemployment rate",
+      "summary": "which nobody likes. Is it temporary . . Or do we act? Do we say",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.122,
+      "severity": 0.581,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "globe-and-mail|2026-06-05|u-s-jobs-data-expected-to-show-85-000-roles-added-in-may-no-changed-in-unemploym"
+    },
+    {
+      "id": "seeking-alpha-2026-06-05-treasury-yields-jump-after-may-payrolls-crush-expectations",
+      "published_at": "2026-06-05T12:53:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4601047-treasury-yields-jump-after-may-payrolls-crush-expectations",
+      "headline": "Treasury yields jump after May payrolls crush expectations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.446,
+      "severity": 0.662,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "seeking-alpha|2026-06-05|treasury-yields-jump-after-may-payrolls-crush-expectations"
+    },
+    {
+      "id": "yahoo-finance-2026-06-05-gold-price-outlook-will-we-hit-6-000-in-2026",
+      "published_at": "2026-06-05T15:16:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-outlook-will-we-hit-6000-in-2026-150000990.html",
+      "headline": "Gold price outlook: Will we hit $6,000 in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.281,
+      "severity": 0.52,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "yahoo-finance|2026-06-05|gold-price-outlook-will-we-hit-6-000-in-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-06-05-silver-price-predictions-what-will-happentors-expect-over-th",
+      "published_at": "2026-06-05T15:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-price-predictions-what-will-happeninvestors-expect-over-the-next-decade-130000208.html",
+      "headline": "Silver price predictions: What will happentors expect over the next decade?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.077,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "yahoo-finance|2026-06-05|silver-price-predictions-what-will-happentors-expect-over-the-next-decade"
+    },
+    {
+      "id": "yahoo-finance-2026-06-05-us-job-report-strikes-a-hawkish-note-as-fed-s-warsh-takes-th",
+      "published_at": "2026-06-05T15:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-jobs-report-may-partly-100419473.html",
+      "headline": "US job report strikes a hawkish note as Fed's Warsh takes the baton",
+      "summary": "which nobody likes. Is it temporary . . Or do we act? Do we say",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.101,
+      "severity": 0.575,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "yahoo-finance|2026-06-05|us-job-report-strikes-a-hawkish-note-as-fed-s-warsh-takes-the-baton"
+    },
+    {
+      "id": "yahoo-finance-2026-06-05-strong-us-job-growth-beats-expectations-in-may-firming-recen",
+      "published_at": "2026-06-05T15:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/strong-us-job-growth-beats-135026489.html",
+      "headline": "Strong US job growth beats expectations in May, firming recent gains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.5,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:27Z",
+      "dedup_key": "yahoo-finance|2026-06-05|strong-us-job-growth-beats-expectations-in-may-firming-recent-gains"
+    }
+  ]
+}

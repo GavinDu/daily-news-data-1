@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:00:11Z",
+    "collection_window_start": "2026-07-21T00:00:00Z",
+    "collection_window_end": "2026-07-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 106 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-07-21-chicago-public-schools-leaders-say-board-must-pass-budget-to",
+      "published_at": "2026-07-21T01:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/politics/articles/chicago-public-schools-leaders-board-012500437.html",
+      "headline": "Chicago Public Schools leaders say board must pass budget to make September payroll",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.135,
+      "severity": 0.584,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "yahoo-finance|2026-07-21|chicago-public-schools-leaders-say-board-must-pass-budget-to-make-september-payr"
+    },
+    {
+      "id": "hindu-businessline-2026-07-21-gold-rises-on-dip-buying-as-traders-weigh-west-asia-crisis-e",
+      "published_at": "2026-07-21T07:18:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-rises-on-dip-buying-as-traders-weigh-west-asia-crisis-escalates-again/article71248376.ece",
+      "headline": "Gold rises on dip-buying as traders weigh West Asia crisis escalates again",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.342,
+      "severity": 0.535,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "hindu-businessline|2026-07-21|gold-rises-on-dip-buying-as-traders-weigh-west-asia-crisis-escalates-again"
+    },
+    {
+      "id": "hindu-businessline-2026-07-21-kirloskar-pneumatic-shares-slide-4-despite-strong-q1-profit-",
+      "published_at": "2026-07-21T09:11:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/kirloskar-pneumatic-shares-slide-4-despite-strong-q1-profit-growth/article71248619.ece",
+      "headline": "Kirloskar Pneumatic shares slide 4% despite strong Q1 profit growth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.529,
+      "severity": 0.482,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "hindu-businessline|2026-07-21|kirloskar-pneumatic-shares-slide-4-despite-strong-q1-profit-growth"
+    },
+    {
+      "id": "straits-times-2026-07-21-singapore-investors-can-now-buy-grab-sea-and-spacex-on-sgx",
+      "published_at": "2026-07-21T09:56:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/singapore-investors-can-now-buy-grab-sea-and-spacex-on-sgx",
+      "headline": "Singapore investors can now buy Grab, Sea and SpaceX on SGX",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "straits-times|2026-07-21|singapore-investors-can-now-buy-grab-sea-and-spacex-on-sgx"
+    },
+    {
+      "id": "yahoo-finance-2026-07-21-jamie-dimon-warns-on-market-risks-avoids-stocks-and-bonds",
+      "published_at": "2026-07-21T11:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jamie-dimon-warns-market-risks-112521178.html",
+      "headline": "Jamie Dimon warns on market risks, avoids stocks and bonds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.077,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "yahoo-finance|2026-07-21|jamie-dimon-warns-on-market-risks-avoids-stocks-and-bonds"
+    },
+    {
+      "id": "cnbc-2026-07-21-how-to-get-a-low-rate-student-loan-and-lenders-making-it-eas",
+      "published_at": "2026-07-21T11:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/how-to-get-low-student-loan-rate/",
+      "headline": "How To Get a Low-Rate Student Loan — and Lenders Making It Easy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.166,
+      "severity": 0.391,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "cnbc|2026-07-21|how-to-get-a-low-rate-student-loan-and-lenders-making-it-easy"
+    },
+    {
+      "id": "cnbc-2026-07-21-the-price-of-gold-today-july-21-2026-and-the-best-places-to-",
+      "published_at": "2026-07-21T13:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-july-21-2026/",
+      "headline": "The Price Of Gold Today, July 21, 2026 — and the Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.257,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "cnbc|2026-07-21|the-price-of-gold-today-july-21-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "cnbc-2026-07-21-property-taxes-are-headed-into-major-midterm-elections-ballo",
+      "published_at": "2026-07-21T14:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/21/property-taxes-midterm-elections-ballots-issues.html",
+      "headline": "Property taxes are headed into major midterm elections ballot battles",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.232,
+      "severity": 0.408,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "cnbc|2026-07-21|property-taxes-are-headed-into-major-midterm-elections-ballot-battles"
+    },
+    {
+      "id": "seeking-alpha-2026-07-21-vicor-tops-q2-estimates-as-ai-demand-drives-backlog-shares-f",
+      "published_at": "2026-07-21T14:27:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4615968-vicor-tops-q2-estimates-as-ai-demand-drives-backlog-shares-fall-on-outlook",
+      "headline": "Vicor tops Q2 estimates as AI demand drives backlog; shares fall on outlook (VICR:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.25,
+      "severity": 0.512,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "seeking-alpha|2026-07-21|vicor-tops-q2-estimates-as-ai-demand-drives-backlog-shares-fall-on-outlook-vicr"
+    },
+    {
+      "id": "yahoo-finance-2026-07-21-gold-prices-today-tuesday-july-21-2026-gold-hovers-above-4-0",
+      "published_at": "2026-07-21T15:36:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-tuesday-july-21-2026-gold-hovers-above-4000-ahead-of-next-weeks-fed-meeting-153613363.html",
+      "headline": "Gold prices today, Tuesday, July 21, 2026: Gold hovers above $4,000 ahead of next week's Fed meeting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.111,
+      "severity": 0.678,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "yahoo-finance|2026-07-21|gold-prices-today-tuesday-july-21-2026-gold-hovers-above-4-000-ahead-of-next-wee"
+    },
+    {
+      "id": "motley-fool-2026-07-21-goldman-sachs-says-oil-could-surpass-120-a-barrel-if-hormuz-",
+      "published_at": "2026-07-21T17:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/21/goldman-sachs-says-oil-could-surpass-120-a-barrel-if-hormuz-disruptions-dont-ease-heres-what-that-means-for-oil-stocks/",
+      "headline": "Goldman Sachs Says Oil Could Surpass $120 a Barrel if Hormuz Disruptions Don't Ease. Here's What That Means for Oil Stocks.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.006,
+      "severity": 0.451,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "motley-fool|2026-07-21|goldman-sachs-says-oil-could-surpass-120-a-barrel-if-hormuz-disruptions-don-t-ea"
+    },
+    {
+      "id": "globe-and-mail-2026-07-21-government-debt-in-developed-economies-to-hit-record-75-8-tr",
+      "published_at": "2026-07-21T17:21:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/international-business/article-government-debt-in-developed-economies-fitch-forecast-2026/",
+      "headline": "Government debt in developed economies to hit record $75.8-trillion in 2026, Fitch says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.342,
+      "severity": 0.435,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "globe-and-mail|2026-07-21|government-debt-in-developed-economies-to-hit-record-75-8-trillion-in-2026-fitch"
+    },
+    {
+      "id": "motley-fool-2026-07-21-which-high-yield-financial-stock-is-the-safer-buy-annaly-cap",
+      "published_at": "2026-07-21T17:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/21/which-high-yield-financial-stock-is-the-safer-buy/",
+      "headline": "Which High-Yield Financial Stock Is the Safer Buy: Annaly Capital Management or Starwood Property Trust?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.12,
+      "severity": 0.38,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "motley-fool|2026-07-21|which-high-yield-financial-stock-is-the-safer-buy-annaly-capital-management-or-s"
+    },
+    {
+      "id": "abc-australia-2026-07-21-us-has-spent-37-5-billion-on-iran-war-as-hegseth-faces-grill",
+      "published_at": "2026-07-21T21:09:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-22/pete-hegseth-senate-war-questions-us-budget/106942686",
+      "headline": "US has spent $37.5 billion on Iran war, as Hegseth faces grilling on testosterone policy and troop deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.262,
+      "severity": 0.415,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "abc-australia|2026-07-21|us-has-spent-37-5-billion-on-iran-war-as-hegseth-faces-grilling-on-testosterone"
+    },
+    {
+      "id": "yahoo-finance-2026-07-21-stock-market-today-july-21-micron-surges-12-as-semiconductor",
+      "published_at": "2026-07-21T21:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-july-21-212344066.html",
+      "headline": "Stock Market Today, July 21: Micron Surges 12% as Semiconductor Strength Lifts Nasdaq",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU",
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.033,
+      "severity": 0.458,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:11Z",
+      "dedup_key": "yahoo-finance|2026-07-21|stock-market-today-july-21-micron-surges-12-as-semiconductor-strength-lifts-nasd"
+    }
+  ]
+}

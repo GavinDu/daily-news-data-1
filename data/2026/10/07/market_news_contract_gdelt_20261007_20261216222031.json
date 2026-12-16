@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:20:31Z",
+    "collection_window_start": "2026-10-07T00:00:00Z",
+    "collection_window_end": "2026-10-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 66 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-10-07-aca-credit-agricole-sa-analysis",
+      "published_at": "2026-10-07T00:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/xpar/aca/analysis",
+      "headline": "ACA - Credit Agricole SA Analysis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.326,
+      "severity": 0.431,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "morningstar|2026-10-07|aca-credit-agricole-sa-analysis"
+    },
+    {
+      "id": "abc-australia-2026-10-07-coffee-prices-at-some-cafes-rise-10pc-after-reserve-bank-imp",
+      "published_at": "2026-10-07T04:18:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-07/coffee-prices-increase-up-to-10-per-cent/107237680",
+      "headline": "Coffee prices at some cafes rise 10pc after Reserve Bank imposes card surcharge ban",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "abc-australia|2026-10-07|coffee-prices-at-some-cafes-rise-10pc-after-reserve-bank-imposes-card-surcharge"
+    },
+    {
+      "id": "fortune-2026-10-07-saudi-s-economic-transformation-collides-with-war-and-fallin",
+      "published_at": "2026-10-07T09:36:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/07/saudi-economic-transformation-collides-war-falling-fdi/",
+      "headline": "Saudi's economic transformation collides with war and falling FDI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.057,
+      "severity": 0.364,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "fortune|2026-10-07|saudi-s-economic-transformation-collides-with-war-and-falling-fdi"
+    },
+    {
+      "id": "fortune-2026-10-07-ai-is-heading-into-a-cash-flow-negative-inflection-point-and",
+      "published_at": "2026-10-07T10:24:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/07/ai-cash-flow-negative-inflection-point-capex-slow/",
+      "headline": "AI is heading into a cash-flow negative inflection point, and spending will slow in 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "fortune|2026-10-07|ai-is-heading-into-a-cash-flow-negative-inflection-point-and-spending-will-slow"
+    },
+    {
+      "id": "fortune-2026-10-07-current-price-of-bitcoin-for-oct-7-2026",
+      "published_at": "2026-10-07T11:15:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-bitcoin-10-07-2026/",
+      "headline": "Current price of Bitcoin for Oct. 7, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.022,
+      "severity": 0.455,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "fortune|2026-10-07|current-price-of-bitcoin-for-oct-7-2026"
+    },
+    {
+      "id": "cnbc-2026-10-07-french-student-protests-pause-pressure-builds-amid-budget-de",
+      "published_at": "2026-10-07T13:23:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/07/french-student-protests-budget-deadlock.html",
+      "headline": "French student protests pause, pressure builds amid budget deadlock",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.287,
+      "severity": 0.422,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "cnbc|2026-10-07|french-student-protests-pause-pressure-builds-amid-budget-deadlock"
+    },
+    {
+      "id": "motley-fool-2026-10-07-stock-market-midday-oct-7-rising-treasury-yields-pressure-st",
+      "published_at": "2026-10-07T16:36:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/10/07/stock-market-midday-oct-7-rising-treasury-yields-pressure-stocks-caterpillar-tumbles-over-6/",
+      "headline": "Stock Market Midday, Oct. 7: Rising Treasury Yields Pressure Stocks, Caterpillar tumbles over 6%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.155,
+      "severity": 0.589,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "motley-fool|2026-10-07|stock-market-midday-oct-7-rising-treasury-yields-pressure-stocks-caterpillar-tum"
+    },
+    {
+      "id": "arab-news-2026-10-07-arab-news-lebanon-poised-to-explode-in-protest-yet-again",
+      "published_at": "2026-10-07T16:41:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/opinion/lebanon-poised-to-explode-in-protest-yet-again-3005006",
+      "headline": "Arab News | Lebanon poised to explode in protest yet again",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.351,
+      "severity": 0.438,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "arab-news|2026-10-07|arab-news-lebanon-poised-to-explode-in-protest-yet-again"
+    },
+    {
+      "id": "motley-fool-2026-10-07-banco-bradesco-executive-leading-digital-retail-purchases-1-",
+      "published_at": "2026-10-07T17:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/10/07/banco-bradesco-executive-leading-digital-retail-purchases-usd1-million-in-shares-is-the-brazil-bank-now-a-buy/",
+      "headline": "Banco Bradesco Executive Leading Digital Retail Purchases ~$1 Million in Shares. Is the Brazil Bank Now a Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.025,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "motley-fool|2026-10-07|banco-bradesco-executive-leading-digital-retail-purchases-1-million-in-shares-is"
+    },
+    {
+      "id": "motley-fool-2026-10-07-the-fed-is-embarking-on-a-rate-hike-cycle-history-says-this-",
+      "published_at": "2026-10-07T17:23:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/07/the-fed-is-embarking-on-a-rate-hike-cycle-history/",
+      "headline": "The Fed Is Embarking on a Rate-Hike Cycle. History Says This Is How the Market Will React.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.011,
+      "severity": 0.553,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "motley-fool|2026-10-07|the-fed-is-embarking-on-a-rate-hike-cycle-history-says-this-is-how-the-market-wi"
+    },
+    {
+      "id": "hindu-businessline-2026-10-07-rbi-rate-hike-pnb-indian-bank-bank-of-baroda-raise-lending-r",
+      "published_at": "2026-10-07T17:48:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-rate-hike-major-banks-raise-lending-rates-making-loans-costlier/article71557155.ece",
+      "headline": "RBI rate hike: PNB, Indian Bank, Bank of Baroda raise lending rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.034,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "hindu-businessline|2026-10-07|rbi-rate-hike-pnb-indian-bank-bank-of-baroda-raise-lending-rates"
+    },
+    {
+      "id": "motley-fool-2026-10-07-if-the-fed-raises-interest-rates-in-october-history-says-inv",
+      "published_at": "2026-10-07T18:10:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/07/if-the-fed-raises-interest-rates-in-october-histor/",
+      "headline": "If the Fed Raises Interest Rates in October, History Says Investors Should Make This 1 Move",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.027,
+      "severity": 0.557,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "motley-fool|2026-10-07|if-the-fed-raises-interest-rates-in-october-history-says-investors-should-make-t"
+    },
+    {
+      "id": "arab-news-2026-10-07-arab-news-asean-energy-chiefs-meet-on-fuel-security-as-iran-",
+      "published_at": "2026-10-07T19:27:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/asean-energy-chiefs-meet-on-fuel-security-as-iran-war-widens-3005050",
+      "headline": "Arab News | ASEAN energy chiefs meet on fuel security as Iran war widens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.13,
+      "severity": 0.382,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "arab-news|2026-10-07|arab-news-asean-energy-chiefs-meet-on-fuel-security-as-iran-war-widens"
+    },
+    {
+      "id": "morningstar-2026-10-07-u-s-treasury-pays-highest-borrowing-costs-since-2000-4th-upd",
+      "published_at": "2026-10-07T19:28:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610076641/us-treasury-pays-highest-borrowing-costs-since-2000-4th-update",
+      "headline": "U.S. Treasury Pays Highest Borrowing Costs Since 2000 — 4th Update",
+      "summary": "'we see the administration declaring war on the 10-year yield at high levels",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.084,
+      "severity": 0.571,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "morningstar|2026-10-07|u-s-treasury-pays-highest-borrowing-costs-since-2000-4th-update"
+    },
+    {
+      "id": "morningstar-2026-10-07-fed-s-minutes-show-no-appetite-for-a-series-of-interest-rate",
+      "published_at": "2026-10-07T19:35:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261007102/feds-minutes-show-no-appetite-for-a-series-of-interest-rate-hikes",
+      "headline": "Fed's minutes show no appetite for a series of interest-rate hikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.008,
+      "severity": 0.552,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:20:31Z",
+      "dedup_key": "morningstar|2026-10-07|fed-s-minutes-show-no-appetite-for-a-series-of-interest-rate-hikes"
+    }
+  ]
+}

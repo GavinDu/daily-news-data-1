@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:13:40Z",
+    "collection_window_start": "2026-09-14T00:00:00Z",
+    "collection_window_end": "2026-09-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 104 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-09-14-dow-jones-top-markets-headlines-at-9-pm-et-stock-futures-sli",
+      "published_at": "2026-09-14T01:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260913679/dow-jones-top-markets-headlines-at-9-pm-et-stock-futures-slide-oil-rises-ahead-of-fed-rate-decision-widening",
+      "headline": "Dow Jones Top Markets Headlines at 9 PM ET: Stock Futures Slide, Oil Rises Ahead of Fed Rate Decision | Widening ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.471,
+      "severity": 0.768,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "morningstar|2026-09-14|dow-jones-top-markets-headlines-at-9-pm-et-stock-futures-slide-oil-rises-ahead-o"
+    },
+    {
+      "id": "cnbc-2026-09-14-10-year-u-s-treasury-is-closing-in-on-5",
+      "published_at": "2026-09-14T01:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/14/10-year-us-treasury-is-closing-in-on-5percent.html",
+      "headline": "10-year U.S. Treasury is closing in on 5%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.131,
+      "severity": 0.583,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "cnbc|2026-09-14|10-year-u-s-treasury-is-closing-in-on-5"
+    },
+    {
+      "id": "hindu-businessline-2026-09-14-trump-pushes-fed-to-lower-rates-despite-pressure-for-a-hike",
+      "published_at": "2026-09-14T03:59:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-pushes-fed-to-lower-rates-despite-pressure-for-a-hike/article71465361.ece",
+      "headline": "Trump pushes Fed to lower rates despite pressure for a hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.128,
+      "severity": 0.582,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "hindu-businessline|2026-09-14|trump-pushes-fed-to-lower-rates-despite-pressure-for-a-hike"
+    },
+    {
+      "id": "yahoo-finance-2026-09-14-european-shares-muted-as-tech-slides-oil-surge-weighs",
+      "published_at": "2026-09-14T07:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-muted-tech-slides-072955621.html",
+      "headline": "European shares muted as tech slides, oil surge weighs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.018,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "yahoo-finance|2026-09-14|european-shares-muted-as-tech-slides-oil-surge-weighs"
+    },
+    {
+      "id": "seeking-alpha-2026-09-14-stock-futures-retreat-as-investors-digest-growing-ai-concern",
+      "published_at": "2026-09-14T07:56:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4642335-stock-futures-retreat-as-investors-digest-openai-ipo-comments-higher-oil-prices",
+      "headline": "Stock futures retreat as investors digest growing AI concerns, higher oil prices (SPX:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.094,
+      "severity": 0.473,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "seeking-alpha|2026-09-14|stock-futures-retreat-as-investors-digest-growing-ai-concerns-higher-oil-prices"
+    },
+    {
+      "id": "motley-fool-2026-09-14-don-t-let-inflation-steal-your-retirement-dreams-here-s-how-",
+      "published_at": "2026-09-14T08:59:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/14/dont-let-inflation-steal-your-retirement-dreams-he/?source=iedfolrf0000001",
+      "headline": "Don't Let Inflation Steal Your Retirement Dreams: Here's How to Fight Back",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.008,
+      "severity": 0.352,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "motley-fool|2026-09-14|don-t-let-inflation-steal-your-retirement-dreams-here-s-how-to-fight-back"
+    },
+    {
+      "id": "seeking-alpha-2026-09-14-biggest-stock-movers-monday-ai-chip-stocks-and-more",
+      "published_at": "2026-09-14T09:23:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4642345-biggest-stock-movers-monday-ai-chip-stocks-and-more",
+      "headline": "Biggest stock movers Monday: AI, chip stocks, and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.306,
+      "severity": 0.426,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "seeking-alpha|2026-09-14|biggest-stock-movers-monday-ai-chip-stocks-and-more"
+    },
+    {
+      "id": "business-insider-2026-09-14-inside-23-billion-schonfeld-s-macro-growth-despite-its-turno",
+      "published_at": "2026-09-14T09:41:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/schonfeld-macro-unit-growth-turnover-multistrategy-firm-2026-9",
+      "headline": "Inside $23 Billion Schonfeld's Macro Growth — Despite Its Turnover",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.236,
+      "severity": 0.409,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "business-insider|2026-09-14|inside-23-billion-schonfeld-s-macro-growth-despite-its-turnover"
+    },
+    {
+      "id": "yahoo-finance-2026-09-14-stock-market-news-for-sep-14-2026",
+      "published_at": "2026-09-14T13:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-sep-14-132800512.html",
+      "headline": "Stock Market News for Sep 14, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.156,
+      "severity": 0.389,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "yahoo-finance|2026-09-14|stock-market-news-for-sep-14-2026"
+    },
+    {
+      "id": "nikkei-2026-09-14-10-year-treasury-yield-reaches-5-as-all-eyes-on-fed",
+      "published_at": "2026-09-14T16:53:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/10-year-treasury-yield-reaches-5-as-all-eyes-on-fed",
+      "headline": "10-year Treasury yield reaches 5% as all eyes on Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.038,
+      "severity": 0.559,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "nikkei|2026-09-14|10-year-treasury-yield-reaches-5-as-all-eyes-on-fed"
+    },
+    {
+      "id": "yahoo-finance-2026-09-14-spot-bitcoin-etfs-lose-463m-amid-difficult-time-for-markets",
+      "published_at": "2026-09-14T17:05:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/spot-bitcoin-etfs-lose-463m-170500167.html",
+      "headline": "Spot Bitcoin ETFs Lose $463M Amid 'Difficult' Time for Markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.161,
+      "severity": 0.49,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "yahoo-finance|2026-09-14|spot-bitcoin-etfs-lose-463m-amid-difficult-time-for-markets"
+    },
+    {
+      "id": "yahoo-finance-2026-09-14-spiking-oil-prices-jolt-u-s-bond-yields-past-5-threatening-t",
+      "published_at": "2026-09-14T17:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/spiking-oil-prices-jolt-u-173053776.html",
+      "headline": "Spiking oil prices jolt U.S. bond yields past 5%, threatening to set off a vicious cycle of debt just as the Fed is expected to hike rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.228,
+      "severity": 0.707,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "yahoo-finance|2026-09-14|spiking-oil-prices-jolt-u-s-bond-yields-past-5-threatening-to-set-off-a-vicious"
+    },
+    {
+      "id": "motley-fool-2026-09-14-after-beating-expectations-in-q1-is-oracle-stock-due-to-rall",
+      "published_at": "2026-09-14T18:26:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/14/after-beating-expectations-in-q1-is-oracle-stock-due-to-rally-higher/?source=iedfolrf0000001",
+      "headline": "After Beating Expectations in Q1, Is Oracle Stock Due to Rally Higher?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.157,
+      "severity": 0.489,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "motley-fool|2026-09-14|after-beating-expectations-in-q1-is-oracle-stock-due-to-rally-higher"
+    },
+    {
+      "id": "motley-fool-2026-09-14-the-10-year-treasury-yield-just-hit-the-significant-5-thresh",
+      "published_at": "2026-09-14T19:16:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/14/the-10-year-treasury-yield-just-hit-the-significant-5-threshold-heres-what-that-means-for-the-stock-market/?source=iedfolrf0000001",
+      "headline": "The 10-Year Treasury Yield Just Hit the Significant 5% Threshold. Here's What That Means for the Stock Market.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.033,
+      "severity": 0.558,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "motley-fool|2026-09-14|the-10-year-treasury-yield-just-hit-the-significant-5-threshold-here-s-what-that"
+    },
+    {
+      "id": "cnbc-2026-09-14-the-10-year-treasury-yield-just-hit-5-how-income-investors-c",
+      "published_at": "2026-09-14T19:35:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/14/the-10-year-treasury-yield-just-hit-5percent-how-income-investors-can-profit.html",
+      "headline": "The 10-year Treasury yield just hit 5%. How income investors can profit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.259,
+      "severity": 0.615,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:13:40Z",
+      "dedup_key": "cnbc|2026-09-14|the-10-year-treasury-yield-just-hit-5-how-income-investors-can-profit"
+    }
+  ]
+}

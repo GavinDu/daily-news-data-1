@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:15:31Z",
+    "collection_window_start": "2026-09-21T00:00:00Z",
+    "collection_window_end": "2026-09-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 157 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-09-21-us-fed-rate-hike-where-are-risks-and-opportunities-for-debt-",
+      "published_at": "2026-09-21T06:41:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/money/personal-finance/bond-yields-india-rising-g-sec-fed-rate-hike-investor-strategy-11789923990412.html",
+      "headline": "US Fed rate hike: where are risks and opportunities for debt mutual fund investors ?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.058,
+      "severity": 0.565,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "mint|2026-09-21|us-fed-rate-hike-where-are-risks-and-opportunities-for-debt-mutual-fund-investor"
+    },
+    {
+      "id": "motley-fool-2026-09-21-the-fed-just-hiked-rates-for-the-first-time-since-2023-3-ai-",
+      "published_at": "2026-09-21T08:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/21/fed-hiked-rates-ai-stocks-feel-it-amzn-nvda/",
+      "headline": "The Fed Just Hiked Rates for the First Time Since 2023. 3 AI Stocks That Could Feel It Most",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.144,
+      "severity": 0.586,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "motley-fool|2026-09-21|the-fed-just-hiked-rates-for-the-first-time-since-2023-3-ai-stocks-that-could-fe"
+    },
+    {
+      "id": "yahoo-finance-2026-09-21-stock-market-today-dow-s-p-500-nasdaq-futures-rise-as-oil-fa",
+      "published_at": "2026-09-21T09:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-september-21-dow-sp-500-nasdaq-080214605.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures rise as oil falls, anticipation builds for Trump-Xi summit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.183,
+      "severity": 0.496,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "yahoo-finance|2026-09-21|stock-market-today-dow-s-p-500-nasdaq-futures-rise-as-oil-falls-anticipation-bui"
+    },
+    {
+      "id": "motley-fool-2026-09-21-what-is-driving-bitcoin-higher-right-now",
+      "published_at": "2026-09-21T09:33:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/21/what-is-driving-bitcoin-higher-right-now/",
+      "headline": "What Is Driving Bitcoin Higher Right Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.111,
+      "severity": 0.478,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "motley-fool|2026-09-21|what-is-driving-bitcoin-higher-right-now"
+    },
+    {
+      "id": "cnbc-2026-09-21-treasury-secretary-scott-bessent-talks-to-cnbc",
+      "published_at": "2026-09-21T11:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/21/treasury-bessent-cnbc-squawk-trump-bond-affordabilty.html",
+      "headline": "Treasury Secretary Scott Bessent talks to CNBC",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.067,
+      "severity": 0.567,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "cnbc|2026-09-21|treasury-secretary-scott-bessent-talks-to-cnbc"
+    },
+    {
+      "id": "yahoo-finance-2026-09-21-bitcoin-surges-past-3-9-million-as-turkish-lira-hits-record-",
+      "published_at": "2026-09-21T11:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-surges-past-3-9-111715556.html",
+      "headline": "Bitcoin Surges Past ₺3.9 Million as Turkish Lira Hits Record Low",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.114,
+      "severity": 0.478,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "yahoo-finance|2026-09-21|bitcoin-surges-past-3-9-million-as-turkish-lira-hits-record-low"
+    },
+    {
+      "id": "yahoo-finance-2026-09-21-stock-futures-rise-as-oil-falls-before-trump-xi-summit",
+      "published_at": "2026-09-21T11:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-oil-falls-112424609.html",
+      "headline": "Stock futures rise as oil falls before Trump-Xi summit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.133,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "yahoo-finance|2026-09-21|stock-futures-rise-as-oil-falls-before-trump-xi-summit"
+    },
+    {
+      "id": "cnbc-2026-09-21-5-things-to-know-before-the-stock-market-opens-monday",
+      "published_at": "2026-09-21T12:22:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/21/5-things-to-know-before-the-stock-market-opens.html",
+      "headline": "5 things to know before the stock market opens Monday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.133,
+      "severity": 0.383,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "cnbc|2026-09-21|5-things-to-know-before-the-stock-market-opens-monday"
+    },
+    {
+      "id": "cnbc-2026-09-21-our-top-10-things-to-watch-in-the-stock-market-monday",
+      "published_at": "2026-09-21T12:56:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/21/our-top-10-things-to-watch-in-the-stock-market-monday.html",
+      "headline": "Our top 10 things to watch in the stock market Monday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.064,
+      "severity": 0.366,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "cnbc|2026-09-21|our-top-10-things-to-watch-in-the-stock-market-monday"
+    },
+    {
+      "id": "cnbc-2026-09-21-a-new-fed-tightening-cycle-may-have-just-begun-if-that-s-the",
+      "published_at": "2026-09-21T13:10:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/21/a-new-fed-tightening-cycle-may-have-just-begun-if-thats-the-case-buckle-up.html",
+      "headline": "A new Fed tightening cycle may have just begun. If that's the case, buckle up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.079,
+      "severity": 0.57,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "cnbc|2026-09-21|a-new-fed-tightening-cycle-may-have-just-begun-if-that-s-the-case-buckle-up"
+    },
+    {
+      "id": "yahoo-finance-2026-09-21-fed-rate-hike-fails-to-lift-bank-stocks-as-market-reprices-t",
+      "published_at": "2026-09-21T13:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fed-rate-hike-fails-lift-132042446.html",
+      "headline": "Fed Rate Hike Fails to Lift Bank Stocks as Market Reprices the Rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.229,
+      "severity": 0.607,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "yahoo-finance|2026-09-21|fed-rate-hike-fails-to-lift-bank-stocks-as-market-reprices-the-rally"
+    },
+    {
+      "id": "globe-and-mail-2026-09-21-market-factors-revenue-growth-for-this-sector-as-close-to-gu",
+      "published_at": "2026-09-21T16:24:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/investment-ideas/article-market-factors-revenue-growth-for-this-sector-as-close-to-guaranteed/",
+      "headline": "Market Factors: Revenue growth for this sector as close to guaranteed as there can be",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.271,
+      "severity": 0.418,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "globe-and-mail|2026-09-21|market-factors-revenue-growth-for-this-sector-as-close-to-guaranteed-as-there-ca"
+    },
+    {
+      "id": "motley-fool-2026-09-21-the-stock-market-is-flashing-a-rare-warning-signal-here-s-ho",
+      "published_at": "2026-09-21T17:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/21/stock-market-flashing-warning-signal-history-says/",
+      "headline": "The Stock Market Is Flashing a Rare Warning Signal. Here's How History Says Investors Should Prepare.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.3,
+      "severity": 0.425,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "motley-fool|2026-09-21|the-stock-market-is-flashing-a-rare-warning-signal-here-s-how-history-says-inves"
+    },
+    {
+      "id": "motley-fool-2026-09-21-inflation-the-iran-war-a-hawkish-fed-soaring-bond-yields-and",
+      "published_at": "2026-09-21T21:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/21/inflation-the-iran-war-soaring-bond-yields-and-ai/?source=iedfolrf0000001",
+      "headline": "Inflation. The Iran War. A Hawkish Fed. Soaring Bond Yields. And Concerns About Artificial Intelligence. The Stock Market Faces Many Hurdles, But Only 1 Metric Truly Matters Right Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.095,
+      "severity": 0.574,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "motley-fool|2026-09-21|inflation-the-iran-war-a-hawkish-fed-soaring-bond-yields-and-concerns-about-arti"
+    },
+    {
+      "id": "seeking-alpha-2026-09-21-gold-snaps-three-session-win-streak-as-dollar-rises-oil-pric",
+      "published_at": "2026-09-21T21:30:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4645199-gold-snaps-three-session-win-streak-as-dollar-rises-oil-prices-fall",
+      "headline": "Gold snaps three-session win streak as dollar rises, oil prices fall (GLD:NYSEARCA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.081,
+      "severity": 0.47,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:15:31Z",
+      "dedup_key": "seeking-alpha|2026-09-21|gold-snaps-three-session-win-streak-as-dollar-rises-oil-prices-fall-gld-nysearca"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:58:09Z",
+    "collection_window_start": "2025-12-31T00:00:00Z",
+    "collection_window_end": "2025-12-31T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 104 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cointelegraph-2025-12-31-us-fed-rate-cuts-will-be-critical-for-crypto-in-2026-analyst",
+      "published_at": "2025-12-31T00:21:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/2026-fed-cuts-key-catalyst-retail-return-to-crypto",
+      "headline": "US Fed Rate Cuts Will Be Critical For Crypto In 2026: Analyst",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.18,
+      "severity": 0.595,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "cointelegraph|2025-12-31|us-fed-rate-cuts-will-be-critical-for-crypto-in-2026-analyst"
+    },
+    {
+      "id": "japan-times-2025-12-31-fed-minutes-show-most-officials-expect-additional-rate-cuts",
+      "published_at": "2025-12-31T00:47:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2025/12/31/economy/fed-minutes-rate-cuts-inflation/",
+      "headline": "Fed minutes show most officials expect additional rate cuts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.043,
+      "severity": 0.561,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "japan-times|2025-12-31|fed-minutes-show-most-officials-expect-additional-rate-cuts"
+    },
+    {
+      "id": "cointelegraph-2025-12-31-federal-reserve-2026-rate-cuts-and-crypto-market-impact",
+      "published_at": "2025-12-31T01:44:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/fed-divided-2026-outlook-means-bitcoin-and-crypto",
+      "headline": "Federal Reserve 2026 Rate Cuts and Crypto Market Impact",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.587,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "cointelegraph|2025-12-31|federal-reserve-2026-rate-cuts-and-crypto-market-impact"
+    },
+    {
+      "id": "cointelegraph-2025-12-31-crypto-lags-gold-and-stocks-but-2026-may-spark-catch-up-rall",
+      "published_at": "2025-12-31T02:09:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/crypto-lagging-gold-stocks-2026-catch-up-rally",
+      "headline": "Crypto Lags Gold and Stocks, but 2026 May Spark Catch-Up Rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.23,
+      "severity": 0.507,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "cointelegraph|2025-12-31|crypto-lags-gold-and-stocks-but-2026-may-spark-catch-up-rally"
+    },
+    {
+      "id": "benzinga-2025-12-31-bitcoin-ethereum-xrp-dogecoin-gain-as-2026-looms-analyst-exp",
+      "published_at": "2025-12-31T02:10:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/25/12/49642337/bitcoin-ethereum-xrp-dogecoin-gain-as-2026-looms-analyst-expects-nice-little-surprise-on-ne",
+      "headline": "Bitcoin, Ethereum, XRP, Dogecoin Gain As 2026 Looms: Analyst Expects 'Nice Little Surprise' On New Year's Day If BTC Does This - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.137,
+      "severity": 0.484,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "benzinga|2025-12-31|bitcoin-ethereum-xrp-dogecoin-gain-as-2026-looms-analyst-expects-nice-little-sur"
+    },
+    {
+      "id": "yahoo-finance-2025-12-31-asia-markets-mixed-in-final-day-of-2025-trading",
+      "published_at": "2025-12-31T03:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asia-markets-mixed-final-day-031330453.html",
+      "headline": "Asia markets mixed in final day of 2025 trading",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.023,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "yahoo-finance|2025-12-31|asia-markets-mixed-in-final-day-of-2025-trading"
+    },
+    {
+      "id": "business-insider-2025-12-31-oil-slumps-toward-worst-year-since-the-pandemic-pressuring-r",
+      "published_at": "2025-12-31T05:04:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/russia-economy-oil-price-worst-year-since-pandemic-2026-outlook-2025-12",
+      "headline": "Oil Slumps Toward Worst Year Since the Pandemic, Pressuring Russia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.266,
+      "severity": 0.416,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "business-insider|2025-12-31|oil-slumps-toward-worst-year-since-the-pandemic-pressuring-russia"
+    },
+    {
+      "id": "cnbc-2025-12-31-global-stocks-powered-through-2025-but-the-real-test-may-com",
+      "published_at": "2025-12-31T05:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/31/global-stock-markets-2025-best-worst-performers-asia-europe-us-americas.html",
+      "headline": "Global stocks powered through 2025, but the real test may come in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.125,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "cnbc|2025-12-31|global-stocks-powered-through-2025-but-the-real-test-may-come-in-2026"
+    },
+    {
+      "id": "mint-2025-12-31-mint-explainer-will-india-s-growth-momentum-hold-in-2026",
+      "published_at": "2025-12-31T09:03:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/indian-economy-growth-momentum-outlook-2026-11767168181100.html",
+      "headline": "Mint Explainer | Will India's growth momentum hold in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.233,
+      "severity": 0.408,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "mint|2025-12-31|mint-explainer-will-india-s-growth-momentum-hold-in-2026"
+    },
+    {
+      "id": "yahoo-finance-2025-12-31-fed-survey-sees-about-220-billion-in-bill-buying-over-12-mon",
+      "published_at": "2025-12-31T11:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/fed-survey-sees-220-billion-205743721.html",
+      "headline": "Fed Survey Sees About $220 Billion in Bill Buying Over 12 Months",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.046,
+      "severity": 0.561,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "yahoo-finance|2025-12-31|fed-survey-sees-about-220-billion-in-bill-buying-over-12-months"
+    },
+    {
+      "id": "benzinga-2025-12-31-bitcoin-to-bottom-out-at-55-000-before-350-000-surge-analyst",
+      "published_at": "2025-12-31T12:31:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/25/12/49645676/bitcoin-to-bottom-out-at-55000-before-350000-surge-analysts-have-this-to-say-on-btcs-2026-p",
+      "headline": "Bitcoin To Bottom Out At $55,000 Before $350,000 Surge? Analysts Have This To Say On BTC's 2026 Prospects",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.22,
+      "severity": 0.505,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "benzinga|2025-12-31|bitcoin-to-bottom-out-at-55-000-before-350-000-surge-analysts-have-this-to-say-o"
+    },
+    {
+      "id": "yahoo-finance-2025-12-31-intuit-intu-slipped-as-the-outlook-and-guidance-fell-short-o",
+      "published_at": "2025-12-31T13:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/intuit-intu-slipped-outlook-guidance-131544889.html",
+      "headline": "Intuit (INTU) Slipped as the Outlook and Guidance Fell Short of Expectations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "yahoo-finance|2025-12-31|intuit-intu-slipped-as-the-outlook-and-guidance-fell-short-of-expectations"
+    },
+    {
+      "id": "fortune-2025-12-31-the-world-is-awash-in-wealth-but-starved-for-productivity-an",
+      "published_at": "2025-12-31T14:30:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2025/12/31/ai-productivity-mckinsey-global-institute-outlook-forecast-2026/",
+      "headline": "The world is awash in wealth but starved for productivity—and that imbalance is distorting growth, debt, and opportunity. We need AI to come through",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.217,
+      "severity": 0.404,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "fortune|2025-12-31|the-world-is-awash-in-wealth-but-starved-for-productivity-and-that-imbalance-is"
+    },
+    {
+      "id": "yahoo-finance-2025-12-31-analyst-eyes-calm-before-storm-as-gold-and-silver-hit-record",
+      "published_at": "2025-12-31T17:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/analyst-eyes-calm-storm-gold-172920616.html",
+      "headline": "Analyst eyes 'calm before storm' as gold and silver hit record highs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.013,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "yahoo-finance|2025-12-31|analyst-eyes-calm-before-storm-as-gold-and-silver-hit-record-highs"
+    },
+    {
+      "id": "globe-and-mail-2025-12-31-dire-year-for-u-s-dollar-has-little-light-at-end-of-tunnel-i",
+      "published_at": "2025-12-31T19:16:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-dire-year-for-us-dollar-has-little-light-at-end-of-tunnel-in-2026-2/",
+      "headline": "Dire year for U.S. dollar has little light at end of tunnel in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:58:09Z",
+      "dedup_key": "globe-and-mail|2025-12-31|dire-year-for-u-s-dollar-has-little-light-at-end-of-tunnel-in-2026"
+    }
+  ]
+}

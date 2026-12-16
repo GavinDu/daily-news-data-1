@@ -1,0 +1,287 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:13:54Z",
+    "collection_window_start": "2026-09-15T00:00:00Z",
+    "collection_window_end": "2026-09-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 108 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-09-15-uk-jobs-market-stays-soft-before-boe-rate-call",
+      "published_at": "2026-09-15T07:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/uk-wages-grow-3-5-060544048.html",
+      "headline": "UK jobs market stays soft before BoE rate call",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.158,
+      "severity": 0.389,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "yahoo-finance|2026-09-15|uk-jobs-market-stays-soft-before-boe-rate-call"
+    },
+    {
+      "id": "yahoo-finance-2026-09-15-stocks-drop-oil-climbs-and-treasury-yields-hit-19-year-high",
+      "published_at": "2026-09-15T07:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/articles/most-markets-drop-oil-extends-025204412.html",
+      "headline": "Stocks drop, oil climbs and Treasury yields hit 19-year high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.522,
+      "severity": 0.681,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "yahoo-finance|2026-09-15|stocks-drop-oil-climbs-and-treasury-yields-hit-19-year-high"
+    },
+    {
+      "id": "globe-and-mail-2026-09-15-premarket-wall-st-futures-slip-as-rising-oil-treasury-yields",
+      "published_at": "2026-09-15T08:49:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-slide-on-energy-shock-concerns-global-yields/",
+      "headline": "Premarket: Wall St futures slip as rising oil, Treasury yields compound AI anxiety",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.1,
+      "severity": 0.575,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "globe-and-mail|2026-09-15|premarket-wall-st-futures-slip-as-rising-oil-treasury-yields-compound-ai-anxiety"
+    },
+    {
+      "id": "globe-and-mail-2026-09-15-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-09-15T09:09:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1561/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.134,
+      "severity": 0.383,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "globe-and-mail|2026-09-15|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "cnbc-2026-09-15-the-best-credit-counseling-services-of-september-2026",
+      "published_at": "2026-09-15T12:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/best-credit-counseling-services/",
+      "headline": "The Best Credit Counseling Services of September 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.009,
+      "severity": 0.352,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "cnbc|2026-09-15|the-best-credit-counseling-services-of-september-2026"
+    },
+    {
+      "id": "cnbc-2026-09-15-santoli-the-youthful-phase-of-ai-is-over-what-it-means-for-i",
+      "published_at": "2026-09-15T12:28:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/15/santoli-the-youthful-phase-of-ai-is-over-what-it-means-for-investors.html",
+      "headline": "Santoli: The youthful phase of AI is over. What it means for investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.071,
+      "severity": 0.368,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "cnbc|2026-09-15|santoli-the-youthful-phase-of-ai-is-over-what-it-means-for-investors"
+    },
+    {
+      "id": "motley-fool-2026-09-15-the-fed-is-expected-to-raise-interest-rates-wednesday-should",
+      "published_at": "2026-09-15T13:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/15/fed-raise-interest-rates-should-you-buy-sp-500/",
+      "headline": "The Fed Is Expected to Raise Interest Rates Wednesday. Should You Buy the S&P 500 Before It Does?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.026,
+      "severity": 0.656,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "motley-fool|2026-09-15|the-fed-is-expected-to-raise-interest-rates-wednesday-should-you-buy-the-s-p-500"
+    },
+    {
+      "id": "motley-fool-2026-09-15-insider-dumps-90-000-shares-of-energy-stock-valued-at-1-5-mi",
+      "published_at": "2026-09-15T14:20:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/09/15/insider-dumps-90-000-shares-of-energy-stock-valued-at-usd1-5-million/",
+      "headline": "Insider Dumps 90,000 Shares of Energy Stock, Valued at $1.5 Million",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.031,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "motley-fool|2026-09-15|insider-dumps-90-000-shares-of-energy-stock-valued-at-1-5-million"
+    },
+    {
+      "id": "morningstar-2026-09-15-dow-jones-top-markets-headlines-at-11-am-et-an-ai-bubble-is-",
+      "published_at": "2026-09-15T15:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609154638/dow-jones-top-markets-headlines-at-11-am-et-an-ai-bubble-is-no-longer-wall-streets-biggest-fear-this-stock-market-risk-just-took-its-place-global",
+      "headline": "Dow Jones Top Markets Headlines at 11 AM ET: An AI bubble is no longer Wall Street's biggest fear. This stock-market risk just took its place. | Global ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.644,
+      "severity": 0.611,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "morningstar|2026-09-15|dow-jones-top-markets-headlines-at-11-am-et-an-ai-bubble-is-no-longer-wall-stree"
+    },
+    {
+      "id": "morningstar-2026-09-15-dow-jones-top-energy-headlines-at-11-am-et-oil-prices-rise-a",
+      "published_at": "2026-09-15T15:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609154640/dow-jones-top-energy-headlines-at-11-am-et-oil-prices-rise-as-middle-east-supply-concerns-persist-us",
+      "headline": "Dow Jones Top Energy Headlines at 11 AM ET: Oil Prices Rise as Middle East Supply Concerns Persist | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.198,
+      "severity": 0.499,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "morningstar|2026-09-15|dow-jones-top-energy-headlines-at-11-am-et-oil-prices-rise-as-middle-east-supply"
+    },
+    {
+      "id": "morningstar-2026-09-15-how-many-rate-hikes-are-on-tap-wall-street-hopes-to-connect-",
+      "published_at": "2026-09-15T15:17:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026091571/how-many-rate-hikes-are-on-tap-wall-street-hopes-to-connect-the-feds-dots",
+      "headline": "How many rate hikes are on tap? Wall Street hopes to connect the Fed's dots.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.06,
+      "severity": 0.565,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "morningstar|2026-09-15|how-many-rate-hikes-are-on-tap-wall-street-hopes-to-connect-the-fed-s-dots"
+    },
+    {
+      "id": "globe-and-mail-2026-09-15-bessent-blames-global-issues-for-rising-u-s-bond-yields-ackn",
+      "published_at": "2026-09-15T17:21:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-scott-bessent-us-bond-yields-global-issues-deficit/",
+      "headline": "Bessent blames global issues for rising U.S. bond yields, acknowledges need to curb deficit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.017,
+      "severity": 0.354,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "globe-and-mail|2026-09-15|bessent-blames-global-issues-for-rising-u-s-bond-yields-acknowledges-need-to-cur"
+    },
+    {
+      "id": "yahoo-finance-2026-09-15-bitcoin-crypto-stocks-slip-ahead-of-clarity-act-fed-decision",
+      "published_at": "2026-09-15T17:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crypto-stocks-slip-ahead-172816102.html",
+      "headline": "Bitcoin, crypto stocks slip ahead of CLARITY Act, Fed decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.128,
+      "severity": 0.682,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "yahoo-finance|2026-09-15|bitcoin-crypto-stocks-slip-ahead-of-clarity-act-fed-decision"
+    },
+    {
+      "id": "yahoo-finance-2026-09-15-democrats-grill-scott-bessent-on-bond-yields-and-energy-cost",
+      "published_at": "2026-09-15T17:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/democrats-grill-scott-bessent-bond-172927876.html",
+      "headline": "Democrats grill Scott Bessent on bond yields and energy costs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.126,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "yahoo-finance|2026-09-15|democrats-grill-scott-bessent-on-bond-yields-and-energy-costs"
+    },
+    {
+      "id": "globe-and-mail-2026-09-15-bond-yields-are-rising-are-dividend-stocks-in-trouble",
+      "published_at": "2026-09-15T19:39:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-bond-yields-are-rising-are-dividend-stocks-in-trouble/",
+      "headline": "Bond yields are rising. Are dividend stocks in trouble?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.022,
+      "severity": 0.355,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:13:54Z",
+      "dedup_key": "globe-and-mail|2026-09-15|bond-yields-are-rising-are-dividend-stocks-in-trouble"
+    }
+  ]
+}

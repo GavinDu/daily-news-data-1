@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:44:52Z",
+    "collection_window_start": "2026-05-12T00:00:00Z",
+    "collection_window_end": "2026-05-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 230 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "nikkei-2026-05-12-bond-yields-jump-in-japan-and-south-korea-as-us-iran-talks-s",
+      "published_at": "2026-05-12T07:22:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/bond-yields-jump-in-japan-and-south-korea-as-us-iran-talks-snag",
+      "headline": "Bond yields jump in Japan and South Korea as US-Iran talks snag",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "nikkei|2026-05-12|bond-yields-jump-in-japan-and-south-korea-as-us-iran-talks-snag"
+    },
+    {
+      "id": "straits-times-2026-05-12-australia-tackles-property-tax-breaks-disappoints-on-budget-",
+      "published_at": "2026-05-12T10:30:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/australianz/australia-tackles-property-tax-breaks-disappoints-on-deficit",
+      "headline": "Australia tackles property tax breaks, disappoints on budget deficit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "straits-times|2026-05-12|australia-tackles-property-tax-breaks-disappoints-on-budget-deficit"
+    },
+    {
+      "id": "globe-and-mail-2026-05-12-u-s-consumer-inflation-seen-rising-further-in-april-amid-ira",
+      "published_at": "2026-05-12T11:17:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/economy/article-us-consumer-inflation-cpi-reading-april-2026-iran-war/",
+      "headline": "U.S. consumer inflation seen rising further in April amid Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "globe-and-mail|2026-05-12|u-s-consumer-inflation-seen-rising-further-in-april-amid-iran-war"
+    },
+    {
+      "id": "yahoo-finance-2026-05-12-forget-interest-rate-cuts-here-s-why-the-fed-may-actually-hi",
+      "published_at": "2026-05-12T13:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/forget-interest-rate-cuts-why-132240795.html",
+      "headline": "Forget Interest Rate Cuts. Here's Why the Fed May Actually Hike Rates No Matter Who's Chair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.086,
+      "severity": 0.572,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "yahoo-finance|2026-05-12|forget-interest-rate-cuts-here-s-why-the-fed-may-actually-hike-rates-no-matter-w"
+    },
+    {
+      "id": "yahoo-finance-2026-05-12-us-inflation-jumps-to-3-8-as-energy-costs-surge-from-iran-wa",
+      "published_at": "2026-05-12T13:36:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/us-inflation-hits-three-high-124423899.html",
+      "headline": "US inflation jumps to 3.8% as energy costs surge from Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.106,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "yahoo-finance|2026-05-12|us-inflation-jumps-to-3-8-as-energy-costs-surge-from-iran-war"
+    },
+    {
+      "id": "yahoo-finance-2026-05-12-stock-market-today-nasdaq-s-p-500-dow-fall-as-wall-street-we",
+      "published_at": "2026-05-12T13:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/live/stock-market-today-nasdaq-sp-500-dow-fall-as-wall-street-weighs-cpi-inflation-print-224350708.html",
+      "headline": "Stock market today: Nasdaq, S&P 500, Dow fall as Wall Street weighs CPI inflation print",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.377,
+      "severity": 0.744,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "yahoo-finance|2026-05-12|stock-market-today-nasdaq-s-p-500-dow-fall-as-wall-street-weighs-cpi-inflation-p"
+    },
+    {
+      "id": "motley-fool-2026-05-12-janus-jbi-q1-2026-earnings-call-transcript",
+      "published_at": "2026-05-12T14:55:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/janus-jbi-q1-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Janus (JBI) Q1 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.152,
+      "severity": 0.388,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "motley-fool|2026-05-12|janus-jbi-q1-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-05-12-sfl-sfl-q1-2026-earnings-call-transcript",
+      "published_at": "2026-05-12T14:55:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/sfl-sfl-q1-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Sfl (SFL) Q1 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.072,
+      "severity": 0.368,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "motley-fool|2026-05-12|sfl-sfl-q1-2026-earnings-call-transcript"
+    },
+    {
+      "id": "cnbc-2026-05-12-new-york-fed-credit-card-debt-stands-at-1-25-trillion",
+      "published_at": "2026-05-12T15:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/12/new-york-fed-credit-card-debt-stands-at-1point25-trillion.html",
+      "headline": "New York Fed: Credit card debt stands at $1.25 trillion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.141,
+      "severity": 0.585,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "cnbc|2026-05-12|new-york-fed-credit-card-debt-stands-at-1-25-trillion"
+    },
+    {
+      "id": "forbes-2026-05-12-housing-market-freeze-hits-spring-buying-season",
+      "published_at": "2026-05-12T15:04:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/daniellechemtob/2026/05/12/housing-market-freeze-hits-spring-buying-season/",
+      "headline": "Housing Market Freeze Hits Spring Buying Season",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "forbes|2026-05-12|housing-market-freeze-hits-spring-buying-season"
+    },
+    {
+      "id": "motley-fool-2026-05-12-malibu-boats-mbuu-q3-2026-earnings-transcript",
+      "published_at": "2026-05-12T15:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/12/malibu-boats-mbuu-q3-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Malibu Boats (MBUU) Q3 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.085,
+      "severity": 0.371,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "motley-fool|2026-05-12|malibu-boats-mbuu-q3-2026-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-05-12-agnc-investment-s-13-dividend-yield-looks-tempting-should-in",
+      "published_at": "2026-05-12T15:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/12/agnc-investments-13-dividend-yield-looks-tempting/?source=iedfolrf0000001",
+      "headline": "AGNC Investment's 13% Dividend Yield Looks Tempting. Should Income Investors Actually Trust It?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "motley-fool|2026-05-12|agnc-investment-s-13-dividend-yield-looks-tempting-should-income-investors-actua"
+    },
+    {
+      "id": "yahoo-finance-2026-05-12-hot-cpi-report-likely-to-put-fed-on-guard-for-longer-lasting",
+      "published_at": "2026-05-12T15:16:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/article/hot-cpi-report-likely-to-put-fed-on-guard-for-longer-lasting-inflation-meanwhile-rate-hike-odds-are-rising-141806600.html",
+      "headline": "Hot CPI report likely to put Fed on guard for longer-lasting inflation. Meanwhile, rate hike odds are rising.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.084,
+      "severity": 0.571,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "yahoo-finance|2026-05-12|hot-cpi-report-likely-to-put-fed-on-guard-for-longer-lasting-inflation-meanwhile"
+    },
+    {
+      "id": "forbes-2026-05-12-how-novo-nordisk-s-cfo-is-rebuilding-growth",
+      "published_at": "2026-05-12T16:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/cfo/2026/05/12/how-novo-nordisks-cfo-is-rebuilding-growth/",
+      "headline": "How Novo Nordisk's CFO Is Rebuilding Growth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.278,
+      "severity": 0.419,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "forbes|2026-05-12|how-novo-nordisk-s-cfo-is-rebuilding-growth"
+    },
+    {
+      "id": "al-jazeera-2026-05-12-kevin-warsh-confirmed-to-us-federal-reserve-board-in-close-s",
+      "published_at": "2026-05-12T18:13:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/5/12/kevin-warsh-confirmed-to-us-federal-reserve-board-in-close-senate-vote",
+      "headline": "Kevin Warsh confirmed to US Federal Reserve board in close Senate vote",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.091,
+      "severity": 0.573,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:52Z",
+      "dedup_key": "al-jazeera|2026-05-12|kevin-warsh-confirmed-to-us-federal-reserve-board-in-close-senate-vote"
+    }
+  ]
+}

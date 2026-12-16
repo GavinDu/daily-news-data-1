@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:09:26Z",
+    "collection_window_start": "2026-08-31T00:00:00Z",
+    "collection_window_end": "2026-08-31T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 139 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-08-31-dollar-near-two-week-high-as-warsh-boosts-rate-hike-bets-yen",
+      "published_at": "2026-08-31T01:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-near-two-week-high-013204099.html",
+      "headline": "Dollar near two-week high as Warsh boosts rate-hike bets; yen slips past 160",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.087,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "yahoo-finance|2026-08-31|dollar-near-two-week-high-as-warsh-boosts-rate-hike-bets-yen-slips-past-160"
+    },
+    {
+      "id": "morningstar-2026-08-31-oil-rises-as-mideast-conflict-resurgence-boosts-supply-disru",
+      "published_at": "2026-08-31T05:23:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260831238/oil-rises-as-mideast-conflict-resurgence-boosts-supply-disruption-concerns-update",
+      "headline": "Oil Rises as Mideast Conflict Resurgence Boosts Supply-Disruption Concerns — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "morningstar|2026-08-31|oil-rises-as-mideast-conflict-resurgence-boosts-supply-disruption-concerns-updat"
+    },
+    {
+      "id": "hindu-businessline-2026-08-31-indian-govt-bonds-drop-on-fed-rate-hike-bets-benchmark-trade",
+      "published_at": "2026-08-31T06:32:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/indian-govt-bonds-drop-on-fed-rate-hike-bets-benchmark-trades-at-discount/article71409760.ece",
+      "headline": "Indian govt bonds drop on Fed rate hike bets, benchmark trades at discount",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.301,
+      "severity": 0.625,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "hindu-businessline|2026-08-31|indian-govt-bonds-drop-on-fed-rate-hike-bets-benchmark-trades-at-discount"
+    },
+    {
+      "id": "globe-and-mail-2026-08-31-premarket-stocks-cautious-on-us-iran-escalation-bond-yields-",
+      "published_at": "2026-08-31T09:08:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-stocks-cautious-on-us-iran-escalation-bond-yields-hit-multi/",
+      "headline": "Premarket: Stocks cautious on US-Iran escalation, bond yields hit multi-year highs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.103,
+      "severity": 0.376,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "globe-and-mail|2026-08-31|premarket-stocks-cautious-on-us-iran-escalation-bond-yields-hit-multi-year-highs"
+    },
+    {
+      "id": "globe-and-mail-2026-08-31-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-08-31T09:11:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1551/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "globe-and-mail|2026-08-31|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "fortune-2026-08-31-the-fed-is-watching-ai-token-prices-here-s-why-cfos-should-t",
+      "published_at": "2026-08-31T12:05:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/31/fed-watching-ai-token-prices-cfo/",
+      "headline": "The Fed is watching AI token prices. Here's why CFOs should, too",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.089,
+      "severity": 0.572,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "fortune|2026-08-31|the-fed-is-watching-ai-token-prices-here-s-why-cfos-should-too"
+    },
+    {
+      "id": "hindu-businessline-2026-08-31-india-pe-vc-investments-rise-52-to-4-1-billion-in-july-the-h",
+      "published_at": "2026-08-31T12:19:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/indias-pevc-investments-rise-52-in-july-to-41-billion/article71410434.ece",
+      "headline": "India PE/VC investments rise 52% to $4.1 billion in July - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.331,
+      "severity": 0.433,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "hindu-businessline|2026-08-31|india-pe-vc-investments-rise-52-to-4-1-billion-in-july-the-hindubusinessline"
+    },
+    {
+      "id": "fortune-2026-08-31-current-price-of-ethereum-for-aug-31-2026",
+      "published_at": "2026-08-31T12:30:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-ethereum-08-31-2026/",
+      "headline": "Current price of Ethereum for Aug. 31, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.457,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "fortune|2026-08-31|current-price-of-ethereum-for-aug-31-2026"
+    },
+    {
+      "id": "motley-fool-2026-08-31-fed-chair-warsh-s-jackson-hole-debut-what-he-said-and-didn-t",
+      "published_at": "2026-08-31T13:37:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/31/fed-chair-warshs-jackson-hole-debut-what-he-said-a/",
+      "headline": "Fed Chair Warsh's Jackson Hole Debut: What He Said, and Didn't Say, About Rate Hikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.01,
+      "severity": 0.552,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "motley-fool|2026-08-31|fed-chair-warsh-s-jackson-hole-debut-what-he-said-and-didn-t-say-about-rate-hike"
+    },
+    {
+      "id": "yahoo-finance-2026-08-31-japan-s-2-year-yield-hits-31-year-high-why-the-yen-carry-tra",
+      "published_at": "2026-08-31T15:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/japans-2-yield-hits-31-151435381.html",
+      "headline": "Japan's 2-Year Yield Hits 31-Year High — Why the Yen Carry Trade Matters for Bitcoin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.171,
+      "severity": 0.493,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "yahoo-finance|2026-08-31|japan-s-2-year-yield-hits-31-year-high-why-the-yen-carry-trade-matters-for-bitco"
+    },
+    {
+      "id": "cnbc-2026-08-31-waiting-for-homebuying-to-get-more-affordable-what-to-expect",
+      "published_at": "2026-08-31T17:16:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/31/what-homebuyers-can-expect-in-2027.html",
+      "headline": "Waiting for homebuying to get more affordable? What to expect in 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "cnbc|2026-08-31|waiting-for-homebuying-to-get-more-affordable-what-to-expect-in-2027"
+    },
+    {
+      "id": "yahoo-finance-2026-08-31-fed-chairman-kevin-warsh-warned-about-inflation-but-that-s-n",
+      "published_at": "2026-08-31T17:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/fed-chairman-kevin-warsh-warned-about-inflation--but-thats-not-why-long-term-rates-are-surging-chart-of-the-day-173243232.html",
+      "headline": "Fed Chairman Kevin Warsh warned about inflation — but that's not why long-term rates are surging: Chart of the Day",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "yahoo-finance|2026-08-31|fed-chairman-kevin-warsh-warned-about-inflation-but-that-s-not-why-long-term-rat"
+    },
+    {
+      "id": "cnbc-2026-08-31-student-loan-repayment-plans-what-are-your-options-in-2026",
+      "published_at": "2026-08-31T19:28:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/student-loan-repayment-plans-options/",
+      "headline": "Student Loan Repayment Plans: What Are Your Options in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.103,
+      "severity": 0.376,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "cnbc|2026-08-31|student-loan-repayment-plans-what-are-your-options-in-2026"
+    },
+    {
+      "id": "cnbc-2026-08-31-markets-see-warsh-endorsing-a-rate-hike-in-september-not-eve",
+      "published_at": "2026-08-31T19:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/31/markets-see-warsh-endorsing-a-rate-hike-in-september-not-everyone-is-convinced.html",
+      "headline": "Markets see Warsh endorsing a rate hike in September. Not everyone is convinced",
+      "summary": "the key takeaway is that Warsh has raised the bar for standing pat by arguing that the Fed should focus on trends rather than 'isolated data point and that underlying inflation hasn't 'meaningfully improved",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.091,
+      "severity": 0.373,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "cnbc|2026-08-31|markets-see-warsh-endorsing-a-rate-hike-in-september-not-everyone-is-convinced"
+    },
+    {
+      "id": "yahoo-finance-2026-08-31-fed-chair-kevin-warsh-names-3-questions-the-central-bank-wil",
+      "published_at": "2026-08-31T21:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-chair-kevin-warsh-names-213000004.html",
+      "headline": "Fed Chair Kevin Warsh names 3 questions the central bank will track as the $700B AI buildout reshapes the economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.039,
+      "severity": 0.56,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:26Z",
+      "dedup_key": "yahoo-finance|2026-08-31|fed-chair-kevin-warsh-names-3-questions-the-central-bank-will-track-as-the-700b"
+    }
+  ]
+}

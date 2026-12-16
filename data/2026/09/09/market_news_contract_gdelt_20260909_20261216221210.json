@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:12:10Z",
+    "collection_window_start": "2026-09-09T00:00:00Z",
+    "collection_window_end": "2026-09-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 99 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-09-09-a-blowout-jobs-report-has-wharton-s-jeremy-siegel-saying-onl",
+      "published_at": "2026-09-09T01:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/blowout-jobs-report-wharton-jeremy-012403225.html",
+      "headline": "A Blowout Jobs Report Has Wharton's Jeremy Siegel Saying Only the Midterms Are Stopping a Rate Hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.05,
+      "severity": 0.562,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "yahoo-finance|2026-09-09|a-blowout-jobs-report-has-wharton-s-jeremy-siegel-saying-only-the-midterms-are-s"
+    },
+    {
+      "id": "morningstar-2026-09-09-how-to-create-a-forever-paycheck-without-paying-for-an-annui",
+      "published_at": "2026-09-09T02:20:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260908436/how-to-create-a-forever-paycheck-without-paying-for-an-annuity",
+      "headline": "How to create a 'forever paycheck' without paying for an annuity",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.048,
+      "severity": 0.362,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "morningstar|2026-09-09|how-to-create-a-forever-paycheck-without-paying-for-an-annuity"
+    },
+    {
+      "id": "morningstar-2026-09-09-dow-jones-top-markets-headlines-at-11-pm-et-oil-near-100-thr",
+      "published_at": "2026-09-09T03:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026090810059/dow-jones-top-markets-headlines-at-11-pm-et-oil-near-100-threatens-us-stocks-stellar-run-us",
+      "headline": "Dow Jones Top Markets Headlines at 11 PM ET: Oil Near $100 Threatens U.S. Stocks' Stellar Run | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.225,
+      "severity": 0.506,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "morningstar|2026-09-09|dow-jones-top-markets-headlines-at-11-pm-et-oil-near-100-threatens-u-s-stocks-st"
+    },
+    {
+      "id": "hindu-businessline-2026-09-09-indian-bonds-dip-on-oil-pain-ample-cash-curbs-sales-the-hind",
+      "published_at": "2026-09-09T06:46:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/indian-bonds-dip-on-oil-pain-ample-cash-curbs-sales/article71445898.ece",
+      "headline": "Indian bonds dip on oil pain; ample cash curbs sales - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.151,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "hindu-businessline|2026-09-09|indian-bonds-dip-on-oil-pain-ample-cash-curbs-sales-the-hindubusinessline"
+    },
+    {
+      "id": "yahoo-finance-2026-09-09-crude-pushes-towards-100-on-mideast-flare-up-fanning-inflati",
+      "published_at": "2026-09-09T07:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/crude-pushes-towards-100-mideast-025121589.html",
+      "headline": "Crude pushes towards $100 on Mideast flare-up, fanning inflation fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.279,
+      "severity": 0.42,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "yahoo-finance|2026-09-09|crude-pushes-towards-100-on-mideast-flare-up-fanning-inflation-fears"
+    },
+    {
+      "id": "globe-and-mail-2026-09-09-trade-war-creates-boom-for-lobbying-firms-with-access-to-tru",
+      "published_at": "2026-09-09T09:15:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-trade-war-creates-boom-for-lobbying-firms-with-access-to-trump/",
+      "headline": "Trade war creates boom for lobbying firms with access to Trump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "globe-and-mail|2026-09-09|trade-war-creates-boom-for-lobbying-firms-with-access-to-trump"
+    },
+    {
+      "id": "motley-fool-2026-09-09-market-volatility-is-picking-up-here-s-the-etf-that-history-",
+      "published_at": "2026-09-09T10:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/09/market-volatility-is-picking-up-heres-the-etf-that/",
+      "headline": "Market Volatility Is Picking Up. Here's the ETF That History Says Has Always Rewarded Patient Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "motley-fool|2026-09-09|market-volatility-is-picking-up-here-s-the-etf-that-history-says-has-always-rewa"
+    },
+    {
+      "id": "motley-fool-2026-09-09-if-a-stock-market-crash-is-coming-history-says-this-is-the-s",
+      "published_at": "2026-09-09T12:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/09/if-stock-market-crash-coming-history-smart-move/",
+      "headline": "If a Stock Market Crash Is Coming, History Says This Is the Smartest Move to Make",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.335,
+      "severity": 0.434,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "motley-fool|2026-09-09|if-a-stock-market-crash-is-coming-history-says-this-is-the-smartest-move-to-make"
+    },
+    {
+      "id": "yahoo-finance-2026-09-09-south-africa-s-gdp-shrank-in-q2-2026",
+      "published_at": "2026-09-09T13:02:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/south-africa-gdp-shrank-q2-130245418.html",
+      "headline": "South Africa's GDP shrank in Q2 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.378,
+      "severity": 0.645,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "yahoo-finance|2026-09-09|south-africa-s-gdp-shrank-in-q2-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-09-09-brent-oil-tops-100-as-middle-east-conflict-intensifies-stoki",
+      "published_at": "2026-09-09T13:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/brent-oil-tops-100-middle-133121562.html",
+      "headline": "Brent oil tops $100 as Middle East conflict intensifies, stoking supply fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.211,
+      "severity": 0.403,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "yahoo-finance|2026-09-09|brent-oil-tops-100-as-middle-east-conflict-intensifies-stoking-supply-fears"
+    },
+    {
+      "id": "cnbc-2026-09-09-treasury-department-to-buy-back-up-to-6-billion-in-longer-te",
+      "published_at": "2026-09-09T15:03:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/09/treasury-department-to-buy-back-6-billion-in-longer-term-debt-triple-the-normal-level.html",
+      "headline": "Treasury Department to buy back up to $6 billion in longer-term debt, triple the normal level",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "cnbc|2026-09-09|treasury-department-to-buy-back-up-to-6-billion-in-longer-term-debt-triple-the-n"
+    },
+    {
+      "id": "cbc-2026-09-09-unhinged-for-canada-to-call-dispute-with-u-s-a-trade-war-say",
+      "published_at": "2026-09-09T16:04:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/trump-tariffs-canada-unhinged-us-trade-jamieson-greer-9.7337101",
+      "headline": "'Unhinged' for Canada to call dispute with U.S. a trade war, says Trump's tariff chief",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.302,
+      "severity": 0.425,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "cbc|2026-09-09|unhinged-for-canada-to-call-dispute-with-u-s-a-trade-war-says-trump-s-tariff-chi"
+    },
+    {
+      "id": "motley-fool-2026-09-09-netapp-ntap-q1-2027-earnings-call-transcript",
+      "published_at": "2026-09-09T21:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/09/09/netapp-ntap-q1-2027-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "NetApp (NTAP) Q1 2027 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.153,
+      "severity": 0.388,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "motley-fool|2026-09-09|netapp-ntap-q1-2027-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-09-09-broadcom-avgo-q3-2026-earnings-call-transcript",
+      "published_at": "2026-09-09T21:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/09/09/broadcom-avgo-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Broadcom (AVGO) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AVGO"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.068,
+      "severity": 0.467,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "motley-fool|2026-09-09|broadcom-avgo-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "cbc-2026-09-09-canadian-pump-prices-creep-higher-as-middle-east-fighting-es",
+      "published_at": "2026-09-09T21:21:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/canada-oil-prices-us-israel-iran-war-9.7337743",
+      "headline": "Canadian pump prices creep higher as Middle East fighting escalates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:12:10Z",
+      "dedup_key": "cbc|2026-09-09|canadian-pump-prices-creep-higher-as-middle-east-fighting-escalates"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:11:18Z",
+    "collection_window_start": "2026-09-07T00:00:00Z",
+    "collection_window_end": "2026-09-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 102 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-09-07-oil-rises-as-escalating-u-s-iran-conflict-stokes-supply-disr",
+      "published_at": "2026-09-07T01:26:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260906578/oil-rises-as-escalating-us-iran-conflict-stokes-supply-disruption-fears",
+      "headline": "Oil Rises as Escalating U.S.-Iran Conflict Stokes Supply Disruption Fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.116,
+      "severity": 0.379,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "morningstar|2026-09-07|oil-rises-as-escalating-u-s-iran-conflict-stokes-supply-disruption-fears"
+    },
+    {
+      "id": "morningstar-2026-09-07-australian-job-demand-rise-points-to-resilience-in-economy",
+      "published_at": "2026-09-07T02:19:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260906631/australian-job-demand-rise-points-to-resilience-in-economy",
+      "headline": "Australian Job Demand Rise Points to Resilience in Economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.27,
+      "severity": 0.417,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "morningstar|2026-09-07|australian-job-demand-rise-points-to-resilience-in-economy"
+    },
+    {
+      "id": "morningstar-2026-09-07-beijing-to-inject-billions-into-banks-insurers-to-boost-grow",
+      "published_at": "2026-09-07T02:24:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260906637/beijing-to-inject-billions-into-banks-insurers-to-boost-growth",
+      "headline": "Beijing to Inject Billions Into Banks, Insurers to Boost Growth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.445,
+      "severity": 0.461,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "morningstar|2026-09-07|beijing-to-inject-billions-into-banks-insurers-to-boost-growth"
+    },
+    {
+      "id": "morningstar-2026-09-07-dow-jones-top-markets-headlines-at-11-pm-et-oil-rises-as-esc",
+      "published_at": "2026-09-07T03:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260906681/dow-jones-top-markets-headlines-at-11-pm-et-oil-rises-as-escalating-us-iran-conflict-stokes-supply-disruption-fears-opec",
+      "headline": "Dow Jones Top Markets Headlines at 11 PM ET: Oil Rises as Escalating U.S.-Iran Conflict Stokes Supply Disruption Fears | OPEC, ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.127,
+      "severity": 0.682,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "morningstar|2026-09-07|dow-jones-top-markets-headlines-at-11-pm-et-oil-rises-as-escalating-u-s-iran-con"
+    },
+    {
+      "id": "hindu-businessline-2026-09-07-gold-eases-as-robust-us-payrolls-boost-rate-hike-bets-inflat",
+      "published_at": "2026-09-07T03:21:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-eases-as-robust-us-payrolls-boost-rate-hike-bets-inflation-data-in-focus/article71437324.ece",
+      "headline": "Gold eases as robust US payrolls boost rate-hike bets; inflation data in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.039,
+      "severity": 0.66,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "hindu-businessline|2026-09-07|gold-eases-as-robust-us-payrolls-boost-rate-hike-bets-inflation-data-in-focus"
+    },
+    {
+      "id": "hindu-businessline-2026-09-07-bitcoin-drops-below-80-000-as-us-jobs-data-spurs-fed-hike-be",
+      "published_at": "2026-09-07T03:29:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/cryptocurrency/bitcoin-drops-below-80000-as-us-jobs-data-spurs-fed-hike-bets/article71437341.ece",
+      "headline": "Bitcoin drops below $80,000 as US jobs data spurs Fed-hike bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.09,
+      "severity": 0.672,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "hindu-businessline|2026-09-07|bitcoin-drops-below-80-000-as-us-jobs-data-spurs-fed-hike-bets"
+    },
+    {
+      "id": "yahoo-finance-2026-09-07-sba-communications-sbac-wins-investment-grade-while-profits-",
+      "published_at": "2026-09-07T05:51:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/sba-communications-sbac-wins-investment-055132448.html",
+      "headline": "SBA Communications (SBAC) Wins Investment Grade While Profits Slide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.232,
+      "severity": 0.408,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "yahoo-finance|2026-09-07|sba-communications-sbac-wins-investment-grade-while-profits-slide"
+    },
+    {
+      "id": "yahoo-finance-2026-09-07-lamar-advertising-lamr-grows-revenue-and-raises-full-year-gu",
+      "published_at": "2026-09-07T06:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/lamar-advertising-lamr-grows-revenue-061700887.html",
+      "headline": "Lamar Advertising (LAMR) Grows Revenue And Raises Full Year Guidance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "yahoo-finance|2026-09-07|lamar-advertising-lamr-grows-revenue-and-raises-full-year-guidance"
+    },
+    {
+      "id": "fortune-2026-09-07-40-trillion-u-s-national-debt-just-got-uglier-as-interest-pa",
+      "published_at": "2026-09-07T07:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/09/07/us-national-debt-interest-1-trillion-1991-bond-yields-scott-bessent/",
+      "headline": "$40 trillion U.S. national debt just got uglier as interest payments rise to $1.25 trillion a year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "fortune|2026-09-07|40-trillion-u-s-national-debt-just-got-uglier-as-interest-payments-rise-to-1-25"
+    },
+    {
+      "id": "motley-fool-2026-09-07-there-are-only-a-handful-of-s-p-500-stocks-that-yield-over-5",
+      "published_at": "2026-09-07T08:50:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/07/there-are-only-a-handful-of-sp-500-stocks-that-yie/",
+      "headline": "There Are Only a Handful of S&P 500 Stocks That Yield Over 5%. Here's My Top Pick to Buy in September.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.016,
+      "severity": 0.454,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "motley-fool|2026-09-07|there-are-only-a-handful-of-s-p-500-stocks-that-yield-over-5-here-s-my-top-pick"
+    },
+    {
+      "id": "yahoo-finance-2026-09-07-social-security-s-2027-cola-forecast-just-got-smaller-but-th",
+      "published_at": "2026-09-07T09:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/social-security-2027-cola-forecast-093202529.html",
+      "headline": "Social Security's 2027 COLA Forecast Just Got Smaller. But There Is Good News for Retirees.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.035,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "yahoo-finance|2026-09-07|social-security-s-2027-cola-forecast-just-got-smaller-but-there-is-good-news-for"
+    },
+    {
+      "id": "fortune-2026-09-07-top-high-yield-savings-rates-sept-7-2026-up-to-4-50-apy",
+      "published_at": "2026-09-07T10:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/best-savings-account-rates-9-7-2026/",
+      "headline": "Top high-yield savings rates Sept. 7, 2026: Up to 4.50% APY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.343,
+      "severity": 0.436,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "fortune|2026-09-07|top-high-yield-savings-rates-sept-7-2026-up-to-4-50-apy"
+    },
+    {
+      "id": "fortune-2026-09-07-white-house-ups-pressure-on-kevin-warsh-s-fed-as-wall-street",
+      "published_at": "2026-09-07T11:17:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/09/07/wall-street-hike-expectations-kevin-warsh-fed-trump/",
+      "headline": "White House ups pressure on Kevin Warsh's Fed as Wall Street expects hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.039,
+      "severity": 0.56,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "fortune|2026-09-07|white-house-ups-pressure-on-kevin-warsh-s-fed-as-wall-street-expects-hike"
+    },
+    {
+      "id": "yahoo-finance-2026-09-07-in-a-stalled-exit-market-sponsors-are-consolidating-their-wa",
+      "published_at": "2026-09-07T11:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/small-business/articles/stalled-exit-market-sponsors-consolidating-112415745.html",
+      "headline": "In a stalled exit market, sponsors are consolidating their way out",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.014,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "yahoo-finance|2026-09-07|in-a-stalled-exit-market-sponsors-are-consolidating-their-way-out"
+    },
+    {
+      "id": "cnbc-2026-09-07-oil-prices-rise-to-6-week-high-after-iran-and-u-s-trade-blow",
+      "published_at": "2026-09-07T14:52:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/07/oil-prices-rise-to-6-week-high-after-iran-and-us-trade-blows-saudi-aramco-facilities-reportedly-hit.html",
+      "headline": "Oil prices rise to 6-week high after Iran and U.S. trade blows, Saudi Aramco facilities reportedly hit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.083,
+      "severity": 0.471,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:11:18Z",
+      "dedup_key": "cnbc|2026-09-07|oil-prices-rise-to-6-week-high-after-iran-and-u-s-trade-blows-saudi-aramco-facil"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:23:38Z",
+    "collection_window_start": "2026-10-16T00:00:00Z",
+    "collection_window_end": "2026-10-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 91 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-10-16-fresh-debt-sale-set-to-rattle-indian-bonds-as-rate-hike-jitt",
+      "published_at": "2026-10-16T04:02:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/fresh-debt-sale-set-to-rattle-indian-bonds-as-rate-hike-jitters-persist/article71591026.ece",
+      "headline": "Fresh debt sale set to rattle Indian bonds as rate-hike jitters persist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "hindu-businessline|2026-10-16|fresh-debt-sale-set-to-rattle-indian-bonds-as-rate-hike-jitters-persist"
+    },
+    {
+      "id": "hindu-businessline-2026-10-16-gold-gains-on-softer-dollar-but-heads-for-weekly-fall-the-hi",
+      "published_at": "2026-10-16T05:18:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-gains-on-softer-dollar-but-heads-for-weekly-fall/article71591186.ece",
+      "headline": "Gold gains on softer dollar, but heads for weekly fall - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.512,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "hindu-businessline|2026-10-16|gold-gains-on-softer-dollar-but-heads-for-weekly-fall-the-hindubusinessline"
+    },
+    {
+      "id": "fortune-2026-10-16-current-refi-mortgage-rates-report-for-oct-16-2026",
+      "published_at": "2026-10-16T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-10-16-2026/",
+      "headline": "Current refi mortgage rates report for Oct. 16, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "fortune|2026-10-16|current-refi-mortgage-rates-report-for-oct-16-2026"
+    },
+    {
+      "id": "fortune-2026-10-16-gen-z-founders-are-hiring-while-boomers-corporate-america-fr",
+      "published_at": "2026-10-16T07:02:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/16/gen-z-millennial-small-business-owners-hiring-boomers-low-hire-low-fire-job-market/",
+      "headline": "Gen Z founders are hiring while Boomers' corporate America freezes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.012,
+      "severity": 0.353,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "fortune|2026-10-16|gen-z-founders-are-hiring-while-boomers-corporate-america-freezes"
+    },
+    {
+      "id": "cbc-2026-10-16-crea-revises-down-2026-home-sales-forecast-again-as-septembe",
+      "published_at": "2026-10-16T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/business/crea-september-2026-forecast-downgrade-9.7382355",
+      "headline": "CREA revises down 2026 home sales forecast again as September transactions fall 7.7% over same month last year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.321,
+      "severity": 0.43,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "cbc|2026-10-16|crea-revises-down-2026-home-sales-forecast-again-as-september-transactions-fall"
+    },
+    {
+      "id": "coindesk-2026-10-16-federal-judge-rejects-joint-gemini-and-cftc-request-to-overt",
+      "published_at": "2026-10-16T09:36:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/10/16/u-s-judge-rejects-gemini-s-appeal-to-void-usd5-million-settlement-despite-cftc-backing",
+      "headline": "Federal judge rejects joint Gemini and CFTC request to overturn $5 million crypto settlement",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.284,
+      "severity": 0.621,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "coindesk|2026-10-16|federal-judge-rejects-joint-gemini-and-cftc-request-to-overturn-5-million-crypto"
+    },
+    {
+      "id": "coindesk-2026-10-16-live-updates-bitcoin-steady-near-82-000-after-fed-chair-wars",
+      "published_at": "2026-10-16T09:48:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/16/live-updates-bitcoin-back-above-usd82-000-zec-jumps-11-as-etf-outflows-continue",
+      "headline": "Live updates: Bitcoin steady near $82,000 after Fed Chair Warsh's comments",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.035,
+      "severity": 0.659,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "coindesk|2026-10-16|live-updates-bitcoin-steady-near-82-000-after-fed-chair-warsh-s-comments"
+    },
+    {
+      "id": "coindesk-2026-10-16-celestia-and-injective-lead-altcoin-gains-as-bitcoin-btc-pri",
+      "published_at": "2026-10-16T10:41:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans",
+      "headline": "Celestia and injective lead altcoin gains as bitcoin (BTC) price holds near $82,000",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.081,
+      "severity": 0.47,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "coindesk|2026-10-16|celestia-and-injective-lead-altcoin-gains-as-bitcoin-btc-price-holds-near-82-000"
+    },
+    {
+      "id": "coindesk-2026-10-16-traders-will-soon-have-u-s-binary-options-on-whether-coin-ho",
+      "published_at": "2026-10-16T11:15:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/10/16/traders-will-soon-be-able-to-bet-on-whether-coinbase-robinhood-and-marathon-will-hit-their-targets",
+      "headline": "Traders will soon have U.S. binary options on whether COIN, HOOD, MARA can hit their targets: Crypto Daily",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.099,
+      "severity": 0.375,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "coindesk|2026-10-16|traders-will-soon-have-u-s-binary-options-on-whether-coin-hood-mara-can-hit-thei"
+    },
+    {
+      "id": "globe-and-mail-2026-10-16-strategy-faces-msci-ouster-under-new-rules-billions-in-passi",
+      "published_at": "2026-10-16T14:31:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-strategy-faces-msci-ouster-under-new-rules-billions-in-passive/",
+      "headline": "Strategy faces MSCI ouster under new rules, billions in passive holdings at risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.298,
+      "severity": 0.424,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "globe-and-mail|2026-10-16|strategy-faces-msci-ouster-under-new-rules-billions-in-passive-holdings-at-risk"
+    },
+    {
+      "id": "motley-fool-2026-10-16-home-bancshares-homb-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-16T15:54:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/16/home-bancshares-homb-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Home BancShares (HOMB) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.108,
+      "severity": 0.377,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "motley-fool|2026-10-16|home-bancshares-homb-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-10-16-stock-market-midday-oct-16-tech-stocks-slide-as-investors-ro",
+      "published_at": "2026-10-16T16:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/10/16/stock-market-midday-oct-16-tech-stocks-slide-as-investors-rotate-into-defensive-sectors/?source=iedfolrf0000001",
+      "headline": "Stock Market Midday, Oct. 16: Tech Stocks Slide as Investors Rotate Into Defensive Sectors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.389,
+      "severity": 0.447,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "motley-fool|2026-10-16|stock-market-midday-oct-16-tech-stocks-slide-as-investors-rotate-into-defensive"
+    },
+    {
+      "id": "motley-fool-2026-10-16-m-t-bank-mtb-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-16T16:22:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/16/mt-bank-mtb-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "M&T Bank (MTB) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "motley-fool|2026-10-16|m-t-bank-mtb-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-10-16-regions-financial-rf-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-16T16:53:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/16/regions-financial-rf-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Regions Financial (RF) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.106,
+      "severity": 0.377,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "motley-fool|2026-10-16|regions-financial-rf-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "cnbc-2026-10-16-major-earnings-reports-out-next-week-may-not-calm-market-fea",
+      "published_at": "2026-10-16T19:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/16/major-earnings-reports-market-fears-next-week.html",
+      "headline": "Major earnings reports out next week may not calm market fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:23:38Z",
+      "dedup_key": "cnbc|2026-10-16|major-earnings-reports-out-next-week-may-not-calm-market-fears"
+    }
+  ]
+}

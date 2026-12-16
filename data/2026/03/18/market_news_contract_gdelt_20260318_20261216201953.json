@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:19:53Z",
+    "collection_window_start": "2026-03-18T00:00:00Z",
+    "collection_window_end": "2026-03-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 211 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-03-18-dow-jones-top-markets-headlines-at-3-am-et-asia-equities-mak",
+      "published_at": "2026-03-18T07:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202603181289/dow-jones-top-markets-headlines-at-3-am-et-asia-equities-make-cautious-gains-ahead-of-fed-oil-retreats-but-stays-high-powells",
+      "headline": "Dow Jones Top Markets Headlines at 3 AM ET: Asia Equities Make Cautious Gains Ahead of Fed, Oil Retreats But Stays High | Powell's ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.233,
+      "severity": 0.708,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "morningstar|2026-03-18|dow-jones-top-markets-headlines-at-3-am-et-asia-equities-make-cautious-gains-ahe"
+    },
+    {
+      "id": "mint-2026-03-18-bank-of-japan-interest-rate-decision-on-thursday-can-boj-lif",
+      "published_at": "2026-03-18T09:01:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/bank-of-japan-interest-rate-decision-on-thursday-will-boj-lift-rates-further-how-it-could-impact-indian-stock-market-11773821149848.html",
+      "headline": "Bank of Japan interest rate decision on Thursday: Can BOJ lift rates further? How could it impact Indian stock market?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.579,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "mint|2026-03-18|bank-of-japan-interest-rate-decision-on-thursday-can-boj-lift-rates-further-how"
+    },
+    {
+      "id": "business-insider-2026-03-18-the-market-s-top-risk-is-shifting-from-inflation-to-growth-s",
+      "published_at": "2026-03-18T09:15:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-top-risk-iran-war-inflation-recession-citadel-securities-2026-3",
+      "headline": "The Market's Top Risk Is Shifting From Inflation to  Growth Slowdown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.497,
+      "severity": 0.474,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "business-insider|2026-03-18|the-market-s-top-risk-is-shifting-from-inflation-to-growth-slowdown"
+    },
+    {
+      "id": "coindesk-2026-03-18-bitcoin-news-today-btc-price-fails-to-penetrate-75-000-even-",
+      "published_at": "2026-03-18T09:29:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/03/18/bitcoin-s-progress-above-usd75-000-elusive-after-sec-cftc-crypto-guidance",
+      "headline": "Bitcoin news today: BTC price fails to penetrate $75,000 even after SEC, CFTC crypto guidance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.036,
+      "severity": 0.659,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "coindesk|2026-03-18|bitcoin-news-today-btc-price-fails-to-penetrate-75-000-even-after-sec-cftc-crypt"
+    },
+    {
+      "id": "yahoo-finance-2026-03-18-stock-market-today-dow-s-p-500-nasdaq-fall-after-ppi-inflati",
+      "published_at": "2026-03-18T13:43:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-fall-after-ppi-inflation-comes-in-hot-ahead-of-fed-decision-133104401.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq fall after PPI inflation comes in hot ahead of Fed decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.501,
+      "severity": 0.775,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "yahoo-finance|2026-03-18|stock-market-today-dow-s-p-500-nasdaq-fall-after-ppi-inflation-comes-in-hot-ahea"
+    },
+    {
+      "id": "mint-2026-03-18-wall-street-edges-lower-after-producer-prices-data-fed-rate-",
+      "published_at": "2026-03-18T13:48:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/wall-street-edges-lower-after-producer-prices-data-fed-rate-decision-in-focus-11773841013314.html",
+      "headline": "Wall Street edges lower after producer prices data, Fed rate decision in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.079,
+      "severity": 0.57,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "mint|2026-03-18|wall-street-edges-lower-after-producer-prices-data-fed-rate-decision-in-focus"
+    },
+    {
+      "id": "cointelegraph-2026-03-18-bitcoin-battles-high-ppi-inflation-into-key-fed-rates-decisi",
+      "published_at": "2026-03-18T14:02:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-dips-near-72k-hot-us-ppi-inflation-hours-fed-rates",
+      "headline": "Bitcoin Battles High PPI Inflation Into Key Fed Rates Decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.145,
+      "severity": 0.686,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "cointelegraph|2026-03-18|bitcoin-battles-high-ppi-inflation-into-key-fed-rates-decision"
+    },
+    {
+      "id": "yahoo-finance-2026-03-18-iran-war-hits-bitcoin-miners-as-energy-prices-rise-and-volat",
+      "published_at": "2026-03-18T14:55:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/iran-war-hits-bitcoin-miners-145500599.html",
+      "headline": "Iran War Hits Bitcoin Miners As Energy Prices Rise And Volatility Spikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.001,
+      "severity": 0.45,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "yahoo-finance|2026-03-18|iran-war-hits-bitcoin-miners-as-energy-prices-rise-and-volatility-spikes"
+    },
+    {
+      "id": "yahoo-finance-2026-03-18-bitcoin-ethereum-slip-on-inflation-surprise-as-oil-prices-ju",
+      "published_at": "2026-03-18T15:05:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bitcoin-ethereum-slip-inflation-surprise-150540231.html",
+      "headline": "Bitcoin, Ethereum Slip on Inflation Surprise as Oil Prices Jump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.118,
+      "severity": 0.479,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "yahoo-finance|2026-03-18|bitcoin-ethereum-slip-on-inflation-surprise-as-oil-prices-jump"
+    },
+    {
+      "id": "yahoo-finance-2026-03-18-gold-tumbles-as-soaring-energy-prices-dash-fed-rate-cut-hope",
+      "published_at": "2026-03-18T15:08:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/gold-steady-near-5-000-065630369.html",
+      "headline": "Gold Tumbles as Soaring Energy Prices Dash Fed Rate Cut Hopes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.475,
+      "severity": 0.769,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "yahoo-finance|2026-03-18|gold-tumbles-as-soaring-energy-prices-dash-fed-rate-cut-hopes"
+    },
+    {
+      "id": "cnbc-2026-03-18-fed-meeting-today-live-updates",
+      "published_at": "2026-03-18T17:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/18/fed-meeting-today-live-updates.html",
+      "headline": "Fed meeting today: Live updates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.041,
+      "severity": 0.56,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "cnbc|2026-03-18|fed-meeting-today-live-updates"
+    },
+    {
+      "id": "business-insider-2026-03-18-stock-market-outlook-s-p-500-could-drop-35-as-risks-build-st",
+      "published_at": "2026-03-18T18:32:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-outlook-sp500-prediction-oil-prices-inflation-interest-rates-2026-3",
+      "headline": "Stock Market Outlook: S&P 500 Could Drop 35% As Risks Build, Strategist Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.45,
+      "severity": 0.562,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "business-insider|2026-03-18|stock-market-outlook-s-p-500-could-drop-35-as-risks-build-strategist-says"
+    },
+    {
+      "id": "cnbc-2026-03-18-income-generating-plays-can-yield-up-to-6-as-the-fed-holds-r",
+      "published_at": "2026-03-18T19:09:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/18/income-generating-plays-can-yield-up-to-6percent-as-the-fed-holds-rate-steady.html",
+      "headline": "Income-generating plays can yield up to 6% as the Fed holds rate steady",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.084,
+      "severity": 0.571,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "cnbc|2026-03-18|income-generating-plays-can-yield-up-to-6-as-the-fed-holds-rate-steady"
+    },
+    {
+      "id": "cnbc-2026-03-18-inflation-dominates-powell-s-remarks-pressures-stocks-plus-b",
+      "published_at": "2026-03-18T19:22:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/18/inflation-dominates-powells-remarks-pressures-stocks-plus-big-earnings-tonight.html",
+      "headline": "Inflation dominates Powell's remarks, pressures stocks. Plus, big earnings tonight",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.106,
+      "severity": 0.377,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "cnbc|2026-03-18|inflation-dominates-powell-s-remarks-pressures-stocks-plus-big-earnings-tonight"
+    },
+    {
+      "id": "seeking-alpha-2026-03-18-wall-street-lunch-fed-holds-powell-staying-put",
+      "published_at": "2026-03-18T20:43:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4883822-wall-street-lunch-fed-holds-powell-staying-put",
+      "headline": "Wall Street Lunch: Fed Holds, Powell Staying Put",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.088,
+      "severity": 0.572,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:19:53Z",
+      "dedup_key": "seeking-alpha|2026-03-18|wall-street-lunch-fed-holds-powell-staying-put"
+    }
+  ]
+}

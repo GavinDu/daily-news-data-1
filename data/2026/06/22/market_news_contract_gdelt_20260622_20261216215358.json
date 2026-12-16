@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:53:58Z",
+    "collection_window_start": "2026-06-22T00:00:00Z",
+    "collection_window_end": "2026-06-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 188 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-06-22-strengthening-external-sector-defences-the-hindubusinessline",
+      "published_at": "2026-06-22T00:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/strengthening-external-sector-defences/article71129904.ece",
+      "headline": "Strengthening external sector defences - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "hindu-businessline|2026-06-22|strengthening-external-sector-defences-the-hindubusinessline"
+    },
+    {
+      "id": "yahoo-finance-2026-06-22-stocks-slip-in-asia-oil-up-on-peace-doubts",
+      "published_at": "2026-06-22T01:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/stocks-slip-asia-oil-peace-005720689.html",
+      "headline": "Stocks slip in Asia, oil up on peace doubts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "yahoo-finance|2026-06-22|stocks-slip-in-asia-oil-up-on-peace-doubts"
+    },
+    {
+      "id": "yahoo-finance-2026-06-22-asian-shares-are-mixed-and-us-futures-fall-as-iran-talks-mak",
+      "published_at": "2026-06-22T05:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-mixed-us-futures-052419578.html",
+      "headline": "Asian shares are mixed and US futures fall as Iran talks make progress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.295,
+      "severity": 0.424,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "yahoo-finance|2026-06-22|asian-shares-are-mixed-and-us-futures-fall-as-iran-talks-make-progress"
+    },
+    {
+      "id": "motley-fool-2026-06-22-should-amazon-investors-be-concerned-that-new-fed-chair-kevi",
+      "published_at": "2026-06-22T08:33:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/22/amazon-stock-fed-chair-warsh-interest-rates/?source=iedfolrf0000001",
+      "headline": "Should Amazon Investors Be Concerned That New Fed Chair Kevin Warsh Isn't Cutting Interest Rates?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMZN"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.65,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "motley-fool|2026-06-22|should-amazon-investors-be-concerned-that-new-fed-chair-kevin-warsh-isn-t-cuttin"
+    },
+    {
+      "id": "motley-fool-2026-06-22-prediction-3-trillion-dollar-stocks-set-to-leapfrog-spacex-b",
+      "published_at": "2026-06-22T09:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/22/3-trillion-dollar-stocks-leapfrog-spacex-end-2026/?source=iedfolrf0000001",
+      "headline": "Prediction: 3 Trillion-Dollar Stocks Set to Leapfrog SpaceX by the End of 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "motley-fool|2026-06-22|prediction-3-trillion-dollar-stocks-set-to-leapfrog-spacex-by-the-end-of-2026"
+    },
+    {
+      "id": "morningstar-2026-06-22-dow-jones-top-markets-headlines-at-5-am-et-u-k-prime-ministe",
+      "published_at": "2026-06-22T09:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606221205/dow-jones-top-markets-headlines-at-5-am-et-uk-prime-minister-keir-starmer-quits-amid-rebellion-oil",
+      "headline": "Dow Jones Top Markets Headlines at 5 AM ET: U.K. Prime Minister Keir Starmer Quits Amid Rebellion | Oil ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.162,
+      "severity": 0.49,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "morningstar|2026-06-22|dow-jones-top-markets-headlines-at-5-am-et-u-k-prime-minister-keir-starmer-quits"
+    },
+    {
+      "id": "morningstar-2026-06-22-sterling-falls-gilt-yields-rise-as-u-k-prime-minister-starme",
+      "published_at": "2026-06-22T09:16:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606221211/sterling-falls-gilt-yields-rise-as-uk-prime-minister-starmer-resigns-update",
+      "headline": "Sterling Falls, Gilt Yields Rise as U.K. Prime Minister Starmer Resigns — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.152,
+      "severity": 0.388,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "morningstar|2026-06-22|sterling-falls-gilt-yields-rise-as-u-k-prime-minister-starmer-resigns-update"
+    },
+    {
+      "id": "morningstar-2026-06-22-european-midday-briefing-sterling-falls-after-u-k-prime-mini",
+      "published_at": "2026-06-22T09:24:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606221230/european-midday-briefing-sterling-falls-after-uk-prime-minister-resigns",
+      "headline": "European Midday Briefing: Sterling Falls After U.K. Prime Minister Resigns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.108,
+      "severity": 0.377,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "morningstar|2026-06-22|european-midday-briefing-sterling-falls-after-u-k-prime-minister-resigns"
+    },
+    {
+      "id": "motley-fool-2026-06-22-this-homebuilder-s-average-selling-price-just-hit-a-9-year-l",
+      "published_at": "2026-06-22T11:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/22/this-homebuilders-average-selling-price-just-hit-a/?source=iedfolrf0000001",
+      "headline": "This Homebuilder's Average Selling Price Just Hit a 9-Year Low. Here's Why That's Great News for Home Depot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.014,
+      "severity": 0.353,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "motley-fool|2026-06-22|this-homebuilder-s-average-selling-price-just-hit-a-9-year-low-here-s-why-that-s"
+    },
+    {
+      "id": "motley-fool-2026-06-22-the-federal-reserve-just-delivered-terrible-news-for-the-sto",
+      "published_at": "2026-06-22T11:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/22/federal-reserve-delivered-news-stock-market-warsh/?source=iedfolrf0000001",
+      "headline": "The Federal Reserve Just Delivered Terrible News for the Stock Market, but There's a Silver Lining for Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.018,
+      "severity": 0.554,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "motley-fool|2026-06-22|the-federal-reserve-just-delivered-terrible-news-for-the-stock-market-but-there"
+    },
+    {
+      "id": "hindu-businessline-2026-06-22-alan-greenspan-former-us-federal-reserve-chair-dies-at-100",
+      "published_at": "2026-06-22T11:25:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/alan-greenspan-ex-federal-reserve-chief-dies-at-100/article71132810.ece",
+      "headline": "Alan Greenspan, former US Federal Reserve chair, dies at 100",
+      "summary": "which then become subject to unexpected and prolonged contractions as they have in Japan over the past decade?#4987|32||once-in-a-century credit tsunami#6410|25||clear and inviolable duty#11648|32||a financially strong institution#12156|77||Of course I'm embarrassed by my failure to foresee what eve",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.064,
+      "severity": 0.566,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "hindu-businessline|2026-06-22|alan-greenspan-former-us-federal-reserve-chair-dies-at-100"
+    },
+    {
+      "id": "forbes-2026-06-22-onchain-perpetuals-trade-oil-gold-and-stocks-on-ostium",
+      "published_at": "2026-06-22T13:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/boazsobrado/2026/06/22/the-new-reality-tv-whales-trade-oil-gold-and-nvidia-on-one-chain/",
+      "headline": "Onchain Perpetuals: Trade Oil, Gold And Stocks On Ostium",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.029,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "forbes|2026-06-22|onchain-perpetuals-trade-oil-gold-and-stocks-on-ostium"
+    },
+    {
+      "id": "forbes-2026-06-22-trump-s-forced-labor-tariffs-if-at-first-you-don-t-succeed",
+      "published_at": "2026-06-22T14:31:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/taxnotes/2026/06/22/trumps-forced-labor-tariffs-if-at-first-you-dont-succeed---/",
+      "headline": "Trump's 'Forced Labor' Tariffs: If At First You Don't Succeed . . .",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.204,
+      "severity": 0.401,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "forbes|2026-06-22|trump-s-forced-labor-tariffs-if-at-first-you-don-t-succeed"
+    },
+    {
+      "id": "yahoo-finance-2026-06-22-strategy-buys-another-520-bitcoin-as-price-languishes",
+      "published_at": "2026-06-22T15:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/strategy-buys-another-520-bitcoin-153500912.html",
+      "headline": "Strategy Buys Another 520 Bitcoin As Price Languishes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.165,
+      "severity": 0.491,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "yahoo-finance|2026-06-22|strategy-buys-another-520-bitcoin-as-price-languishes"
+    },
+    {
+      "id": "yahoo-finance-2026-06-22-fed-s-goolsbee-says-labor-market-stable-inflation-going-the-",
+      "published_at": "2026-06-22T21:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/feds-goolsbee-says-labor-market-213231927.html",
+      "headline": "Fed's Goolsbee says labor market stable, inflation going the wrong way",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.068,
+      "severity": 0.567,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:53:58Z",
+      "dedup_key": "yahoo-finance|2026-06-22|fed-s-goolsbee-says-labor-market-stable-inflation-going-the-wrong-way"
+    }
+  ]
+}

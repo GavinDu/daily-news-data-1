@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:25:24Z",
+    "collection_window_start": "2026-10-22T00:00:00Z",
+    "collection_window_end": "2026-10-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 87 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-10-22-bank-of-korea-holds-rates-after-president-lee-calls-for-boos",
+      "published_at": "2026-10-22T00:52:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/22/bok-rate-decision-seoul-property.html",
+      "headline": "Bank of Korea holds rates after President Lee calls for boosting housing supply",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.043,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "cnbc|2026-10-22|bank-of-korea-holds-rates-after-president-lee-calls-for-boosting-housing-supply"
+    },
+    {
+      "id": "cnbc-2026-10-22-cnbc-daily-open-war-worries-meet-ai-anxiety",
+      "published_at": "2026-10-22T01:49:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/22/trump-iran-musk-tesla-spacex-merger-.html",
+      "headline": "CNBC Daily Open: War worries meet AI anxiety",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.103,
+      "severity": 0.376,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "cnbc|2026-10-22|cnbc-daily-open-war-worries-meet-ai-anxiety"
+    },
+    {
+      "id": "motley-fool-2026-10-22-2-insurance-stocks-to-buy-that-keep-about-16-cents-of-every-",
+      "published_at": "2026-10-22T02:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/21/2-insurance-stocks-to-buy-that-keep-about-16-cents/?source=iedfolrf0000001",
+      "headline": "2 Insurance Stocks to Buy That Keep About 16 Cents of Every Premium Dollar as Underwriting Profit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.367,
+      "severity": 0.442,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "motley-fool|2026-10-22|2-insurance-stocks-to-buy-that-keep-about-16-cents-of-every-premium-dollar-as-un"
+    },
+    {
+      "id": "motley-fool-2026-10-22-micron-stock-could-be-worth-buying-before-its-next-earnings-",
+      "published_at": "2026-10-22T03:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/21/micron-stock-could-be-worth-buying-before-its-next/?source=iedfolrf0000001",
+      "headline": "Micron Stock Could Be Worth Buying Before Its Next Earnings Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.026,
+      "severity": 0.456,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "motley-fool|2026-10-22|micron-stock-could-be-worth-buying-before-its-next-earnings-report"
+    },
+    {
+      "id": "motley-fool-2026-10-22-the-latest-inflation-data-spells-bad-news-for-fed-chair-kevi",
+      "published_at": "2026-10-22T08:23:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/22/inflation-data-bad-news-kevin-warsh-stock-market/?source=iedfolrf0000001",
+      "headline": "The Latest Inflation Data Spells Bad News for Fed Chair Kevin Warsh and the Stock Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.082,
+      "severity": 0.571,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "motley-fool|2026-10-22|the-latest-inflation-data-spells-bad-news-for-fed-chair-kevin-warsh-and-the-stoc"
+    },
+    {
+      "id": "globe-and-mail-2026-10-22-premarket-global-stocks-fall-bonds-gain-as-meta-dents-tech-o",
+      "published_at": "2026-10-22T09:26:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-stocks-fall-bonds-gain-as-meta-dents-tech-optimism/",
+      "headline": "Premarket: Global stocks fall, bonds gain as Meta dents tech optimism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "META"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.111,
+      "severity": 0.478,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "globe-and-mail|2026-10-22|premarket-global-stocks-fall-bonds-gain-as-meta-dents-tech-optimism"
+    },
+    {
+      "id": "morningstar-2026-10-22-u-s-jobless-claims-return-to-downward-trend",
+      "published_at": "2026-10-22T13:18:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610227185/us-jobless-claims-return-to-downward-trend",
+      "headline": "U.S. Jobless Claims Return to Downward Trend",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.096,
+      "severity": 0.574,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "morningstar|2026-10-22|u-s-jobless-claims-return-to-downward-trend"
+    },
+    {
+      "id": "morningstar-2026-10-22-canada-producer-prices-rise-again-in-september-climbing-2-fo",
+      "published_at": "2026-10-22T13:26:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610227264/canada-producer-prices-rise-again-in-september-climbing-2-for-the-month",
+      "headline": "Canada Producer Prices Rise Again in September, Climbing 2% for the Month",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.096,
+      "severity": 0.374,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "morningstar|2026-10-22|canada-producer-prices-rise-again-in-september-climbing-2-for-the-month"
+    },
+    {
+      "id": "coindesk-2026-10-22-crypto-for-advisors-stablecoins-are-ready-for-prime-time",
+      "published_at": "2026-10-22T14:58:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/10/22/crypto-for-advisors-stablecoins-are-ready-for-prime-time",
+      "headline": "Crypto for Advisors: Stablecoins are ready for prime time",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.079,
+      "severity": 0.37,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "coindesk|2026-10-22|crypto-for-advisors-stablecoins-are-ready-for-prime-time"
+    },
+    {
+      "id": "globe-and-mail-2026-10-22-canadian-dollar-extends-daily-winning-streak-as-interest-rat",
+      "published_at": "2026-10-22T18:44:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-extends-daily-winning-streak-as-interest-rate-spreads/",
+      "headline": "Canadian dollar extends daily winning streak as interest rate spreads narrow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.027,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "globe-and-mail|2026-10-22|canadian-dollar-extends-daily-winning-streak-as-interest-rate-spreads-narrow"
+    },
+    {
+      "id": "abc-australia-2026-10-22-markets-live-asx-set-to-fall-as-us-tech-stocks-tumble-oil-hi",
+      "published_at": "2026-10-22T20:33:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-23/asx-markets-business-news-live-updates-oct-23/107291840",
+      "headline": "Markets live: ASX set to fall as US tech stocks tumble, oil hits five-month high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.35,
+      "severity": 0.438,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "abc-australia|2026-10-22|markets-live-asx-set-to-fall-as-us-tech-stocks-tumble-oil-hits-five-month-high"
+    },
+    {
+      "id": "seeking-alpha-2026-10-22-spacex-is-said-to-face-higher-borrowing-costs-as-40b-debt-sa",
+      "published_at": "2026-10-22T21:22:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4656340-spacex-is-said-to-face-higher-borrowing-costs-as-40b-debt-sale-nears-completion",
+      "headline": "SpaceX is said to face higher borrowing costs as $40B debt sale nears completion (SPCX:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.189,
+      "severity": 0.497,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "seeking-alpha|2026-10-22|spacex-is-said-to-face-higher-borrowing-costs-as-40b-debt-sale-nears-completion"
+    },
+    {
+      "id": "seeking-alpha-2026-10-22-rexford-industrial-reports-q3-revenue-below-estimates-2026-e",
+      "published_at": "2026-10-22T21:27:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4656285-rexford-industrial-reports-q3-revenue-below-estimates-2026-earnings-guidance-revised-higher",
+      "headline": "Rexford Industrial reports Q3 revenue below estimates; 2026 earnings guidance revised higher (REXR:NYSE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "seeking-alpha|2026-10-22|rexford-industrial-reports-q3-revenue-below-estimates-2026-earnings-guidance-rev"
+    },
+    {
+      "id": "morningstar-2026-10-22-financials-up-after-strong-earnings-financials-roundup",
+      "published_at": "2026-10-22T21:30:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026102213203/financials-up-after-strong-earnings-financials-roundup",
+      "headline": "Financials Up After Strong Earnings - Financials Roundup",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.28,
+      "severity": 0.42,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "morningstar|2026-10-22|financials-up-after-strong-earnings-financials-roundup"
+    },
+    {
+      "id": "morningstar-2026-10-22-treasury-yields-see-extreme-plunge-why-investors-are-ducking",
+      "published_at": "2026-10-22T21:32:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261022535/treasury-yields-see-extreme-plunge-why-investors-are-ducking-for-cover",
+      "headline": "Treasury yields see extreme plunge. Why investors are ducking for cover.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.303,
+      "severity": 0.626,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:25:24Z",
+      "dedup_key": "morningstar|2026-10-22|treasury-yields-see-extreme-plunge-why-investors-are-ducking-for-cover"
+    }
+  ]
+}

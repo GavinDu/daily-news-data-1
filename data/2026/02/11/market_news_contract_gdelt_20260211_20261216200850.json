@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:08:50Z",
+    "collection_window_start": "2026-02-11T00:00:00Z",
+    "collection_window_end": "2026-02-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 161 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-02-11-ftse-100-live-london-s-blue-chip-stocks-called-higher-us-pay",
+      "published_at": "2026-02-11T07:41:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ftse-100-live-londons-blue-071700756.html",
+      "headline": "FTSE 100 Live: London's blue-chip stocks called higher, US payrolls in focus later",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.098,
+      "severity": 0.575,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "yahoo-finance|2026-02-11|ftse-100-live-london-s-blue-chip-stocks-called-higher-us-payrolls-in-focus-later"
+    },
+    {
+      "id": "yahoo-finance-2026-02-11-sherwin-williams-ceo-says-its-magic-number-is-coming-are-sha",
+      "published_at": "2026-02-11T11:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/sherwin-williams-ceo-says-magic-113500028.html",
+      "headline": "Sherwin-Williams' CEO Says Its \"Magic Number\" Is Coming. Are Shares a Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "yahoo-finance|2026-02-11|sherwin-williams-ceo-says-its-magic-number-is-coming-are-shares-a-buy"
+    },
+    {
+      "id": "benzinga-2026-02-11-robinhood-stock-down-8-as-crypto-revenue-plunges-38-robinhoo",
+      "published_at": "2026-02-11T13:02:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/02/50538275/robinhood-stock-down-8-as-crypto-revenue-plunges-38",
+      "headline": "Robinhood Stock Down 8% As Crypto Revenue Plunges 38% - Robinhood Markets (NASDAQ:HOOD)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "HOOD",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.092,
+      "severity": 0.473,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "benzinga|2026-02-11|robinhood-stock-down-8-as-crypto-revenue-plunges-38-robinhood-markets-nasdaq-hoo"
+    },
+    {
+      "id": "yahoo-finance-2026-02-11-matrix-asset-management-sold-fiserv-fisv-following-an-unexpe",
+      "published_at": "2026-02-11T13:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/matrix-asset-management-sold-fiserv-132104804.html",
+      "headline": "Matrix Asset Management Sold Fiserv (FISV) Following an Unexpected Earnings Miss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "yahoo-finance|2026-02-11|matrix-asset-management-sold-fiserv-fisv-following-an-unexpected-earnings-miss"
+    },
+    {
+      "id": "coindesk-2026-02-11-bitcoin-price-news-btc-trims-losses-following-strong-january",
+      "published_at": "2026-02-11T13:34:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/02/11/u-s-added-stronger-than-expected-130-000-jobs-in-january-with-unemployment-rate-falling-to-4-3",
+      "headline": "Bitcoin price news: BTC trims losses following strong January employment report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.017,
+      "severity": 0.454,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "coindesk|2026-02-11|bitcoin-price-news-btc-trims-losses-following-strong-january-employment-report"
+    },
+    {
+      "id": "yahoo-finance-2026-02-11-here-s-why-january-s-job-report-is-lifting-the-stock-market-",
+      "published_at": "2026-02-11T15:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/heres-why-januarys-job-report-152755304.html",
+      "headline": "Here's Why January's Job Report is Lifting the Stock Market Today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.101,
+      "severity": 0.375,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "yahoo-finance|2026-02-11|here-s-why-january-s-job-report-is-lifting-the-stock-market-today"
+    },
+    {
+      "id": "coindesk-2026-02-11-bitcoin-price-news-btc-trades-sharply-lower-on-wednesday-giv",
+      "published_at": "2026-02-11T15:58:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/02/11/cryptos-crumble-bitcoin-falls-through-usd66-000-as-friday-s-bounce-fades",
+      "headline": "Bitcoin price news: BTC trades sharply lower on Wednesday, giving up large chunk of Friday gains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.125,
+      "severity": 0.481,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "coindesk|2026-02-11|bitcoin-price-news-btc-trades-sharply-lower-on-wednesday-giving-up-large-chunk-o"
+    },
+    {
+      "id": "coindesk-2026-02-11-gen-z-trusts-code-over-bank-promises",
+      "published_at": "2026-02-11T17:00:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/coindesk-indices/2026/02/11/crypto-long-and-short-gen-z-trusts-code-over-bank-promises",
+      "headline": "Gen Z trusts code over bank promises",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "coindesk|2026-02-11|gen-z-trusts-code-over-bank-promises"
+    },
+    {
+      "id": "fortune-2026-02-11-nothing-short-of-self-sabotage-watchdog-warns-about-national",
+      "published_at": "2026-02-11T17:26:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/11/nothing-short-of-self-sabotage-watchdog-warns-about-national-debt-setting-new-record-in-just-4-years/",
+      "headline": "'Nothing short of self-sabotage': Watchdog warns about national debt setting new record in just 4 years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.277,
+      "severity": 0.419,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "fortune|2026-02-11|nothing-short-of-self-sabotage-watchdog-warns-about-national-debt-setting-new-re"
+    },
+    {
+      "id": "fortune-2026-02-11-wall-street-top-analyst-sees-decaying-relationship-between-g",
+      "published_at": "2026-02-11T17:50:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/11/wall-street-top-analyst-gold-prices-record-interest-rates-inflation/",
+      "headline": "Wall Street top analyst sees decaying relationship between gold and interest rates",
+      "summary": "what the difference?#5045|225||The perception of these macro policy risks appears stickier. We thus assume that hedges of global macro policy risks remain stable as these perceived risks ( e g.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.035,
+      "severity": 0.459,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "fortune|2026-02-11|wall-street-top-analyst-sees-decaying-relationship-between-gold-and-interest-rat"
+    },
+    {
+      "id": "forbes-2026-02-11-it-s-collapsed-bitcoin-and-crypto-suddenly-braced-for-a-2-tr",
+      "published_at": "2026-02-11T18:12:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/02/11/its-collapsed-bitcoin-and-crypto-suddenly-braced-for-a-2-trillion-fed-price-crash/",
+      "headline": "It's 'Collapsed'—Bitcoin And Crypto Suddenly Braced For A $2 Trillion Fed Price Crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.38,
+      "severity": 0.745,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "forbes|2026-02-11|it-s-collapsed-bitcoin-and-crypto-suddenly-braced-for-a-2-trillion-fed-price-cra"
+    },
+    {
+      "id": "cnbc-2026-02-11-what-the-10-year-treasury-yield-s-chart-tells-us-about-where",
+      "published_at": "2026-02-11T18:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/11/what-the-10-years-chart-tells-us-about-where-stocks-are-heading-.html",
+      "headline": "What the 10-year Treasury yield's chart tells us about where stocks are heading",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "cnbc|2026-02-11|what-the-10-year-treasury-yield-s-chart-tells-us-about-where-stocks-are-heading"
+    },
+    {
+      "id": "cnbc-2026-02-11-tariff-revenue-soars-more-than-300-as-u-s-awaits-supreme-cou",
+      "published_at": "2026-02-11T19:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/11/tariff-revenue-soars-more-than-300percent-as-us-awaits-supreme-court-decision.html",
+      "headline": "Tariff revenue soars more than 300% as U.S. awaits Supreme Court decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "cnbc|2026-02-11|tariff-revenue-soars-more-than-300-as-u-s-awaits-supreme-court-decision"
+    },
+    {
+      "id": "benzinga-2026-02-11-applovin-stock-slides-despite-q4-earnings-beat-applovin-nasd",
+      "published_at": "2026-02-11T21:30:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/earnings/26/02/50561925/applovin-stock-slides-despite-q4-earnings-beat",
+      "headline": "AppLovin Stock Slides Despite Q4 Earnings Beat - AppLovin (NASDAQ:APP)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "APP",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.368,
+      "severity": 0.542,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "benzinga|2026-02-11|applovin-stock-slides-despite-q4-earnings-beat-applovin-nasdaq-app"
+    },
+    {
+      "id": "benzinga-2026-02-11-ibit-vs-fbtc-bitcoin-etf-battle-heats-up-after-goldman-bet-f",
+      "published_at": "2026-02-11T21:34:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/etfs/specialty-etfs/26/02/50562238/ibit-vs-fbtc-wall-streets-bitcoin-btc-etf-battle-heats-up-after-goldman-sachs-big-bet",
+      "headline": "IBIT Vs FBTC: Bitcoin ETF Battle Heats Up After Goldman Bet - Fidelity Wise Origin Bitcoin Fund (BATS:FBTC), iShares Bitcoin Trust (NASDAQ:IBIT)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "IBIT",
+        "GS",
+        "BTC",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.012,
+      "severity": 0.453,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:08:50Z",
+      "dedup_key": "benzinga|2026-02-11|ibit-vs-fbtc-bitcoin-etf-battle-heats-up-after-goldman-bet-fidelity-wise-origin"
+    }
+  ]
+}

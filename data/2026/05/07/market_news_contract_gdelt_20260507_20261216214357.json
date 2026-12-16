@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:43:57Z",
+    "collection_window_start": "2026-05-07T00:00:00Z",
+    "collection_window_end": "2026-05-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 237 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-05-07-gold-gains-as-dollar-weakens-investors-focus-on-us-iran-peac",
+      "published_at": "2026-05-07T03:13:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-gains-as-dollar-weakens-investors-focus-on-us-iran-peace-deal-prospects/article70949471.ece",
+      "headline": "Gold gains as dollar weakens; investors focus on US-Iran peace deal prospects",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.37,
+      "severity": 0.542,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "hindu-businessline|2026-05-07|gold-gains-as-dollar-weakens-investors-focus-on-us-iran-peace-deal-prospects"
+    },
+    {
+      "id": "yahoo-finance-2026-05-07-malaysia-holds-key-rate-steady-but-warns-of-uncertainties-fr",
+      "published_at": "2026-05-07T07:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/malaysia-holds-key-rate-steady-072447943.html",
+      "headline": "Malaysia holds key rate steady, but warns of uncertainties from Middle East conflict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.077,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "yahoo-finance|2026-05-07|malaysia-holds-key-rate-steady-but-warns-of-uncertainties-from-middle-east-confl"
+    },
+    {
+      "id": "seeking-alpha-2026-05-07-fastly-stock-tumbles-despite-earnings-beat-raised-guidance-f",
+      "published_at": "2026-05-07T09:09:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4588051-fastly-stock-tumbles-despite-earnings-beat-raised-guidance",
+      "headline": "Fastly stock tumbles despite earnings beat, raised guidance (FSLY:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.068,
+      "severity": 0.467,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "seeking-alpha|2026-05-07|fastly-stock-tumbles-despite-earnings-beat-raised-guidance-fsly-nasdaq"
+    },
+    {
+      "id": "business-insider-2026-05-07-oil-outlook-shortages-high-prices-will-hit-economy-even-afte",
+      "published_at": "2026-05-07T09:20:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/oil-supply-outlook-fuel-shortage-crude-prices-iran-war-2026-5",
+      "headline": "Oil Outlook: Shortages, High Prices Will Hit Economy Even After War Ends",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.237,
+      "severity": 0.409,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "business-insider|2026-05-07|oil-outlook-shortages-high-prices-will-hit-economy-even-after-war-ends"
+    },
+    {
+      "id": "fortune-2026-05-07-wall-street-has-decided-the-war-is-already-over-as-stocks-ra",
+      "published_at": "2026-05-07T09:49:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/07/wall-street-stocks-war-rally-peace-talks/",
+      "headline": "Wall Street has decided the war is already over as stocks rally globally on peace talk progress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.083,
+      "severity": 0.371,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "fortune|2026-05-07|wall-street-has-decided-the-war-is-already-over-as-stocks-rally-globally-on-peac"
+    },
+    {
+      "id": "fortune-2026-05-07-treasury-expected-to-borrow-2-trillion-this-year-more-than-1",
+      "published_at": "2026-05-07T10:46:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/07/treasury-expected-to-borrow-2-trillion-omb-cbo-estimates/",
+      "headline": "Treasury expected to borrow $2 trillion this year—more than $166 billion every month",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.238,
+      "severity": 0.61,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "fortune|2026-05-07|treasury-expected-to-borrow-2-trillion-this-year-more-than-166-billion-every-mon"
+    },
+    {
+      "id": "cnbc-2026-05-07-gold-and-silver-s-historic-rally-could-resume-as-fog-of-war-",
+      "published_at": "2026-05-07T11:08:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/07/gold-silver-rally-resume-once-war-lifts-markets.html",
+      "headline": "Gold and silver's historic rally could resume 'as fog of war lifts'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.348,
+      "severity": 0.537,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "cnbc|2026-05-07|gold-and-silver-s-historic-rally-could-resume-as-fog-of-war-lifts"
+    },
+    {
+      "id": "motley-fool-2026-05-07-navigator-nvgs-q1-2026-earnings-transcript",
+      "published_at": "2026-05-07T12:57:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/navigator-nvgs-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Navigator (NVGS) Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.068,
+      "severity": 0.367,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "motley-fool|2026-05-07|navigator-nvgs-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-05-07-livanova-livn-q1-2025-earnings-transcript",
+      "published_at": "2026-05-07T13:19:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/livanova-livn-q1-2025-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "LivaNova (LIVN) Q1 2025 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.076,
+      "severity": 0.369,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "motley-fool|2026-05-07|livanova-livn-q1-2025-earnings-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-05-07-stock-market-today-dow-slips-s-p-500-and-nasdaq-rise-as-crud",
+      "published_at": "2026-05-07T15:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/live/stock-market-today-dow-slips-sp-500-and-nasdaq-rise-as-crude-oil-falls-in-wait-for-iran-us-deal-update-231446763.html",
+      "headline": "Stock market today: Dow slips, S&P 500 and Nasdaq rise as crude oil falls in wait for Iran-US deal update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.586,
+      "severity": 0.596,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "yahoo-finance|2026-05-07|stock-market-today-dow-slips-s-p-500-and-nasdaq-rise-as-crude-oil-falls-in-wait"
+    },
+    {
+      "id": "yahoo-finance-2026-05-07-fed-s-hammack-says-rates-likely-on-hold-for-quite-some-time",
+      "published_at": "2026-05-07T15:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/feds-hammack-says-rates-likely-152808913.html",
+      "headline": "Fed's Hammack says rates likely on hold 'for quite some time'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.094,
+      "severity": 0.574,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "yahoo-finance|2026-05-07|fed-s-hammack-says-rates-likely-on-hold-for-quite-some-time"
+    },
+    {
+      "id": "motley-fool-2026-05-07-amh-q1-2026-earnings-call-transcript-the-motley-fool",
+      "published_at": "2026-05-07T17:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/amh-q1-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "AMH Q1 2026 Earnings Call Transcript | The Motley Fool",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.055,
+      "severity": 0.364,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "motley-fool|2026-05-07|amh-q1-2026-earnings-call-transcript-the-motley-fool"
+    },
+    {
+      "id": "motley-fool-2026-05-07-fortuna-mining-fsm-q1-2026-earnings-transcript",
+      "published_at": "2026-05-07T17:21:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/07/fortuna-mining-fsm-q1-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Fortuna Mining (FSM) Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.109,
+      "severity": 0.377,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "motley-fool|2026-05-07|fortuna-mining-fsm-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-05-07-stock-market-today-dow-s-p-500-nasdaq-stall-as-crude-oil-ste",
+      "published_at": "2026-05-07T17:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/live/stock-market-today-dow-sp-500-nasdaq-stall-as-crude-oil-steadies-in-wait-for-iran-us-deal-update-231446762.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq stall as crude oil steadies in wait for Iran-US deal update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.165,
+      "severity": 0.491,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "yahoo-finance|2026-05-07|stock-market-today-dow-s-p-500-nasdaq-stall-as-crude-oil-steadies-in-wait-for-ir"
+    },
+    {
+      "id": "abc-australia-2026-05-07-farrer-by-election-result-will-set-off-a-willy-willy-of-spin",
+      "published_at": "2026-05-07T19:25:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-08/farrer-by-election-budget-jim-chalmers-ndis-one-nation/106612448",
+      "headline": "Farrer by-election result will set off a willy-willy of spin. The budget already has",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.16,
+      "severity": 0.39,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:43:57Z",
+      "dedup_key": "abc-australia|2026-05-07|farrer-by-election-result-will-set-off-a-willy-willy-of-spin-the-budget-already"
+    }
+  ]
+}

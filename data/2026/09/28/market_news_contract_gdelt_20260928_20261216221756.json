@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:17:56Z",
+    "collection_window_start": "2026-09-28T00:00:00Z",
+    "collection_window_end": "2026-09-28T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 63 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "business-insider-2026-09-28-adam-levinson-is-back-after-svb-s-collapse-forced-his-hedge-",
+      "published_at": "2026-09-28T07:00:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/adam-levinson-back-svb-collapse-forced-graticule-hedge-fund-close-2026-9",
+      "headline": "Adam Levinson Is Back After SVB's Collapse Forced His Hedge Fund to Close",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "business-insider|2026-09-28|adam-levinson-is-back-after-svb-s-collapse-forced-his-hedge-fund-to-close"
+    },
+    {
+      "id": "cnbc-2026-09-28-cnbc-daily-open-a-tale-of-two-truces",
+      "published_at": "2026-09-28T07:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/28/daily-open-iran-war-trump-xi-summit.html",
+      "headline": "CNBC Daily Open: A tale of two truces",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "cnbc|2026-09-28|cnbc-daily-open-a-tale-of-two-truces"
+    },
+    {
+      "id": "forbes-2026-09-28-the-real-cost-of-ai-for-banks-and-insurers-is-not-the-price-",
+      "published_at": "2026-09-28T11:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbesfinancecouncil/2026/09/28/the-real-cost-of-ai-for-banks-and-insurers-is-not-the-price-of-a-token/",
+      "headline": "The Real Cost Of AI For Banks And Insurers Is Not The Price Of A Token",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.01,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "forbes|2026-09-28|the-real-cost-of-ai-for-banks-and-insurers-is-not-the-price-of-a-token"
+    },
+    {
+      "id": "forbes-2026-09-28-understanding-the-cost-of-alternative-business-debt-factor-r",
+      "published_at": "2026-09-28T11:15:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbesfinancecouncil/2026/09/28/understanding-the-cost-of-alternative-business-debt-factor-rates-aprs-and-other-lending-fees/",
+      "headline": "Understanding The Cost Of Alternative Business Debt: Factor Rates, APRs And Other Lending Fees",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "forbes|2026-09-28|understanding-the-cost-of-alternative-business-debt-factor-rates-aprs-and-other"
+    },
+    {
+      "id": "cnbc-2026-09-28-uk-first-time-homebuyer-scheme-analysts-top-picks-as-stocks-",
+      "published_at": "2026-09-28T11:25:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/28/housebuilders-uk-labour-stocks.html",
+      "headline": "UK first-time homebuyer scheme: Analysts' top picks as stocks soar",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.315,
+      "severity": 0.429,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "cnbc|2026-09-28|uk-first-time-homebuyer-scheme-analysts-top-picks-as-stocks-soar"
+    },
+    {
+      "id": "hindu-businessline-2026-09-28-cleanmax-raises-2-500-crore-via-green-bonds-the-hindubusines",
+      "published_at": "2026-09-28T11:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/cleanmax-raises-2500-crore-via-green-bonds/article71519555.ece",
+      "headline": "CleanMax raises ₹2,500 crore via Green Bonds - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "hindu-businessline|2026-09-28|cleanmax-raises-2-500-crore-via-green-bonds-the-hindubusinessline"
+    },
+    {
+      "id": "hindu-businessline-2026-09-28-gold-price-falls-rs-2-600-silver-plunges-rs-5-000-on-monday",
+      "published_at": "2026-09-28T11:31:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-price-falls-2600-silver-plunges-5000-amid-crude-oil-surge/article71519585.ece",
+      "headline": "Gold price falls Rs 2,600, silver plunges Rs 5,000 on Monday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.161,
+      "severity": 0.49,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "hindu-businessline|2026-09-28|gold-price-falls-rs-2-600-silver-plunges-rs-5-000-on-monday"
+    },
+    {
+      "id": "motley-fool-2026-09-28-chefs-warehouse-s-2026-outlook-scaling-distribution-network-",
+      "published_at": "2026-09-28T12:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/moneyball/2026/09/28/chefs-warehouses-2026-outlook-scaling-distribution-network-to-capture-market-share/?source=iedfolrf0000001",
+      "headline": "Chefs' Warehouse's 2026 Outlook: Scaling Distribution Network to Capture Market Share",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.053,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "motley-fool|2026-09-28|chefs-warehouse-s-2026-outlook-scaling-distribution-network-to-capture-market-sh"
+    },
+    {
+      "id": "motley-fool-2026-09-28-kraft-heinz-vs-coca-cola-which-consumer-goods-stock-is-a-bet",
+      "published_at": "2026-09-28T13:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/09/28/kraft-heinz-vs-coca-cola-which-consumer-goods-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "Kraft Heinz vs. Coca-Cola: Which Consumer Goods Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.101,
+      "severity": 0.375,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "motley-fool|2026-09-28|kraft-heinz-vs-coca-cola-which-consumer-goods-stock-is-a-better-buy-in-2026"
+    },
+    {
+      "id": "business-insider-2026-09-28-berkshire-marks-warren-buffett-s-retirement-by-buying-unlove",
+      "published_at": "2026-09-28T14:49:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/warren-buffett-berkshire-stocks-value-investing-lennar-housing-market-retirement-2026-9",
+      "headline": "Berkshire Marks Warren Buffett's Retirement by Buying Unloved Stock",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BRK.B"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "business-insider|2026-09-28|berkshire-marks-warren-buffett-s-retirement-by-buying-unloved-stock"
+    },
+    {
+      "id": "morningstar-2026-09-28-dow-jones-top-markets-headlines-at-11-am-et-u-s-stocks-drop-",
+      "published_at": "2026-09-28T15:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609284823/dow-jones-top-markets-headlines-at-11-am-et-us-stocks-drop-as-market-sentiment-wilts-eurozone",
+      "headline": "Dow Jones Top Markets Headlines at 11 AM ET: U.S. Stocks Drop as Market Sentiment Wilts | Eurozone ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.44,
+      "severity": 0.56,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "morningstar|2026-09-28|dow-jones-top-markets-headlines-at-11-am-et-u-s-stocks-drop-as-market-sentiment"
+    },
+    {
+      "id": "morningstar-2026-09-28-dow-jones-top-energy-headlines-at-11-am-et-oil-prices-rise-a",
+      "published_at": "2026-09-28T15:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609284822/dow-jones-top-energy-headlines-at-11-am-et-oil-prices-rise-as-us-iran-talks-face-fresh-hurdles-totalenergies",
+      "headline": "Dow Jones Top Energy Headlines at 11 AM ET: Oil Prices Rise as U.S.-Iran Talks Face Fresh Hurdles | TotalEnergies ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.051,
+      "severity": 0.463,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "morningstar|2026-09-28|dow-jones-top-energy-headlines-at-11-am-et-oil-prices-rise-as-u-s-iran-talks-fac"
+    },
+    {
+      "id": "morningstar-2026-09-28-ag-growth-international-shares-down-as-debt-concerns-prompt-",
+      "published_at": "2026-09-28T15:33:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609284942/ag-growth-international-shares-down-as-debt-concerns-prompt-downgrade-by-td-cowen",
+      "headline": "Ag Growth International Shares Down as Debt Concerns Prompt Downgrade by TD Cowen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": -0.164,
+      "severity": 0.391,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "morningstar|2026-09-28|ag-growth-international-shares-down-as-debt-concerns-prompt-downgrade-by-td-cowe"
+    },
+    {
+      "id": "motley-fool-2026-09-28-magnite-chairman-sells-7-500-shares-near-the-stock-s-52-week",
+      "published_at": "2026-09-28T19:14:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/09/28/magnite-chairman-sells-7-500-shares-near-the-stock-s-52-week-high/",
+      "headline": "Magnite Chairman Sells 7,500 Shares Near the Stock's 52-Week High",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "motley-fool|2026-09-28|magnite-chairman-sells-7-500-shares-near-the-stock-s-52-week-high"
+    },
+    {
+      "id": "morningstar-2026-09-28-dow-jones-top-markets-headlines-at-3-pm-et-saudi-arabia-resu",
+      "published_at": "2026-09-28T19:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609286320/dow-jones-top-markets-headlines-at-3-pm-et-saudi-arabia-resumes-red-sea-oil-exports-in-blow-to-iran-us",
+      "headline": "Dow Jones Top Markets Headlines at 3 PM ET: Saudi Arabia Resumes Red Sea Oil Exports in Blow to Iran | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.22,
+      "severity": 0.505,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:17:56Z",
+      "dedup_key": "morningstar|2026-09-28|dow-jones-top-markets-headlines-at-3-pm-et-saudi-arabia-resumes-red-sea-oil-expo"
+    }
+  ]
+}

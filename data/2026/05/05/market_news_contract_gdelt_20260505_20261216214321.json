@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:43:21Z",
+    "collection_window_start": "2026-05-05T00:00:00Z",
+    "collection_window_end": "2026-05-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 99 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-05-05-small-cap-stocks-to-watch-cargojet-thinkific-wajax-interrent",
+      "published_at": "2026-05-05T01:23:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-small-cap-stocks-to-watch-cargojet-thinkific-wajax-interrent-reit/",
+      "headline": "Small cap stocks to watch: Cargojet, Thinkific, Wajax, InterRent REIT, Sienna Senior Living, and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.036,
+      "severity": 0.359,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "globe-and-mail|2026-05-05|small-cap-stocks-to-watch-cargojet-thinkific-wajax-interrent-reit-sienna-senior"
+    },
+    {
+      "id": "abc-australia-2026-05-05-who-are-the-winners-and-losers-of-victoria-s-2026-state-budg",
+      "published_at": "2026-05-05T03:29:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-05/victoria-2026-budget-winners-and-losers/106627828",
+      "headline": "Who are the winners and losers of Victoria's 2026 state budget?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.094,
+      "severity": 0.373,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "abc-australia|2026-05-05|who-are-the-winners-and-losers-of-victoria-s-2026-state-budget"
+    },
+    {
+      "id": "straits-times-2026-05-05-singapore-retail-sales-growth-slows-to-4-8-in-march",
+      "published_at": "2026-05-05T05:18:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/economy/singapore-retail-sales-growth-slows-to-4-8-in-march-after-februarys-cny-spending-surge",
+      "headline": "Singapore retail sales growth slows to 4.8% in March",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.199,
+      "severity": 0.6,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "straits-times|2026-05-05|singapore-retail-sales-growth-slows-to-4-8-in-march"
+    },
+    {
+      "id": "dw-2026-05-05-malawi-fuel-crisis-deepens-as-oil-shortages-spread",
+      "published_at": "2026-05-05T08:18:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/malawi-fuel-crisis-deepens-as-oil-shortages-spread/a-77000372",
+      "headline": "Malawi fuel crisis deepens as oil shortages spread",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.432,
+      "severity": 0.458,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "dw|2026-05-05|malawi-fuel-crisis-deepens-as-oil-shortages-spread"
+    },
+    {
+      "id": "mint-2026-05-05-a-hidden-liability-for-us-cities-looming-infrastructure-repa",
+      "published_at": "2026-05-05T09:18:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/a-hidden-liability-for-us-cities-looming-infrastructure-repair-costs-11777972668592.html",
+      "headline": "A hidden liability for US cities: looming infrastructure repair costs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.197,
+      "severity": 0.399,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "mint|2026-05-05|a-hidden-liability-for-us-cities-looming-infrastructure-repair-costs"
+    },
+    {
+      "id": "yahoo-finance-2026-05-05-i-just-opened-a-position-in-wall-street-s-greatest-dividend-",
+      "published_at": "2026-05-05T09:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/just-opened-position-wall-streets-092600438.html",
+      "headline": "I Just Opened a Position in Wall Street's Greatest Dividend Stock -- a Company That's Been Paying Dividends Since the Early 1800s",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.076,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "yahoo-finance|2026-05-05|i-just-opened-a-position-in-wall-street-s-greatest-dividend-stock-a-company-that"
+    },
+    {
+      "id": "yahoo-finance-2026-05-05-scott-galloway-warns-the-strait-of-hormuz-blockade-could-spi",
+      "published_at": "2026-05-05T11:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/scott-galloway-warns-strait-hormuz-110000968.html",
+      "headline": "Scott Galloway warns the Strait of Hormuz blockade could spiral into 'worldwide toll booths' — or something even worse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.048,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "yahoo-finance|2026-05-05|scott-galloway-warns-the-strait-of-hormuz-blockade-could-spiral-into-worldwide-t"
+    },
+    {
+      "id": "yahoo-finance-2026-05-05-crypto-exchange-bullish-to-buy-equiniti-for-4-2-billion-in-c",
+      "published_at": "2026-05-05T11:10:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/crypto-exchange-bullish-buy-equiniti-111006826.html",
+      "headline": "Crypto exchange Bullish to buy Equiniti for $4.2 billion in capital markets push",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.016,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "yahoo-finance|2026-05-05|crypto-exchange-bullish-to-buy-equiniti-for-4-2-billion-in-capital-markets-push"
+    },
+    {
+      "id": "cnbc-2026-05-05-uk-local-election-bond-yields-surge-as-starmer-faces-revolt",
+      "published_at": "2026-05-05T13:04:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/05/uk-local-election-bond-yields-borrowing-costs-uk10y-starmer-reeves.html",
+      "headline": "UK local election: Bond yields surge as Starmer faces revolt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "cnbc|2026-05-05|uk-local-election-bond-yields-surge-as-starmer-faces-revolt"
+    },
+    {
+      "id": "cnbc-2026-05-05-central-banks-risk-recession-from-rate-hikes-on-oil-shock-st",
+      "published_at": "2026-05-05T13:36:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/05/oil-price-shock-iran-interest-rates-recession-borrowing-war-central-banks-bank-england-ecb.html",
+      "headline": "Central banks risk recession from rate hikes on oil shock: strategist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.739,
+      "severity": 0.535,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "cnbc|2026-05-05|central-banks-risk-recession-from-rate-hikes-on-oil-shock-strategist"
+    },
+    {
+      "id": "cnbc-2026-05-05-bank-of-america-says-this-uber-of-freight-is-about-to-see-ea",
+      "published_at": "2026-05-05T14:16:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/05/bank-of-america-says-this-uber-of-freight-is-about-to-see-earnings-jump.html",
+      "headline": "Bank of America says this 'Uber of freight' is about to see earnings jump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.34,
+      "severity": 0.535,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "cnbc|2026-05-05|bank-of-america-says-this-uber-of-freight-is-about-to-see-earnings-jump"
+    },
+    {
+      "id": "abc-australia-2026-05-05-romania-s-pro-eu-government-collapses-after-no-confidence-vo",
+      "published_at": "2026-05-05T14:21:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-06/romanian-government-collapses-eu/106645802",
+      "headline": "Romania's pro-EU government collapses after no-confidence vote",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "abc-australia|2026-05-05|romania-s-pro-eu-government-collapses-after-no-confidence-vote"
+    },
+    {
+      "id": "cnbc-2026-05-05-sen-scott-powell-making-significant-mistake-staying-on-at-th",
+      "published_at": "2026-05-05T16:55:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/05/tim-scott-jerome-powell-fed.html",
+      "headline": "Sen. Scott: Powell making 'significant mistake' staying on at the Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.227,
+      "severity": 0.607,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "cnbc|2026-05-05|sen-scott-powell-making-significant-mistake-staying-on-at-the-fed"
+    },
+    {
+      "id": "business-insider-2026-05-05-2-things-are-driving-us-economic-growth-and-the-iran-war-thr",
+      "published_at": "2026-05-05T16:57:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/us-economy-inflation-growth-ai-consumer-spending-iran-war-risk-2026-5",
+      "headline": "2 Things Are Driving US Economic Growth and the Iran War Threatens Both",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.043,
+      "severity": 0.361,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "business-insider|2026-05-05|2-things-are-driving-us-economic-growth-and-the-iran-war-threatens-both"
+    },
+    {
+      "id": "yahoo-finance-2026-05-05-nmfc-q1-2026-earnings-transcript",
+      "published_at": "2026-05-05T19:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nmfc-q1-2026-earnings-transcript-192456376.html",
+      "headline": "NMFC Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:43:21Z",
+      "dedup_key": "yahoo-finance|2026-05-05|nmfc-q1-2026-earnings-transcript"
+    }
+  ]
+}

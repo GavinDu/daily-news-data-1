@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:12:43Z",
+    "collection_window_start": "2026-02-26T00:00:00Z",
+    "collection_window_end": "2026-02-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 264 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-02-26-bank-of-korea-holds-rates-steady-lifts-growth-forecast",
+      "published_at": "2026-02-26T01:11:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026022516962/bank-of-korea-holds-rates-steady-lifts-growth-forecast",
+      "headline": "Bank of Korea Holds Rates Steady, Lifts Growth Forecast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.197,
+      "severity": 0.399,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "morningstar|2026-02-26|bank-of-korea-holds-rates-steady-lifts-growth-forecast"
+    },
+    {
+      "id": "mint-2026-02-26-multibagger-stock-hazoor-multi-projects-jumps-amid-choppy-se",
+      "published_at": "2026-02-26T06:57:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-hazoor-multi-projects-jumps-amid-choppy-session-on-dalal-street-11772088648488.html",
+      "headline": "Multibagger stock Hazoor Multi Projects jumps amid choppy session on Dalal Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "mint|2026-02-26|multibagger-stock-hazoor-multi-projects-jumps-amid-choppy-session-on-dalal-stree"
+    },
+    {
+      "id": "benzinga-2026-02-26-nasdaq-jumps-over-1-dow-gains-300-points-investor-sentiment-",
+      "published_at": "2026-02-26T07:18:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/02/50877274/nasdaq-jumps-over-1-dow-gains-300-points-investor-sentiment-improves-fear-greed-index-moves-to-n",
+      "headline": "Nasdaq Jumps Over 1%, Dow Gains 300 Points: Investor Sentiment Improves, Fear & Greed Index Moves To 'Neutral' Zone - Cava Group (NYSE:CAVA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "CAVA",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.505,
+      "severity": 0.576,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "benzinga|2026-02-26|nasdaq-jumps-over-1-dow-gains-300-points-investor-sentiment-improves-fear-greed"
+    },
+    {
+      "id": "benzinga-2026-02-26-imf-warns-trump-tariffs-could-slow-us-economic-growth-critic",
+      "published_at": "2026-02-26T07:38:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/macro-economic-events/26/02/50877506/imf-warns-trump-tariffs-could-slow-us-economic-growth-criticizes-federal-workforce-cuts",
+      "headline": "IMF Warns Trump Tariffs Could Slow US Economic Growth, Criticizes Federal Workforce Cuts - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.027,
+      "severity": 0.657,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "benzinga|2026-02-26|imf-warns-trump-tariffs-could-slow-us-economic-growth-criticizes-federal-workfor"
+    },
+    {
+      "id": "mint-2026-02-26-us-should-shift-gears-on-economic-policy-international-monet",
+      "published_at": "2026-02-26T07:52:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/us-should-shift-gears-on-economic-policy-international-monetary-fund-says-11772092285879.html",
+      "headline": "US should shift gears on economic policy, International Monetary Fund says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.055,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "mint|2026-02-26|us-should-shift-gears-on-economic-policy-international-monetary-fund-says"
+    },
+    {
+      "id": "coindesk-2026-02-26-three-companies-add-mstr-s-strc-to-treasury-as-shares-return",
+      "published_at": "2026-02-26T10:48:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/02/26/three-companies-add-strategy-s-strc-to-treasury-as-shares-return-to-par",
+      "headline": "Three companies add MSTR's STRC to treasury as shares return to par",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.169,
+      "severity": 0.592,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "coindesk|2026-02-26|three-companies-add-mstr-s-strc-to-treasury-as-shares-return-to-par"
+    },
+    {
+      "id": "hindu-businessline-2026-02-26-banks-g-sec-portfolio-grows-at-a-slower-clip-amid-pick-up-in",
+      "published_at": "2026-02-26T10:59:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/banks-g-sec-portfolio-grows-at-a-slower-clip-amid-pick-up-in-credit-growth/article70679393.ece",
+      "headline": "Banks' G-Sec portfolio grows at a slower clip amid pick up in credit growth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.35,
+      "severity": 0.638,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "hindu-businessline|2026-02-26|banks-g-sec-portfolio-grows-at-a-slower-clip-amid-pick-up-in-credit-growth"
+    },
+    {
+      "id": "fortune-2026-02-26-top-high-yield-savings-rates-feb-26-2026-up-to-5-00-apy",
+      "published_at": "2026-02-26T11:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/best-savings-account-rates-2-26-2026/",
+      "headline": "Top high-yield savings rates Feb. 26, 2026: Up to 5.00% APY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.278,
+      "severity": 0.419,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "fortune|2026-02-26|top-high-yield-savings-rates-feb-26-2026-up-to-5-00-apy"
+    },
+    {
+      "id": "fortune-2026-02-26-trump-didn-t-mention-the-38-8-trillion-national-debt-once-in",
+      "published_at": "2026-02-26T12:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/26/38-8-trillion-national-debt-90-percent-voters-concerned-affordability-groceries-cars/",
+      "headline": "Trump didn't mention the $38.8 trillion national debt once in his State of the Union, but 90% of voters are worried",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.17,
+      "severity": 0.392,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "fortune|2026-02-26|trump-didn-t-mention-the-38-8-trillion-national-debt-once-in-his-state-of-the-un"
+    },
+    {
+      "id": "yahoo-finance-2026-02-26-stock-market-today-dow-s-p-500-nasdaq-futures-waver-as-nvidi",
+      "published_at": "2026-02-26T13:47:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-waver-as-nvidia-leaves-investors-wanting-more-234839338.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures waver as Nvidia leaves investors wanting more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.149,
+      "severity": 0.487,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "yahoo-finance|2026-02-26|stock-market-today-dow-s-p-500-nasdaq-futures-waver-as-nvidia-leaves-investors-w"
+    },
+    {
+      "id": "yahoo-finance-2026-02-26-loar-holdings-loar-q4-2025-earnings-transcript",
+      "published_at": "2026-02-26T17:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/loar-holdings-loar-q4-2025-172237993.html",
+      "headline": "Loar Holdings (LOAR) Q4 2025 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.124,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "yahoo-finance|2026-02-26|loar-holdings-loar-q4-2025-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-02-26-national-storage-nsa-q4-2025-earnings-transcript",
+      "published_at": "2026-02-26T19:20:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/26/national-storage-nsa-q4-2025-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "National Storage (NSA) Q4 2025 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.099,
+      "severity": 0.375,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "motley-fool|2026-02-26|national-storage-nsa-q4-2025-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-02-26-dorman-dorm-q4-2025-earnings-call-transcript",
+      "published_at": "2026-02-26T20:03:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/26/dorman-dorm-q4-2025-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Dorman (DORM) Q4 2025 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.088,
+      "severity": 0.372,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "motley-fool|2026-02-26|dorman-dorm-q4-2025-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-02-26-payoneer-payo-q4-2025-earnings-call-transcript",
+      "published_at": "2026-02-26T20:37:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/26/payoneer-payo-q4-2025-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Payoneer (PAYO) Q4 2025 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.179,
+      "severity": 0.395,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "motley-fool|2026-02-26|payoneer-payo-q4-2025-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-02-26-kbr-kbr-q4-2025-earnings-call-transcript",
+      "published_at": "2026-02-26T20:57:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/26/kbr-kbr-q4-2025-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "KBR (KBR) Q4 2025 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.12,
+      "severity": 0.38,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:12:43Z",
+      "dedup_key": "motley-fool|2026-02-26|kbr-kbr-q4-2025-earnings-call-transcript"
+    }
+  ]
+}

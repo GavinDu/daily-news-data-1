@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:05:23Z",
+    "collection_window_start": "2026-08-13T00:00:00Z",
+    "collection_window_end": "2026-08-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 139 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-08-13-asian-stocks-rise-as-us-inflation-data-dents-september-fed-h",
+      "published_at": "2026-08-13T01:04:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-rise-us-inflation-010444910.html",
+      "headline": "Asian stocks rise as US inflation data dents September Fed hike bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.166,
+      "severity": 0.592,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "yahoo-finance|2026-08-13|asian-stocks-rise-as-us-inflation-data-dents-september-fed-hike-bets"
+    },
+    {
+      "id": "hindu-businessline-2026-08-13-stock-market-today-live-13-august-stock-to-buy-today-aarti-i",
+      "published_at": "2026-08-13T01:12:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-13th-august-2026/article71337670.ece",
+      "headline": "Stock Market Today Live, 13 August: Stock to buy today: Aarti Industries",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "hindu-businessline|2026-08-13|stock-market-today-live-13-august-stock-to-buy-today-aarti-industries"
+    },
+    {
+      "id": "straits-times-2026-08-13-singtel-q1-profit-falls-71-amid-weaker-singapore-business",
+      "published_at": "2026-08-13T01:15:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/singtel-q1-profit-falls-71-in-absence-of-airtel-stake-sale-weaker-singapore-business",
+      "headline": "Singtel Q1 profit falls 71% amid weaker Singapore business",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.232,
+      "severity": 0.408,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "straits-times|2026-08-13|singtel-q1-profit-falls-71-amid-weaker-singapore-business"
+    },
+    {
+      "id": "coindesk-2026-08-13-btc-price-news-bitcoin-slips-near-63-500-as-traders-look-pas",
+      "published_at": "2026-08-13T03:39:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/13/bitcoin-slips-near-usd63-500-as-traders-look-past-cpi-to-fed-s-next-tests",
+      "headline": "BTC price news: Bitcoin slips near $63,500 as traders look past CPI to Fed's next tests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.06,
+      "severity": 0.665,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "coindesk|2026-08-13|btc-price-news-bitcoin-slips-near-63-500-as-traders-look-past-cpi-to-fed-s-next"
+    },
+    {
+      "id": "coindesk-2026-08-13-no-bitcoin-btc-was-sold-and-our-holdings-remain-43-000-btc-m",
+      "published_at": "2026-08-13T05:34:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/13/metaplanet-denies-selling-bitcoin-worth-usd320-million",
+      "headline": "No bitcoin (BTC) was sold, and our holdings remain 43,000 BTC, Metaplanet's CEO says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.026,
+      "severity": 0.456,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "coindesk|2026-08-13|no-bitcoin-btc-was-sold-and-our-holdings-remain-43-000-btc-metaplanet-s-ceo-says"
+    },
+    {
+      "id": "yahoo-finance-2026-08-13-ukraine-s-farmers-despair-as-russia-s-black-sea-blockade-tra",
+      "published_at": "2026-08-13T06:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/ukraines-farmers-despair-russias-black-060605241.html",
+      "headline": "Ukraine's farmers despair as Russia's Black Sea blockade traps their harvest",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.229,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "yahoo-finance|2026-08-13|ukraine-s-farmers-despair-as-russia-s-black-sea-blockade-traps-their-harvest"
+    },
+    {
+      "id": "yahoo-finance-2026-08-13-european-shares-inch-up-as-lower-crude-offsets-geopolitical-",
+      "published_at": "2026-08-13T07:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/european-shares-inch-lower-crude-071956648.html",
+      "headline": "European shares inch up as lower crude offsets geopolitical unease",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "yahoo-finance|2026-08-13|european-shares-inch-up-as-lower-crude-offsets-geopolitical-unease"
+    },
+    {
+      "id": "hindu-businessline-2026-08-13-can-the-kospi-bull-run-last-korean-stocks-jump-22-in-10-days",
+      "published_at": "2026-08-13T09:05:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/can-the-kospi-bull-run-last-korean-stocks-jump-22-in-10-days-on-ai-rally/article71340002.ece",
+      "headline": "Can the Kospi bull run last? Korean stocks jump 22% in 10 days on AI rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.33,
+      "severity": 0.432,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "hindu-businessline|2026-08-13|can-the-kospi-bull-run-last-korean-stocks-jump-22-in-10-days-on-ai-rally"
+    },
+    {
+      "id": "motley-fool-2026-08-13-rayonier-ryn-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-13T13:56:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/rayonier-ryn-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Rayonier (RYN) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "motley-fool|2026-08-13|rayonier-ryn-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-08-13-here-s-where-the-fed-may-take-interest-rates-under-chairman-",
+      "published_at": "2026-08-13T14:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/13/heres-where-the-fed-may-take-interest-rates-under/?source=iedfolrf0000001",
+      "headline": "Here's Where the Fed May Take Interest Rates Under Chairman Kevin Warsh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.029,
+      "severity": 0.557,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "motley-fool|2026-08-13|here-s-where-the-fed-may-take-interest-rates-under-chairman-kevin-warsh"
+    },
+    {
+      "id": "motley-fool-2026-08-13-bgsf-bgsf-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-13T14:01:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/bgsf-bgsf-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "BGSF (BGSF) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "motley-fool|2026-08-13|bgsf-bgsf-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "globe-and-mail-2026-08-13-cleveland-fed-s-beth-hammack-calls-for-immediate-rate-hikes-",
+      "published_at": "2026-08-13T14:02:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/international-business/us-business/article-cleveland-federal-reserve-president-beth-hammack-calls-for-rate-hikes/",
+      "headline": "Cleveland Fed's Beth Hammack calls for immediate rate hikes to bring U.S. inflation back to target",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.011,
+      "severity": 0.553,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "globe-and-mail|2026-08-13|cleveland-fed-s-beth-hammack-calls-for-immediate-rate-hikes-to-bring-u-s-inflati"
+    },
+    {
+      "id": "motley-fool-2026-08-13-uwm-holdings-uwmc-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-13T14:29:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/13/uwm-holdings-uwmc-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "UWM Holdings (UWMC) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.059,
+      "severity": 0.365,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "motley-fool|2026-08-13|uwm-holdings-uwmc-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "globe-and-mail-2026-08-13-leblanc-to-meet-with-u-s-trade-chief-as-tariff-deadline-near",
+      "published_at": "2026-08-13T14:51:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-leblanc-to-meet-with-us-trade-chief-as-tariff-deadline-nears/",
+      "headline": "LeBlanc to meet with U.S. trade chief as tariff deadline nears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.096,
+      "severity": 0.374,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "globe-and-mail|2026-08-13|leblanc-to-meet-with-u-s-trade-chief-as-tariff-deadline-nears"
+    },
+    {
+      "id": "yahoo-finance-2026-08-13-tehran-says-strait-of-hormuz-under-iran-s-control-after-trum",
+      "published_at": "2026-08-13T17:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/politics/articles/tehran-says-strait-hormuz-under-103352169.html",
+      "headline": "Tehran says Strait of Hormuz \"under Iran's control\" after Trump threat",
+      "summary": "or the aggressor parties that have turned this area into a playground for military operations?#13862|36||has been deployed more than 250 days#14170|146||widespread reports of shortages of basic supplies",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:05:23Z",
+      "dedup_key": "yahoo-finance|2026-08-13|tehran-says-strait-of-hormuz-under-iran-s-control-after-trump-threat"
+    }
+  ]
+}

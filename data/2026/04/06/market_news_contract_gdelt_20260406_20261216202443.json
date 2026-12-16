@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:24:43Z",
+    "collection_window_start": "2026-04-06T00:00:00Z",
+    "collection_window_end": "2026-04-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 173 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-04-06-3-things-every-new-bitcoin-investor-needs-to-understand-befo",
+      "published_at": "2026-04-06T00:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/05/3-things-every-new-bitcoin-investor-needs-to-under/?source=iedfolrf0000001",
+      "headline": "3 Things Every New Bitcoin Investor Needs to Understand Before Buying",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.078,
+      "severity": 0.469,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "motley-fool|2026-04-06|3-things-every-new-bitcoin-investor-needs-to-understand-before-buying"
+    },
+    {
+      "id": "fortune-2026-04-06-current-refi-mortgage-rates-report-for-april-6-2026",
+      "published_at": "2026-04-06T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-04-06-2026/",
+      "headline": "Current refi mortgage rates report for April 6, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.008,
+      "severity": 0.352,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "fortune|2026-04-06|current-refi-mortgage-rates-report-for-april-6-2026"
+    },
+    {
+      "id": "motley-fool-2026-04-06-the-federal-reserve-s-march-and-april-inflation-forecast-is-",
+      "published_at": "2026-04-06T09:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/06/fed-march-april-inflation-forecast-ugly-wall-st/",
+      "headline": "The Federal Reserve's March and April Inflation Forecast Is In -- and Things Just Keep Getting Uglier for Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.122,
+      "severity": 0.581,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "motley-fool|2026-04-06|the-federal-reserve-s-march-and-april-inflation-forecast-is-in-and-things-just-k"
+    },
+    {
+      "id": "yahoo-finance-2026-04-06-stock-market-today-us-stock-futures-rise-as-hopes-emerge-for",
+      "published_at": "2026-04-06T09:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-us-stock-futures-rise-as-hopes-emerge-for-a-mideast-end-to-hostilities-002656513.html",
+      "headline": "Stock market today: US stock futures rise as hopes emerge for a Mideast end to hostilities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.009,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "yahoo-finance|2026-04-06|stock-market-today-us-stock-futures-rise-as-hopes-emerge-for-a-mideast-end-to-ho"
+    },
+    {
+      "id": "mint-2026-04-06-gold-flops-and-the-three-bears-navigating-unpredictable-have",
+      "published_at": "2026-04-06T11:37:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-flops-three-bears-unpredictable-havens-interest-rates-inflation-gold-west-asia-war-11775462497684.html",
+      "headline": "Gold flops and the three bears: navigating unpredictable havens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.089,
+      "severity": 0.472,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "mint|2026-04-06|gold-flops-and-the-three-bears-navigating-unpredictable-havens"
+    },
+    {
+      "id": "morningstar-2026-04-06-jamie-dimon-isn-t-too-worried-about-private-credit-but-he-se",
+      "published_at": "2026-04-06T13:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026040638/jamie-dimon-isnt-too-worried-about-private-credit-but-he-sees-another-problem-for-markets",
+      "headline": "Jamie Dimon isn't too worried about private credit, but he sees another problem for markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "morningstar|2026-04-06|jamie-dimon-isn-t-too-worried-about-private-credit-but-he-sees-another-problem-f"
+    },
+    {
+      "id": "morningstar-2026-04-06-dow-jones-top-markets-headlines-at-9-am-et-stock-futures-ris",
+      "published_at": "2026-04-06T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202604062274/dow-jones-top-markets-headlines-at-9-am-et-stock-futures-rise-on-cease-fire-efforts-jamie",
+      "headline": "Dow Jones Top Markets Headlines at 9 AM ET: Stock Futures Rise on Cease-Fire Efforts | Jamie ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.033,
+      "severity": 0.458,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "morningstar|2026-04-06|dow-jones-top-markets-headlines-at-9-am-et-stock-futures-rise-on-cease-fire-effo"
+    },
+    {
+      "id": "yahoo-finance-2026-04-06-most-retirees-are-overlooking-one-of-vanguard-s-best-monthly",
+      "published_at": "2026-04-06T13:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/most-retirees-overlooking-one-vanguard-131532844.html",
+      "headline": "Most Retirees Are Overlooking One of Vanguard's Best Monthly Income Bond ETFs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "yahoo-finance|2026-04-06|most-retirees-are-overlooking-one-of-vanguard-s-best-monthly-income-bond-etfs"
+    },
+    {
+      "id": "mint-2026-04-06-mint-explainer-why-opec-s-output-increase-in-may-won-t-cool-",
+      "published_at": "2026-04-06T14:11:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/global-oil-prices-opec-production-impact-india-fuel-costs-market-11775478731552.html",
+      "headline": "Mint Explainer | Why Opec+'s output increase in May won't cool global oil prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.204,
+      "severity": 0.701,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "mint|2026-04-06|mint-explainer-why-opec-s-output-increase-in-may-won-t-cool-global-oil-prices"
+    },
+    {
+      "id": "benzinga-2026-04-06-iran-war-damage-will-dwarf-tariff-shock-state-street-warns-i",
+      "published_at": "2026-04-06T14:34:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/04/51659662/no-pivot-no-deal-no-off-ramp-iran-war-tariff-shock-state-street",
+      "headline": "Iran War Damage Will Dwarf Tariff Shock, State Street Warns - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ), S",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.344,
+      "severity": 0.536,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "benzinga|2026-04-06|iran-war-damage-will-dwarf-tariff-shock-state-street-warns-invesco-qqq-trust-ser"
+    },
+    {
+      "id": "fortune-2026-04-06-massive-debts-make-the-u-s-one-of-the-world-s-most-vulnerabl",
+      "published_at": "2026-04-06T15:27:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/04/06/us-debt-most-vulnerable-iran-war-energy-crisis-bond-market-treasury-yields/",
+      "headline": "Massive debts make the U.S. one of the world's most vulnerable countries in the energy crisis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.697,
+      "severity": 0.524,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "fortune|2026-04-06|massive-debts-make-the-u-s-one-of-the-world-s-most-vulnerable-countries-in-the-e"
+    },
+    {
+      "id": "yahoo-finance-2026-04-06-michael-saylor-s-strategy-buys-330-million-worth-of-bitcoin-",
+      "published_at": "2026-04-06T15:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/michael-saylors-strategy-buys-330-million-worth-of-bitcoin-stock-rises-153457420.html",
+      "headline": "Michael Saylor's Strategy buys $330 million worth of bitcoin, stock rises",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.083,
+      "severity": 0.471,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "yahoo-finance|2026-04-06|michael-saylor-s-strategy-buys-330-million-worth-of-bitcoin-stock-rises"
+    },
+    {
+      "id": "fortune-2026-04-06-jamie-dimon-defends-the-u-s-war-on-iran-and-warns-it-s-pushi",
+      "published_at": "2026-04-06T16:11:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/04/06/jamie-dimon-iran-war-global-economic-order-warning/",
+      "headline": "Jamie Dimon defends the U.S. war on Iran—and warns it's pushing the economy into uncharted territory",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.294,
+      "severity": 0.423,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "fortune|2026-04-06|jamie-dimon-defends-the-u-s-war-on-iran-and-warns-it-s-pushing-the-economy-into"
+    },
+    {
+      "id": "fortune-2026-04-06-skunk-at-the-party-jamie-dimon-warns-of-recession-risks-amid",
+      "published_at": "2026-04-06T16:12:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/04/06/jamie-dimon-jpmorgan-chase-recession-stagflation-fears-iran-war/",
+      "headline": "'Skunk at the party': Jamie Dimon warns of recession risks amid ongoing wars—but also stagflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.619,
+      "severity": 0.505,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "fortune|2026-04-06|skunk-at-the-party-jamie-dimon-warns-of-recession-risks-amid-ongoing-wars-but-al"
+    },
+    {
+      "id": "yahoo-finance-2026-04-06-this-manufacturing-company-that-supplies-tech-automotive-and",
+      "published_at": "2026-04-06T17:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/manufacturing-company-supplies-tech-automotive-172200936.html",
+      "headline": "This Manufacturing Company That Supplies Tech, Automotive, and Communication Industries is Quietly Outperforming Its Competitors. Is the Stock a Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.037,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:24:43Z",
+      "dedup_key": "yahoo-finance|2026-04-06|this-manufacturing-company-that-supplies-tech-automotive-and-communication-indus"
+    }
+  ]
+}

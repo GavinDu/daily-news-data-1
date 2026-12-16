@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:42:36Z",
+    "collection_window_start": "2026-05-01T00:00:00Z",
+    "collection_window_end": "2026-05-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 114 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-05-01-energy-trade-offs-what-s-prompted-the-global-shift-towards-r",
+      "published_at": "2026-05-01T08:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/energy-trade-offs-renewables-fossil-fuels-solar-wind-renewable-crude-oil-petroleum-gulf-war-11777620759318.html",
+      "headline": "Energy trade-offs: What's prompted the global shift towards renewables over fossil fuels?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.036,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "mint|2026-05-01|energy-trade-offs-what-s-prompted-the-global-shift-towards-renewables-over-fossi"
+    },
+    {
+      "id": "globe-and-mail-2026-05-01-ontario-city-leads-surge-in-canada-s-mortgage-delinquencies",
+      "published_at": "2026-05-01T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-brampton-ontario-mortgage-delinquencies-housing/",
+      "headline": "Ontario city leads surge in Canada's mortgage delinquencies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "globe-and-mail|2026-05-01|ontario-city-leads-surge-in-canada-s-mortgage-delinquencies"
+    },
+    {
+      "id": "mint-2026-05-01-gift-city-treasury-hub-picks-up-pace-6-listed-companies-seek",
+      "published_at": "2026-05-01T09:19:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/gift-city-treasury-hub-listed-companies-seek-licences-kalyanaraman-rajaraman-ifsca-lack-of-automation-cross-border-cash-11777616919418.html",
+      "headline": "GIFT City treasury hub picks up pace; 6 listed companies seek licences",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.121,
+      "severity": 0.58,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "mint|2026-05-01|gift-city-treasury-hub-picks-up-pace-6-listed-companies-seek-licences"
+    },
+    {
+      "id": "globe-and-mail-2026-05-01-premarket-global-shares-steady-as-yen-intervention-keeps-cur",
+      "published_at": "2026-05-01T09:21:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-global-shares-steady-as-yen-intervention-keeps-currency/",
+      "headline": "Premarket: Global shares steady as yen intervention keeps currency markets in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "globe-and-mail|2026-05-01|premarket-global-shares-steady-as-yen-intervention-keeps-currency-markets-in-foc"
+    },
+    {
+      "id": "fortune-2026-05-01-apple-s-new-ceo-john-ternus-said-he-will-continue-the-compan",
+      "published_at": "2026-05-01T10:08:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/01/apple-q2-2026-earnings-johbn-ternus-tim-cook/",
+      "headline": "Apple's new CEO John Ternus said he will continue the company's tradition of secrecy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.155,
+      "severity": 0.489,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "fortune|2026-05-01|apple-s-new-ceo-john-ternus-said-he-will-continue-the-company-s-tradition-of-sec"
+    },
+    {
+      "id": "fortune-2026-05-01-cut-up-the-credit-cards-members-of-congress-call-for-action-",
+      "published_at": "2026-05-01T10:48:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/01/cut-up-the-credit-cards-congress-reaction-debt-gdp-limit-reached/",
+      "headline": "'Cut up the credit cards:' Members of Congress call for action after US debt surpasses GDP",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.519,
+      "severity": 0.68,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "fortune|2026-05-01|cut-up-the-credit-cards-members-of-congress-call-for-action-after-us-debt-surpas"
+    },
+    {
+      "id": "cnbc-2026-05-01-japanese-fx-intervention-wipes-out-yen-s-iran-war-losses",
+      "published_at": "2026-05-01T11:19:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/01/japanese-fx-intervention-wipes-out-yens-iran-war-losses.html",
+      "headline": "Japanese FX intervention wipes out yen's Iran war losses",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.403,
+      "severity": 0.451,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "cnbc|2026-05-01|japanese-fx-intervention-wipes-out-yen-s-iran-war-losses"
+    },
+    {
+      "id": "morningstar-2026-05-01-dow-jones-top-markets-headlines-at-9-am-et-stock-futures-hol",
+      "published_at": "2026-05-01T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202605013794/dow-jones-top-markets-headlines-at-9-am-et-stock-futures-hold-on-to-gains-risks",
+      "headline": "Dow Jones Top Markets Headlines at 9 AM ET: Stock Futures Hold On to Gains | Risks ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.072,
+      "severity": 0.468,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "morningstar|2026-05-01|dow-jones-top-markets-headlines-at-9-am-et-stock-futures-hold-on-to-gains-risks"
+    },
+    {
+      "id": "morningstar-2026-05-01-dow-jones-top-company-headlines-at-9-am-et-cboe-is-slashing-",
+      "published_at": "2026-05-01T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202605013793/dow-jones-top-company-headlines-at-9-am-et-cboe-is-slashing-20-of-its-staff-in-bid-to-focus-on-core-businesses-apple",
+      "headline": "Dow Jones Top Company Headlines at 9 AM ET: Cboe Is Slashing 20% of Its Staff in Bid to Focus on Core Businesses | Apple ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL",
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.058,
+      "severity": 0.464,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "morningstar|2026-05-01|dow-jones-top-company-headlines-at-9-am-et-cboe-is-slashing-20-of-its-staff-in-b"
+    },
+    {
+      "id": "yahoo-finance-2026-05-01-us-fed-official-says-rate-hikes-may-be-needed-if-inflation-s",
+      "published_at": "2026-05-01T13:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-fed-official-says-rate-132316105.html",
+      "headline": "US Fed official says rate hikes may be needed if inflation surges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.297,
+      "severity": 0.624,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "yahoo-finance|2026-05-01|us-fed-official-says-rate-hikes-may-be-needed-if-inflation-surges"
+    },
+    {
+      "id": "yahoo-finance-2026-05-01-fed-s-logan-says-central-bank-s-next-rate-move-could-be-cut-",
+      "published_at": "2026-05-01T14:03:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/feds-logan-says-central-banks-140326919.html",
+      "headline": "Fed's Logan says central bank's next rate move could be cut or hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.447,
+      "severity": 0.662,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "yahoo-finance|2026-05-01|fed-s-logan-says-central-bank-s-next-rate-move-could-be-cut-or-hike"
+    },
+    {
+      "id": "globe-and-mail-2026-05-01-canada-s-manufacturing-sector-expands-as-iran-war-drives-sto",
+      "published_at": "2026-05-01T14:09:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/economy/article-canada-manufacturing-sector-factory-pmi-iran-war/",
+      "headline": "Canada's manufacturing sector expands as Iran war drives stockpiling and supply concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.128,
+      "severity": 0.382,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "globe-and-mail|2026-05-01|canada-s-manufacturing-sector-expands-as-iran-war-drives-stockpiling-and-supply"
+    },
+    {
+      "id": "yahoo-finance-2026-05-01-gold-rises-as-iranian-proposal-raises-hopes-for-us-tehran-de",
+      "published_at": "2026-05-01T15:01:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-steady-dollar-weakens-reports-060505755.html",
+      "headline": "Gold Rises as Iranian Proposal Raises Hopes for US-Tehran Deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.25,
+      "severity": 0.512,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "yahoo-finance|2026-05-01|gold-rises-as-iranian-proposal-raises-hopes-for-us-tehran-deal"
+    },
+    {
+      "id": "globe-and-mail-2026-05-01-investors-are-running-out-of-time-to-brace-for-true-oil-shoc",
+      "published_at": "2026-05-01T15:22:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-investors-are-running-out-of-time-to-brace-for-true-oil-shock/",
+      "headline": "Investors are running out of time to brace for true oil shock",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.092,
+      "severity": 0.373,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "globe-and-mail|2026-05-01|investors-are-running-out-of-time-to-brace-for-true-oil-shock"
+    },
+    {
+      "id": "yahoo-finance-2026-05-01-reddit-stock-surges-after-ad-revenue-jumps-74-in-q1",
+      "published_at": "2026-05-01T15:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/article/reddit-stock-surges-after-ad-revenue-jumps-74-in-q1-153031425.html",
+      "headline": "Reddit stock surges after ad revenue jumps 74% in Q1",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:42:36Z",
+      "dedup_key": "yahoo-finance|2026-05-01|reddit-stock-surges-after-ad-revenue-jumps-74-in-q1"
+    }
+  ]
+}

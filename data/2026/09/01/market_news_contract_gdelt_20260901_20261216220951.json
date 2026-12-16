@@ -1,0 +1,282 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:09:51Z",
+    "collection_window_start": "2026-09-01T00:00:00Z",
+    "collection_window_end": "2026-09-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 115 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-09-01-better-telecom-stock-at-t-vs-verizon-communications",
+      "published_at": "2026-09-01T00:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/08/31/better-telecom-stock-at-and-t-vs-verizon-communications/?source=iedfolrf0000001",
+      "headline": "Better Telecom Stock: AT&T vs. Verizon Communications",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.046,
+      "severity": 0.361,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "motley-fool|2026-09-01|better-telecom-stock-at-t-vs-verizon-communications"
+    },
+    {
+      "id": "motley-fool-2026-09-01-general-motors-vs-tesla-comparing-revenue-growth-trajectorie",
+      "published_at": "2026-09-01T01:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/charts/2026/08/31/general-motors-vs-tesla-comparing-revenue-growth-trajectories-between-these-automotive-giants/?source=iedfolrf0000001",
+      "headline": "General Motors vs. Tesla: Comparing Revenue Growth Trajectories Between These Automotive Giants",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.346,
+      "severity": 0.536,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "motley-fool|2026-09-01|general-motors-vs-tesla-comparing-revenue-growth-trajectories-between-these-auto"
+    },
+    {
+      "id": "yahoo-finance-2026-09-01-yen-hangs-near-160-amid-boj-rate-hike-bets-dollar-wobbles",
+      "published_at": "2026-09-01T01:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/yen-hangs-near-160-amid-012420637.html",
+      "headline": "Yen hangs near 160 amid BOJ rate-hike bets, dollar wobbles",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.052,
+      "severity": 0.563,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "yahoo-finance|2026-09-01|yen-hangs-near-160-amid-boj-rate-hike-bets-dollar-wobbles"
+    },
+    {
+      "id": "seeking-alpha-2026-09-01-nasdaq-rebounds-3-9-in-august-as-strong-tech-earnings-outwei",
+      "published_at": "2026-09-01T04:01:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4638528-nasdaq-rebounds-39-in-august-as-strong-tech-earnings-outweigh-late-month-volatility",
+      "headline": "Nasdaq rebounds 3.9% in August as strong tech earnings outweigh late-month volatility (PLTR:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.35,
+      "severity": 0.537,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "seeking-alpha|2026-09-01|nasdaq-rebounds-3-9-in-august-as-strong-tech-earnings-outweigh-late-month-volati"
+    },
+    {
+      "id": "motley-fool-2026-09-01-coreweave-s-ceo-dumps-over-300-000-shares-worth-27-3-million",
+      "published_at": "2026-09-01T04:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/09/01/coreweave-s-ceo-dumps-over-300-000-shares-worth-usd27-3-million/?source=iedfolrf0000001",
+      "headline": "CoreWeave's CEO Dumps Over 300,000 Shares Worth $27.3 Million",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.014,
+      "severity": 0.353,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "motley-fool|2026-09-01|coreweave-s-ceo-dumps-over-300-000-shares-worth-27-3-million"
+    },
+    {
+      "id": "cnbc-2026-09-01-emerging-markets-gain-as-u-s-dollar-weakens",
+      "published_at": "2026-09-01T05:12:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/01/emerging-markets-dollar-carry-trade.html",
+      "headline": "Emerging markets gain as U.S. dollar weakens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.266,
+      "severity": 0.416,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "cnbc|2026-09-01|emerging-markets-gain-as-u-s-dollar-weakens"
+    },
+    {
+      "id": "seeking-alpha-2026-09-01-asian-equities-slip-as-middle-east-conflict-pushes-oil-highe",
+      "published_at": "2026-09-01T05:37:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4638540-asian-stocks-pull-back-as-tech-selloff-and-rising-oil-prices-stoke-inflation-fears",
+      "headline": "Asian equities slip as Middle East conflict pushes oil higher,weighing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "seeking-alpha|2026-09-01|asian-equities-slip-as-middle-east-conflict-pushes-oil-higher-weighing"
+    },
+    {
+      "id": "motley-fool-2026-09-01-the-stock-market-is-flashing-a-major-red-flag-seen-only-once",
+      "published_at": "2026-09-01T06:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/01/the-stock-market-is-flashing-a-major-red-flag-seen/?source=iedfolrf0000001",
+      "headline": "The Stock Market Is Flashing a Major Red Flag Seen Only Once Before. Here's What's Different This Time.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "motley-fool|2026-09-01|the-stock-market-is-flashing-a-major-red-flag-seen-only-once-before-here-s-what"
+    },
+    {
+      "id": "seeking-alpha-2026-09-01-stock-futures-fall-as-wall-street-braces-for-weak-september-",
+      "published_at": "2026-09-01T08:15:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4638569-sp500-nasdaq-dow-jones-outlook-stock-market",
+      "headline": "Stock futures fall as Wall Street braces for weak September start (SPX:) (SPX:) (SPX:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.812,
+      "severity": 0.553,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "seeking-alpha|2026-09-01|stock-futures-fall-as-wall-street-braces-for-weak-september-start-spx-spx-spx"
+    },
+    {
+      "id": "cnbc-2026-09-01-bond-yields-soar-as-fresh-u-s-iran-tensions-revive-inflation",
+      "published_at": "2026-09-01T09:31:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/01/bond-yields-iran-inflation-treasurys-japan-uk.html",
+      "headline": "Bond yields soar as fresh U.S.-Iran tensions revive inflation concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.131,
+      "severity": 0.383,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "cnbc|2026-09-01|bond-yields-soar-as-fresh-u-s-iran-tensions-revive-inflation-concerns"
+    },
+    {
+      "id": "hindu-businessline-2026-09-01-reserve-bank-of-india-appoints-suman-ray-as-executive-direct",
+      "published_at": "2026-09-01T11:06:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/reserve-bank-of-india-appoints-suman-ray-as-executive-director/article71414727.ece",
+      "headline": "Reserve Bank of India appoints Suman Ray as Executive Director",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "hindu-businessline|2026-09-01|reserve-bank-of-india-appoints-suman-ray-as-executive-director"
+    },
+    {
+      "id": "yahoo-finance-2026-09-01-fed-s-barr-open-to-rate-hike-if-inflation-does-not-moderate",
+      "published_at": "2026-09-01T13:09:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/feds-barr-open-rate-hike-130644777.html",
+      "headline": "Fed's Barr open to rate hike if inflation does not moderate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.016,
+      "severity": 0.554,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "yahoo-finance|2026-09-01|fed-s-barr-open-to-rate-hike-if-inflation-does-not-moderate"
+    },
+    {
+      "id": "yahoo-finance-2026-09-01-fed-governor-michael-barr-warns-of-rate-hike-if-inflation-st",
+      "published_at": "2026-09-01T13:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-governor-michael-barr-warns-133318114.html",
+      "headline": "Fed Governor Michael Barr warns of rate hike if inflation stays high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.034,
+      "severity": 0.558,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "yahoo-finance|2026-09-01|fed-governor-michael-barr-warns-of-rate-hike-if-inflation-stays-high"
+    },
+    {
+      "id": "yahoo-finance-2026-09-01-how-soaring-treasury-yields-could-hit-your-finances",
+      "published_at": "2026-09-01T15:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/how-soaring-treasury-yields-could-hit-your-finances-141336109.html",
+      "headline": "How soaring Treasury yields could hit your finances",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.099,
+      "severity": 0.575,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "yahoo-finance|2026-09-01|how-soaring-treasury-yields-could-hit-your-finances"
+    },
+    {
+      "id": "cnbc-2026-09-01-bessent-touts-trump-era-bond-market-as-10-year-yield-spikes",
+      "published_at": "2026-09-01T17:20:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/01/bessent-trump-bond-yields-g20.html",
+      "headline": "Bessent touts Trump-era bond market as 10-year yield spikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.127,
+      "severity": 0.382,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:09:51Z",
+      "dedup_key": "cnbc|2026-09-01|bessent-touts-trump-era-bond-market-as-10-year-yield-spikes"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:21:20Z",
+    "collection_window_start": "2026-10-09T00:00:00Z",
+    "collection_window_end": "2026-10-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 52 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-10-09-ato-to-delay-controversial-credit-card-ban-abc-news-top-stor",
+      "published_at": "2026-10-09T01:25:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/ato-to-delay-controversial-credit-card-ban/107247656",
+      "headline": "ATO to delay controversial credit card ban | ABC News Top Stories",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.635,
+      "severity": 0.509,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "abc-australia|2026-10-09|ato-to-delay-controversial-credit-card-ban-abc-news-top-stories"
+    },
+    {
+      "id": "cointelegraph-2026-10-09-thailand-clears-path-for-bitcoin-ether-etfs-on-stock-exchang",
+      "published_at": "2026-10-09T03:08:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/thailand-finalizes-rules-paving-way-for-bitcoin-ether-etfs",
+      "headline": "Thailand Clears Path for Bitcoin, Ether ETFs on Stock Exchange",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.047,
+      "severity": 0.462,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "cointelegraph|2026-10-09|thailand-clears-path-for-bitcoin-ether-etfs-on-stock-exchange"
+    },
+    {
+      "id": "cnbc-2026-10-09-a-big-chunky-sell-off-is-about-to-hit-according-to-this-stra",
+      "published_at": "2026-10-09T05:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/09/market-correction-chris-watling.html",
+      "headline": "A 'big chunky sell-off' is about to hit, according to this strategist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.138,
+      "severity": 0.384,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "cnbc|2026-10-09|a-big-chunky-sell-off-is-about-to-hit-according-to-this-strategist"
+    },
+    {
+      "id": "business-insider-2026-10-09-ray-dalio-warns-stock-market-s-margin-for-error-is-shrinking",
+      "published_at": "2026-10-09T05:29:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/ray-dalio-bond-market-yields-interest-rates-stocks-ai-trade-2026-10",
+      "headline": "Ray Dalio Warns Stock Market's Margin for Error Is Shrinking",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.077,
+      "severity": 0.369,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "business-insider|2026-10-09|ray-dalio-warns-stock-market-s-margin-for-error-is-shrinking"
+    },
+    {
+      "id": "motley-fool-2026-10-09-the-u-s-economy-just-delivered-bad-news-history-says-it-coul",
+      "published_at": "2026-10-09T09:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/09/us-economy-bad-news-history-says-good-news-sp-500/",
+      "headline": "The U.S. Economy Just Delivered Bad News. History Says It Could Be Good News for the S&P 500.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.084,
+      "severity": 0.471,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "motley-fool|2026-10-09|the-u-s-economy-just-delivered-bad-news-history-says-it-could-be-good-news-for-t"
+    },
+    {
+      "id": "globe-and-mail-2026-10-09-the-fight-over-old-age-security-is-getting-louder",
+      "published_at": "2026-10-09T09:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-old-age-security-debate-canadian-association-of-retired-persons-carp/",
+      "headline": "The fight over Old Age Security is getting louder",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "globe-and-mail|2026-10-09|the-fight-over-old-age-security-is-getting-louder"
+    },
+    {
+      "id": "globe-and-mail-2026-10-09-canadians-shift-to-shorter-term-mortgages-leave-homeowners-e",
+      "published_at": "2026-10-09T10:12:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-canadians-shift-to-shorter-term-mortgages-leave-homeowners-exposed-to/",
+      "headline": "Canadians' shift to shorter-term mortgages leave homeowners exposed to rate hikes, oil price shocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.124,
+      "severity": 0.381,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "globe-and-mail|2026-10-09|canadians-shift-to-shorter-term-mortgages-leave-homeowners-exposed-to-rate-hikes"
+    },
+    {
+      "id": "motley-fool-2026-10-09-stocks-and-bonds-just-fell-together-again-history-says-this-",
+      "published_at": "2026-10-09T10:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/09/stocks-bonds-fell-together-history-diversification/",
+      "headline": "Stocks and Bonds Just Fell Together Again. History Says This Is What Investors Should Own When Diversification Breaks.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.235,
+      "severity": 0.409,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "motley-fool|2026-10-09|stocks-and-bonds-just-fell-together-again-history-says-this-is-what-investors-sh"
+    },
+    {
+      "id": "globe-and-mail-2026-10-09-premarket-stock-futures-gain-as-oil-slips-telecoms-pressured",
+      "published_at": "2026-10-09T10:58:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-stock-futures-gain-as-oil-slips-telecoms-pressured-by-spacex-spectrum/",
+      "headline": "Premarket: Stock futures gain as oil slips; telecoms pressured by SpaceX spectrum deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.5,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "globe-and-mail|2026-10-09|premarket-stock-futures-gain-as-oil-slips-telecoms-pressured-by-spacex-spectrum"
+    },
+    {
+      "id": "cnbc-2026-10-09-jim-cramer-s-top-10-things-to-watch-in-the-stock-market-frid",
+      "published_at": "2026-10-09T12:59:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/10/09/jim-cramers-top-10-things-to-watch-in-the-stock-market-friday.html",
+      "headline": "Jim Cramer's top 10 things to watch in the stock market Friday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "cnbc|2026-10-09|jim-cramer-s-top-10-things-to-watch-in-the-stock-market-friday"
+    },
+    {
+      "id": "cointelegraph-2026-10-09-bitcoin-rebounds-to-83-000-with-btc-price-weekly-close-in-fo",
+      "published_at": "2026-10-09T15:20:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-crypto-weathers-ledger-theft-reports",
+      "headline": "Bitcoin Rebounds to $83,000 With BTC Price Weekly Close in Focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.09,
+      "severity": 0.472,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "cointelegraph|2026-10-09|bitcoin-rebounds-to-83-000-with-btc-price-weekly-close-in-focus"
+    },
+    {
+      "id": "cointelegraph-2026-10-09-wealthy-investors-embrace-crypto-as-okx-raises-capital",
+      "published_at": "2026-10-09T15:51:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/wealthy-investors-crypto-advisers-okx-strategy-buybacks",
+      "headline": "Wealthy Investors Embrace Crypto as OKX Raises Capital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "cointelegraph|2026-10-09|wealthy-investors-embrace-crypto-as-okx-raises-capital"
+    },
+    {
+      "id": "business-insider-2026-10-09-housing-market-could-take-10-years-to-return-to-normal-affor",
+      "published_at": "2026-10-09T16:24:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/housing-market-affordability-home-prices-mortgage-rates-outlook-2026-10",
+      "headline": "Housing Market Could Take 10 Years to Return to 'Normal' Affordability",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.064,
+      "severity": 0.366,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "business-insider|2026-10-09|housing-market-could-take-10-years-to-return-to-normal-affordability"
+    },
+    {
+      "id": "cbc-2026-10-09-p-e-i-s-fire-departments-face-tough-choices-amid-skyrocketin",
+      "published_at": "2026-10-09T18:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-fire-departments-rising-diesel-prices-tariffs-9.7375800",
+      "headline": "P.E.I.'s fire departments face tough choices amid skyrocketing diesel costs and tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "cbc|2026-10-09|p-e-i-s-fire-departments-face-tough-choices-amid-skyrocketing-diesel-costs-and-t"
+    },
+    {
+      "id": "globe-and-mail-2026-10-09-canada-s-labour-market-stumbles-again-with-loss-of-68-000-jo",
+      "published_at": "2026-10-09T19:10:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-canadian-jobs-report-economy-september-2026/",
+      "headline": "Canada's labour market stumbles again with loss of 68,000 jobs in September",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.434,
+      "severity": 0.458,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:21:20Z",
+      "dedup_key": "globe-and-mail|2026-10-09|canada-s-labour-market-stumbles-again-with-loss-of-68-000-jobs-in-september"
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:18:46Z",
+    "collection_window_start": "2026-09-30T00:00:00Z",
+    "collection_window_end": "2026-09-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 111 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-09-30-stock-market-today-live-stock-to-buy-today-hbl-engineering-8",
+      "published_at": "2026-09-30T01:06:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-30-september-2026/article71523523.ece",
+      "headline": "Stock Market Today Live: Stock to buy today: HBL Engineering (₹808) – BUY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.06,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "hindu-businessline|2026-09-30|stock-market-today-live-stock-to-buy-today-hbl-engineering-808-buy"
+    },
+    {
+      "id": "mint-2026-09-30-raja-venkatraman-recommends-two-stocks-for-30-september",
+      "published_at": "2026-09-30T01:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-two-stocks-for-30-september-11790730993565.html",
+      "headline": "Raja Venkatraman recommends two stocks for 30 September",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.039,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "mint|2026-09-30|raja-venkatraman-recommends-two-stocks-for-30-september"
+    },
+    {
+      "id": "mint-2026-09-30-lesson-from-2026-ipos-earnings-execution-beats-listing-gains",
+      "published_at": "2026-09-30T01:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/multibagger-ipos-ipo-2026-ipo-performance-11790684369173.html",
+      "headline": "Lesson from 2026 IPOs: earnings execution beats listing gains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.259,
+      "severity": 0.415,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "mint|2026-09-30|lesson-from-2026-ipos-earnings-execution-beats-listing-gains"
+    },
+    {
+      "id": "cnbc-2026-09-30-gold-s-next-move-the-3-forces-morgan-stanley-is-watching",
+      "published_at": "2026-09-30T06:53:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/30/gold-price-metal-bullion.html",
+      "headline": "Gold's next move: The 3 forces Morgan Stanley is watching",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MS",
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.084,
+      "severity": 0.471,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "cnbc|2026-09-30|gold-s-next-move-the-3-forces-morgan-stanley-is-watching"
+    },
+    {
+      "id": "motley-fool-2026-09-30-the-bond-market-sell-off-could-be-a-red-flag-for-wall-street",
+      "published_at": "2026-09-30T11:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/30/bond-market-sell-off-red-flag-history-says/",
+      "headline": "The Bond Market Sell-Off Could Be a Red Flag for Wall Street, and History Says Investors Should Make This 1 Move",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.357,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "motley-fool|2026-09-30|the-bond-market-sell-off-could-be-a-red-flag-for-wall-street-and-history-says-in"
+    },
+    {
+      "id": "motley-fool-2026-09-30-recession-fears-are-back-these-3-steps-can-prepare-your-inve",
+      "published_at": "2026-09-30T12:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/30/recession-fears-are-back-these-3-steps-can-prepare/",
+      "headline": "Recession Fears Are Back. These 3 Steps Can Prepare Your Investments for a Bear Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.289,
+      "severity": 0.422,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "motley-fool|2026-09-30|recession-fears-are-back-these-3-steps-can-prepare-your-investments-for-a-bear-m"
+    },
+    {
+      "id": "globe-and-mail-2026-09-30-u-s-inflation-rises-less-than-expected-in-august-consumer-sp",
+      "published_at": "2026-09-30T13:03:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/economy/article-us-inflation-rises-less-than-expected-in-august-consumer-spending/",
+      "headline": "U.S. inflation rises less than expected in August; consumer spending surges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "globe-and-mail|2026-09-30|u-s-inflation-rises-less-than-expected-in-august-consumer-spending-surges"
+    },
+    {
+      "id": "cnbc-2026-09-30-we-re-scooping-up-shares-of-2-stocks-that-fell-victim-to-a-s",
+      "published_at": "2026-09-30T13:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/30/were-scooping-up-shares-of-2-stocks-that-fell-victim-to-a-september-swoon.html",
+      "headline": "We're scooping up shares of 2 stocks that fell victim to a September swoon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.231,
+      "severity": 0.408,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "cnbc|2026-09-30|we-re-scooping-up-shares-of-2-stocks-that-fell-victim-to-a-september-swoon"
+    },
+    {
+      "id": "business-insider-2026-09-30-michael-burry-warns-against-openai-anthropic-going-public",
+      "published_at": "2026-09-30T16:47:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/michael-burry-warns-against-openai-anthropic-going-public-2026-9",
+      "headline": "Michael Burry Warns Against OpenAI, Anthropic Going Public",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "business-insider|2026-09-30|michael-burry-warns-against-openai-anthropic-going-public"
+    },
+    {
+      "id": "arab-news-2026-09-30-arab-news-saudi-arabia-projects-2027-budget-deficit-at-3-6-o",
+      "published_at": "2026-09-30T16:53:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/business/saudi-arabia-projects-2027-budget-deficit-at-36-of-gdp-3003927",
+      "headline": "Arab News | Saudi Arabia projects 2027 budget deficit at 3.6% of GDP",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.01,
+      "severity": 0.552,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "arab-news|2026-09-30|arab-news-saudi-arabia-projects-2027-budget-deficit-at-3-6-of-gdp"
+    },
+    {
+      "id": "seeking-alpha-2026-09-30-fed-finalizes-changes-to-bank-stress-tests",
+      "published_at": "2026-09-30T17:07:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4648677-fed-finalizes-changes-to-bank-stress-tests",
+      "headline": "Fed finalizes changes to bank stress tests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.578,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "seeking-alpha|2026-09-30|fed-finalizes-changes-to-bank-stress-tests"
+    },
+    {
+      "id": "hindu-businessline-2026-09-30-india-faces-challenging-fy27-second-half-amid-global-risks-c",
+      "published_at": "2026-09-30T17:31:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/indias-second-half-of-fy27-to-be-challenging-amid-global-risks-rising-interest-rates-cea/article71530079.ece",
+      "headline": "India faces challenging FY27 second half amid global risks: CEA",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "hindu-businessline|2026-09-30|india-faces-challenging-fy27-second-half-amid-global-risks-cea"
+    },
+    {
+      "id": "cnbc-2026-09-30-wall-street-s-strong-quarter-plus-lilly-s-mixed-obesity-drug",
+      "published_at": "2026-09-30T18:55:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/30/wall-streets-strong-quarter-plus-lillys-mixed-obesity-drug-trial-data.html",
+      "headline": "Wall Street's strong quarter. Plus, Lilly's mixed obesity drug trial data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.279,
+      "severity": 0.42,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "cnbc|2026-09-30|wall-street-s-strong-quarter-plus-lilly-s-mixed-obesity-drug-trial-data"
+    },
+    {
+      "id": "cnbc-2026-09-30-broken-market-75-of-s-p-500-stocks-had-a-lousy-september",
+      "published_at": "2026-09-30T19:36:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/30/broken-market-75percent-of-sp-500-stocks-had-a-lousy-september-.html",
+      "headline": "Broken market: 75% of S&P 500 stocks had a lousy September",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.062,
+      "severity": 0.465,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "cnbc|2026-09-30|broken-market-75-of-s-p-500-stocks-had-a-lousy-september"
+    },
+    {
+      "id": "seeking-alpha-2026-09-30-wall-street-lunch-micron-on-tap-undefined-mu",
+      "published_at": "2026-09-30T20:35:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4951173-wall-street-lunch-micron-on-tap",
+      "headline": "Wall Street Lunch: Micron On Tap (undefined:MU)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.119,
+      "severity": 0.48,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:18:46Z",
+      "dedup_key": "seeking-alpha|2026-09-30|wall-street-lunch-micron-on-tap-undefined-mu"
+    }
+  ]
+}

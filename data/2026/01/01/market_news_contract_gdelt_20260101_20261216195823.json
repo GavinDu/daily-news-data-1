@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:58:23Z",
+    "collection_window_start": "2026-01-01T00:00:00Z",
+    "collection_window_end": "2026-01-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "euractiv": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 60 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-01-01-gold-price-today-live-yellow-metal-records-best-annual-gain-",
+      "published_at": "2026-01-01T01:23:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/commodities/gold-price-today-gold-rate-today-gold-price-gold-price-in-delhi-gold-price-live-today-latest-gold-rate-mcx-11767183372943.html",
+      "headline": "Gold Price Today LIVE: Yellow metal records best annual gain since 1979 — Will it continue to shine in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.383,
+      "severity": 0.546,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "mint|2026-01-01|gold-price-today-live-yellow-metal-records-best-annual-gain-since-1979-will-it-c"
+    },
+    {
+      "id": "yahoo-finance-2026-01-01-crypto-billionaire-justin-sun-backed-coin-outshines-bitcoin-",
+      "published_at": "2026-01-01T01:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/crypto-billionaire-justin-sun-backed-013206047.html",
+      "headline": "Crypto Billionaire Justin Sun-Backed Coin Outshines Bitcoin, Ethereum With A 12% Rally In 2025 — Here's What Worked For TRON",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.309,
+      "severity": 0.527,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "yahoo-finance|2026-01-01|crypto-billionaire-justin-sun-backed-coin-outshines-bitcoin-ethereum-with-a-12-r"
+    },
+    {
+      "id": "bloomberg-2026-01-01-trump-delays-new-tariff-hike-on-furniture-kitchen-cabinets",
+      "published_at": "2026-01-01T03:25:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-01-01/trump-delays-new-tariff-hike-on-furniture-kitchen-cabinets",
+      "headline": "Trump Delays New Tariff Hike on Furniture, Kitchen Cabinets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.086,
+      "severity": 0.371,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "bloomberg|2026-01-01|trump-delays-new-tariff-hike-on-furniture-kitchen-cabinets"
+    },
+    {
+      "id": "mint-2026-01-01-tariffs-commodity-price-volatility-key-risks-for-bonds-in-20",
+      "published_at": "2026-01-01T03:29:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/bonds/tariffs-commodity-price-volatility-key-risks-for-bonds-in-2026-says-indiabonds-cofounder-11767236734083.html",
+      "headline": "Tariffs, commodity price volatility key risks for bonds in 2026, says IndiaBonds co-founder",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.053,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "mint|2026-01-01|tariffs-commodity-price-volatility-key-risks-for-bonds-in-2026-says-indiabonds-c"
+    },
+    {
+      "id": "bloomberg-2026-01-01-seoul-apartment-prices-extend-rally-backing-case-for-bok-hol",
+      "published_at": "2026-01-01T05:00:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-01-01/seoul-apartment-prices-extend-rally-backing-case-for-bok-hold",
+      "headline": "Seoul Apartment Prices Extend Rally, Backing Case for BOK Hold",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "bloomberg|2026-01-01|seoul-apartment-prices-extend-rally-backing-case-for-bok-hold"
+    },
+    {
+      "id": "euractiv-2026-01-01-kremlin-deprived-of-oil-and-gas-funds-as-exports-plunge",
+      "published_at": "2026-01-01T05:00:00Z",
+      "source": "Euractiv",
+      "url": "https://www.euractiv.com/news/russia-is-losing-both-the-eu-market-and-its-gas-station-status/",
+      "headline": "Kremlin deprived of oil and gas funds as exports plunge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.415,
+      "severity": 0.454,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "euractiv|2026-01-01|kremlin-deprived-of-oil-and-gas-funds-as-exports-plunge"
+    },
+    {
+      "id": "straits-times-2026-01-01-for-vietnam-s-young-favoured-germany-vocational-path-is-frau",
+      "published_at": "2026-01-01T06:30:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/for-vietnams-young-favoured-germany-vocational-path-is-fraught-with-greedy-middlemen",
+      "headline": "For Vietnam's young, favoured Germany vocational path is fraught with greedy middlemen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "straits-times|2026-01-01|for-vietnam-s-young-favoured-germany-vocational-path-is-fraught-with-greedy-midd"
+    },
+    {
+      "id": "yahoo-finance-2026-01-01-russia-s-vat-rises-to-22-as-war-spending-takes-toll-on-consu",
+      "published_at": "2026-01-01T09:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/russias-vat-rises-22-war-092533780.html",
+      "headline": "Russia's VAT rises to 22% as war spending takes toll on consumers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.254,
+      "severity": 0.413,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "yahoo-finance|2026-01-01|russia-s-vat-rises-to-22-as-war-spending-takes-toll-on-consumers"
+    },
+    {
+      "id": "morningstar-2026-01-01-dow-jones-top-markets-headlines-at-5-am-et-u-s-stocks-fall-f",
+      "published_at": "2026-01-01T10:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260101602/dow-jones-top-markets-headlines-at-5-am-et-us-stocks-fall-for-a-fourth-straight-session-limping-to-end-of-another-banner-year-us",
+      "headline": "Dow Jones Top Markets Headlines at 5 AM ET: U.S. Stocks Fall for a Fourth Straight Session, Limping to End of Another Banner Year | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.325,
+      "severity": 0.531,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "morningstar|2026-01-01|dow-jones-top-markets-headlines-at-5-am-et-u-s-stocks-fall-for-a-fourth-straight"
+    },
+    {
+      "id": "morningstar-2026-01-01-dow-jones-top-company-headlines-at-5-am-et-saks-prepares-for",
+      "published_at": "2026-01-01T10:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260101601/dow-jones-top-company-headlines-at-5-am-et-saks-prepares-for-bankruptcy-after-missing-debt-payment-how",
+      "headline": "Dow Jones Top Company Headlines at 5 AM ET: Saks Prepares for Bankruptcy After Missing Debt Payment | How ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "credit",
+      "sentiment": -0.099,
+      "severity": 0.475,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "morningstar|2026-01-01|dow-jones-top-company-headlines-at-5-am-et-saks-prepares-for-bankruptcy-after-mi"
+    },
+    {
+      "id": "morningstar-2026-01-01-i-m-afraid-my-financial-adviser-will-steal-my-money-i-ve-rea",
+      "published_at": "2026-01-01T10:45:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260101153/im-afraid-my-financial-adviser-will-steal-my-money-ive-read-too-many-cautionary-tales-how-can-i-be-sure",
+      "headline": "I'm afraid my financial adviser will steal my money. I've read too many cautionary tales. How can I be sure?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.061,
+      "severity": 0.365,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "morningstar|2026-01-01|i-m-afraid-my-financial-adviser-will-steal-my-money-i-ve-read-too-many-cautionar"
+    },
+    {
+      "id": "morningstar-2026-01-01-20-stocks-in-the-s-p-500-that-gained-the-most-in-2025",
+      "published_at": "2026-01-01T11:29:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260101157/20-stocks-in-the-sp-500-that-gained-the-most-in-2025",
+      "headline": "20 stocks in the S&P 500 that gained the most in 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.264,
+      "severity": 0.516,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "morningstar|2026-01-01|20-stocks-in-the-s-p-500-that-gained-the-most-in-2025"
+    },
+    {
+      "id": "cbc-2026-01-01-what-will-cost-more-and-what-won-t-for-british-columbians-in",
+      "published_at": "2026-01-01T13:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/what-will-cost-more-and-what-wont-in-2026-9.7024334",
+      "headline": "What will cost more and what won't for British Columbians in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "cbc|2026-01-01|what-will-cost-more-and-what-won-t-for-british-columbians-in-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-01-01-the-hidden-costs-of-trying-to-save-time-instead-of-money",
+      "published_at": "2026-01-01T17:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://creators.yahoo.com/lifestyle/story/the-hidden-costs-of-trying-to-save-time-instead-of-money-172222297.html",
+      "headline": "The hidden costs of trying to save time instead of money",
+      "summary": "I'll just pay for it#3128|32||I can say no to one toxic client#4014|34||I don't have time",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "yahoo-finance|2026-01-01|the-hidden-costs-of-trying-to-save-time-instead-of-money"
+    },
+    {
+      "id": "yahoo-finance-2026-01-01-inside-a-147-million-columbia-banking-position-built-during-",
+      "published_at": "2026-01-01T19:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/inside-147-million-columbia-banking-193253164.html",
+      "headline": "Inside a $147 Million Columbia Banking Position Built During a Soft Year for the Stock",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.067,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:23Z",
+      "dedup_key": "yahoo-finance|2026-01-01|inside-a-147-million-columbia-banking-position-built-during-a-soft-year-for-the"
+    }
+  ]
+}

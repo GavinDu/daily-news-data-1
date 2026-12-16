@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:59:50Z",
+    "collection_window_start": "2026-07-20T00:00:00Z",
+    "collection_window_end": "2026-07-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 86 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-07-20-centre-may-revive-nabfid-iifcl-merger-plan-after-rec-pfc-mov",
+      "published_at": "2026-07-20T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/centre-revive-nabfid-iifcl-merger-plan-after-rec-pfc-build-infrastructure-financing-giant-11784453118695.html",
+      "headline": "Centre may revive NaBFID-IIFCL merger plan after REC-PFC move to build infra financing giant",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.071,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "mint|2026-07-20|centre-may-revive-nabfid-iifcl-merger-plan-after-rec-pfc-move-to-build-infra-fin"
+    },
+    {
+      "id": "mint-2026-07-20-stock-recommendations-for-20-july-from-marketsmith-india",
+      "published_at": "2026-07-20T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-20-july-marketsmith-india-11784360736903.html",
+      "headline": "Stock recommendations for 20 July from MarketSmith India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.07,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "mint|2026-07-20|stock-recommendations-for-20-july-from-marketsmith-india"
+    },
+    {
+      "id": "yahoo-finance-2026-07-20-legislative-roundup-2026-27-budget-investments-to-expand-aft",
+      "published_at": "2026-07-20T01:16:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/politics/articles/legislative-roundup-2026-27-budget-011600471.html",
+      "headline": "Legislative Roundup: 2026-27 budget investments to expand afterschool and summer programs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.127,
+      "severity": 0.382,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "yahoo-finance|2026-07-20|legislative-roundup-2026-27-budget-investments-to-expand-afterschool-and-summer"
+    },
+    {
+      "id": "arab-news-2026-07-20-the-palestinian-economy-is-struggling-in-the-west-bank-the-p",
+      "published_at": "2026-07-20T04:07:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2651565/middle-east/the-palestinian-economy-is-struggling.-in-the-west-bank,-the-problem-is-too-much-cash",
+      "headline": "The Palestinian economy is struggling. In the West Bank, the problem is too much cash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.176,
+      "severity": 0.394,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "arab-news|2026-07-20|the-palestinian-economy-is-struggling-in-the-west-bank-the-problem-is-too-much-c"
+    },
+    {
+      "id": "yahoo-finance-2026-07-20-eurozone-inflation-confirmed-at-2-8-will-it-be-enough-for-th",
+      "published_at": "2026-07-20T05:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/eurozone-inflation-confirmed-2-8-052545868.html",
+      "headline": "Eurozone inflation confirmed at 2.8%: Will it be enough for the ECB to pause?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.173,
+      "severity": 0.593,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "yahoo-finance|2026-07-20|eurozone-inflation-confirmed-at-2-8-will-it-be-enough-for-the-ecb-to-pause"
+    },
+    {
+      "id": "motley-fool-2026-07-20-should-you-buy-amazon-stock-even-though-it-has-badly-underpe",
+      "published_at": "2026-07-20T13:12:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/20/should-you-buy-amazon-stock-even-though-it-has-bad/?source=iedfolrf0000001",
+      "headline": "Should You Buy Amazon Stock, Even Though It Has Badly Underperformed the S&P 500 and Nasdaq-100 Since Jeff Bezos Stepped Down as CEO?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMZN",
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.039,
+      "severity": 0.46,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "motley-fool|2026-07-20|should-you-buy-amazon-stock-even-though-it-has-badly-underperformed-the-s-p-500"
+    },
+    {
+      "id": "motley-fool-2026-07-20-ast-spacemobile-stock-is-down-50-from-highs-and-just-raised-",
+      "published_at": "2026-07-20T13:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/20/ast-spacemobile-is-down-50-from-highs-im-still/?source=iedfolrf0000001",
+      "headline": "AST SpaceMobile Stock Is Down 50% From Highs, and Just Raised $1 Billion to Shore Up Its Satellite Internet Plans. Here's Why I Am Still Not Buying Shares.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "motley-fool|2026-07-20|ast-spacemobile-stock-is-down-50-from-highs-and-just-raised-1-billion-to-shore-u"
+    },
+    {
+      "id": "motley-fool-2026-07-20-inflation-slowed-in-june-but-these-4-words-from-kevin-warsh-",
+      "published_at": "2026-07-20T15:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/20/inflation-slowed-in-june-but-these-4-words-from-ke/?source=iedfolrf0000001",
+      "headline": "Inflation Slowed in June, but These 4 Words From Kevin Warsh Suggest Interest Rate Hikes Are Still a Possibility This Year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.06,
+      "severity": 0.365,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "motley-fool|2026-07-20|inflation-slowed-in-june-but-these-4-words-from-kevin-warsh-suggest-interest-rat"
+    },
+    {
+      "id": "motley-fool-2026-07-20-should-crypto-investors-go-with-the-vaneck-ethereum-etf-or-t",
+      "published_at": "2026-07-20T15:13:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/etfs/2026/07/20/should-crypto-investors-go-with-the-vaneck-ethereum-etf-or-the-hashdex-crypto-index-etf-in-2026/?source=iedfolrf0000001",
+      "headline": "Should Crypto Investors Go With the VanEck Ethereum ETF or  the Hashdex Crypto Index ETF in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.037,
+      "severity": 0.459,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "motley-fool|2026-07-20|should-crypto-investors-go-with-the-vaneck-ethereum-etf-or-the-hashdex-crypto-in"
+    },
+    {
+      "id": "globe-and-mail-2026-07-20-canadian-dollar-pulls-back-from-one-month-high-as-inflation-",
+      "published_at": "2026-07-20T16:11:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-pulls-back-from-one-month-high-as-inflation-cools-and/",
+      "headline": "Canadian dollar pulls back from one-month high as inflation cools and rate hike bets ease",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "globe-and-mail|2026-07-20|canadian-dollar-pulls-back-from-one-month-high-as-inflation-cools-and-rate-hike"
+    },
+    {
+      "id": "yahoo-finance-2026-07-20-the-treasury-is-walking-a-tightrope-on-u-s-debt-by-relying-s",
+      "published_at": "2026-07-20T16:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/treasury-walking-tightrope-u-debt-163238432.html",
+      "headline": "The Treasury is walking a tightrope on U.S. debt by relying so much on short-term rates that are at the mercy of a suddenly very hawkish Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.122,
+      "severity": 0.581,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "yahoo-finance|2026-07-20|the-treasury-is-walking-a-tightrope-on-u-s-debt-by-relying-so-much-on-short-term"
+    },
+    {
+      "id": "morningstar-2026-07-20-dow-jones-top-markets-headlines-at-9-am-et-u-s-stock-futures",
+      "published_at": "2026-07-20T18:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202607203671/dow-jones-top-markets-headlines-at-9-am-et-us-stock-futures-edge-higher-iran",
+      "headline": "Dow Jones Top Markets Headlines at 9 AM ET: U.S. Stock Futures Edge Higher | Iran ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.2,
+      "severity": 0.5,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "morningstar|2026-07-20|dow-jones-top-markets-headlines-at-9-am-et-u-s-stock-futures-edge-higher-iran"
+    },
+    {
+      "id": "cnbc-2026-07-20-is-a-personal-loan-a-good-idea",
+      "published_at": "2026-07-20T20:29:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/is-a-personal-loan-a-good-idea/",
+      "headline": "Is a Personal Loan a Good Idea?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.17,
+      "severity": 0.392,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "cnbc|2026-07-20|is-a-personal-loan-a-good-idea"
+    },
+    {
+      "id": "cnbc-2026-07-20-trump-slaps-50-tariffs-on-canada-goods-on-trade-discriminati",
+      "published_at": "2026-07-20T21:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/20/trump-tariffs-canada-trade.html",
+      "headline": "Trump slaps 50% tariffs on Canada goods on trade discrimination claims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.077,
+      "severity": 0.369,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "cnbc|2026-07-20|trump-slaps-50-tariffs-on-canada-goods-on-trade-discrimination-claims"
+    },
+    {
+      "id": "abc-australia-2026-07-20-property-market-transforming-with-cold-feet-cooling-prices-a",
+      "published_at": "2026-07-20T21:42:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-21/how-the-australian-property-market-is-transforming/106904826",
+      "headline": "Property market transforming with cold feet, cooling prices and withdrawals",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.072,
+      "severity": 0.368,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:59:50Z",
+      "dedup_key": "abc-australia|2026-07-20|property-market-transforming-with-cold-feet-cooling-prices-and-withdrawals"
+    }
+  ]
+}

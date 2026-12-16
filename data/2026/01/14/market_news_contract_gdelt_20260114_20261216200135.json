@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:01:35Z",
+    "collection_window_start": "2026-01-14T00:00:00Z",
+    "collection_window_end": "2026-01-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 127 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-01-14-gold-rises-toward-record-as-us-inflation-supports-rate-cut-b",
+      "published_at": "2026-01-14T00:48:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/gold-rises-toward-record-us-004845550.html",
+      "headline": "Gold Rises Toward Record as US Inflation Supports Rate-Cut Bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.332,
+      "severity": 0.533,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "yahoo-finance|2026-01-14|gold-rises-toward-record-as-us-inflation-supports-rate-cut-bets"
+    },
+    {
+      "id": "investing-com-2026-01-14-benign-us-inflation-keeps-the-door-open-for-at-least-2-furth",
+      "published_at": "2026-01-14T06:54:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/benign-us-inflation-keeps-the-door-open-for-at-least-2-further-rate-cuts-200673196",
+      "headline": "Benign US Inflation Keeps the Door Open for at Least 2 Further Rate Cuts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "investing-com|2026-01-14|benign-us-inflation-keeps-the-door-open-for-at-least-2-further-rate-cuts"
+    },
+    {
+      "id": "investing-com-2026-01-14-usd-jpy-surge-exposes-japan-s-policy-paradox-on-boj-interven",
+      "published_at": "2026-01-14T06:57:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/usdjpy-surge-exposes-japans-policy-paradox-on-boj-intervention-200673195",
+      "headline": "USD/JPY Surge Exposes Japan's Policy Paradox on BOJ Intervention",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.134,
+      "severity": 0.584,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "investing-com|2026-01-14|usd-jpy-surge-exposes-japan-s-policy-paradox-on-boj-intervention"
+    },
+    {
+      "id": "bbc-2026-01-14-china-announces-record-trade-surplus-despite-trump-tariffs",
+      "published_at": "2026-01-14T07:08:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9wx1v84rzyo",
+      "headline": "China announces record trade surplus despite Trump tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "bbc|2026-01-14|china-announces-record-trade-surplus-despite-trump-tariffs"
+    },
+    {
+      "id": "benzinga-2026-01-14-trump-slams-jamie-dimon-s-comments-on-fed-independence-and-c",
+      "published_at": "2026-01-14T10:21:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/large-cap/26/01/49898717/trump-slams-jamie-dimons-comments-on-fed-independence-and-credit-card-rate-cap-maybe-he-makes-m",
+      "headline": "Trump Slams Jamie Dimon's Comments On Fed Independence And Credit Card Rate Cap: 'Maybe He Makes More Money...' - JPMorgan Chase (NYSE:JPM)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.031,
+      "severity": 0.658,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "benzinga|2026-01-14|trump-slams-jamie-dimon-s-comments-on-fed-independence-and-credit-card-rate-cap"
+    },
+    {
+      "id": "yahoo-finance-2026-01-14-earnings-live-delta-stock-slides-wall-street-bank-earnings-i",
+      "published_at": "2026-01-14T11:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/earnings-live-delta-stock-slides-wall-street-bank-earnings-in-focus-after-jpmorgan-miss-210833358.html",
+      "headline": "Earnings live: Delta stock slides, Wall Street bank earnings in focus after JPMorgan miss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.32,
+      "severity": 0.53,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "yahoo-finance|2026-01-14|earnings-live-delta-stock-slides-wall-street-bank-earnings-in-focus-after-jpmorg"
+    },
+    {
+      "id": "forbes-2026-01-14-economic-forecast-2026-growth-will-defy-slowdown-fears",
+      "published_at": "2026-01-14T12:30:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/billconerly/2026/01/14/economic-forecast-2026-growth-will-defy-slowdown-fears/",
+      "headline": "Economic Forecast 2026: Growth Will Defy Slowdown Fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "forbes|2026-01-14|economic-forecast-2026-growth-will-defy-slowdown-fears"
+    },
+    {
+      "id": "cnbc-2026-01-14-kelly-evans-the-deficit-is-down-big",
+      "published_at": "2026-01-14T14:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/14/kelly-evans-the-deficit-is-down-big.html",
+      "headline": "Kelly Evans: The deficit is down big",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.134,
+      "severity": 0.383,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "cnbc|2026-01-14|kelly-evans-the-deficit-is-down-big"
+    },
+    {
+      "id": "cnbc-2026-01-14-layoffs-drive-3-in-4-young-professionals-to-grad-school-how-",
+      "published_at": "2026-01-14T14:44:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/layoffs-drive-young-professionals-to-grad-school/",
+      "headline": "Layoffs Drive 3 in 4 Young Professionals To Grad School — How To Fund",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.139,
+      "severity": 0.385,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "cnbc|2026-01-14|layoffs-drive-3-in-4-young-professionals-to-grad-school-how-to-fund"
+    },
+    {
+      "id": "mint-2026-01-14-wall-street-declines-as-investors-digest-bank-earnings",
+      "published_at": "2026-01-14T14:46:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/wall-street-declines-as-investors-digest-bank-earnings-11768401069083.html",
+      "headline": "Wall Street declines as investors digest bank earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "mint|2026-01-14|wall-street-declines-as-investors-digest-bank-earnings"
+    },
+    {
+      "id": "cnbc-2026-01-14-these-stocks-could-benefit-most-from-ai-productivity-goldman",
+      "published_at": "2026-01-14T15:07:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/14/these-stocks-could-benefit-most-from-ai-productivity-goldman-sachs-says.html",
+      "headline": "These stocks could benefit most from AI productivity, Goldman Sachs says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.242,
+      "severity": 0.51,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "cnbc|2026-01-14|these-stocks-could-benefit-most-from-ai-productivity-goldman-sachs-says"
+    },
+    {
+      "id": "yahoo-finance-2026-01-14-big-banks-report-soaring-profits-amid-tensions-with-trump-ov",
+      "published_at": "2026-01-14T15:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/big-banks-report-soaring-profits-151437007.html",
+      "headline": "Big banks report soaring profits amid tensions with Trump over credit card interest rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "yahoo-finance|2026-01-14|big-banks-report-soaring-profits-amid-tensions-with-trump-over-credit-card-inter"
+    },
+    {
+      "id": "yahoo-finance-2026-01-14-fed-s-miran-says-trump-s-deregulation-will-help-lower-inflat",
+      "published_at": "2026-01-14T15:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/feds-miran-says-trumps-deregulation-153356684.html",
+      "headline": "Fed's Miran says Trump's deregulation will help lower inflation, justifying rate cuts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.117,
+      "severity": 0.579,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "yahoo-finance|2026-01-14|fed-s-miran-says-trump-s-deregulation-will-help-lower-inflation-justifying-rate"
+    },
+    {
+      "id": "cnbc-2026-01-14-powell-probe-why-the-stock-market-shrugs-off-trump-political",
+      "published_at": "2026-01-14T15:57:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/14/stock-market-investor-powell-fed-sell-america.html",
+      "headline": "Powell probe: Why the stock market shrugs off Trump political chaos",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.398,
+      "severity": 0.45,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "cnbc|2026-01-14|powell-probe-why-the-stock-market-shrugs-off-trump-political-chaos"
+    },
+    {
+      "id": "morningstar-2026-01-14-credit-card-interest-rate-cap-could-have-adverse-impacts-imp",
+      "published_at": "2026-01-14T17:29:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/credit-card-interest-rate-cap-could-have-adverse-impacts-implementation-remains-uncertain",
+      "headline": "Credit Card Interest Rate Cap Could Have Adverse Impacts; Implementation Remains Uncertain",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.04,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:01:35Z",
+      "dedup_key": "morningstar|2026-01-14|credit-card-interest-rate-cap-could-have-adverse-impacts-implementation-remains"
+    }
+  ]
+}

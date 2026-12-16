@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:06:19Z",
+    "collection_window_start": "2026-08-18T00:00:00Z",
+    "collection_window_end": "2026-08-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 81 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "nikkei-2026-08-18-takaichi-s-food-tax-cut-will-leave-japan-budget-relying-on-i",
+      "published_at": "2026-08-18T00:34:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/comment/takaichi-s-food-tax-cut-will-leave-japan-budget-relying-on-inflation",
+      "headline": "Takaichi's food tax cut will leave Japan budget relying on inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.463,
+      "severity": 0.466,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "nikkei|2026-08-18|takaichi-s-food-tax-cut-will-leave-japan-budget-relying-on-inflation"
+    },
+    {
+      "id": "yahoo-finance-2026-08-18-how-families-in-milei-s-argentina-sank-deep-into-debt",
+      "published_at": "2026-08-18T01:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/families-mileis-argentina-sank-deep-012223794.html",
+      "headline": "How families in Milei's Argentina sank deep into debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.23,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "yahoo-finance|2026-08-18|how-families-in-milei-s-argentina-sank-deep-into-debt"
+    },
+    {
+      "id": "motley-fool-2026-08-18-4-more-dividend-etfs-worth-holding-for-the-long-haul",
+      "published_at": "2026-08-18T04:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/18/4-more-dividend-etfs-worth-holding-for-long-haul/?source=iedfolrf0000001",
+      "headline": "4 (More) Dividend ETFs Worth Holding for the Long Haul",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.132,
+      "severity": 0.383,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "motley-fool|2026-08-18|4-more-dividend-etfs-worth-holding-for-the-long-haul"
+    },
+    {
+      "id": "globe-and-mail-2026-08-18-three-fund-managers-share-their-top-dividend-aristocrat-pick",
+      "published_at": "2026-08-18T08:45:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-stocks/article-three-fund-managers-share-their-top-dividend-aristocrat-picks/",
+      "headline": "Three fund managers share their top dividend aristocrat picks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.009,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "globe-and-mail|2026-08-18|three-fund-managers-share-their-top-dividend-aristocrat-picks"
+    },
+    {
+      "id": "coindesk-2026-08-18-bitcoin-scores-a-rare-win-over-s-p-500-with-2-6-rise-versus-",
+      "published_at": "2026-08-18T10:01:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/18/bitcoin-scored-a-rare-win-over-s-and-p-500-on-monday",
+      "headline": "Bitcoin scores a rare win over S&P 500 with 2.6% rise versus 0.5% fall",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.058,
+      "severity": 0.464,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "coindesk|2026-08-18|bitcoin-scores-a-rare-win-over-s-p-500-with-2-6-rise-versus-0-5-fall"
+    },
+    {
+      "id": "coindesk-2026-08-18-btc-price-at-64-000-as-rising-yields-brent-crude-oil-drag-eq",
+      "published_at": "2026-08-18T10:38:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/18/bitcoin-pauses-at-usd64-000-as-rising-yields-oil-drag-equities-lower",
+      "headline": "BTC price at $64,000 as rising yields, Brent crude oil drag equities lower",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.047,
+      "severity": 0.462,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "coindesk|2026-08-18|btc-price-at-64-000-as-rising-yields-brent-crude-oil-drag-equities-lower"
+    },
+    {
+      "id": "coindesk-2026-08-18-the-crude-diesel-price-spread-is-wider-than-ever-btc-might-f",
+      "published_at": "2026-08-18T11:21:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/08/18/the-crack-in-the-energy-market-is-wider-than-ever-bitcoin-might-feel-it",
+      "headline": "The crude-diesel price spread is wider than ever. BTC might feel it: Crypto Daily",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.166,
+      "severity": 0.391,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "coindesk|2026-08-18|the-crude-diesel-price-spread-is-wider-than-ever-btc-might-feel-it-crypto-daily"
+    },
+    {
+      "id": "hindu-businessline-2026-08-18-icici-bank-stock-slips-0-45-as-bank-prices-750-mn-bond-issue",
+      "published_at": "2026-08-18T11:22:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/icici-bank-stock-slips-045-as-bank-prices-750-million-bond-issue/article71359166.ece",
+      "headline": "ICICI Bank stock slips 0.45% as bank prices $750 mn bond issue",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "hindu-businessline|2026-08-18|icici-bank-stock-slips-0-45-as-bank-prices-750-mn-bond-issue"
+    },
+    {
+      "id": "yahoo-finance-2026-08-18-s-p-500-futures-fall-as-u-s-iran-truce-expires-yields-spike",
+      "published_at": "2026-08-18T11:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/p-500-futures-fall-u-112626326.html",
+      "headline": "S&P 500 futures fall as U.S.-Iran truce expires, yields spike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.383,
+      "severity": 0.546,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "yahoo-finance|2026-08-18|s-p-500-futures-fall-as-u-s-iran-truce-expires-yields-spike"
+    },
+    {
+      "id": "hindu-businessline-2026-08-18-gold-surges-2-000-to-1-58-lakh-10g-silver-rises-730-in-delhi",
+      "published_at": "2026-08-18T11:55:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-surges-2000-to-158-lakh10g-silver-rises-730-in-delhi/article71360306.ece",
+      "headline": "Gold surges ₹2,000 to ₹1.58 lakh/10g; silver rises ₹730 in Delhi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.096,
+      "severity": 0.474,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "hindu-businessline|2026-08-18|gold-surges-2-000-to-1-58-lakh-10g-silver-rises-730-in-delhi"
+    },
+    {
+      "id": "yahoo-finance-2026-08-18-wanda-is-73-with-57-000-in-debt-and-only-175-in-savings-here",
+      "published_at": "2026-08-18T13:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/articles/wanda-73-57-000-debt-132118908.html",
+      "headline": "Wanda Is 73 With $57,000 in Debt and Only $175 in Savings. Here's Dave Ramsey's Plan To Get Her Out Of Debt in 6 Months.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.109,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "yahoo-finance|2026-08-18|wanda-is-73-with-57-000-in-debt-and-only-175-in-savings-here-s-dave-ramsey-s-pla"
+    },
+    {
+      "id": "yahoo-finance-2026-08-18-cramer-s-career-long-trading-rule-just-got-shattered-by-sand",
+      "published_at": "2026-08-18T13:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cramer-career-long-trading-rule-132505103.html",
+      "headline": "Cramer's Career-Long Trading Rule Just Got Shattered by SanDisk's Parabolic Run",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "yahoo-finance|2026-08-18|cramer-s-career-long-trading-rule-just-got-shattered-by-sandisk-s-parabolic-run"
+    },
+    {
+      "id": "coindesk-2026-08-18-citi-plans-to-launch-bitcoin-btc-custody-for-institutional-c",
+      "published_at": "2026-08-18T13:25:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/18/citi-plans-to-launch-bitcoin-custody-for-institutional-clients-later-this-year",
+      "headline": "Citi plans to launch bitcoin (BTC) custody for institutional clients later this year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.058,
+      "severity": 0.464,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "coindesk|2026-08-18|citi-plans-to-launch-bitcoin-btc-custody-for-institutional-clients-later-this-ye"
+    },
+    {
+      "id": "cnbc-2026-08-18-we-re-adding-to-our-position-in-a-stock-that-s-been-hurt-by-",
+      "published_at": "2026-08-18T15:20:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/18/were-adding-to-our-position-in-a-stock-thats-been-hurt-by-rekindled-middle-east-tensions-.html",
+      "headline": "We're adding to our position in a stock that's been hurt by rekindled Middle East tensions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.125,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "cnbc|2026-08-18|we-re-adding-to-our-position-in-a-stock-that-s-been-hurt-by-rekindled-middle-eas"
+    },
+    {
+      "id": "straits-times-2026-08-18-us-sanctions-international-criminal-court-president-treasury",
+      "published_at": "2026-08-18T17:26:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/us-sanctions-international-criminal-court-president-treasury-department-website-shows",
+      "headline": "US sanctions International Criminal Court president, Treasury Department website shows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.378,
+      "severity": 0.645,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:06:19Z",
+      "dedup_key": "straits-times|2026-08-18|us-sanctions-international-criminal-court-president-treasury-department-website"
+    }
+  ]
+}

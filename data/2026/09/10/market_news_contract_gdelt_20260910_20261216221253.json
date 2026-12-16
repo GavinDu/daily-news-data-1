@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:12:53Z",
+    "collection_window_start": "2026-09-10T00:00:00Z",
+    "collection_window_end": "2026-09-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 81 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-09-10-fcnr-b-benefits-outweigh-costs-the-hindubusinessline",
+      "published_at": "2026-09-10T00:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/fcnrb-benefits-outweigh-costs/article71448330.ece",
+      "headline": "FCNR(B): Benefits outweigh costs - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "hindu-businessline|2026-09-10|fcnr-b-benefits-outweigh-costs-the-hindubusinessline"
+    },
+    {
+      "id": "bbc-2026-09-10-tourist-tax-plans-for-england-set-to-be-outlined",
+      "published_at": "2026-09-10T02:19:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3wjnv3z8nxo",
+      "headline": "Tourist tax plans for England set to be outlined",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.121,
+      "severity": 0.38,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "bbc|2026-09-10|tourist-tax-plans-for-england-set-to-be-outlined"
+    },
+    {
+      "id": "yahoo-finance-2026-09-10-argentine-industry-reels-from-milei-s-free-market-revolution",
+      "published_at": "2026-09-10T02:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/us/articles/argentine-industry-reels-mileis-free-023715853.html",
+      "headline": "Argentine industry reels from Milei's free-market revolution",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.232,
+      "severity": 0.408,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "yahoo-finance|2026-09-10|argentine-industry-reels-from-milei-s-free-market-revolution"
+    },
+    {
+      "id": "yahoo-finance-2026-09-10-bank-of-korea-to-assess-conditions-to-determine-pace-and-tim",
+      "published_at": "2026-09-10T03:05:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bank-korea-assess-conditions-determine-030505254.html",
+      "headline": "Bank of Korea to assess conditions to determine pace and timing of tightening, says board member",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.064,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "yahoo-finance|2026-09-10|bank-of-korea-to-assess-conditions-to-determine-pace-and-timing-of-tightening-sa"
+    },
+    {
+      "id": "hindu-businessline-2026-09-10-gold-edges-higher-on-weaker-dollar-us-inflation-data-in-focu",
+      "published_at": "2026-09-10T04:55:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-edges-higher-on-weaker-dollar-us-inflation-data-in-focus/article71450203.ece",
+      "headline": "Gold edges higher on weaker dollar, US inflation data in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.027,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "hindu-businessline|2026-09-10|gold-edges-higher-on-weaker-dollar-us-inflation-data-in-focus"
+    },
+    {
+      "id": "cnbc-2026-09-10-coinbase-ceo-sees-crypto-regulation-advancing-regardless-of-",
+      "published_at": "2026-09-10T05:24:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/10/coinbase-ceo-brian-armstrongto-us-regulatory-clarity-regardless-of-clarity-act-vote-crypto.html",
+      "headline": "Coinbase CEO sees crypto regulation advancing regardless of Clarity Act",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COIN"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.079,
+      "severity": 0.47,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "cnbc|2026-09-10|coinbase-ceo-sees-crypto-regulation-advancing-regardless-of-clarity-act"
+    },
+    {
+      "id": "globe-and-mail-2026-09-10-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-09-10T09:06:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1558/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "globe-and-mail|2026-09-10|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "globe-and-mail-2026-09-10-is-the-dollar-policy-mini-mar-a-lagos-or-whac-a-mole",
+      "published_at": "2026-09-10T09:26:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-is-the-dollar-policy-mini-mar-a-lagos-or-whac-a-mole/",
+      "headline": "Is the dollar policy 'mini Mar-a-Lagos' or Whac-A-Mole?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.121,
+      "severity": 0.38,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "globe-and-mail|2026-09-10|is-the-dollar-policy-mini-mar-a-lagos-or-whac-a-mole"
+    },
+    {
+      "id": "cbc-2026-09-10-coming-months-critical-to-help-small-manitoba-businesses-ami",
+      "published_at": "2026-09-10T10:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/small-business-tariff-trade-war-9.7337979",
+      "headline": "Coming months 'critical' to help small Manitoba businesses amid U.S. trade war: advocacy group",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.006,
+      "severity": 0.351,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "cbc|2026-09-10|coming-months-critical-to-help-small-manitoba-businesses-amid-u-s-trade-war-advo"
+    },
+    {
+      "id": "globe-and-mail-2026-09-10-calgary-startup-ultimarii-right-company-at-the-right-time-as",
+      "published_at": "2026-09-10T11:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-calgary-startup-ultimarii-helps-speed-up-infrastructure-projects/",
+      "headline": "Calgary startup Ultimarii 'right company at the right time' as it helps speed up infrastructure projects",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "globe-and-mail|2026-09-10|calgary-startup-ultimarii-right-company-at-the-right-time-as-it-helps-speed-up-i"
+    },
+    {
+      "id": "yahoo-finance-2026-09-10-trump-promises-5-000-dividend-if-republicans-win-midterms",
+      "published_at": "2026-09-10T13:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trump-promises-5-000-dividend-132752995.html",
+      "headline": "Trump promises $5,000 dividend if Republicans win midterms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.089,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "yahoo-finance|2026-09-10|trump-promises-5-000-dividend-if-republicans-win-midterms"
+    },
+    {
+      "id": "dw-2026-09-10-ecb-raises-interest-rates-to-fight-off-inflation-jump",
+      "published_at": "2026-09-10T13:39:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ecb-raises-interest-rates-to-fight-off-inflation-jump/a-79215209",
+      "headline": "ECB raises interest rates to fight off inflation jump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.079,
+      "severity": 0.57,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "dw|2026-09-10|ecb-raises-interest-rates-to-fight-off-inflation-jump"
+    },
+    {
+      "id": "bbc-2026-09-10-oil-gas-and-borrowing-costs-surge-as-fears-over-middle-east-",
+      "published_at": "2026-09-10T15:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5y48rz2nddo",
+      "headline": "Oil, gas and borrowing costs surge as fears over Middle East escalate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.107,
+      "severity": 0.377,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "bbc|2026-09-10|oil-gas-and-borrowing-costs-surge-as-fears-over-middle-east-escalate"
+    },
+    {
+      "id": "globe-and-mail-2026-09-10-u-s-yields-climb-as-inflation-oil-rally-amp-up-rate-hike-bet",
+      "published_at": "2026-09-10T15:16:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-us-yields-climb-as-inflation-oil-rally-amp-up-rate-hike-bets/",
+      "headline": "U.S. yields climb as inflation, oil rally amp up rate-hike bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.516,
+      "severity": 0.479,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "globe-and-mail|2026-09-10|u-s-yields-climb-as-inflation-oil-rally-amp-up-rate-hike-bets"
+    },
+    {
+      "id": "yahoo-finance-2026-09-10-silver-falls-6-gold-also-dips-amid-rate-hike-expectations-ri",
+      "published_at": "2026-09-10T15:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/silver-falls-6-gold-dips-153228339.html",
+      "headline": "Silver Falls 6%, Gold Also Dips Amid Rate Hike Expectations, Rising Oil Prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.028,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:12:53Z",
+      "dedup_key": "yahoo-finance|2026-09-10|silver-falls-6-gold-also-dips-amid-rate-hike-expectations-rising-oil-prices"
+    }
+  ]
+}

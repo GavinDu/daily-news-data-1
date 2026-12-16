@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:19:46Z",
+    "collection_window_start": "2026-03-19T00:00:00Z",
+    "collection_window_end": "2026-03-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 140 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-03-19-wall-street-falls-as-fed-keeps-rates-steady-amid-rising-oil-",
+      "published_at": "2026-03-19T00:08:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/wall-street-falls-as-fed-holds-rates-steady-amid-iran-war-and-rising-oil-prices/article70760448.ece",
+      "headline": "Wall Street falls as Fed keeps rates steady amid rising oil prices and Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.15,
+      "severity": 0.688,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "hindu-businessline|2026-03-19|wall-street-falls-as-fed-keeps-rates-steady-amid-rising-oil-prices-and-iran-war"
+    },
+    {
+      "id": "hindu-businessline-2026-03-19-south-korean-shares-slide-more-than-2-on-hawkish-fed-stance",
+      "published_at": "2026-03-19T03:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/south-korean-shares-slide-more-than-2-on-hawkish-fed-stance/article70760499.ece",
+      "headline": "South Korean shares slide more than 2% on hawkish Fed stance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.426,
+      "severity": 0.657,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "hindu-businessline|2026-03-19|south-korean-shares-slide-more-than-2-on-hawkish-fed-stance"
+    },
+    {
+      "id": "morningstar-2026-03-19-dow-jones-top-markets-headlines-at-1-am-et-oil-rises-after-a",
+      "published_at": "2026-03-19T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260319316/dow-jones-top-markets-headlines-at-1-am-et-oil-rises-after-attacks-on-middle-east-energy-sites-asian-stocks-fall-escalating",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Oil Rises After Attacks on Middle East Energy Sites; Asian Stocks Fall | Escalating ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.631,
+      "severity": 0.608,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "morningstar|2026-03-19|dow-jones-top-markets-headlines-at-1-am-et-oil-rises-after-attacks-on-middle-eas"
+    },
+    {
+      "id": "morningstar-2026-03-19-bank-of-japan-holds-steady-as-middle-east-tensions-raise-unc",
+      "published_at": "2026-03-19T05:24:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260319592/bank-of-japan-holds-steady-as-middle-east-tensions-raise-uncertainty-update",
+      "headline": "Bank of Japan Holds Steady as Middle East Tensions Raise Uncertainty — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.189,
+      "severity": 0.597,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "morningstar|2026-03-19|bank-of-japan-holds-steady-as-middle-east-tensions-raise-uncertainty-update"
+    },
+    {
+      "id": "fortune-2026-03-19-current-refi-mortgage-rates-report-for-march-19-2026",
+      "published_at": "2026-03-19T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-03-19-2026/",
+      "headline": "Current refi mortgage rates report for March 19, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.047,
+      "severity": 0.362,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "fortune|2026-03-19|current-refi-mortgage-rates-report-for-march-19-2026"
+    },
+    {
+      "id": "fortune-2026-03-19-think-tank-trump-is-weighing-capital-gains-tax-that-could-ad",
+      "published_at": "2026-03-19T07:53:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/19/the-trump-administration-proposed-capital-gains-tax-cut-add-1-trillion-national-debt-committee-for-responsible-federal-budget/",
+      "headline": "Think tank: Trump is weighing capital gains tax that could add up to $1 trillion to national debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.253,
+      "severity": 0.413,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "fortune|2026-03-19|think-tank-trump-is-weighing-capital-gains-tax-that-could-add-up-to-1-trillion-t"
+    },
+    {
+      "id": "globe-and-mail-2026-03-19-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-03-19T09:23:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1437/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.172,
+      "severity": 0.393,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "globe-and-mail|2026-03-19|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "yahoo-finance-2026-03-19-citi-s-surprise-index-shows-longest-upside-run-since-financi",
+      "published_at": "2026-03-19T09:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/citis-surprise-index-shows-longest-093037703.html",
+      "headline": "Citi's surprise index shows longest upside run since financial crisis, awaits war impact",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "yahoo-finance|2026-03-19|citi-s-surprise-index-shows-longest-upside-run-since-financial-crisis-awaits-war"
+    },
+    {
+      "id": "morningstar-2026-03-19-global-stocks-slump-oil-price-spikes-as-iran-war-engulfs-ene",
+      "published_at": "2026-03-19T11:47:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/global-stocks-slump-oil-price-spikes-iran-war-engulfs-energy-sites",
+      "headline": "Global Stocks Slump, Oil Price Spikes as Iran War Engulfs Energy Sites",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.185,
+      "severity": 0.396,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "morningstar|2026-03-19|global-stocks-slump-oil-price-spikes-as-iran-war-engulfs-energy-sites"
+    },
+    {
+      "id": "straits-times-2026-03-19-thai-pm-anutin-faces-energy-crisis",
+      "published_at": "2026-03-19T13:10:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/newly-minted-thai-prime-minister-anutin-has-energy-crisis-on-his-hands",
+      "headline": "Thai PM Anutin faces energy crisis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.36,
+      "severity": 0.44,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "straits-times|2026-03-19|thai-pm-anutin-faces-energy-crisis"
+    },
+    {
+      "id": "cnbc-2026-03-19-traders-see-little-chance-of-rate-cut-this-year-following-fe",
+      "published_at": "2026-03-19T13:26:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/19/traders-rate-cut.html",
+      "headline": "Traders see little chance of rate cut this year following Fed decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.477,
+      "severity": 0.669,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "cnbc|2026-03-19|traders-see-little-chance-of-rate-cut-this-year-following-fed-decision"
+    },
+    {
+      "id": "yahoo-finance-2026-03-19-stock-market-today-dow-s-p-500-nasdaq-slide-amid-inflation-w",
+      "published_at": "2026-03-19T13:40:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-slide-amid-inflation-worries-as-iran-war-sends-oil-surging-133439504.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq slide amid inflation worries as Iran war sends oil surging",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.604,
+      "severity": 0.601,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "yahoo-finance|2026-03-19|stock-market-today-dow-s-p-500-nasdaq-slide-amid-inflation-worries-as-iran-war-s"
+    },
+    {
+      "id": "yahoo-finance-2026-03-19-is-pool-corporation-pool-a-good-stock-to-buy-now",
+      "published_at": "2026-03-19T17:10:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/pool-corporation-pool-good-stock-171034956.html",
+      "headline": "Is Pool Corporation (POOL) A Good Stock To Buy Now?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.04,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "yahoo-finance|2026-03-19|is-pool-corporation-pool-a-good-stock-to-buy-now"
+    },
+    {
+      "id": "cnbc-2026-03-19-5-credit-card-rules-you-can-break-during-an-emergency",
+      "published_at": "2026-03-19T17:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/credit-card-rules-you-can-break-during-an-emergency/",
+      "headline": "5 Credit Card Rules You Can Break During An Emergency",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.243,
+      "severity": 0.411,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "cnbc|2026-03-19|5-credit-card-rules-you-can-break-during-an-emergency"
+    },
+    {
+      "id": "yahoo-finance-2026-03-19-stock-market-today-dow-s-p-500-nasdaq-cut-losses-as-oil-pric",
+      "published_at": "2026-03-19T19:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-cut-losses-as-oil-prices-drop-193229258.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq cut losses as oil prices drop",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.85,
+      "severity": 0.662,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:19:46Z",
+      "dedup_key": "yahoo-finance|2026-03-19|stock-market-today-dow-s-p-500-nasdaq-cut-losses-as-oil-prices-drop"
+    }
+  ]
+}

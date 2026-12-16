@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:25:56Z",
+    "collection_window_start": "2026-04-08T00:00:00Z",
+    "collection_window_end": "2026-04-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 152 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-04-08-oil-plunges-stocks-surge-as-us-iran-ceasefire-sparks-global-",
+      "published_at": "2026-04-08T02:04:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/oil-tumbles-equities-jump-as-hormuz-reopening-fuels-relief-rally/article70836878.ece",
+      "headline": "Oil plunges, stocks surge as US-Iran ceasefire sparks global market rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.352,
+      "severity": 0.438,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "hindu-businessline|2026-04-08|oil-plunges-stocks-surge-as-us-iran-ceasefire-sparks-global-market-rally"
+    },
+    {
+      "id": "motley-fool-2026-04-08-rich-investors-are-rotating-into-these-3-etfs-should-you-fol",
+      "published_at": "2026-04-08T02:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/07/rich-investors-rotating-into-these-3-etfs-follow/",
+      "headline": "Rich Investors Are Rotating Into These 3 ETFs. Should You Follow Their Lead?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.088,
+      "severity": 0.372,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "motley-fool|2026-04-08|rich-investors-are-rotating-into-these-3-etfs-should-you-follow-their-lead"
+    },
+    {
+      "id": "mint-2026-04-08-iran-war-oracle-layoffs-el-ni-o-worries-what-s-keeping-the-w",
+      "published_at": "2026-04-08T03:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/iran-war-oracle-job-cut-el-ni-o-oil-prices-stagflation-risks-currency-artificial-intelligence-global-economy-11775583230396.html",
+      "headline": "Iran war, Oracle layoffs, El Niño worries: What's keeping the world on edge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.261,
+      "severity": 0.515,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "mint|2026-04-08|iran-war-oracle-layoffs-el-ni-o-worries-what-s-keeping-the-world-on-edge"
+    },
+    {
+      "id": "bbc-2026-04-08-uk-house-prices-fall-as-iran-war-uncertainty-dampens-demand",
+      "published_at": "2026-04-08T07:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj401ll8j5zo",
+      "headline": "UK house prices fall as Iran war uncertainty dampens demand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.629,
+      "severity": 0.507,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "bbc|2026-04-08|uk-house-prices-fall-as-iran-war-uncertainty-dampens-demand"
+    },
+    {
+      "id": "hindu-businessline-2026-04-08-interest-rates-to-remain-low-in-medium-to-long-term-rbi-gove",
+      "published_at": "2026-04-08T09:23:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/interest-rates-to-remain-low-in-medium-to-long-term-rbi-governor/article70837816.ece",
+      "headline": "Interest rates to remain low in medium to long term: RBI Governor",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.134,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "hindu-businessline|2026-04-08|interest-rates-to-remain-low-in-medium-to-long-term-rbi-governor"
+    },
+    {
+      "id": "yahoo-finance-2026-04-08-3-groups-are-falling-behind-financially-in-the-us-says-data-",
+      "published_at": "2026-04-08T12:57:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/3-groups-falling-behind-financially-125700450.html",
+      "headline": "3 groups are falling behind financially in the US, says data analyst. How to boost your finances if you're in 1 of them",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.02,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "yahoo-finance|2026-04-08|3-groups-are-falling-behind-financially-in-the-us-says-data-analyst-how-to-boost"
+    },
+    {
+      "id": "benzinga-2026-04-08-airline-stocks-surge-as-trump-post-triggers-oil-selloff-delt",
+      "published_at": "2026-04-08T13:25:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/04/51702660/airline-stocks-surge-as-trump-post-triggers-oil-selloff-delta-earnings-add-support",
+      "headline": "Airline Stocks Surge As Trump Post Triggers Oil Selloff, Delta Earnings Add Support - American Airlines G",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.128,
+      "severity": 0.382,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "benzinga|2026-04-08|airline-stocks-surge-as-trump-post-triggers-oil-selloff-delta-earnings-add-suppo"
+    },
+    {
+      "id": "benzinga-2026-04-08-mag-7-stocks-melt-up-after-ceasefire-nasdaq-mega-caps-rally-",
+      "published_at": "2026-04-08T13:26:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/04/51702691/mag-7-stocks-melt-up-after-ceasefire-wall-street-cheers-truce-as-mega-caps-rally",
+      "headline": "Mag 7 Stocks Melt Up After Ceasefire—Nasdaq Mega Caps Rally - Meta Platforms (NASDAQ:META), Microsoft (NA",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "META",
+        "MSFT",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.111,
+      "severity": 0.478,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "benzinga|2026-04-08|mag-7-stocks-melt-up-after-ceasefire-nasdaq-mega-caps-rally-meta-platforms-nasda"
+    },
+    {
+      "id": "benzinga-2026-04-08-carnival-shares-surge-as-oil-prices-crash-on-iran-ceasefire-",
+      "published_at": "2026-04-08T13:32:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/04/51702838/carnival-shares-surge-as-oil-prices-crash-on-iran-ceasefire-hopes",
+      "headline": "Carnival Shares Surge As Oil Prices Crash On Iran Ceasefire Hopes - Carnival (NYSE:CCL)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "CCL",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.048,
+      "severity": 0.462,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "benzinga|2026-04-08|carnival-shares-surge-as-oil-prices-crash-on-iran-ceasefire-hopes-carnival-nyse"
+    },
+    {
+      "id": "motley-fool-2026-04-08-stock-market-today-live-futures-surge-as-u-s-and-iran-agree-",
+      "published_at": "2026-04-08T13:40:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/08/stock-market-today-live-coverage/",
+      "headline": "Stock Market Today (LIVE): Futures Surge as U.S. and Iran Agree to Two-Week Ceasefire, Sending Brent Crude Down Nearly 15%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.354,
+      "severity": 0.439,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "motley-fool|2026-04-08|stock-market-today-live-futures-surge-as-u-s-and-iran-agree-to-two-week-ceasefir"
+    },
+    {
+      "id": "yahoo-finance-2026-04-08-stock-market-today-dow-soars-over-1-000-points-s-p-500-and-n",
+      "published_at": "2026-04-08T13:46:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-soars-over-1000-points-sp-500-and-nasdaq-surge-on-news-of-2-week-us-iran-ceasefire-133232224.html",
+      "headline": "Stock market today: Dow soars over 1,000 points, S&P 500 and Nasdaq surge on news of 2-week US-Iran ceasefire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.32,
+      "severity": 0.53,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "yahoo-finance|2026-04-08|stock-market-today-dow-soars-over-1-000-points-s-p-500-and-nasdaq-surge-on-news"
+    },
+    {
+      "id": "yahoo-finance-2026-04-08-gold-tops-4-800-as-u-s-iran-ceasefire-halts-six-weeks-of-war",
+      "published_at": "2026-04-08T16:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/gold-tops-4-800-u-160000712.html",
+      "headline": "Gold Tops $4,800 as U.S.-Iran Ceasefire Halts Six Weeks of War",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.149,
+      "severity": 0.487,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "yahoo-finance|2026-04-08|gold-tops-4-800-as-u-s-iran-ceasefire-halts-six-weeks-of-war"
+    },
+    {
+      "id": "benzinga-2026-04-08-proshares-ultra-bloomberg-crude-oil-shares-fall-as-oil-tumbl",
+      "published_at": "2026-04-08T19:07:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/04/51716638/proshares-ultra-bloomberg-crude-oil-shares-fall-as-oil-tumbles-on-iran-ceasefire-hopes",
+      "headline": "ProShares Ultra Bloomberg Crude Oil Shares Fall As Oil Tumbles On Iran Ceasefire Hopes - ProShares Ultra",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.304,
+      "severity": 0.526,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "benzinga|2026-04-08|proshares-ultra-bloomberg-crude-oil-shares-fall-as-oil-tumbles-on-iran-ceasefire"
+    },
+    {
+      "id": "forbes-2026-04-08-coinbase-wins-occ-nod-for-376-billion-institutional-custody-",
+      "published_at": "2026-04-08T20:17:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/jasonbrett/2026/04/08/coinbase-wins-occ-nod-for-376-billion-institutional-custody-empire/",
+      "headline": "Coinbase Wins OCC Nod For $376 Billion Institutional Custody Empire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COIN"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.117,
+      "severity": 0.479,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "forbes|2026-04-08|coinbase-wins-occ-nod-for-376-billion-institutional-custody-empire"
+    },
+    {
+      "id": "yahoo-finance-2026-04-08-first-bancorp-first-financial-bancorp-and-texas-capital-bank",
+      "published_at": "2026-04-08T21:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/first-bancorp-first-financial-bancorp-213347892.html",
+      "headline": "First BanCorp, First Financial Bancorp, and Texas Capital Bank Stocks Trade Up, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.067,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:25:56Z",
+      "dedup_key": "yahoo-finance|2026-04-08|first-bancorp-first-financial-bancorp-and-texas-capital-bank-stocks-trade-up-wha"
+    }
+  ]
+}

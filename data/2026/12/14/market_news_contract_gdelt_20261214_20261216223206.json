@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:32:06Z",
+    "collection_window_start": "2026-12-14T00:00:00Z",
+    "collection_window_end": "2026-12-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "financial-post": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 35 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-12-14-if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-po",
+      "published_at": "2026-12-14T00:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/13/if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-portfolio-id-build/",
+      "headline": "If I Had Only $300 per Month to Invest in ETFs, This Is the Portfolio I'd Build",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.034,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "motley-fool|2026-12-14|if-i-had-only-300-per-month-to-invest-in-etfs-this-is-the-portfolio-i-d-build"
+    },
+    {
+      "id": "cointelegraph-2026-12-14-bitcoin-ends-nine-week-losing-streak-after-46-slide",
+      "published_at": "2026-12-14T00:02:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain",
+      "headline": "Bitcoin Ends Nine-Week Losing Streak After 46% Slide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.496,
+      "severity": 0.574,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "cointelegraph|2026-12-14|bitcoin-ends-nine-week-losing-streak-after-46-slide"
+    },
+    {
+      "id": "fortune-2026-12-14-russia-expects-to-spend-50-more-on-prosthetics-and-other-reh",
+      "published_at": "2026-12-14T00:12:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/13/russia-budget-spending-prosthetics-medical-equipment-ukraine-war-veterans-casualties/",
+      "headline": "Russia expects to spend 50% more on prosthetics and other rehab equipment for Ukraine war veterans",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.281,
+      "severity": 0.42,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "fortune|2026-12-14|russia-expects-to-spend-50-more-on-prosthetics-and-other-rehab-equipment-for-ukr"
+    },
+    {
+      "id": "motley-fool-2026-12-14-if-another-stock-market-crash-comes-history-says-what-happen",
+      "published_at": "2026-12-14T01:19:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/13/if-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-dividends/",
+      "headline": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.422,
+      "severity": 0.455,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "motley-fool|2026-12-14|if-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-divi"
+    },
+    {
+      "id": "mint-2026-12-14-rate-hikes-lift-bank-margins-but-drought-gold-loan-stress-cl",
+      "published_at": "2026-12-14T02:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/industry/banking/rate-hikes-lift-bank-margins-but-drought-gold-loan-stress-cloud-2027-outlook-11796903821389.html",
+      "headline": "Rate hikes lift bank margins, but drought, gold-loan stress cloud 2027 outlook",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.025,
+      "severity": 0.456,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "mint|2026-12-14|rate-hikes-lift-bank-margins-but-drought-gold-loan-stress-cloud-2027-outlook"
+    },
+    {
+      "id": "motley-fool-2026-12-14-history-says-investors-who-make-this-1-simple-decision-durin",
+      "published_at": "2026-12-14T02:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/13/history-says-investors-who-make-1-simple-decision-during-market-downturns-most-likely-come-out-ahead/",
+      "headline": "History Says Investors Who Make This 1 Simple Decision During Market Downturns Are the Most Likely to Come Out Ahead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.036,
+      "severity": 0.359,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "motley-fool|2026-12-14|history-says-investors-who-make-this-1-simple-decision-during-market-downturns-a"
+    },
+    {
+      "id": "financial-post-2026-12-14-mori-memorial-foundation-s-global-power-city-index-2026",
+      "published_at": "2026-12-14T03:03:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/business-wire/mori-memorial-foundations-global-power-city-index-2026/",
+      "headline": "Mori Memorial Foundation's Global Power City Index 2026",
+      "summary": "Economic and Business Risk#3924|34||Attractiveness of Shopping Options#4016|28||Number of Luxury Hotel Rooms#5157|25||Number of Medical Doctors#5279|27||Ease of Mobility by Bicycle#5339|41||Ease of Mobility by Public Transportation#5463|26||Number of Foreign Visitors#6980|39||Political",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.108,
+      "severity": 0.377,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "financial-post|2026-12-14|mori-memorial-foundation-s-global-power-city-index-2026"
+    },
+    {
+      "id": "motley-fool-2026-12-14-is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-au",
+      "published_at": "2026-12-14T03:26:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/13/is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august/",
+      "headline": "Is Shopify Stock a Buy After Its Biggest 1-Day Gain Since August?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.28,
+      "severity": 0.42,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "motley-fool|2026-12-14|is-shopify-stock-a-buy-after-its-biggest-1-day-gain-since-august"
+    },
+    {
+      "id": "financial-post-2026-12-14-total-voting-rights-and-pdmrs-transactions",
+      "published_at": "2026-12-14T07:04:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/globe-newswire/total-voting-rights-and-pdmrs-transactions/",
+      "headline": "Total Voting Rights and PDMRs Transactions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.027,
+      "severity": 0.357,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "financial-post|2026-12-14|total-voting-rights-and-pdmrs-transactions"
+    },
+    {
+      "id": "arab-news-2026-12-14-arab-news-pro-hezbollah-protesters-block-roads-near-lebanon-",
+      "published_at": "2026-12-14T07:23:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank-as-rallies-expand-3016396",
+      "headline": "Arab News | Pro-Hezbollah protesters block roads near Lebanon's Central Bank as rallies expand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.419,
+      "severity": 0.455,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "arab-news|2026-12-14|arab-news-pro-hezbollah-protesters-block-roads-near-lebanon-s-central-bank-as-ra"
+    },
+    {
+      "id": "cbc-2026-12-14-fee-cap-for-assisting-with-disability-tax-credit-unconstitut",
+      "published_at": "2026-12-14T12:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/disability-tax-credit-fee-cap-9.7455369",
+      "headline": "Fee cap for assisting with disability tax credit unconstitutional, B.C. Supreme Court rules",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.156,
+      "severity": 0.389,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "cbc|2026-12-14|fee-cap-for-assisting-with-disability-tax-credit-unconstitutional-b-c-supreme-co"
+    },
+    {
+      "id": "cbc-2026-12-14-sea-to-sky-residents-fed-up-with-lack-of-help-for-orphaned-b",
+      "published_at": "2026-12-14T13:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/orphaned-bear-cubs-b-c-9.7458144",
+      "headline": "Sea-to-Sky residents fed up with lack of help for orphaned bear cubs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.104,
+      "severity": 0.576,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "cbc|2026-12-14|sea-to-sky-residents-fed-up-with-lack-of-help-for-orphaned-bear-cubs"
+    },
+    {
+      "id": "yahoo-finance-2026-12-14-texas-gave-musk-s-companies-1-9-billion-democrats-have-quest",
+      "published_at": "2026-12-14T13:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/texas-gave-musks-companies-1-133848144.html",
+      "headline": "Texas gave Musk's companies $1.9 billion. Democrats have questions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.017,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "yahoo-finance|2026-12-14|texas-gave-musk-s-companies-1-9-billion-democrats-have-questions"
+    },
+    {
+      "id": "financial-post-2026-12-14-canada-s-inflation-cools-as-oil-prices-fall",
+      "published_at": "2026-12-14T13:56:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/economy/canada-inflation-cools-oil-prices-fall/",
+      "headline": "Canada's inflation cools as oil prices fall",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.118,
+      "severity": 0.479,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "financial-post|2026-12-14|canada-s-inflation-cools-as-oil-prices-fall"
+    },
+    {
+      "id": "financial-post-2026-12-14-ninepoint-publishes-2027-market-outlook",
+      "published_at": "2026-12-14T17:01:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/globe-newswire/ninepoint-publishes-2027-market-outlook/",
+      "headline": "Ninepoint Publishes 2027 Market Outlook",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.052,
+      "severity": 0.363,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:32:06Z",
+      "dedup_key": "financial-post|2026-12-14|ninepoint-publishes-2027-market-outlook"
+    }
+  ]
+}

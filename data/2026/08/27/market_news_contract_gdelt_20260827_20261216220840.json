@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:08:40Z",
+    "collection_window_start": "2026-08-27T00:00:00Z",
+    "collection_window_end": "2026-08-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 87 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-08-27-trump-says-the-us-doesn-t-need-canada-the-economy-says-other",
+      "published_at": "2026-08-27T04:29:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/trump-says-the-us-doesnt-need-canada-the-economy-says-otherwise/article71394914.ece",
+      "headline": "Trump says the US doesn't need Canada; the economy says otherwise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "hindu-businessline|2026-08-27|trump-says-the-us-doesn-t-need-canada-the-economy-says-otherwise"
+    },
+    {
+      "id": "mint-2026-08-27-hindustan-zinc-rises-on-commodity-tailwinds-but-for-how-long",
+      "published_at": "2026-08-27T07:11:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/hindustan-zinc-silver-zinc-prices-commodity-jefferies-india-dipam-zinc-inventories-lme-zinc-woodmac-11787808798748.html",
+      "headline": "Hindustan Zinc rises on commodity tailwinds, but for how long?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.073,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "mint|2026-08-27|hindustan-zinc-rises-on-commodity-tailwinds-but-for-how-long"
+    },
+    {
+      "id": "motley-fool-2026-08-27-stock-market-investors-and-the-federal-reserve-just-got-bad-",
+      "published_at": "2026-08-27T08:32:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/27/stock-market-investors-fed-bad-news-scott-bessent/?source=iedfolrf0000001",
+      "headline": "Stock Market Investors (and the Federal Reserve) Just Got Bad News from Treasury Secretary Scott Bessent",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.086,
+      "severity": 0.572,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "motley-fool|2026-08-27|stock-market-investors-and-the-federal-reserve-just-got-bad-news-from-treasury-s"
+    },
+    {
+      "id": "motley-fool-2026-08-27-what-does-bond-market-volatility-mean-for-your-portfolio-her",
+      "published_at": "2026-08-27T08:46:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/27/what-bond-market-volatility-mean-for-portfolio/?source=iedfolrf0000001",
+      "headline": "What Does Bond Market Volatility Mean for Your Portfolio? Here's What Investors Need to Know.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "motley-fool|2026-08-27|what-does-bond-market-volatility-mean-for-your-portfolio-here-s-what-investors-n"
+    },
+    {
+      "id": "globe-and-mail-2026-08-27-premarket-world-stocks-steady-as-nvidia-outlook-lifts-tech-s",
+      "published_at": "2026-08-27T09:01:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-world-stocks-steady-as-nvidia-outlook-lifts-tech-shares/",
+      "headline": "Premarket: World stocks steady as Nvidia outlook lifts tech shares",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.038,
+      "severity": 0.459,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "globe-and-mail|2026-08-27|premarket-world-stocks-steady-as-nvidia-outlook-lifts-tech-shares"
+    },
+    {
+      "id": "globe-and-mail-2026-08-27-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-08-27T09:10:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1549/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.072,
+      "severity": 0.368,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "globe-and-mail|2026-08-27|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "globe-and-mail-2026-08-27-six-months-of-war-how-the-middle-east-conflict-has-shaped-fi",
+      "published_at": "2026-08-27T09:11:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-six-months-of-war-how-the-middle-east-conflict-has-shaped-financial/",
+      "headline": "Six months of war: How the Middle East conflict has shaped financial markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.194,
+      "severity": 0.398,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "globe-and-mail|2026-08-27|six-months-of-war-how-the-middle-east-conflict-has-shaped-financial-markets"
+    },
+    {
+      "id": "motley-fool-2026-08-27-this-bond-etf-yields-more-than-treasuries-is-the-extra-incom",
+      "published_at": "2026-08-27T15:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/27/bond-etf-yields-more-treasuries-extra-income-risk/?source=iedfolrf0000001",
+      "headline": "This Bond ETF Yields More Than Treasuries. Is the Extra Income Worth the Risk?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.26,
+      "severity": 0.415,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "motley-fool|2026-08-27|this-bond-etf-yields-more-than-treasuries-is-the-extra-income-worth-the-risk"
+    },
+    {
+      "id": "motley-fool-2026-08-27-hovnanian-hov-q3-2026-earnings-call-transcript",
+      "published_at": "2026-08-27T15:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/27/hovnanian-hov-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Hovnanian (HOV) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "motley-fool|2026-08-27|hovnanian-hov-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "business-insider-2026-08-27-dollar-general-expands-1-range-to-attract-budget-shoppers",
+      "published_at": "2026-08-27T18:08:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/dollar-general-expands-1-range-attract-budget-shoppers-2026-8",
+      "headline": "Dollar General Expands $1 Range to Attract Budget Shoppers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.119,
+      "severity": 0.38,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "business-insider|2026-08-27|dollar-general-expands-1-range-to-attract-budget-shoppers"
+    },
+    {
+      "id": "forbes-2026-08-27-ai-s-reality-check-stop-automating-the-mess-start-re-archite",
+      "published_at": "2026-08-27T18:30:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbestechcouncil/2026/08/27/ais-reality-check-stop-automating-the-mess-start-re-architecting-the-business/",
+      "headline": "AI's Reality Check: Stop Automating The Mess, Start Re-Architecting The Business",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.014,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "forbes|2026-08-27|ai-s-reality-check-stop-automating-the-mess-start-re-architecting-the-business"
+    },
+    {
+      "id": "forbes-2026-08-27-what-india-s-gold-discount-is-really-telling-us",
+      "published_at": "2026-08-27T18:38:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/frankholmes/2026/08/27/what-indias-gold-discount-is-really-telling-us/",
+      "headline": "What India's Gold Discount Is Really Telling Us",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.019,
+      "severity": 0.455,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "forbes|2026-08-27|what-india-s-gold-discount-is-really-telling-us"
+    },
+    {
+      "id": "cbc-2026-08-27-measured-confidence-rbc-td-bank-cibc-share-optimistic-outloo",
+      "published_at": "2026-08-27T20:06:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/business/banks-tariffs-rbc-td-cibc-9.7323054",
+      "headline": "'Measured confidence': RBC, TD Bank, CIBC share optimistic outlook for Canada's economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.014,
+      "severity": 0.353,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "cbc|2026-08-27|measured-confidence-rbc-td-bank-cibc-share-optimistic-outlook-for-canada-s-econo"
+    },
+    {
+      "id": "yahoo-finance-2026-08-27-circle-internet-crcl-rallied-after-the-white-house-crypto-su",
+      "published_at": "2026-08-27T21:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/circle-internet-crcl-rallied-white-212838337.html",
+      "headline": "Circle Internet (CRCL) Rallied After the White House Crypto Summit. Can Regulation Fix its Rate Sensitivity?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.063,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "yahoo-finance|2026-08-27|circle-internet-crcl-rallied-after-the-white-house-crypto-summit-can-regulation"
+    },
+    {
+      "id": "abc-australia-2026-08-27-markets-live-updates-asx-set-to-edge-higher-as-ai-giant-nvid",
+      "published_at": "2026-08-27T21:34:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-28/asx-markets-business-news-live-updates/107087998",
+      "headline": "Markets live updates: ASX set to edge higher as AI giant Nvidia powers Wall St rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.377,
+      "severity": 0.544,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:08:40Z",
+      "dedup_key": "abc-australia|2026-08-27|markets-live-updates-asx-set-to-edge-higher-as-ai-giant-nvidia-powers-wall-st-ra"
+    }
+  ]
+}

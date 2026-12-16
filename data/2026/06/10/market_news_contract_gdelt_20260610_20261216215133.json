@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:51:33Z",
+    "collection_window_start": "2026-06-10T00:00:00Z",
+    "collection_window_end": "2026-06-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 136 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-06-10-the-corners-of-the-market-where-investors-are-riding-out-tur",
+      "published_at": "2026-06-10T01:08:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/technology/the-corners-of-the-market-where-investors-are-riding-out-turbulence-in-chip-stocks-11781053222642.html",
+      "headline": "The corners of the market where investors are riding out turbulence in chip stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.061,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "mint|2026-06-10|the-corners-of-the-market-where-investors-are-riding-out-turbulence-in-chip-stoc"
+    },
+    {
+      "id": "morningstar-2026-06-10-dow-jones-top-markets-headlines-at-9-pm-et-stock-futures-sli",
+      "published_at": "2026-06-10T01:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606098888/dow-jones-top-markets-headlines-at-9-pm-et-stock-futures-slip-oil-rises-as-us-resumes-bombing-of-iran-us",
+      "headline": "Dow Jones Top Markets Headlines at 9 PM ET: Stock Futures Slip, Oil Rises as U.S. Resumes Bombing of Iran | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.21,
+      "severity": 0.502,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "morningstar|2026-06-10|dow-jones-top-markets-headlines-at-9-pm-et-stock-futures-slip-oil-rises-as-u-s-r"
+    },
+    {
+      "id": "business-insider-2026-06-10-russia-is-getting-richer-from-oil-but-growth-is-still-slowin",
+      "published_at": "2026-06-10T04:34:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/russia-economy-oil-price-boom-gdp-growth-goldman-sachs-2026-6",
+      "headline": "Russia Is Getting Richer From Oil, but Growth Is Still Slowing: Goldman",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.144,
+      "severity": 0.486,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "business-insider|2026-06-10|russia-is-getting-richer-from-oil-but-growth-is-still-slowing-goldman"
+    },
+    {
+      "id": "coindesk-2026-06-10-bitcoin-etf-assets-slide-to-77-6-billion-lowest-since-trump-",
+      "published_at": "2026-06-10T05:13:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/06/10/bitcoin-etfs-are-no-bigger-today-than-when-trump-won-the-election",
+      "headline": "Bitcoin ETF assets slide to $77.6 billion, lowest since Trump won the election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.314,
+      "severity": 0.528,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "coindesk|2026-06-10|bitcoin-etf-assets-slide-to-77-6-billion-lowest-since-trump-won-the-election"
+    },
+    {
+      "id": "coindesk-2026-06-10-bitcoin-news-btc-and-gold-fall-together-as-a-rate-hike-bet-h",
+      "published_at": "2026-06-10T05:22:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/06/10/bitcoin-and-gold-fall-together-as-a-rate-hike-bet-hits-every-hedge",
+      "headline": "Bitcoin news: BTC and gold fall together as a rate-hike bet hits every hedge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.353,
+      "severity": 0.538,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "coindesk|2026-06-10|bitcoin-news-btc-and-gold-fall-together-as-a-rate-hike-bet-hits-every-hedge"
+    },
+    {
+      "id": "yahoo-finance-2026-06-10-asian-stocks-slide-oil-rises-as-iran-and-us-launch-strikes",
+      "published_at": "2026-06-10T05:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asian-stocks-slide-oil-gains-012828874.html",
+      "headline": "Asian stocks slide, oil rises as Iran and US launch strikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.478,
+      "severity": 0.469,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "yahoo-finance|2026-06-10|asian-stocks-slide-oil-rises-as-iran-and-us-launch-strikes"
+    },
+    {
+      "id": "coindesk-2026-06-10-live-bitcoin-updates-what-next-for-bitcoin-as-it-faces-headw",
+      "published_at": "2026-06-10T05:47:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/06/10/live-updates-what-next-for-bitcoin-as-it-faces-headwinds-from-fed-rates-to-claude-s-mythos",
+      "headline": "Live bitcoin updates: What next for bitcoin as it faces headwinds from Fed rates to Claude's Mythos",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.497,
+      "severity": 0.774,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "coindesk|2026-06-10|live-bitcoin-updates-what-next-for-bitcoin-as-it-faces-headwinds-from-fed-rates"
+    },
+    {
+      "id": "coindesk-2026-06-10-spacex-stock-price-elon-musk-company-s-pre-ipo-market-has-fa",
+      "published_at": "2026-06-10T07:18:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/06/10/spacex-s-most-active-pre-ipo-market-has-fallen-27-in-three-weeks",
+      "headline": "SpaceX stock price: Elon Musk company's pre-IPO market has fallen 27% in three weeks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.176,
+      "severity": 0.394,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "coindesk|2026-06-10|spacex-stock-price-elon-musk-company-s-pre-ipo-market-has-fallen-27-in-three-wee"
+    },
+    {
+      "id": "cnbc-2026-06-10-treasury-yields-unmoved-ahead-of-key-inflation-data-releases",
+      "published_at": "2026-06-10T09:35:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/10/us-treasury-yields-inflation-data.html",
+      "headline": "Treasury yields unmoved ahead of key inflation data releases",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.079,
+      "severity": 0.57,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "cnbc|2026-06-10|treasury-yields-unmoved-ahead-of-key-inflation-data-releases"
+    },
+    {
+      "id": "yahoo-finance-2026-06-10-annual-cpi-inflation-surges-to-4-2-in-may-the-highest-level-",
+      "published_at": "2026-06-10T12:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/article/annual-cpi-inflation-surges-to-42-in-may-the-highest-level-since-2023-as-energy-prices-rise-182143107.html",
+      "headline": "Annual CPI inflation surges to 4.2% in May, the highest level since 2023, as energy prices rise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.171,
+      "severity": 0.593,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "yahoo-finance|2026-06-10|annual-cpi-inflation-surges-to-4-2-in-may-the-highest-level-since-2023-as-energy"
+    },
+    {
+      "id": "yahoo-finance-2026-06-10-microsoft-corporation-msft-valuation-gap-signals-opportunity",
+      "published_at": "2026-06-10T13:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-corporation-msft-valuation-gap-132739810.html",
+      "headline": "Microsoft Corporation (MSFT): Valuation Gap Signals Opportunity?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSFT"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.01,
+      "severity": 0.452,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "yahoo-finance|2026-06-10|microsoft-corporation-msft-valuation-gap-signals-opportunity"
+    },
+    {
+      "id": "yahoo-finance-2026-06-10-stock-market-today-dow-s-p-500-nasdaq-slide-as-cpi-report-la",
+      "published_at": "2026-06-10T13:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-slide-as-cpi-report-lands-us-iran-truce-teeters-215056930.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq slide as CPI report lands, US-Iran truce teeters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.402,
+      "severity": 0.751,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "yahoo-finance|2026-06-10|stock-market-today-dow-s-p-500-nasdaq-slide-as-cpi-report-lands-us-iran-truce-te"
+    },
+    {
+      "id": "motley-fool-2026-06-10-headline-inflation-just-hit-the-highest-level-in-3-years-yet",
+      "published_at": "2026-06-10T14:57:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/10/headline-inflation-just-hit-the-highest-level-in-3-years-yet-there-s-plenty-of-good-news-in-the-report-for-new-fed-chair-kevin-warsh/",
+      "headline": "Headline Inflation Just Hit the Highest Level in 3 Years. Yet There's Plenty of Good News in the Report for New Fed Chair Kevin Warsh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.06,
+      "severity": 0.565,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "motley-fool|2026-06-10|headline-inflation-just-hit-the-highest-level-in-3-years-yet-there-s-plenty-of-g"
+    },
+    {
+      "id": "hindu-businessline-2026-06-10-kkr-bullish-on-india-s-long-term-investment-prospects-the-hi",
+      "published_at": "2026-06-10T15:15:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/kkr-bullish-on-indias-long-term-investment-prospects/article71085142.ece",
+      "headline": "KKR bullish on India's long-term investment prospects - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.158,
+      "severity": 0.389,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "hindu-businessline|2026-06-10|kkr-bullish-on-india-s-long-term-investment-prospects-the-hindubusinessline"
+    },
+    {
+      "id": "forbes-2026-06-10-social-security-heads-for-insolvency-policymakers-will-do-no",
+      "published_at": "2026-06-10T18:21:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/howardgleckman/2026/06/10/social-security-heads-for-insolvency-policymakers-will-donothing/",
+      "headline": "Social Security Heads For Insolvency. Policymakers Will Do…Nothing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:51:33Z",
+      "dedup_key": "forbes|2026-06-10|social-security-heads-for-insolvency-policymakers-will-do-nothing"
+    }
+  ]
+}

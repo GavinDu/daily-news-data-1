@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:17:22Z",
+    "collection_window_start": "2026-03-11T00:00:00Z",
+    "collection_window_end": "2026-03-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 176 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-03-11-middle-east-war-global-economic-fallout",
+      "published_at": "2026-03-11T03:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/war-middle-east-economic-impact-100237303.html",
+      "headline": "Middle East war: global economic fallout",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.16,
+      "severity": 0.39,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "yahoo-finance|2026-03-11|middle-east-war-global-economic-fallout"
+    },
+    {
+      "id": "hindu-businessline-2026-03-11-gold-rises-after-report-of-oil-stockpile-release-to-ease-sho",
+      "published_at": "2026-03-11T05:09:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-rises-after-report-of-oil-stockpile-release-to-ease-shock/article70729452.ece",
+      "headline": "Gold rises after report of oil-stockpile release to ease shock",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.147,
+      "severity": 0.487,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "hindu-businessline|2026-03-11|gold-rises-after-report-of-oil-stockpile-release-to-ease-shock"
+    },
+    {
+      "id": "straits-times-2026-03-11-south-korea-considers-extra-budget-to-counter-middle-east-im",
+      "published_at": "2026-03-11T05:23:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/east-asia/south-korea-considers-extra-budget-to-counter-middle-east-impact",
+      "headline": "South Korea considers extra budget to counter Middle East impact",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.181,
+      "severity": 0.395,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "straits-times|2026-03-11|south-korea-considers-extra-budget-to-counter-middle-east-impact"
+    },
+    {
+      "id": "hindu-businessline-2026-03-11-fpi-holdings-in-far-g-secs-fall-4-634-crore-as-west-asia-con",
+      "published_at": "2026-03-11T05:39:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/fpi-holdings-in-far-g-secs-fall-4634-crore-as-west-asia-conflict-rattles-markets/article70729736.ece",
+      "headline": "FPI holdings in FAR G-Secs fall ₹4,634 crore as West Asia conflict rattles markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.63,
+      "severity": 0.507,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "hindu-businessline|2026-03-11|fpi-holdings-in-far-g-secs-fall-4-634-crore-as-west-asia-conflict-rattles-market"
+    },
+    {
+      "id": "mint-2026-03-11-young-savers-drift-away-even-as-retirees-prop-up-bank-deposi",
+      "published_at": "2026-03-11T09:10:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/industry/banking/bank-deposits-young-investors-shift-mutual-funds-11773210407870.html",
+      "headline": "Young savers drift away even as retirees prop up bank deposits",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "mint|2026-03-11|young-savers-drift-away-even-as-retirees-prop-up-bank-deposits"
+    },
+    {
+      "id": "yahoo-finance-2026-03-11-stock-market-today-s-p-500-and-nasdaq-rise-dow-slips-amid-fr",
+      "published_at": "2026-03-11T13:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-sp-500-and-nasdaq-rise-dow-slips-amid-fresh-inflation-data-continued-iran-fallout-133543921.html",
+      "headline": "Stock market today: S&P 500 and Nasdaq rise, Dow slips amid fresh inflation data, continued Iran fallout",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.105,
+      "severity": 0.476,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "yahoo-finance|2026-03-11|stock-market-today-s-p-500-and-nasdaq-rise-dow-slips-amid-fresh-inflation-data-c"
+    },
+    {
+      "id": "mint-2026-03-11-oracle-shares-surge-15-to-five-week-high-after-strong-earnin",
+      "published_at": "2026-03-11T15:06:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/oracle-shares-surge-15-to-five-week-high-after-strong-earnings-upbeat-revenue-guidance-11773236654702.html",
+      "headline": "Oracle shares surge 15% to five-week high after strong earnings, upbeat revenue guidance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.405,
+      "severity": 0.551,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "mint|2026-03-11|oracle-shares-surge-15-to-five-week-high-after-strong-earnings-upbeat-revenue-gu"
+    },
+    {
+      "id": "seeking-alpha-2026-03-11-dow-drops-as-oil-prices-rise-again-retail-inflation-comes-as",
+      "published_at": "2026-03-11T15:40:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4563192-sp500-nasdaq-composite-dow-jones-wall-street",
+      "headline": "Dow drops as oil prices rise again, retail inflation comes as expected (SP500:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.162,
+      "severity": 0.49,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "seeking-alpha|2026-03-11|dow-drops-as-oil-prices-rise-again-retail-inflation-comes-as-expected-sp500"
+    },
+    {
+      "id": "dw-2026-03-11-polish-firms-eye-german-and-us-assets-as-economy-booms",
+      "published_at": "2026-03-11T16:25:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/how-poland-is-flexing-its-economic-muscle-in-western-europe/a-76042784",
+      "headline": "Polish firms eye German and US assets as economy booms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "dw|2026-03-11|polish-firms-eye-german-and-us-assets-as-economy-booms"
+    },
+    {
+      "id": "benzinga-2026-03-11-oil-jumps-despite-record-iea-release-private-credit-stocks-t",
+      "published_at": "2026-03-11T17:06:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/analyst-stock-ratings/analyst-color/26/03/51193849/oil-price-reaction-eia-reserve-release-strait-of-hormuz-crisis-private-credit-selloff-markets-wednesday",
+      "headline": "Oil Jumps Despite Record IEA Release, Private Credit Stocks Tumble: - Astera Labs (NASDAQ:ALAB), Apollo Global Management (NYSE:APO)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ALAB",
+        "APO",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.432,
+      "severity": 0.558,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "benzinga|2026-03-11|oil-jumps-despite-record-iea-release-private-credit-stocks-tumble-astera-labs-na"
+    },
+    {
+      "id": "benzinga-2026-03-11-tom-lee-bitcoin-has-exited-crypto-winter-will-rise-in-march",
+      "published_at": "2026-03-11T17:32:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/03/51194540/tom-lee-bitcoin-has-exited-crypto-winter-will-rise-in-march",
+      "headline": "Tom Lee: Bitcoin Has Exited 'Crypto Winter,' Will Rise In March",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.23,
+      "severity": 0.507,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "benzinga|2026-03-11|tom-lee-bitcoin-has-exited-crypto-winter-will-rise-in-march"
+    },
+    {
+      "id": "yahoo-finance-2026-03-11-us-tariff-revenue-dropped-by-over-1-billion-in-february-as-s",
+      "published_at": "2026-03-11T19:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/us-tariff-revenue-dropped-by-over-1-billion-in-february-as-supreme-court-upended-trumps-blanket-duties-192605355.html",
+      "headline": "US tariff revenue dropped by over $1 billion in February as Supreme Court upended Trump's 'blanket' duties",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.33,
+      "severity": 0.432,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "yahoo-finance|2026-03-11|us-tariff-revenue-dropped-by-over-1-billion-in-february-as-supreme-court-upended"
+    },
+    {
+      "id": "yahoo-finance-2026-03-11-one-investor-bet-3-million-on-methanex-last-quarter-the-stoc",
+      "published_at": "2026-03-11T19:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/one-investor-bet-3-million-192908320.html",
+      "headline": "One Investor Bet $3 Million on Methanex Last Quarter. The Stock has Surged 30% This Year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.009,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "yahoo-finance|2026-03-11|one-investor-bet-3-million-on-methanex-last-quarter-the-stock-has-surged-30-this"
+    },
+    {
+      "id": "benzinga-2026-03-11-uipath-stock-surges-into-the-close-shares-continue-to-climb-",
+      "published_at": "2026-03-11T20:26:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/earnings/26/03/51199767/uipath-stock-surges-into-the-close-shares-continue-to-climb-after-hours-as-q4-earnings-top-expec",
+      "headline": "UiPath Stock Surges Into The Close, Shares Continue To Climb After Hours As Q4 Earnings Top Expectations - UiPath (NYSE:PATH)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "PATH"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.35,
+      "severity": 0.537,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "benzinga|2026-03-11|uipath-stock-surges-into-the-close-shares-continue-to-climb-after-hours-as-q4-ea"
+    },
+    {
+      "id": "motley-fool-2026-03-11-stock-market-today-march-11-oracle-surges-as-markets-weigh-g",
+      "published_at": "2026-03-11T21:35:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/03/11/stock-market-today-march-11-oracle-surges-as-markets-weigh-geopolitical-risks/",
+      "headline": "Stock Market Today, March 11: Oracle Surges as Markets Weigh Geopolitical Risks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.253,
+      "severity": 0.513,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:17:22Z",
+      "dedup_key": "motley-fool|2026-03-11|stock-market-today-march-11-oracle-surges-as-markets-weigh-geopolitical-risks"
+    }
+  ]
+}

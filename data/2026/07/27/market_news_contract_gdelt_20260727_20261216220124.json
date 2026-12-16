@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:01:24Z",
+    "collection_window_start": "2026-07-27T00:00:00Z",
+    "collection_window_end": "2026-07-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 157 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-07-27-earnings-recovery-is-broadening-crude-spikes-unlikely-to-der",
+      "published_at": "2026-07-27T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/anand-rathi-q1fy27-earnings-recovery-crude-oil-market-outlook-interview-11785042154394.html",
+      "headline": "Earnings recovery is broadening, crude spikes unlikely to derail markets: Anand Rathi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.425,
+      "severity": 0.456,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "mint|2026-07-27|earnings-recovery-is-broadening-crude-spikes-unlikely-to-derail-markets-anand-ra"
+    },
+    {
+      "id": "hindu-businessline-2026-07-27-oil-prices-fall-as-us-iran-pause-eases-supply-fears-brent-cr",
+      "published_at": "2026-07-27T00:59:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/brent-crude-drops-below-93-as-west-asia-tensions-show-signs-of-easing/article71271251.ece",
+      "headline": "Oil prices fall as US-Iran pause eases supply fears; Brent crude slips below $93",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.461,
+      "severity": 0.565,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "hindu-businessline|2026-07-27|oil-prices-fall-as-us-iran-pause-eases-supply-fears-brent-crude-slips-below-93"
+    },
+    {
+      "id": "motley-fool-2026-07-27-here-s-what-markets-are-now-saying-about-fed-rate-hikes-this",
+      "published_at": "2026-07-27T01:10:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/26/heres-what-markets-are-now-saying-about-fed-rate-h/?source=iedfolrf0000001",
+      "headline": "Here's What Markets Are Now Saying About Fed Rate Hikes This Year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.02,
+      "severity": 0.555,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "motley-fool|2026-07-27|here-s-what-markets-are-now-saying-about-fed-rate-hikes-this-year"
+    },
+    {
+      "id": "mint-2026-07-27-the-unsettled-vibe-that-s-creeping-through-the-markets",
+      "published_at": "2026-07-27T01:15:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/the-unsettled-vibe-that-s-creeping-through-the-markets-11785114754218.html",
+      "headline": "The 'unsettled' vibe that's creeping through the markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.136,
+      "severity": 0.384,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "mint|2026-07-27|the-unsettled-vibe-that-s-creeping-through-the-markets"
+    },
+    {
+      "id": "motley-fool-2026-07-27-coinbase-is-down-more-than-60-over-the-past-12-months-here-s",
+      "published_at": "2026-07-27T03:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/26/coinbase-is-down-more-than-50-over-the-past-12-mon/",
+      "headline": "Coinbase Is Down More Than 60% Over the Past 12 Months. Here's Why I'm Bearish on COIN Stock.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COIN"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.148,
+      "severity": 0.487,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "motley-fool|2026-07-27|coinbase-is-down-more-than-60-over-the-past-12-months-here-s-why-i-m-bearish-on"
+    },
+    {
+      "id": "hindu-businessline-2026-07-27-explained-how-singapore-s-central-bank-uses-the-s-neer-to-ma",
+      "published_at": "2026-07-27T03:25:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/why-singapores-central-bank-targets-the-exchange-rate-instead-of-interest-rates/article71271273.ece",
+      "headline": "Explained: How Singapore's central bank uses the S$NEER to manage inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.041,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "hindu-businessline|2026-07-27|explained-how-singapore-s-central-bank-uses-the-s-neer-to-manage-inflation"
+    },
+    {
+      "id": "yahoo-finance-2026-07-27-oil-prices-plunge-as-us-and-iran-pause-strikes-over-strait-o",
+      "published_at": "2026-07-27T05:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/oil-prices-plunge-us-iran-052613510.html",
+      "headline": "Oil prices plunge as US and Iran pause strikes over Strait of Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.501,
+      "severity": 0.575,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "yahoo-finance|2026-07-27|oil-prices-plunge-as-us-and-iran-pause-strikes-over-strait-of-hormuz"
+    },
+    {
+      "id": "forbes-2026-07-27-market-experiences-an-ai-capex-turning-point-with-tipping-po",
+      "published_at": "2026-07-27T06:46:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/hershshefrin/2026/07/27/market-experiences-an-ai-capex-turning-point-with-tipping-point-to-follow/",
+      "headline": "Market Experiences An AI-Capex Turning Point, With Tipping Point To Follow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.065,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "forbes|2026-07-27|market-experiences-an-ai-capex-turning-point-with-tipping-point-to-follow"
+    },
+    {
+      "id": "yahoo-finance-2026-07-27-fed-chair-kevin-warsh-faces-a-committee-where-9-of-19-member",
+      "published_at": "2026-07-27T07:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-chair-kevin-warsh-faces-072000227.html",
+      "headline": "Fed Chair Kevin Warsh Faces a Committee Where 9 of 19 Members Are Signaling Higher Interest Rates This Year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.563,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "yahoo-finance|2026-07-27|fed-chair-kevin-warsh-faces-a-committee-where-9-of-19-members-are-signaling-high"
+    },
+    {
+      "id": "business-insider-2026-07-27-stock-market-outlook-brace-for-volatility-on-fed-meeting-big",
+      "published_at": "2026-07-27T09:10:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-outlook-this-week-fed-meeting-big-tech-earnings-2026-7",
+      "headline": "Stock Market Outlook: Brace for Volatility on Fed Meeting, Big Tech Earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.08,
+      "severity": 0.57,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "business-insider|2026-07-27|stock-market-outlook-brace-for-volatility-on-fed-meeting-big-tech-earnings"
+    },
+    {
+      "id": "yahoo-finance-2026-07-27-can-you-have-debt-forgiven-before-you-miss-a-payment",
+      "published_at": "2026-07-27T14:56:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/articles/debt-forgiven-miss-payment-145621681.html",
+      "headline": "Can you have debt forgiven before you miss a payment?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.402,
+      "severity": 0.451,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "yahoo-finance|2026-07-27|can-you-have-debt-forgiven-before-you-miss-a-payment"
+    },
+    {
+      "id": "cnbc-2026-07-27-trump-backs-fantastic-warsh-calls-for-lower-rates-cites-othe",
+      "published_at": "2026-07-27T17:13:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/27/trump-warsh-interest-rates.html",
+      "headline": "Trump backs 'fantastic' Warsh; calls for lower rates; cites others' 'bad intentions'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "cnbc|2026-07-27|trump-backs-fantastic-warsh-calls-for-lower-rates-cites-others-bad-intentions"
+    },
+    {
+      "id": "cnbc-2026-07-27-big-earnings-and-a-fed-meeting-what-nyse-insider-jay-woods-i",
+      "published_at": "2026-07-27T20:02:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/27/big-earnings-and-a-fed-meetings-what-nyse-insider-jay-woods-is-watching-this-week.html",
+      "headline": "Big earnings and a Fed meeting: What NYSE insider Jay Woods is watching this week",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.011,
+      "severity": 0.553,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "cnbc|2026-07-27|big-earnings-and-a-fed-meeting-what-nyse-insider-jay-woods-is-watching-this-week"
+    },
+    {
+      "id": "motley-fool-2026-07-27-five-star-bancorp-director-larry-allbaugh-buys-4-3-million-i",
+      "published_at": "2026-07-27T20:38:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/07/27/five-star-bancorp-director-larry-allbaugh-buys-usd4-3-million-in-shares-what-does-this-mean-for-investors/?source=iedfolrf0000001",
+      "headline": "Five Star Bancorp Director Larry Allbaugh Buys $4.3 Million in Shares. What Does This Mean for Investors?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.139,
+      "severity": 0.385,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "motley-fool|2026-07-27|five-star-bancorp-director-larry-allbaugh-buys-4-3-million-in-shares-what-does-t"
+    },
+    {
+      "id": "motley-fool-2026-07-27-stock-market-today-july-27-dow-rises-on-oil-retreat-and-sand",
+      "published_at": "2026-07-27T21:04:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/07/27/stock-market-today-july-27-dow-rises-on-oil-retreat-and-sandisk-plunges-11-on-memory-weakness/?source=iedfolrf0000001",
+      "headline": "Stock Market Today, July 27: Dow Rises on Oil Retreat, and Sandisk Plunges 11% on Memory Weakness",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.248,
+      "severity": 0.412,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:01:24Z",
+      "dedup_key": "motley-fool|2026-07-27|stock-market-today-july-27-dow-rises-on-oil-retreat-and-sandisk-plunges-11-on-me"
+    }
+  ]
+}

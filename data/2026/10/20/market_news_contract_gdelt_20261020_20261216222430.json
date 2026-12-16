@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:24:30Z",
+    "collection_window_start": "2026-10-20T00:00:00Z",
+    "collection_window_end": "2026-10-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 109 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-10-20-cnbc-daily-open-tech-investors-buy-the-dip-but-debt-remains-",
+      "published_at": "2026-10-20T01:11:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/20/cnbc-daily-open-tech-nasdaq-trump-ukraine-anthropic.html",
+      "headline": "CNBC Daily Open: Tech investors buy the dip — but debt remains a concern",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.018,
+      "severity": 0.354,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "cnbc|2026-10-20|cnbc-daily-open-tech-investors-buy-the-dip-but-debt-remains-a-concern"
+    },
+    {
+      "id": "coindesk-2026-10-20-elice-s-weak-debut-fuels-ai-concerns-as-oil-prices-climb",
+      "published_at": "2026-10-20T09:32:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/20/south-korean-ipo-plunge-deepens-ai-market-jitters-as-brent-tops-usd111",
+      "headline": "Elice's weak debut fuels AI concerns as oil prices climb",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.363,
+      "severity": 0.541,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "coindesk|2026-10-20|elice-s-weak-debut-fuels-ai-concerns-as-oil-prices-climb"
+    },
+    {
+      "id": "coindesk-2026-10-20-bitcoin-btc-price-dips-to-81-400-as-asian-chip-stocks-tumble",
+      "published_at": "2026-10-20T10:22:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/20/bitcoin-drops-to-usd81-400-as-asian-chip-stocks-tumble-options-traders-seek-downside-protection",
+      "headline": "Bitcoin (BTC) price dips to $81,400 as Asian chip stocks tumble and options traders seek downsde protection: Crypto Markets Today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.382,
+      "severity": 0.545,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "coindesk|2026-10-20|bitcoin-btc-price-dips-to-81-400-as-asian-chip-stocks-tumble-and-options-traders"
+    },
+    {
+      "id": "globe-and-mail-2026-10-20-tuesday-s-analyst-upgrades-and-downgrades-the-globe-and-mail",
+      "published_at": "2026-10-20T10:48:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-tuesdays-analyst-upgrades-and-downgrades-317/",
+      "headline": "Tuesday's analyst upgrades and downgrades - The Globe and Mail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": 0.066,
+      "severity": 0.366,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "globe-and-mail|2026-10-20|tuesday-s-analyst-upgrades-and-downgrades-the-globe-and-mail"
+    },
+    {
+      "id": "coindesk-2026-10-20-equity-weakness-could-damp-demand-for-bitcoin-btc-after-bigg",
+      "published_at": "2026-10-20T11:14:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/10/20/equity-weakness-could-damp-demand-for-bitcoin-after-biggest-etf-inflows-in-a-month",
+      "headline": "Equity weakness could damp demand for bitcoin (BTC) after biggest ETF inflows in a month: Crypto Daily",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.056,
+      "severity": 0.464,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "coindesk|2026-10-20|equity-weakness-could-damp-demand-for-bitcoin-btc-after-biggest-etf-inflows-in-a"
+    },
+    {
+      "id": "coindesk-2026-10-20-france-s-parliament-approves-vote-to-hit-crypto-to-stablecoi",
+      "published_at": "2026-10-20T11:25:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2026/10/20/france-s-parliament-approves-vote-to-hit-crypto-to-stablecoin-trades-with-31-levy",
+      "headline": "France's parliament approves vote to hit crypto-to-stablecoin trades with 31% levy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.135,
+      "severity": 0.384,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "coindesk|2026-10-20|france-s-parliament-approves-vote-to-hit-crypto-to-stablecoin-trades-with-31-lev"
+    },
+    {
+      "id": "mint-2026-10-20-yes-the-fed-can-kill-the-ai-boom",
+      "published_at": "2026-10-20T11:55:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/yes-the-fed-can-kill-the-ai-boom-11792495852775.html",
+      "headline": "Yes, the Fed can kill the AI boom",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.068,
+      "severity": 0.567,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "mint|2026-10-20|yes-the-fed-can-kill-the-ai-boom"
+    },
+    {
+      "id": "globe-and-mail-2026-10-20-a-family-looks-for-just-enough-space-in-niagara-falls",
+      "published_at": "2026-10-20T12:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/real-estate/article-a-family-looks-for-just-enough-space-in-niagara-falls/",
+      "headline": "A family looks for just enough space in Niagara Falls",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.118,
+      "severity": 0.379,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "globe-and-mail|2026-10-20|a-family-looks-for-just-enough-space-in-niagara-falls"
+    },
+    {
+      "id": "globe-and-mail-2026-10-20-barlow-s-research-roundup-why-now-is-the-time-to-buy-seniors",
+      "published_at": "2026-10-20T12:19:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-barlows-research-roundup-why-now-is-the-time-to-buy-seniors-housing/",
+      "headline": "Barlow's Research Roundup: Why now is the time to buy seniors housing REITs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.095,
+      "severity": 0.374,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "globe-and-mail|2026-10-20|barlow-s-research-roundup-why-now-is-the-time-to-buy-seniors-housing-reits"
+    },
+    {
+      "id": "motley-fool-2026-10-20-another-rate-hike-is-expected-before-the-end-of-2026-here-s-",
+      "published_at": "2026-10-20T13:11:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/20/another-rate-hike-is-expected-before-the-end-of-2026-why-it-might-have-a-much-bigger-impact-on-the-markets-this-time/?source=iedfolrf0000001",
+      "headline": "Another Rate Hike Is Expected Before the End of 2026. Here's Why It Might Have a Much Bigger Impact on the Markets This Time",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.145,
+      "severity": 0.386,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "motley-fool|2026-10-20|another-rate-hike-is-expected-before-the-end-of-2026-here-s-why-it-might-have-a"
+    },
+    {
+      "id": "motley-fool-2026-10-20-w-r-berkley-wrb-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-20T14:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/20/w-r-berkley-wrb-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "W. R. Berkley (WRB) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.02,
+      "severity": 0.355,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "motley-fool|2026-10-20|w-r-berkley-wrb-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-10-20-zions-zion-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-20T14:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/20/zions-zion-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Zions (ZION) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.083,
+      "severity": 0.371,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "motley-fool|2026-10-20|zions-zion-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "cnbc-2026-10-20-the-price-of-gold-today-oct-20-2026-and-the-best-places-to-b",
+      "published_at": "2026-10-20T14:54:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-oct-20-2026/",
+      "headline": "The Price of Gold Today, Oct. 20, 2026 — and the Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.255,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "cnbc|2026-10-20|the-price-of-gold-today-oct-20-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "motley-fool-2026-10-20-when-interest-rates-move-these-7-income-stocks-react-very-di",
+      "published_at": "2026-10-20T17:19:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/20/when-interest-rates-move-these-7-income-stocks-rea/",
+      "headline": "When Interest Rates Move, These 7 Income Stocks React Very Differently",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "motley-fool|2026-10-20|when-interest-rates-move-these-7-income-stocks-react-very-differently"
+    },
+    {
+      "id": "cnbc-2026-10-20-we-re-booking-big-profits-in-an-ai-stock-and-trimming-a-cred",
+      "published_at": "2026-10-20T19:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/investingclub/2026/10/20/were-booking-big-profits-in-an-ai-stock-and-trimming-a-credit-exposed-bank.html",
+      "headline": "We're booking big profits in an AI stock and trimming a credit-exposed bank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.041,
+      "severity": 0.36,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:24:30Z",
+      "dedup_key": "cnbc|2026-10-20|we-re-booking-big-profits-in-an-ai-stock-and-trimming-a-credit-exposed-bank"
+    }
+  ]
+}

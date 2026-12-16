@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:57:02Z",
+    "collection_window_start": "2025-12-24T00:00:00Z",
+    "collection_window_end": "2025-12-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 115 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "japan-times-2025-12-24-bank-of-japan-s-rate-hike-likely-first-of-many",
+      "published_at": "2025-12-24T04:57:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/commentary/2025/12/24/japans-rate-milestone-just-step/",
+      "headline": "Bank of Japan's rate hike likely first of many",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.034,
+      "severity": 0.558,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "japan-times|2025-12-24|bank-of-japan-s-rate-hike-likely-first-of-many"
+    },
+    {
+      "id": "japan-times-2025-12-24-japan-budgeting-for-bond-payments-at-3-as-debt-servicing-soa",
+      "published_at": "2025-12-24T05:35:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2025/12/24/economy/interest-payments-on-bonds/",
+      "headline": "Japan budgeting for bond payments at 3% as debt servicing soars",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": -0.068,
+      "severity": 0.367,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "japan-times|2025-12-24|japan-budgeting-for-bond-payments-at-3-as-debt-servicing-soars"
+    },
+    {
+      "id": "business-insider-2025-12-24-from-unemployment-to-quitting-6-charts-show-2025-s-chilly-jo",
+      "published_at": "2025-12-24T09:14:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/job-market-charts-unemployment-openings-quitting-pay-2025-12",
+      "headline": "From Unemployment to Quitting, 6 Charts Show 2025's Chilly Job Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.133,
+      "severity": 0.383,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "business-insider|2025-12-24|from-unemployment-to-quitting-6-charts-show-2025-s-chilly-job-market"
+    },
+    {
+      "id": "cnbc-2025-12-24-10-year-treasury-yields-dip-as-stronger-gdp-data-clouds-rate",
+      "published_at": "2025-12-24T09:24:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/24/10-year-treasury-yields-dip-as-stronger-gdp-data-clouds-rate-path.html",
+      "headline": "10-year Treasury yields dip as stronger GDP data clouds rate path",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.579,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "cnbc|2025-12-24|10-year-treasury-yields-dip-as-stronger-gdp-data-clouds-rate-path"
+    },
+    {
+      "id": "business-insider-2025-12-24-markets-could-be-rattled-by-3-surprises-in-2026-morgan-stanl",
+      "published_at": "2025-12-24T10:30:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-outlook-2026-fed-rate-cuts-inflation-morgan-stanley-2025-12",
+      "headline": "Markets Could Be Rattled by 3 Surprises in 2026, Morgan Stanley Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.039,
+      "severity": 0.46,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "business-insider|2025-12-24|markets-could-be-rattled-by-3-surprises-in-2026-morgan-stanley-says"
+    },
+    {
+      "id": "fortune-2025-12-24-trump-just-declared-christmas-eve-a-national-holiday-here-s-",
+      "published_at": "2025-12-24T11:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2025/12/24/open-closed-december-24-new-holiday-grocery-stores-retailers-restaurants-banks-wall-street/",
+      "headline": "Trump just declared Christmas Eve a national holiday. Here's what's open and closed on December 24",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.024,
+      "severity": 0.356,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "fortune|2025-12-24|trump-just-declared-christmas-eve-a-national-holiday-here-s-what-s-open-and-clos"
+    },
+    {
+      "id": "forbes-2025-12-24-meet-10-of-the-biggest-billionaire-losers-of-2025",
+      "published_at": "2025-12-24T11:30:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/asia-alexander/2025/12/24/despite-a-banner-year-for-billionaires-these-10-got-much-poorer-in-2025/",
+      "headline": "Meet 10 Of The Biggest Billionaire Losers Of 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.004,
+      "severity": 0.351,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "forbes|2025-12-24|meet-10-of-the-biggest-billionaire-losers-of-2025"
+    },
+    {
+      "id": "mint-2025-12-24-mint-explainer-cheaper-loans-rising-prices-is-buying-a-home-",
+      "published_at": "2025-12-24T13:11:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/industry/home-loan-rates-housing-affordability-india-cities-11766577081091.html",
+      "headline": "Mint Explainer | Cheaper loans, rising prices—is buying a home really affordable?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "mint|2025-12-24|mint-explainer-cheaper-loans-rising-prices-is-buying-a-home-really-affordable"
+    },
+    {
+      "id": "yahoo-finance-2025-12-24-crypto-community-turning-on-michael-saylor-s-strategy-volati",
+      "published_at": "2025-12-24T15:02:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/crypto-community-turning-michael-saylors-150215492.html",
+      "headline": "Crypto Community Turning on Michael Saylor's Strategy: Volatility's Cruel Twist or Overleveraged Overreach?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.239,
+      "severity": 0.41,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "yahoo-finance|2025-12-24|crypto-community-turning-on-michael-saylor-s-strategy-volatility-s-cruel-twist-o"
+    },
+    {
+      "id": "business-insider-2025-12-24-tariff-fueled-inflation-could-save-the-economy-from-layoffs-",
+      "published_at": "2025-12-24T17:14:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/tariffs-price-hikes-inflation-layoffs-economy-consumer-spending-morgan-stanley-2025-12",
+      "headline": "Tariff-Fueled Inflation Could Save the Economy From Layoffs: Morgan Stanley",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MS"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.155,
+      "severity": 0.489,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "business-insider|2025-12-24|tariff-fueled-inflation-could-save-the-economy-from-layoffs-morgan-stanley"
+    },
+    {
+      "id": "benzinga-2025-12-24-5-stocks-to-sell-as-homebuilder-slump-deepens-d-r-horton-nys",
+      "published_at": "2025-12-24T17:34:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/25/12/49586593/5-stocks-to-sell-as-homebuilder-slump-deepens",
+      "headline": "5 Stocks to Sell as Homebuilder Slump Deepens - D.R. Horton (NYSE:DHI), Lennar (NYSE:LEN)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DHI",
+        "LEN"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.095,
+      "severity": 0.474,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "benzinga|2025-12-24|5-stocks-to-sell-as-homebuilder-slump-deepens-d-r-horton-nyse-dhi-lennar-nyse-le"
+    },
+    {
+      "id": "forbes-2025-12-24-8-index-funds-to-consider-for-2026",
+      "published_at": "2025-12-24T18:51:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/investor-hub/article/8-index-funds-to-consider-for-2026/",
+      "headline": "8 Index Funds To Consider For 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.014,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "forbes|2025-12-24|8-index-funds-to-consider-for-2026"
+    },
+    {
+      "id": "forbes-2025-12-24-can-idcc-stock-rally-again",
+      "published_at": "2025-12-24T18:59:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2025/12/24/can-idcc-stock-rally-again/",
+      "headline": "Can IDCC Stock Rally Again?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.362,
+      "severity": 0.441,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "forbes|2025-12-24|can-idcc-stock-rally-again"
+    },
+    {
+      "id": "yahoo-finance-2025-12-24-when-should-you-refinance-your-car-loan-and-when-to-wait",
+      "published_at": "2025-12-24T19:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/refinance-car-loan-203512418.html",
+      "headline": "When should you refinance your car loan? And when to wait",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.041,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "yahoo-finance|2025-12-24|when-should-you-refinance-your-car-loan-and-when-to-wait"
+    },
+    {
+      "id": "yahoo-finance-2025-12-24-stock-market-today-santa-rally-brings-new-records-for-dow-an",
+      "published_at": "2025-12-24T21:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/stock-market-today-santa-rally-212308789.html",
+      "headline": "Stock Market Today: 'Santa Rally' Brings New Records for Dow and S&P 500 On Christmas Eve",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.198,
+      "severity": 0.499,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:57:02Z",
+      "dedup_key": "yahoo-finance|2025-12-24|stock-market-today-santa-rally-brings-new-records-for-dow-and-s-p-500-on-christm"
+    }
+  ]
+}

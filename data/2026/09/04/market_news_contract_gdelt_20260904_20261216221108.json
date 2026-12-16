@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:11:08Z",
+    "collection_window_start": "2026-09-04T00:00:00Z",
+    "collection_window_end": "2026-09-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 112 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-09-04-should-you-invest-in-the-stock-market-right-now-or-wait-hist",
+      "published_at": "2026-09-04T01:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/03/invest-stock-market-wait-history-clear-answer/",
+      "headline": "Should You Invest in the Stock Market Right Now or Wait? History Offers a Clear Answer.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.075,
+      "severity": 0.369,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "motley-fool|2026-09-04|should-you-invest-in-the-stock-market-right-now-or-wait-history-offers-a-clear-a"
+    },
+    {
+      "id": "mint-2026-09-04-the-bahrain-grand-prix-in-malaysia-war-is-ruining-the-year-f",
+      "published_at": "2026-09-04T01:29:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/the-bahrain-grand-prix-in-malaysia-war-is-ruining-the-year-for-the-wealthy-gulf-11788485293477.html",
+      "headline": "The Bahrain Grand Prix…in Malaysia? War is ruining the year for the wealthy Gulf",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "mint|2026-09-04|the-bahrain-grand-prix-in-malaysia-war-is-ruining-the-year-for-the-wealthy-gulf"
+    },
+    {
+      "id": "mint-2026-09-04-from-an-impossibility-theorem-to-an-impossible-trinity-what-",
+      "published_at": "2026-09-04T02:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/impossibility-theorem-impossible-trinity-what-gets-ruled-out-can-also-provoke-thought-arrow-amartya-sen-rbi-11788465558553.html",
+      "headline": "From an impossibility theorem to an impossible trinity: what gets ruled out can also provoke thought",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.049,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "mint|2026-09-04|from-an-impossibility-theorem-to-an-impossible-trinity-what-gets-ruled-out-can-a"
+    },
+    {
+      "id": "cointelegraph-2026-09-04-el-salvador-used-no-public-funds-for-bitcoin-imf",
+      "published_at": "2026-09-04T06:16:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/el-salvador-bitcoin-private-donations-imf",
+      "headline": "El Salvador Used No Public Funds for Bitcoin: IMF",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.078,
+      "severity": 0.669,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "cointelegraph|2026-09-04|el-salvador-used-no-public-funds-for-bitcoin-imf"
+    },
+    {
+      "id": "motley-fool-2026-09-04-this-unstoppable-stock-is-obliterating-the-s-p-500-and-the-n",
+      "published_at": "2026-09-04T08:58:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/04/stock-obliterating-sp-500-nasdaq-100-in-2026-buy/",
+      "headline": "This Unstoppable Stock Is Obliterating the S&P 500 and the Nasdaq-100 in 2026, but Is There Still Time to Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.062,
+      "severity": 0.465,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "motley-fool|2026-09-04|this-unstoppable-stock-is-obliterating-the-s-p-500-and-the-nasdaq-100-in-2026-bu"
+    },
+    {
+      "id": "hindu-businessline-2026-09-04-gold-price-falls-431-to-1-55-lakh-10g-in-futures-trade-snaps",
+      "published_at": "2026-09-04T09:23:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-price-falls-431-to-155-lakh10g-in-futures-trade-snaps-two-day-rise/article71427695.ece",
+      "headline": "Gold price falls ₹431 to ₹1.55 lakh/10g in futures trade; snaps two-day rise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.187,
+      "severity": 0.497,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "hindu-businessline|2026-09-04|gold-price-falls-431-to-1-55-lakh-10g-in-futures-trade-snaps-two-day-rise"
+    },
+    {
+      "id": "globe-and-mail-2026-09-04-north-american-markets-slip-after-jobs-report-fuels-rate-hik",
+      "published_at": "2026-09-04T09:26:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-nasdaq-sp-500-futures-climb-ahead-of-key-jobs-report/",
+      "headline": "North American markets slip after jobs report fuels rate-hike bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.073,
+      "severity": 0.568,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "globe-and-mail|2026-09-04|north-american-markets-slip-after-jobs-report-fuels-rate-hike-bets"
+    },
+    {
+      "id": "globe-and-mail-2026-09-04-oil-heads-for-weekly-gain-as-u-s-iran-fighting-resumes-diese",
+      "published_at": "2026-09-04T09:28:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-oil-prices-dip-but-set-for-weekly-gain-as-us-iran-hostilities/",
+      "headline": "Oil heads for weekly gain as U.S.-Iran fighting resumes; diesel hits record high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.263,
+      "severity": 0.416,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "globe-and-mail|2026-09-04|oil-heads-for-weekly-gain-as-u-s-iran-fighting-resumes-diesel-hits-record-high"
+    },
+    {
+      "id": "motley-fool-2026-09-04-the-best-gold-etf-is-spdr-gold-shares-gld-here-s-why-i-m-hol",
+      "published_at": "2026-09-04T09:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/04/the-best-gold-etf-is-spdr-gold-shares-gld-heres-wh/",
+      "headline": "The Best Gold ETF Is SPDR Gold Shares (GLD): Here's Why I'm Holding It in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.181,
+      "severity": 0.495,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "motley-fool|2026-09-04|the-best-gold-etf-is-spdr-gold-shares-gld-here-s-why-i-m-holding-it-in-2026"
+    },
+    {
+      "id": "hindu-businessline-2026-09-04-rbi-absorbs-6-02-lakh-crore-via-2-vrrrs-as-banking-system-li",
+      "published_at": "2026-09-04T11:20:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-absorbs-602-lakh-crore-via-2-vrrrs-as-banking-system-liquidity-surplus-hits-record-high/article71427857.ece",
+      "headline": "RBI absorbs ₹6.02 lakh crore via 2 VRRRs as banking system liquidity surplus hits record high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.277,
+      "severity": 0.419,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "hindu-businessline|2026-09-04|rbi-absorbs-6-02-lakh-crore-via-2-vrrrs-as-banking-system-liquidity-surplus-hits"
+    },
+    {
+      "id": "yahoo-finance-2026-09-04-stock-market-today-sept-4-2026-s-p-500-edges-lower-after-key",
+      "published_at": "2026-09-04T13:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-sept-4-133716564.html",
+      "headline": "Stock Market Today (Sept. 4, 2026): S&P 500 edges lower after key jobs report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.092,
+      "severity": 0.673,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "yahoo-finance|2026-09-04|stock-market-today-sept-4-2026-s-p-500-edges-lower-after-key-jobs-report"
+    },
+    {
+      "id": "seeking-alpha-2026-09-04-wall-street-slides-after-investors-received-the-latest-payro",
+      "published_at": "2026-09-04T14:07:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4640360-wall-street-slides-after-investors-received-the-latest-payrolls-print",
+      "headline": "Wall Street slides after investors received the latest payrolls print",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.093,
+      "severity": 0.573,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "seeking-alpha|2026-09-04|wall-street-slides-after-investors-received-the-latest-payrolls-print"
+    },
+    {
+      "id": "yahoo-finance-2026-09-04-aurora-innovation-aur-partners-with-mclane-company-to-launch",
+      "published_at": "2026-09-04T15:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/aurora-innovation-aur-partners-mclane-151856832.html",
+      "headline": "Aurora Innovation (AUR) Partners with McLane Company to Launch Driverless Commercial Hauls",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "yahoo-finance|2026-09-04|aurora-innovation-aur-partners-with-mclane-company-to-launch-driverless-commerci"
+    },
+    {
+      "id": "yahoo-finance-2026-09-04-dollar-bounces-on-job-gains-then-pares-ahead-of-cpi",
+      "published_at": "2026-09-04T19:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/yen-heads-best-week-month-113956915.html",
+      "headline": "Dollar bounces on job gains, then pares ahead of CPI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.01,
+      "severity": 0.552,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "yahoo-finance|2026-09-04|dollar-bounces-on-job-gains-then-pares-ahead-of-cpi"
+    },
+    {
+      "id": "yahoo-finance-2026-09-04-japan-has-not-done-this-since-1990-if-it-happens-the-cheap-m",
+      "published_at": "2026-09-04T19:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/japan-not-done-since-1990-191851569.html",
+      "headline": "Japan Has Not Done This Since 1990. If It Happens, the Cheap Money Propping Up US Stocks Gets Expensive",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.004,
+      "severity": 0.351,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:11:08Z",
+      "dedup_key": "yahoo-finance|2026-09-04|japan-has-not-done-this-since-1990-if-it-happens-the-cheap-money-propping-up-us"
+    }
+  ]
+}

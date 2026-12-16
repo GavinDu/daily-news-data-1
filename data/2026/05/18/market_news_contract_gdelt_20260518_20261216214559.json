@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:45:59Z",
+    "collection_window_start": "2026-05-18T00:00:00Z",
+    "collection_window_end": "2026-05-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 126 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-05-18-stocks-to-trade-raja-venkatraman-recommends-three-stocks-for",
+      "published_at": "2026-05-18T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-trade-raja-venkatraman-three-stocks-18-may-11779017948820.html",
+      "headline": "Stocks to trade: Raja Venkatraman recommends three stocks for 18 May",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.03,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "mint|2026-05-18|stocks-to-trade-raja-venkatraman-recommends-three-stocks-for-18-may"
+    },
+    {
+      "id": "bloomberg-2026-05-18-fed-urged-by-yardeni-to-end-easing-bias-as-inflation-fears-p",
+      "published_at": "2026-05-18T00:56:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-05-18/yardeni-urges-fed-to-drop-easing-bias-or-lose-control-of-rates",
+      "headline": "Fed Urged by Yardeni to End Easing Bias as Inflation Fears Push Yields Higher",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.246,
+      "severity": 0.612,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "bloomberg|2026-05-18|fed-urged-by-yardeni-to-end-easing-bias-as-inflation-fears-push-yields-higher"
+    },
+    {
+      "id": "bloomberg-2026-05-18-g-7-finance-chiefs-confront-bond-selloff-as-inflation-risks-",
+      "published_at": "2026-05-18T06:08:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-05-18/bond-ructions-gatecrash-talks-by-g-7-on-skewed-world-economy",
+      "headline": "G-7 Finance Chiefs Confront Bond Selloff as Inflation Risks Dominate Talks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "bloomberg|2026-05-18|g-7-finance-chiefs-confront-bond-selloff-as-inflation-risks-dominate-talks"
+    },
+    {
+      "id": "mint-2026-05-18-ajit-ranade-why-india-s-central-bank-should-not-turn-into-a-",
+      "published_at": "2026-05-18T07:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/ajit-ranade-india-central-bank-fiscal-stabilizer-government-rbi-independence-2-7-trillion-surplus-11779021643027.html",
+      "headline": "Ajit Ranade: Why India's central bank should not turn into a fiscal stabilizer for the government",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.034,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "mint|2026-05-18|ajit-ranade-why-india-s-central-bank-should-not-turn-into-a-fiscal-stabilizer-fo"
+    },
+    {
+      "id": "fortune-2026-05-18-inside-trump-s-vision-of-the-u-s-as-a-shareholder-in-america",
+      "published_at": "2026-05-18T09:41:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/18/fortune-trump-interview-us-shareholder-american-companies-intel/",
+      "headline": "Inside Trump's vision of the U.S. as a shareholder in American companies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "fortune|2026-05-18|inside-trump-s-vision-of-the-u-s-as-a-shareholder-in-american-companies"
+    },
+    {
+      "id": "fortune-2026-05-18-trump-says-the-white-house-s-dealmaking-era-ends-with-him-it",
+      "published_at": "2026-05-18T10:45:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/18/trump-exclusive-interview-deals-ai-china-inflation-interest-rates/",
+      "headline": "Trump says the White House's dealmaking era ends with him: 'It's not going to happen again'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.068,
+      "severity": 0.367,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "fortune|2026-05-18|trump-says-the-white-house-s-dealmaking-era-ends-with-him-it-s-not-going-to-happ"
+    },
+    {
+      "id": "yahoo-finance-2026-05-18-bitcoin-slides-under-77k-as-crypto-liquidations-top-672m-ami",
+      "published_at": "2026-05-18T11:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-slides-under-77k-crypto-112051018.html",
+      "headline": "Bitcoin Slides Under $77K as Crypto Liquidations Top $672M Amid Bond Sell-Off",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.112,
+      "severity": 0.478,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "yahoo-finance|2026-05-18|bitcoin-slides-under-77k-as-crypto-liquidations-top-672m-amid-bond-sell-off"
+    },
+    {
+      "id": "yahoo-finance-2026-05-18-a-1-7-million-portfolio-lost-312-000-in-18-trading-days-prov",
+      "published_at": "2026-05-18T11:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/1-7-million-portfolio-lost-112344334.html",
+      "headline": "A $1.7 Million Portfolio Lost $312,000 in 18 Trading Days, Proving the Case Most Retirees Hate to Hear",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "yahoo-finance|2026-05-18|a-1-7-million-portfolio-lost-312-000-in-18-trading-days-proving-the-case-most-re"
+    },
+    {
+      "id": "cnbc-2026-05-18-ominous-bond-trades-point-to-much-higher-rates",
+      "published_at": "2026-05-18T11:41:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/18/ominous-bond-trades-point-to-much-higher-rates.html",
+      "headline": "Ominous bond trades point to much higher rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "cnbc|2026-05-18|ominous-bond-trades-point-to-much-higher-rates"
+    },
+    {
+      "id": "fortune-2026-05-18-current-price-of-ethereum-for-may-18-2026",
+      "published_at": "2026-05-18T13:29:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-ethereum-05-18-2026/",
+      "headline": "Current price of Ethereum for May 18, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.457,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "fortune|2026-05-18|current-price-of-ethereum-for-may-18-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-05-18-brazil-growth-holds-in-q1-but-steep-march-fall-points-to-coo",
+      "published_at": "2026-05-18T13:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/brazil-economic-activity-1-3-124103983.html",
+      "headline": "Brazil growth holds in Q1, but steep March fall points to cooling",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "yahoo-finance|2026-05-18|brazil-growth-holds-in-q1-but-steep-march-fall-points-to-cooling"
+    },
+    {
+      "id": "forbes-2026-05-18-pandemic-and-precariat-ai-courts-universal-basic-income",
+      "published_at": "2026-05-18T15:16:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/taxnotes/2026/05/18/pandemic-and-precariat-ai-courts-universal-basic-income/",
+      "headline": "Pandemic And Precariat: AI Courts Universal Basic Income",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "forbes|2026-05-18|pandemic-and-precariat-ai-courts-universal-basic-income"
+    },
+    {
+      "id": "fortune-2026-05-18-china-will-continue-stagnating-as-an-incomplete-superpower-u",
+      "published_at": "2026-05-18T15:54:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/18/china-yuan-currency-incomplete-superpower-capital-controls-dollar-dominance/",
+      "headline": "China will continue stagnating as an 'incomplete superpower' until it can match U.S. financial might",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.07,
+      "severity": 0.367,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "fortune|2026-05-18|china-will-continue-stagnating-as-an-incomplete-superpower-until-it-can-match-u"
+    },
+    {
+      "id": "forbes-2026-05-18-clarity-act-hands-crypto-oversight-to-a-cftc-that-lost-21-of",
+      "published_at": "2026-05-18T16:14:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/05/18/the-clarity-act-hands-crypto-oversight-to-a-cftc-that-just-lost-21-of-its-staff/",
+      "headline": "CLARITY Act Hands Crypto Oversight To A CFTC That Lost 21% Of Staff",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.085,
+      "severity": 0.571,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "forbes|2026-05-18|clarity-act-hands-crypto-oversight-to-a-cftc-that-lost-21-of-staff"
+    },
+    {
+      "id": "globe-and-mail-2026-05-18-this-is-a-stock-market-melt-up-like-no-other",
+      "published_at": "2026-05-18T21:01:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-stock-market-melt-up-investing/",
+      "headline": "This is a stock market melt-up like no other",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.015,
+      "severity": 0.354,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:45:59Z",
+      "dedup_key": "globe-and-mail|2026-05-18|this-is-a-stock-market-melt-up-like-no-other"
+    }
+  ]
+}

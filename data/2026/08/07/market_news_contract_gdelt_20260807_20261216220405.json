@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:04:05Z",
+    "collection_window_start": "2026-08-07T00:00:00Z",
+    "collection_window_end": "2026-08-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 96 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-08-07-asian-shares-pause-for-us-jobs-oil-extends-gains-on-mideast-",
+      "published_at": "2026-08-07T03:02:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/asian-shares-pause-for-us-jobs-oil-extends-gains-on-mideast-risk/article71316115.ece",
+      "headline": "Asian shares pause for US jobs, oil extends gains on Mideast risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.365,
+      "severity": 0.441,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "hindu-businessline|2026-08-07|asian-shares-pause-for-us-jobs-oil-extends-gains-on-mideast-risk"
+    },
+    {
+      "id": "nikkei-2026-08-07-singapore-banks-report-strong-profits-amid-interest-rate-unc",
+      "published_at": "2026-08-07T06:31:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/finance/singapore-banks-report-strong-profits-amid-interest-rate-uncertainty",
+      "headline": "Singapore banks report strong profits amid interest rate uncertainty",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "nikkei|2026-08-07|singapore-banks-report-strong-profits-amid-interest-rate-uncertainty"
+    },
+    {
+      "id": "nikkei-2026-08-07-editor-s-choice-intervention-buys-time-but-won-t-fix-yen-s-f",
+      "published_at": "2026-08-07T07:23:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/editor-s-picks/editor-in-chief-s-picks/editor-s-choice-intervention-buys-time-but-won-t-fix-yen-s-fundamental-problem",
+      "headline": "Editor's Choice: Intervention buys time, but won't fix yen's fundamental problem",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.185,
+      "severity": 0.396,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "nikkei|2026-08-07|editor-s-choice-intervention-buys-time-but-won-t-fix-yen-s-fundamental-problem"
+    },
+    {
+      "id": "hindu-businessline-2026-08-07-jefferies-sees-brighter-india-outlook-as-credit-capital-flow",
+      "published_at": "2026-08-07T07:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/jefferies-sees-brighter-india-outlook-as-credit-capital-flows-ramp-up-removes-hdfc-bank-in-portfolio-revamp/article71316584.ece",
+      "headline": "Jefferies sees brighter India outlook as credit, capital flows ramp up; removes HDFC Bank in portfolio revamp",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "hindu-businessline|2026-08-07|jefferies-sees-brighter-india-outlook-as-credit-capital-flows-ramp-up-removes-hd"
+    },
+    {
+      "id": "coindesk-2026-08-07-live-updates-bitcoin-edges-higher-to-65-000-ahead-of-key-u-s",
+      "published_at": "2026-08-07T07:44:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/07/live-updates-bitcoin-flat-at-usd64-300-before-us-jobs-report-with-oil-back-as-a-headwind",
+      "headline": "Live updates: Bitcoin edges higher to $65,000 ahead of key U.S. jobs data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.103,
+      "severity": 0.476,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "coindesk|2026-08-07|live-updates-bitcoin-edges-higher-to-65-000-ahead-of-key-u-s-jobs-data"
+    },
+    {
+      "id": "motley-fool-2026-08-07-no-forward-looking-guidance-needed-fed-chair-kevin-warsh-jus",
+      "published_at": "2026-08-07T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/07/fed-kevin-warsh-outlined-inflation-plan-in-9-words/",
+      "headline": "No Forward-Looking Guidance Needed: Fed Chair Kevin Warsh Just Outlined His Inflation Plan in 9 Words",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.059,
+      "severity": 0.565,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "motley-fool|2026-08-07|no-forward-looking-guidance-needed-fed-chair-kevin-warsh-just-outlined-his-infla"
+    },
+    {
+      "id": "coindesk-2026-08-07-crypto-market-maker-wintermute-lands-sec-approval-to-trade-e",
+      "published_at": "2026-08-07T08:46:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/08/07/wintermute-gains-u-s-broker-dealer-status-in-wall-street-push",
+      "headline": "Crypto market maker Wintermute lands SEC approval to trade equities and ETF blocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.126,
+      "severity": 0.582,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "coindesk|2026-08-07|crypto-market-maker-wintermute-lands-sec-approval-to-trade-equities-and-etf-bloc"
+    },
+    {
+      "id": "globe-and-mail-2026-08-07-the-world-is-cooling-on-carbon-capture-why-is-canada-still-b",
+      "published_at": "2026-08-07T09:01:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-norways-northern-lights-carbon-capture-holds-valuable-lessons-for/",
+      "headline": "The world is cooling on carbon capture. Why is Canada still barreling ahead in the oil sands?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.001,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "globe-and-mail|2026-08-07|the-world-is-cooling-on-carbon-capture-why-is-canada-still-barreling-ahead-in-th"
+    },
+    {
+      "id": "globe-and-mail-2026-08-07-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-08-07T09:08:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1535/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "globe-and-mail|2026-08-07|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "globe-and-mail-2026-08-07-premarket-stocks-dollar-stall-ahead-of-u-s-jobs-data-oil-gai",
+      "published_at": "2026-08-07T09:18:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-stocks-dollar-stall-ahead-of-us-jobs-data-oil-gains-as-gulf/",
+      "headline": "Premarket: Stocks, dollar stall ahead of U.S. jobs data; oil gains as Gulf tensions flare",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.047,
+      "severity": 0.362,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "globe-and-mail|2026-08-07|premarket-stocks-dollar-stall-ahead-of-u-s-jobs-data-oil-gains-as-gulf-tensions"
+    },
+    {
+      "id": "coindesk-2026-08-07-bitcoin-hovers-below-65-000-as-middle-east-tensions-escalate",
+      "published_at": "2026-08-07T10:36:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/08/07/cmt",
+      "headline": "Bitcoin hovers below $65,000 as Middle East tensions escalate further: Crypto Markets Today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.065,
+      "severity": 0.466,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "coindesk|2026-08-07|bitcoin-hovers-below-65-000-as-middle-east-tensions-escalate-further-crypto-mark"
+    },
+    {
+      "id": "yahoo-finance-2026-08-07-soft-july-jobs-report-fuels-skepticism-over-possible-fed-rat",
+      "published_at": "2026-08-07T13:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/soft-july-jobs-report-fuels-130642877.html",
+      "headline": "Soft July jobs report fuels skepticism over possible Fed rate hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.005,
+      "severity": 0.551,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "yahoo-finance|2026-08-07|soft-july-jobs-report-fuels-skepticism-over-possible-fed-rate-hike"
+    },
+    {
+      "id": "abc-australia-2026-08-07-us-unexpectedly-loses-23-000-jobs-in-july-despite-president-",
+      "published_at": "2026-08-07T15:20:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-08/thousands-of-jobs-lost-in-united-states/107011970",
+      "headline": "US unexpectedly loses 23,000 jobs in July despite President Donald Trump citing an economic revival",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "abc-australia|2026-08-07|us-unexpectedly-loses-23-000-jobs-in-july-despite-president-donald-trump-citing"
+    },
+    {
+      "id": "globe-and-mail-2026-08-07-trump-renews-effort-to-fire-fed-s-cook-after-u-s-supreme-cou",
+      "published_at": "2026-08-07T18:59:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-trump-renews-effort-to-fire-feds-cook-after-us-supreme-court-blocked/",
+      "headline": "Trump renews effort to fire Fed's Cook after U.S. Supreme Court blocked previous attempt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.198,
+      "severity": 0.6,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "globe-and-mail|2026-08-07|trump-renews-effort-to-fire-fed-s-cook-after-u-s-supreme-court-blocked-previous"
+    },
+    {
+      "id": "arab-news-2026-08-07-world-bank-approves-100-million-grant-to-modernize-syria-s-f",
+      "published_at": "2026-08-07T20:39:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2653830/middle-east",
+      "headline": "World Bank approves $100 million grant to modernize Syria's financial sector",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.194,
+      "severity": 0.599,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:04:05Z",
+      "dedup_key": "arab-news|2026-08-07|world-bank-approves-100-million-grant-to-modernize-syria-s-financial-sector"
+    }
+  ]
+}

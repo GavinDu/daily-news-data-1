@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:04:42Z",
+    "collection_window_start": "2026-08-11T00:00:00Z",
+    "collection_window_end": "2026-08-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 120 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-08-11-1-time-settlement-windfall-means-b-c-s-deficit-last-year-was",
+      "published_at": "2026-08-11T00:04:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/bc-deficit-last-year-was-3-billion-less-than-expected-9.7302451",
+      "headline": "1-time settlement 'windfall' means B.C.'s deficit last year was $3B less than expected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.173,
+      "severity": 0.393,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "cbc|2026-08-11|1-time-settlement-windfall-means-b-c-s-deficit-last-year-was-3b-less-than-expect"
+    },
+    {
+      "id": "yahoo-finance-2026-08-11-yen-steadies-as-intervention-boost-fades-rba-in-focus",
+      "published_at": "2026-08-11T01:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/yen-steadies-intervention-boost-fades-013355710.html",
+      "headline": "Yen steadies as intervention boost fades; RBA in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.049,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "yahoo-finance|2026-08-11|yen-steadies-as-intervention-boost-fades-rba-in-focus"
+    },
+    {
+      "id": "yahoo-finance-2026-08-11-ukrainian-central-bank-issues-biggest-currency-liberalisatio",
+      "published_at": "2026-08-11T02:50:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ukrainian-central-bank-issues-biggest-222824149.html",
+      "headline": "Ukrainian central bank issues biggest currency liberalisation since 2022 invasion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.041,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "yahoo-finance|2026-08-11|ukrainian-central-bank-issues-biggest-currency-liberalisation-since-2022-invasio"
+    },
+    {
+      "id": "abc-australia-2026-08-11-reserve-bank-keeps-interest-rates-at-4-35pc",
+      "published_at": "2026-08-11T05:22:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-11/rba-interest-rates-august-2026/107023850",
+      "headline": "Reserve Bank keeps interest rates at 4.35pc",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.059,
+      "severity": 0.365,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "abc-australia|2026-08-11|reserve-bank-keeps-interest-rates-at-4-35pc"
+    },
+    {
+      "id": "yahoo-finance-2026-08-11-oil-prices-hold-steady-after-jumping-5-while-asian-shares-ar",
+      "published_at": "2026-08-11T05:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-hold-steady-jumping-052503014.html",
+      "headline": "Oil prices hold steady after jumping 5%, while Asian shares are mixed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.05,
+      "severity": 0.462,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "yahoo-finance|2026-08-11|oil-prices-hold-steady-after-jumping-5-while-asian-shares-are-mixed"
+    },
+    {
+      "id": "hindu-businessline-2026-08-11-india-bonds-skid-as-crude-soars-treasuries-fall-the-hindubus",
+      "published_at": "2026-08-11T07:10:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/india-bonds-skid-as-crude-soars-treasuries-fall/article71331293.ece",
+      "headline": "India bonds skid as crude soars, Treasuries fall - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.391,
+      "severity": 0.448,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "hindu-businessline|2026-08-11|india-bonds-skid-as-crude-soars-treasuries-fall-the-hindubusinessline"
+    },
+    {
+      "id": "hindu-businessline-2026-08-11-hdfc-leads-indian-private-banks-push-to-raise-billions-overs",
+      "published_at": "2026-08-11T07:17:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/hdfc-leads-indian-private-banks-push-to-raise-billions-overseas/article71331311.ece",
+      "headline": "HDFC leads Indian private banks' push to raise billions overseas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.024,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "hindu-businessline|2026-08-11|hdfc-leads-indian-private-banks-push-to-raise-billions-overseas"
+    },
+    {
+      "id": "morningstar-2026-08-11-the-market-is-obviously-on-fire-is-it-a-mistake-to-take-1-00",
+      "published_at": "2026-08-11T11:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026081119/the-market-is-obviously-on-fire-is-it-a-mistake-to-take-1000-from-my-brokerage-account-to-pay-my-car-loan",
+      "headline": "'The market is obviously on fire': Is it a mistake to take $1,000 from my brokerage account to pay my car loan?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "morningstar|2026-08-11|the-market-is-obviously-on-fire-is-it-a-mistake-to-take-1-000-from-my-brokerage"
+    },
+    {
+      "id": "yahoo-finance-2026-08-11-oil-rises-above-89-as-strait-of-hormuz-deal-hopes-fade",
+      "published_at": "2026-08-11T11:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/oil-rises-above-89-strait-112931165.html",
+      "headline": "Oil rises above $89 as Strait of Hormuz deal hopes fade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "yahoo-finance|2026-08-11|oil-rises-above-89-as-strait-of-hormuz-deal-hopes-fade"
+    },
+    {
+      "id": "morningstar-2026-08-11-dow-jones-top-markets-headlines-at-3-am-et-u-s-stocks-fall-a",
+      "published_at": "2026-08-11T12:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260811977/dow-jones-top-markets-headlines-at-3-am-et-us-stocks-fall-as-hopes-for-strait-of-hormuz-reopening-are-dashed-again-gulf",
+      "headline": "Dow Jones Top Markets Headlines at 3 AM ET: U.S. Stocks Fall as Hopes for Strait of Hormuz Reopening Are Dashed Again | Gulf ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.335,
+      "severity": 0.534,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "morningstar|2026-08-11|dow-jones-top-markets-headlines-at-3-am-et-u-s-stocks-fall-as-hopes-for-strait-o"
+    },
+    {
+      "id": "morningstar-2026-08-11-the-bessent-bond-market-scorecard-doesn-t-look-as-strong-as-",
+      "published_at": "2026-08-11T12:35:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026081120/the-bessent-bond-market-scorecard-doesnt-look-as-strong-as-it-once-did",
+      "headline": "The Bessent bond-market scorecard doesn't look as strong as it once did",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.195,
+      "severity": 0.399,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "morningstar|2026-08-11|the-bessent-bond-market-scorecard-doesn-t-look-as-strong-as-it-once-did"
+    },
+    {
+      "id": "motley-fool-2026-08-11-angel-oak-mortgage-reit-aomr-q2-2026-earnings-call-transcrip",
+      "published_at": "2026-08-11T17:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/angel-oak-mortgage-reit-aomr-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Angel Oak Mortgage REIT (AOMR) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.073,
+      "severity": 0.368,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "motley-fool|2026-08-11|angel-oak-mortgage-reit-aomr-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-08-11-smp-smp-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-11T17:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/smp-smp-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "SMP (SMP) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.071,
+      "severity": 0.368,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "motley-fool|2026-08-11|smp-smp-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-08-11-westlake-wlk-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-11T17:09:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/westlake-wlk-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Westlake (WLK) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.091,
+      "severity": 0.373,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "motley-fool|2026-08-11|westlake-wlk-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-08-11-pediatrix-medical-group-md-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-11T17:11:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/11/pediatrix-medical-group-md-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Pediatrix Medical Group (MD) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.062,
+      "severity": 0.365,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:04:42Z",
+      "dedup_key": "motley-fool|2026-08-11|pediatrix-medical-group-md-q2-2026-earnings-call-transcript"
+    }
+  ]
+}

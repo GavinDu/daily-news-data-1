@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:03:52Z",
+    "collection_window_start": "2026-08-06T00:00:00Z",
+    "collection_window_end": "2026-08-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 130 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-08-06-awl-boosts-imported-edible-oil-stocks-as-middle-east-supply-",
+      "published_at": "2026-08-06T06:59:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/companies/awl-boosts-imported-edible-oil-stocks-as-middle-east-supply-disruptions-persist/article71312426.ece",
+      "headline": "AWL boosts imported edible oil stocks as Middle East supply disruptions persist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.065,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "hindu-businessline|2026-08-06|awl-boosts-imported-edible-oil-stocks-as-middle-east-supply-disruptions-persist"
+    },
+    {
+      "id": "fortune-2026-08-06-the-sec-should-ban-the-products-behind-south-korea-s-recent-",
+      "published_at": "2026-08-06T07:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/06/the-sec-should-ban-the-products-behind-south-koreas-recent-market-meltdown/",
+      "headline": "The SEC should ban the products behind South Korea's recent market meltdown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.476,
+      "severity": 0.669,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "fortune|2026-08-06|the-sec-should-ban-the-products-behind-south-korea-s-recent-market-meltdown"
+    },
+    {
+      "id": "fortune-2026-08-06-current-refi-mortgage-rates-report-for-aug-6-2026",
+      "published_at": "2026-08-06T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-08-06-2026/",
+      "headline": "Current refi mortgage rates report for Aug. 6, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.014,
+      "severity": 0.353,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "fortune|2026-08-06|current-refi-mortgage-rates-report-for-aug-6-2026"
+    },
+    {
+      "id": "cnbc-2026-08-06-treasury-yields-edge-higher-as-traders-sharpen-focus-on-rate",
+      "published_at": "2026-08-06T08:55:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/06/treasury-yields-interest-rates-inflation-fed.html",
+      "headline": "Treasury yields edge higher as traders sharpen focus on rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.073,
+      "severity": 0.568,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "cnbc|2026-08-06|treasury-yields-edge-higher-as-traders-sharpen-focus-on-rates"
+    },
+    {
+      "id": "motley-fool-2026-08-06-amazon-cites-higher-memory-costs-for-raising-capital-expendi",
+      "published_at": "2026-08-06T09:35:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/06/amazon-cites-higher-memory-costs-for-raising-capit/?source=iedfolrf0000001",
+      "headline": "Amazon Cites Higher Memory Costs for Raising Capital Expenditures to $220 Billion. Here's Why the Micron Stock Price Still Dropped.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMZN",
+        "MU"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.144,
+      "severity": 0.486,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "motley-fool|2026-08-06|amazon-cites-higher-memory-costs-for-raising-capital-expenditures-to-220-billion"
+    },
+    {
+      "id": "yahoo-finance-2026-08-06-jamie-dimon-says-ai-build-out-could-help-unleash-skunk-at-th",
+      "published_at": "2026-08-06T13:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/jamie-dimon-says-ai-build-out-could-help-unleash-skunk-at-the-party-for-the-world-economy-131707272.html",
+      "headline": "Jamie Dimon says AI build-out could help unleash 'skunk at the party' for the world economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "yahoo-finance|2026-08-06|jamie-dimon-says-ai-build-out-could-help-unleash-skunk-at-the-party-for-the-worl"
+    },
+    {
+      "id": "forbes-2026-08-06-the-ipo-is-just-the-beginning-of-the-liquidation-journey",
+      "published_at": "2026-08-06T13:49:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/08/06/the-ipo-is-just-the-beginning-of-the-liquidation-journey/",
+      "headline": "The IPO Is Just The Beginning Of The Liquidation Journey",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.049,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "forbes|2026-08-06|the-ipo-is-just-the-beginning-of-the-liquidation-journey"
+    },
+    {
+      "id": "forbes-2026-08-06-what-japan-just-taught-us-about-trusting-a-fiat-currency",
+      "published_at": "2026-08-06T14:36:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/frankholmes/2026/08/06/what-japan-just-taught-us-about-trusting-a-fiat-currency/",
+      "headline": "What Japan Just Taught Us About Trusting A Fiat Currency",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.04,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "forbes|2026-08-06|what-japan-just-taught-us-about-trusting-a-fiat-currency"
+    },
+    {
+      "id": "yahoo-finance-2026-08-06-grant-cardone-reveals-the-best-thing-to-do-with-50k-with-zil",
+      "published_at": "2026-08-06T15:05:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/grant-cardone-reveals-best-thing-150500038.html",
+      "headline": "Grant Cardone reveals the 'best thing to do' with $50K — with 'zilch' chance of going to $0. Do you own any?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.02,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "yahoo-finance|2026-08-06|grant-cardone-reveals-the-best-thing-to-do-with-50k-with-zilch-chance-of-going-t"
+    },
+    {
+      "id": "motley-fool-2026-08-06-fed-chair-kevin-warsh-said-the-central-bank-has-no-tolerance",
+      "published_at": "2026-08-06T15:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/06/fed-chair-kevin-warsh-said-the-central-bank-has-no/?source=iedfolrf0000001",
+      "headline": "Fed Chair Kevin Warsh Said the Central Bank Has \"No Tolerance\" for Inflation, and the Dow Dropped 840 Points. What It Means for Your Portfolio.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.28,
+      "severity": 0.62,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "motley-fool|2026-08-06|fed-chair-kevin-warsh-said-the-central-bank-has-no-tolerance-for-inflation-and-t"
+    },
+    {
+      "id": "motley-fool-2026-08-06-axon-enterprise-vs-booking-which-stock-is-a-better-buy-in-20",
+      "published_at": "2026-08-06T15:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/08/06/axon-enterprise-vs-booking-which-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "Axon Enterprise vs. Booking: Which Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "motley-fool|2026-08-06|axon-enterprise-vs-booking-which-stock-is-a-better-buy-in-2026"
+    },
+    {
+      "id": "fortune-2026-08-06-crypto-billionaire-says-he-made-15-billion-last-year-with-ch",
+      "published_at": "2026-08-06T15:48:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/06/crypto-billionaire-michael-saylor-microstrategy-founder-made-15-billion-thanks-to-chapgpt-advice-for-aspiring-builders-embrace-ai-dont-resist-automation/",
+      "headline": "Crypto billionaire says he made $15 billion last year with ChatGPT—and has one rule for those who want make it big",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "fortune|2026-08-06|crypto-billionaire-says-he-made-15-billion-last-year-with-chatgpt-and-has-one-ru"
+    },
+    {
+      "id": "yahoo-finance-2026-08-06-kevin-warsh-opens-door-to-surprise-fed-move",
+      "published_at": "2026-08-06T17:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/kevin-warsh-opens-door-surprise-173401450.html",
+      "headline": "Kevin Warsh Opens Door to Surprise Fed Move",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.079,
+      "severity": 0.57,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "yahoo-finance|2026-08-06|kevin-warsh-opens-door-to-surprise-fed-move"
+    },
+    {
+      "id": "abc-australia-2026-08-06-could-you-live-on-68-a-day-breaking-down-the-cost-of-living-",
+      "published_at": "2026-08-06T18:39:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-07/could-you-live-on-jobseeker-payments/106866554",
+      "headline": "Could you live on $68 a day? Breaking down the cost of living on JobSeeker",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.032,
+      "severity": 0.358,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "abc-australia|2026-08-06|could-you-live-on-68-a-day-breaking-down-the-cost-of-living-on-jobseeker"
+    },
+    {
+      "id": "yahoo-finance-2026-08-06-s-p-500-gains-as-iran-oman-deal-eases-oil-fears",
+      "published_at": "2026-08-06T21:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/p-500-gains-iran-oman-212717705.html",
+      "headline": "S&P 500 Gains as Iran-Oman Deal Eases Oil Fears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.121,
+      "severity": 0.48,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:03:52Z",
+      "dedup_key": "yahoo-finance|2026-08-06|s-p-500-gains-as-iran-oman-deal-eases-oil-fears"
+    }
+  ]
+}

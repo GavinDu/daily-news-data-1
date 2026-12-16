@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:13:32Z",
+    "collection_window_start": "2026-02-27T00:00:00Z",
+    "collection_window_end": "2026-02-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 145 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "japan-times-2026-02-27-tokyo-cpi-falls-below-boj-s-target-for-first-time-since-2024",
+      "published_at": "2026-02-27T01:14:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/02/27/economy/tokyo-february-cpi-cools/",
+      "headline": "Tokyo CPI falls below BOJ's target for first time since 2024",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.031,
+      "severity": 0.558,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "japan-times|2026-02-27|tokyo-cpi-falls-below-boj-s-target-for-first-time-since-2024"
+    },
+    {
+      "id": "morningstar-2026-02-27-u-s-futures-european-stocks-fall-as-investor-focus-remain-on",
+      "published_at": "2026-02-27T08:47:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202602272226/us-futures-european-stocks-fall-as-investor-focus-remain-on-earnings",
+      "headline": "U.S. Futures, European Stocks Fall as Investor Focus Remain on Earnings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.328,
+      "severity": 0.432,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "morningstar|2026-02-27|u-s-futures-european-stocks-fall-as-investor-focus-remain-on-earnings"
+    },
+    {
+      "id": "cnbc-2026-02-27-dollar-set-for-first-monthly-gain-since-october-china-hobble",
+      "published_at": "2026-02-27T11:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/27/dollar-set-for-first-monthly-gain-since-october-china-hobbles-yuan.html",
+      "headline": "Dollar set for first monthly gain since October; China hobbles yuan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.164,
+      "severity": 0.391,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "cnbc|2026-02-27|dollar-set-for-first-monthly-gain-since-october-china-hobbles-yuan"
+    },
+    {
+      "id": "cnbc-2026-02-27-gold-nears-one-month-high-set-for-seventh-straight-monthly-r",
+      "published_at": "2026-02-27T11:21:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/27/gold-heads-for-seventh-straight-monthly-gain-on-safe-haven-demand.html",
+      "headline": "Gold nears one-month high, set for seventh straight monthly rise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.384,
+      "severity": 0.546,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "cnbc|2026-02-27|gold-nears-one-month-high-set-for-seventh-straight-monthly-rise"
+    },
+    {
+      "id": "fortune-2026-02-27-beware-the-paper-bear-stripping-putin-s-economic-bluff-bare-",
+      "published_at": "2026-02-27T13:30:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/27/exclusive-analysis-russian-economy-paper-bear-trump-putin-zelensky-talks-sonnenfeld-yale/",
+      "headline": "Beware the paper bear — stripping Putin's economic bluff bare naked",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.221,
+      "severity": 0.405,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "fortune|2026-02-27|beware-the-paper-bear-stripping-putin-s-economic-bluff-bare-naked"
+    },
+    {
+      "id": "globe-and-mail-2026-02-27-are-further-boc-rate-cuts-on-the-horizon-here-s-what-markets",
+      "published_at": "2026-02-27T14:44:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-are-further-boc-rate-cuts-on-the-horizon-heres-what-markets-and/",
+      "headline": "Are further BoC rate cuts on the horizon? Here's what markets and economists think after today's weak GDP reading",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.323,
+      "severity": 0.631,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "globe-and-mail|2026-02-27|are-further-boc-rate-cuts-on-the-horizon-here-s-what-markets-and-economists-thin"
+    },
+    {
+      "id": "business-insider-2026-02-27-inflation-fears-have-returned-and-stocks-are-getting-hammere",
+      "published_at": "2026-02-27T14:58:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-today-inflation-ppi-wall-street-economy-wholesale-prices-2026-2",
+      "headline": "Inflation Fears Have Returned, and Stocks Are Getting Hammered",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "business-insider|2026-02-27|inflation-fears-have-returned-and-stocks-are-getting-hammered"
+    },
+    {
+      "id": "yahoo-finance-2026-02-27-here-s-what-lifted-general-motors-gm-in-q4",
+      "published_at": "2026-02-27T15:17:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/lifted-general-motors-gm-q4-151708595.html",
+      "headline": "Here's What Lifted General Motors (GM) in Q4",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "yahoo-finance|2026-02-27|here-s-what-lifted-general-motors-gm-in-q4"
+    },
+    {
+      "id": "coindesk-2026-02-27-bitcoin-price-news-btc-back-below-65-500-mstr-coin-crcl-fall",
+      "published_at": "2026-02-27T17:09:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/02/27/bitcoin-rebound-cancelled-as-u-s-stocks-fall-gold-surges-amid-mounting-macro-risks",
+      "headline": "Bitcoin price news: BTC back below $65,500, MSTR, COIN, CRCL fall amid macro risks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.368,
+      "severity": 0.542,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "coindesk|2026-02-27|bitcoin-price-news-btc-back-below-65-500-mstr-coin-crcl-fall-amid-macro-risks"
+    },
+    {
+      "id": "yahoo-finance-2026-02-27-bitcoin-rebound-stalls-at-65k-as-stocks-fall-and-gold-rises",
+      "published_at": "2026-02-27T19:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bitcoin-rebound-stalls-65k-stocks-193335336.html",
+      "headline": "Bitcoin Rebound Stalls at $65K as Stocks Fall and Gold Rises",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.01,
+      "severity": 0.452,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "yahoo-finance|2026-02-27|bitcoin-rebound-stalls-at-65k-as-stocks-fall-and-gold-rises"
+    },
+    {
+      "id": "coindesk-2026-02-27-citi-wants-to-make-bitcoin-bankable-as-wall-street-builds-na",
+      "published_at": "2026-02-27T19:33:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/02/27/citi-and-morgan-stanley-expand-bitcoin-and-crypto-custody-trading-and-tokenization-efforts",
+      "headline": "Citi wants to make bitcoin bankable as Wall Street builds native crypto infrastructure",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.043,
+      "severity": 0.461,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "coindesk|2026-02-27|citi-wants-to-make-bitcoin-bankable-as-wall-street-builds-native-crypto-infrastr"
+    },
+    {
+      "id": "motley-fool-2026-02-27-this-advisor-added-3-33-million-to-a-bond-position-to-balanc",
+      "published_at": "2026-02-27T19:59:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/02/27/this-advisor-added-usd3-33-million-to-a-bond-position-to-balance-nvidia-and-apple-holdings/?source=iedfolrf0000001",
+      "headline": "This Advisor Added $3.33 Million to a Bond Position to Balance Nvidia and Apple Holdings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "AAPL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.034,
+      "severity": 0.458,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "motley-fool|2026-02-27|this-advisor-added-3-33-million-to-a-bond-position-to-balance-nvidia-and-apple-h"
+    },
+    {
+      "id": "motley-fool-2026-02-27-arbor-realty-abr-earnings-call-transcript",
+      "published_at": "2026-02-27T21:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/27/arbor-realty-abr-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Arbor Realty (ABR) Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.03,
+      "severity": 0.357,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "motley-fool|2026-02-27|arbor-realty-abr-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-02-27-national-health-investors-nhi-q4-conference-call-transcript",
+      "published_at": "2026-02-27T21:09:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/02/27/national-health-investors-nhi-q4-conference-call-transcript/?source=iedfolrf0000001",
+      "headline": "National Health Investors (NHI) Q4 Conference Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.089,
+      "severity": 0.372,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "motley-fool|2026-02-27|national-health-investors-nhi-q4-conference-call-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-02-27-small-business-owner-is-already-giving-her-customers-a-tarif",
+      "published_at": "2026-02-27T21:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/small-business-owner-already-giving-212717633.html",
+      "headline": "Small business owner is already giving her customers a tariff refund",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:13:32Z",
+      "dedup_key": "yahoo-finance|2026-02-27|small-business-owner-is-already-giving-her-customers-a-tariff-refund"
+    }
+  ]
+}

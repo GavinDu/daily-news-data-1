@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:49:50Z",
+    "collection_window_start": "2026-06-03T00:00:00Z",
+    "collection_window_end": "2026-06-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 131 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-06-03-how-ai-could-improve-economic-policymaking",
+      "published_at": "2026-06-03T01:21:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/ai/how-ai-could-improve-economic-policymaking-11780449497812.html",
+      "headline": "How AI could improve economic policymaking",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "mint|2026-06-03|how-ai-could-improve-economic-policymaking"
+    },
+    {
+      "id": "mint-2026-06-03-jerome-powell-s-call-for-central-bank-independence-and-what-",
+      "published_at": "2026-06-03T02:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/jerome-powell-central-bank-independence-india-rbi-political-pressure-reserve-bank-of-india-11780404985348.html",
+      "headline": "Jerome Powell's call for central bank independence—and what India should do to safeguard RBI's",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "mint|2026-06-03|jerome-powell-s-call-for-central-bank-independence-and-what-india-should-do-to-s"
+    },
+    {
+      "id": "cnbc-2026-06-03-oecd-warns-of-global-slowdown-as-iran-war-stymies-growth-pro",
+      "published_at": "2026-06-03T07:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/03/oecd-warns-of-global-slowdown-as-iran-war-stymies-growth-prospects-.html",
+      "headline": "OECD warns of global slowdown as Iran war stymies growth prospects",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.297,
+      "severity": 0.424,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "cnbc|2026-06-03|oecd-warns-of-global-slowdown-as-iran-war-stymies-growth-prospects"
+    },
+    {
+      "id": "yahoo-finance-2026-06-03-oil-prices-rise-on-iran-peace-worries-asian-stocks-build-on-",
+      "published_at": "2026-06-03T07:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/oil-prices-rise-iran-peace-024759007.html",
+      "headline": "Oil prices rise on Iran peace worries, Asian stocks build on tech rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.373,
+      "severity": 0.543,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "yahoo-finance|2026-06-03|oil-prices-rise-on-iran-peace-worries-asian-stocks-build-on-tech-rally"
+    },
+    {
+      "id": "motley-fool-2026-06-03-what-higher-for-longer-interest-rates-mean-for-bank-stocks",
+      "published_at": "2026-06-03T11:19:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/03/what-higher-for-longer-interest-rates-mean-banks/",
+      "headline": "What Higher-for-Longer Interest Rates Mean for Bank Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.007,
+      "severity": 0.352,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "motley-fool|2026-06-03|what-higher-for-longer-interest-rates-mean-for-bank-stocks"
+    },
+    {
+      "id": "yahoo-finance-2026-06-03-ecb-june-hike-a-done-deal-another-likely-in-september-econom",
+      "published_at": "2026-06-03T13:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ecb-june-hike-done-deal-095426217.html",
+      "headline": "ECB June hike a done deal, another likely in September, economists say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.094,
+      "severity": 0.574,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "yahoo-finance|2026-06-03|ecb-june-hike-a-done-deal-another-likely-in-september-economists-say"
+    },
+    {
+      "id": "yahoo-finance-2026-06-03-rising-energy-prices-and-ai-investment-reshape-us-economic-o",
+      "published_at": "2026-06-03T13:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/rising-energy-prices-ai-investment-133319461.html",
+      "headline": "Rising energy prices and AI investment reshape US economic outlook",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.201,
+      "severity": 0.4,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "yahoo-finance|2026-06-03|rising-energy-prices-and-ai-investment-reshape-us-economic-outlook"
+    },
+    {
+      "id": "abc-australia-2026-06-03-ai-may-be-tightening-jobs-market-but-some-roles-could-see-st",
+      "published_at": "2026-06-03T14:05:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-04/deloitte-report-ai-jobs-employment-hiring/106751154",
+      "headline": "AI may be tightening jobs market, but some roles could see stronger demand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.063,
+      "severity": 0.366,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "abc-australia|2026-06-03|ai-may-be-tightening-jobs-market-but-some-roles-could-see-stronger-demand"
+    },
+    {
+      "id": "yahoo-finance-2026-06-03-stock-market-today-june-3-stocks-slip-at-midday-on-fresh-geo",
+      "published_at": "2026-06-03T17:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-june-3-172640083.html",
+      "headline": "Stock Market Today, June 3: Stocks Slip at Midday on Fresh Geopolitical Tensions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.169,
+      "severity": 0.392,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "yahoo-finance|2026-06-03|stock-market-today-june-3-stocks-slip-at-midday-on-fresh-geopolitical-tensions"
+    },
+    {
+      "id": "motley-fool-2026-06-03-the-best-s-p-500-etf-to-invest-500-in-right-now",
+      "published_at": "2026-06-03T17:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/03/best-sp-500-etf-to-invest-500-right-now-rsp/?source=iedfolrf0000001",
+      "headline": "The Best S&P 500 ETF to Invest $500 in Right Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.008,
+      "severity": 0.452,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "motley-fool|2026-06-03|the-best-s-p-500-etf-to-invest-500-in-right-now"
+    },
+    {
+      "id": "forbes-2026-06-03-the-gas-tax-debate-is-back-and-so-are-concerns-about-infrast",
+      "published_at": "2026-06-03T17:51:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/kellyphillipserb/2026/06/03/the-gas-tax-debate-is-back-and-so-are-concerns-about-infrastructure-funding/",
+      "headline": "The Gas Tax Debate Is Back, And So Are Concerns About Infrastructure Funding",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.191,
+      "severity": 0.398,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "forbes|2026-06-03|the-gas-tax-debate-is-back-and-so-are-concerns-about-infrastructure-funding"
+    },
+    {
+      "id": "motley-fool-2026-06-03-this-vanguard-etf-has-a-history-of-outperforming-the-s-p-500",
+      "published_at": "2026-06-03T18:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/03/this-vanguard-etf-has-a-history-of-outperforming-t/?source=iedfolrf0000001",
+      "headline": "This Vanguard ETF Has a History of Outperforming the S&P 500 During Bear Markets. Is It a Buy Right Now?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.06,
+      "severity": 0.465,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "motley-fool|2026-06-03|this-vanguard-etf-has-a-history-of-outperforming-the-s-p-500-during-bear-markets"
+    },
+    {
+      "id": "motley-fool-2026-06-03-there-are-now-over-10-stocks-in-the-s-p-500-index-with-marke",
+      "published_at": "2026-06-03T18:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/03/over-10-stocks-in-the-sp-500-index-with-market/?source=iedfolrf0000001",
+      "headline": "There Are Now Over 10 Stocks in the S&P 500 Index With Market Caps Exceeding $1 Trillion. This Is the Best One to Own in a Bear Market. It's Not Remotely Close and the Stock Is on Sale.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.11,
+      "severity": 0.477,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "motley-fool|2026-06-03|there-are-now-over-10-stocks-in-the-s-p-500-index-with-market-caps-exceeding-1-t"
+    },
+    {
+      "id": "forbes-2026-06-03-bessent-says-he-tried-to-fight-bill-pulte-but-still-supports",
+      "published_at": "2026-06-03T18:49:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/saradorn/2026/06/03/bessent-admits-telling-bill-pulte-he-was-going-to-kick-his-a-/",
+      "headline": "Bessent Says He Tried To Fight Bill Pulte—But Still Supports Him For Acting Intelligence Chief",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.15,
+      "severity": 0.387,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "forbes|2026-06-03|bessent-says-he-tried-to-fight-bill-pulte-but-still-supports-him-for-acting-inte"
+    },
+    {
+      "id": "forbes-2026-06-03-health-costs-jumping-18-for-small-and-medium-sized-businesse",
+      "published_at": "2026-06-03T19:24:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/brucejapsen/2026/06/03/health-costs-jumping-18-for-small-and-medium-sized-businesses/",
+      "headline": "Health Costs Jumping 18% For Small And Medium-Sized Businesses",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.025,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:49:50Z",
+      "dedup_key": "forbes|2026-06-03|health-costs-jumping-18-for-small-and-medium-sized-businesses"
+    }
+  ]
+}

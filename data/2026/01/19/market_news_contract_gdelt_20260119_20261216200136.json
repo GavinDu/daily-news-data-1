@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:01:36Z",
+    "collection_window_start": "2026-01-19T00:00:00Z",
+    "collection_window_end": "2026-01-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "euractiv": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 115 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-01-19-stock-market-live-updates-19-january-2026-stock-to-buy-today",
+      "published_at": "2026-01-19T01:12:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-market-live-updates-19-january-2026/article70521877.ece",
+      "headline": "Stock Market Live Updates 19 January 2026: Stock to buy today: HCL Technologies (₹1,698.90)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.067,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "hindu-businessline|2026-01-19|stock-market-live-updates-19-january-2026-stock-to-buy-today-hcl-technologies-1"
+    },
+    {
+      "id": "hindu-businessline-2026-01-19-q3-results-19th-jan-live-hindustan-zinc-ltimindtree-irfc-cea",
+      "published_at": "2026-01-19T03:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/q3-results-today-live-updates-hindustan-zinc-ltimindtree-irfc-ceat-havells-india-oberoi-realty-hatsun-punjab-national-bank-results-hdfc-icici-idbi-yes-bank-19-jan-2026/article70514375.ece",
+      "headline": "Q3 Results 19th Jan Live: Hindustan Zinc, LTIMindtree, IRFC, CEAT, Havells India, Oberoi Realty, Hatsun, Punjab National Bank to announce Q3 results, HDFC Bank, ICICI Bank, IDBI Bank, Yes Bank, UCO bank shares in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "hindu-businessline|2026-01-19|q3-results-19th-jan-live-hindustan-zinc-ltimindtree-irfc-ceat-havells-india-ober"
+    },
+    {
+      "id": "yahoo-finance-2026-01-19-us-futures-sink-after-trump-warns-of-higher-tariffs-for-8-co",
+      "published_at": "2026-01-19T06:42:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/us-futures-sink-trump-warns-064219353.html",
+      "headline": "US futures sink after Trump warns of higher tariffs for 8 countries over Greenland issue",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "yahoo-finance|2026-01-19|us-futures-sink-after-trump-warns-of-higher-tariffs-for-8-countries-over-greenla"
+    },
+    {
+      "id": "yahoo-finance-2026-01-19-independence-of-central-banks-paramount-warns-imf",
+      "published_at": "2026-01-19T09:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/independence-central-banks-paramount-warns-093028614.html",
+      "headline": "Independence of central banks 'paramount', warns IMF",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.169,
+      "severity": 0.592,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "yahoo-finance|2026-01-19|independence-of-central-banks-paramount-warns-imf"
+    },
+    {
+      "id": "cnbc-2026-01-19-europe-s-u-s-investments-give-it-advantage-in-greenland-trad",
+      "published_at": "2026-01-19T10:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/19/deutsche-bank-europe-trump-greenland-tariffs-trade-war-nato-us.html",
+      "headline": "Europe's U.S. investments give it advantage in Greenland trade war: Deutsche",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.166,
+      "severity": 0.391,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "cnbc|2026-01-19|europe-s-u-s-investments-give-it-advantage-in-greenland-trade-war-deutsche"
+    },
+    {
+      "id": "investing-com-2026-01-19-gold-and-silver-greenland-tensions-reinforce-the-strategic-c",
+      "published_at": "2026-01-19T10:35:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/gold-and-silver-greenland-tensions-reinforce-the-strategic-case-200673443",
+      "headline": "Gold and Silver: Greenland Tensions Reinforce the Strategic Case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.062,
+      "severity": 0.465,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "investing-com|2026-01-19|gold-and-silver-greenland-tensions-reinforce-the-strategic-case"
+    },
+    {
+      "id": "investing-com-2026-01-19-us-dollar-pce-gdp-and-political-risks-shape-outlook-this-wee",
+      "published_at": "2026-01-19T10:36:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/us-dollar-pce-gdp-and-political-risks-shape-outlook-this-week-200673450",
+      "headline": "US Dollar: PCE, GDP, and Political Risks Shape Outlook This Week",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.038,
+      "severity": 0.559,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "investing-com|2026-01-19|us-dollar-pce-gdp-and-political-risks-shape-outlook-this-week"
+    },
+    {
+      "id": "dw-2026-01-19-germany-updates-imf-predicts-stronger-growth-than-expected",
+      "published_at": "2026-01-19T10:52:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-updates-imf-predicts-stronger-growth-than-expected/live-75560659",
+      "headline": "Germany updates: IMF predicts stronger growth than expected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.329,
+      "severity": 0.632,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "dw|2026-01-19|germany-updates-imf-predicts-stronger-growth-than-expected"
+    },
+    {
+      "id": "investing-com-2026-01-19-greenland-crisis-triggers-market-repricing-of-escalation-ris",
+      "published_at": "2026-01-19T11:19:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/greenland-crisis-triggers-market-repricing-of-escalation-risk-200673457",
+      "headline": "Greenland Crisis Triggers Market Repricing of Escalation Risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.764,
+      "severity": 0.541,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "investing-com|2026-01-19|greenland-crisis-triggers-market-repricing-of-escalation-risk"
+    },
+    {
+      "id": "yahoo-finance-2026-01-19-wall-street-s-7-8-trillion-warning-has-reached-a-deafening-t",
+      "published_at": "2026-01-19T11:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/wall-streets-7-8-trillion-112600396.html",
+      "headline": "Wall Street's $7.8 Trillion Warning Has Reached a Deafening Tone -- but Are Investors Paying Attention?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.361,
+      "severity": 0.44,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "yahoo-finance|2026-01-19|wall-street-s-7-8-trillion-warning-has-reached-a-deafening-tone-but-are-investor"
+    },
+    {
+      "id": "abc-australia-2026-01-19-new-trump-tariffs-on-european-allies-could-push-eu-to-use-tr",
+      "published_at": "2026-01-19T19:12:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-20/trump-tariffs-european-allies-trade-bazooka/106243894",
+      "headline": "New Trump tariffs on European allies could push EU to use 'trade bazooka'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "abc-australia|2026-01-19|new-trump-tariffs-on-european-allies-could-push-eu-to-use-trade-bazooka"
+    },
+    {
+      "id": "al-jazeera-2026-01-19-us-fed-chair-powell-to-attend-supreme-court-session-on-cook-",
+      "published_at": "2026-01-19T20:03:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/1/19/us-fed-chair-powell-to-attend-supreme-court-session-on-cook-case-report",
+      "headline": "US Fed Chair Powell to attend Supreme Court session on Cook case: Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.159,
+      "severity": 0.59,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "al-jazeera|2026-01-19|us-fed-chair-powell-to-attend-supreme-court-session-on-cook-case-report"
+    },
+    {
+      "id": "mint-2026-01-19-tsx-posts-a-record-high-as-safe-haven-demand-boosts-gold",
+      "published_at": "2026-01-19T21:19:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/tsx-posts-a-record-high-as-safe-haven-demand-boosts-gold-11768857565200.html",
+      "headline": "TSX posts a record high as safe-haven demand boosts gold",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.263,
+      "severity": 0.516,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "mint|2026-01-19|tsx-posts-a-record-high-as-safe-haven-demand-boosts-gold"
+    },
+    {
+      "id": "yahoo-finance-2026-01-19-trump-s-proposed-credit-card-cap-spotlights-americans-debt-w",
+      "published_at": "2026-01-19T21:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/trumps-proposed-credit-card-cap-003933901.html",
+      "headline": "Trump's proposed credit card cap spotlights Americans' debt. Would it help?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.057,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "yahoo-finance|2026-01-19|trump-s-proposed-credit-card-cap-spotlights-americans-debt-would-it-help"
+    },
+    {
+      "id": "euractiv-2026-01-19-euro-ministers-nominate-croatia-s-vujcic-for-ecb-vice-presid",
+      "published_at": "2026-01-19T21:39:00Z",
+      "source": "Euractiv",
+      "url": "https://www.euractiv.com/news/euro-ministers-nominate-croatias-vujcic-for-ecb-vice-president-role/",
+      "headline": "Euro ministers nominate Croatia's Vujcic for ECB vice president role",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.027,
+      "severity": 0.557,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:01:36Z",
+      "dedup_key": "euractiv|2026-01-19|euro-ministers-nominate-croatia-s-vujcic-for-ecb-vice-president-role"
+    }
+  ]
+}

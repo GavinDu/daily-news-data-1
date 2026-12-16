@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:55:22Z",
+    "collection_window_start": "2026-06-29T00:00:00Z",
+    "collection_window_end": "2026-06-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 111 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-06-29-stock-recommendations-for-29-june-from-marketsmith-india",
+      "published_at": "2026-06-29T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stock-recommendations-for-29-june-from-marketsmith-india-11782438623529.html",
+      "headline": "Stock recommendations for 29 June from MarketSmith India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.052,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "mint|2026-06-29|stock-recommendations-for-29-june-from-marketsmith-india"
+    },
+    {
+      "id": "mint-2026-06-29-how-a-master-of-deception-conned-investors-out-of-50-million",
+      "published_at": "2026-06-29T01:27:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/how-a-master-of-deception-conned-investors-out-of-50-million-in-his-own-words-11782696247009.html",
+      "headline": "How a master of deception conned investors out of $50 million—in his own words",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.03,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "mint|2026-06-29|how-a-master-of-deception-conned-investors-out-of-50-million-in-his-own-words"
+    },
+    {
+      "id": "hindu-businessline-2026-06-29-asian-shares-mixed-as-tech-stocks-fall-in-japan-and-south-ko",
+      "published_at": "2026-06-29T05:54:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/asian-shares-mixed-as-tech-stocks-fall-in-japan-and-south-korea/article71160160.ece",
+      "headline": "Asian shares mixed as tech stocks fall in Japan and South Korea",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.366,
+      "severity": 0.442,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "hindu-businessline|2026-06-29|asian-shares-mixed-as-tech-stocks-fall-in-japan-and-south-korea"
+    },
+    {
+      "id": "hindu-businessline-2026-06-29-moody-s-says-india-can-handle-modest-fiscal-slippage-this-ye",
+      "published_at": "2026-06-29T08:43:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/moodys-says-india-can-handle-modest-fiscal-slippage-this-year/article71160594.ece",
+      "headline": "Moody's says India can handle modest fiscal slippage this year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.259,
+      "severity": 0.415,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "hindu-businessline|2026-06-29|moody-s-says-india-can-handle-modest-fiscal-slippage-this-year"
+    },
+    {
+      "id": "coindesk-2026-06-29-bis-says-stablecoins-are-more-like-etfs-than-actual-money",
+      "published_at": "2026-06-29T08:51:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/06/29/bis-warns-stablecoins-are-more-like-etfs-than-actual-money-and-they-re-creating-fx-risk",
+      "headline": "BIS says stablecoins are more like ETFs than actual money",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "coindesk|2026-06-29|bis-says-stablecoins-are-more-like-etfs-than-actual-money"
+    },
+    {
+      "id": "coindesk-2026-06-29-bitcoin-btc-price-has-no-friends-right-now-except-dollar-u-s",
+      "published_at": "2026-06-29T11:42:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/daybook-us/2026/06/29/dollar-u-s-treasury-yield-market-positions-may-carry-glimmer-of-hope-for-bitcoin",
+      "headline": "Bitcoin (BTC) price has no friends right now except dollar, U.S. Treasury yield positioning data: Crypto Daily",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.19,
+      "severity": 0.698,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "coindesk|2026-06-29|bitcoin-btc-price-has-no-friends-right-now-except-dollar-u-s-treasury-yield-posi"
+    },
+    {
+      "id": "bbc-2026-06-29-aberdeen-energy-firm-pay-569-000-for-russia-sanctions-breach",
+      "published_at": "2026-06-29T12:53:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx2wxxgn979o",
+      "headline": "Aberdeen energy firm pay £569,000 for Russia sanctions breach",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.383,
+      "severity": 0.446,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "bbc|2026-06-29|aberdeen-energy-firm-pay-569-000-for-russia-sanctions-breach"
+    },
+    {
+      "id": "yahoo-finance-2026-06-29-private-equity-is-struggling-with-exits-even-as-the-ai-deal-",
+      "published_at": "2026-06-29T13:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/article/private-equity-is-struggling-with-exits-even-as-the-ai-deal-boom-takes-over-wall-street-133536900.html",
+      "headline": "Private equity is struggling with exits, even as the AI deal boom takes over Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.188,
+      "severity": 0.397,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "yahoo-finance|2026-06-29|private-equity-is-struggling-with-exits-even-as-the-ai-deal-boom-takes-over-wall"
+    },
+    {
+      "id": "motley-fool-2026-06-29-3-emerging-long-term-headwinds-for-the-s-p-500",
+      "published_at": "2026-06-29T14:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/29/3-emerging-long-term-headwinds-for-the-sp-500/?source=iedfolrf0000001",
+      "headline": "3 Emerging Long-Term Headwinds for the S&P 500",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.07,
+      "severity": 0.467,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "motley-fool|2026-06-29|3-emerging-long-term-headwinds-for-the-s-p-500"
+    },
+    {
+      "id": "yahoo-finance-2026-06-29-supreme-court-boosts-trump-s-power-to-fire-officials-but-pro",
+      "published_at": "2026-06-29T15:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/politics/articles/supreme-court-boosts-trumps-power-152453317.html",
+      "headline": "Supreme Court boosts Trump's power to fire officials, but protects Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.08,
+      "severity": 0.57,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "yahoo-finance|2026-06-29|supreme-court-boosts-trump-s-power-to-fire-officials-but-protects-fed"
+    },
+    {
+      "id": "fortune-2026-06-29-strategy-may-sell-up-to-1-25-billion-in-bitcoin-to-calm-inve",
+      "published_at": "2026-06-29T15:49:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/06/29/strategy-may-sell-up-to-1-25-billion-in-bitcoin-to-calm-investor-jitters/",
+      "headline": "Strategy may sell up to $1.25 billion in Bitcoin to calm investor jitters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.077,
+      "severity": 0.469,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "fortune|2026-06-29|strategy-may-sell-up-to-1-25-billion-in-bitcoin-to-calm-investor-jitters"
+    },
+    {
+      "id": "yahoo-finance-2026-06-29-supreme-court-gives-trump-sweeping-new-powers-to-fire-govern",
+      "published_at": "2026-06-29T17:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/supreme-court-gives-trump-sweeping-new-powers-to-fire-government-employees-but-says-federal-reserve-is-protected-173040916.html",
+      "headline": "Supreme Court gives Trump sweeping new powers to fire government employees, but says Federal Reserve is 'protected'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.073,
+      "severity": 0.568,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "yahoo-finance|2026-06-29|supreme-court-gives-trump-sweeping-new-powers-to-fire-government-employees-but-s"
+    },
+    {
+      "id": "coindesk-2026-06-29-bitcoin-backed-lending-is-making-a-comeback-according-to-sil",
+      "published_at": "2026-06-29T17:57:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/business/2026/06/29/bitcoin-lending-is-entering-a-new-institutional-era-according-to-silicon-valley-bank",
+      "headline": "Bitcoin-backed lending is making a comeback, according to Silicon Valley Bank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.073,
+      "severity": 0.468,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "coindesk|2026-06-29|bitcoin-backed-lending-is-making-a-comeback-according-to-silicon-valley-bank"
+    },
+    {
+      "id": "cbc-2026-06-29-tariff-deal-with-trump-unlikely-before-u-s-midterms-says-can",
+      "published_at": "2026-06-29T20:58:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/cusma-deal-u-s-midterms-9.7253072",
+      "headline": "Tariff deal with Trump unlikely before U.S. midterms, says Canada's former trade chief",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.282,
+      "severity": 0.42,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "cbc|2026-06-29|tariff-deal-with-trump-unlikely-before-u-s-midterms-says-canada-s-former-trade-c"
+    },
+    {
+      "id": "yahoo-finance-2026-06-29-q1-earnings-highlights-first-merchants-nasdaq-frme-vs-the-re",
+      "published_at": "2026-06-29T21:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/q1-earnings-highlights-first-merchants-213015616.html",
+      "headline": "Q1 Earnings Highlights: First Merchants (NASDAQ:FRME) Vs The Rest Of The Regional Banks Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "FRME",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.146,
+      "severity": 0.486,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:55:22Z",
+      "dedup_key": "yahoo-finance|2026-06-29|q1-earnings-highlights-first-merchants-nasdaq-frme-vs-the-rest-of-the-regional-b"
+    }
+  ]
+}

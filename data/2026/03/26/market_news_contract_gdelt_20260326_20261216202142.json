@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:21:42Z",
+    "collection_window_start": "2026-03-26T00:00:00Z",
+    "collection_window_end": "2026-03-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 127 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-03-26-trump-iran-how-investors-trade-middle-east-war-whiplash",
+      "published_at": "2026-03-26T05:04:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/26/us-iran-conflicting-signals-markets-oil-volatility.html",
+      "headline": "Trump-Iran: how investors trade Middle East war whiplash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.177,
+      "severity": 0.394,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "cnbc|2026-03-26|trump-iran-how-investors-trade-middle-east-war-whiplash"
+    },
+    {
+      "id": "motley-fool-2026-03-26-xrp-ripple-investors-just-received-incredible-news-from-the-",
+      "published_at": "2026-03-26T08:56:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/26/xrp-ripple-investors-incredible-securities-exchang/?source=iedfolrf0000001",
+      "headline": "XRP (Ripple) Investors Just Received Incredible News From the Securities and Exchange Commission",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.024,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "motley-fool|2026-03-26|xrp-ripple-investors-just-received-incredible-news-from-the-securities-and-excha"
+    },
+    {
+      "id": "motley-fool-2026-03-26-want-100-in-super-safe-monthly-dividend-income-invest-11-955",
+      "published_at": "2026-03-26T09:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/26/want-100-in-safe-monthly-dividend-income-10-yield/",
+      "headline": "Want $100 in Super-Safe Monthly Dividend Income? Invest $11,955 Into These 2 High-Octane Income Stocks Yielding an Average of 10.04%!",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.062,
+      "severity": 0.365,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "motley-fool|2026-03-26|want-100-in-super-safe-monthly-dividend-income-invest-11-955-into-these-2-high-o"
+    },
+    {
+      "id": "investing-com-2026-03-26-these-9-oversold-stocks-are-significantly-undervalued-perfec",
+      "published_at": "2026-03-26T10:46:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/these-9-oversold-stocks-seem-significantly-undervalued--perfect-time-to-buy-200677311",
+      "headline": "These 9 Oversold Stocks Are Significantly Undervalued - Perfect Time to Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.108,
+      "severity": 0.377,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "investing-com|2026-03-26|these-9-oversold-stocks-are-significantly-undervalued-perfect-time-to-buy"
+    },
+    {
+      "id": "investing-com-2026-03-26-nasdaq-100-trapped-below-resistance-as-oil-keeps-risk-appeti",
+      "published_at": "2026-03-26T11:37:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/nasdaq-100-trapped-below-resistance-as-oil-keeps-risk-appetite-in-check-200677335",
+      "headline": "Nasdaq 100 Trapped Below Resistance as Oil Keeps Risk Appetite in Check",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.36,
+      "severity": 0.54,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "investing-com|2026-03-26|nasdaq-100-trapped-below-resistance-as-oil-keeps-risk-appetite-in-check"
+    },
+    {
+      "id": "fortune-2026-03-26-current-price-of-ethereum-for-march-26-2026",
+      "published_at": "2026-03-26T13:08:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-ethereum-03-26-2026/",
+      "headline": "Current price of Ethereum for March 26, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.03,
+      "severity": 0.457,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "fortune|2026-03-26|current-price-of-ethereum-for-march-26-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-03-26-stock-market-today-dow-s-p-500-nasdaq-slide-as-wall-street-w",
+      "published_at": "2026-03-26T13:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-slide-as-wall-street-weighs-prospects-for-iran-truce-133318192.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq slide as Wall Street weighs prospects for Iran truce",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.623,
+      "severity": 0.606,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "yahoo-finance|2026-03-26|stock-market-today-dow-s-p-500-nasdaq-slide-as-wall-street-weighs-prospects-for"
+    },
+    {
+      "id": "cointelegraph-2026-03-26-bitcoin-shows-no-outright-stress-at-70-000-analysis-says",
+      "published_at": "2026-03-26T14:26:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-dips-3percent-analysis-70k-btc-price-not-obviously-bearish",
+      "headline": "Bitcoin Shows No 'Outright Stress' at $70,000, Analysis Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.172,
+      "severity": 0.493,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "cointelegraph|2026-03-26|bitcoin-shows-no-outright-stress-at-70-000-analysis-says"
+    },
+    {
+      "id": "cnbc-2026-03-26-trump-says-oil-and-stock-market-reaction-to-iran-conflict-no",
+      "published_at": "2026-03-26T15:05:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/26/trump-iran-war-oil-stocks.html",
+      "headline": "Trump says oil and stock market reaction to Iran conflict not as severe as he expected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.221,
+      "severity": 0.405,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "cnbc|2026-03-26|trump-says-oil-and-stock-market-reaction-to-iran-conflict-not-as-severe-as-he-ex"
+    },
+    {
+      "id": "cointelegraph-2026-03-26-coinbase-launches-crypto-mortgage-product-tied-to-fannie-mae",
+      "published_at": "2026-03-26T15:06:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-launches-token-backed-down-payments-for-fannie-mae-loans",
+      "headline": "Coinbase Launches Crypto Mortgage Product Tied to Fannie Mae",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COIN"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.091,
+      "severity": 0.473,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "cointelegraph|2026-03-26|coinbase-launches-crypto-mortgage-product-tied-to-fannie-mae"
+    },
+    {
+      "id": "fortune-2026-03-26-new-york-is-home-to-154-billionaires-together-they-re-worth-",
+      "published_at": "2026-03-26T15:30:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/26/new-york-home-to-154-billionaires-worth-975-billion-some-making-2-million-an-hour/",
+      "headline": "New York is home to 154 billionaires. Together they're worth $975.7 billion—and some of them are even making $2 million an hour",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.039,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "fortune|2026-03-26|new-york-is-home-to-154-billionaires-together-they-re-worth-975-7-billion-and-so"
+    },
+    {
+      "id": "yahoo-finance-2026-03-26-when-will-mortgage-rates-go-down-it-will-take-a-middle-east-",
+      "published_at": "2026-03-26T17:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/when-will-mortgage-rates-go-down-march-26-2026-190610931.html",
+      "headline": "When will mortgage rates go down? It will take a Middle East resolution.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.008,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "yahoo-finance|2026-03-26|when-will-mortgage-rates-go-down-it-will-take-a-middle-east-resolution"
+    },
+    {
+      "id": "yahoo-finance-2026-03-26-treasury-safety-or-higher-yield-from-corporate-bonds-vgsh-vs",
+      "published_at": "2026-03-26T17:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/treasury-safety-higher-yield-corporate-172347809.html",
+      "headline": "Treasury Safety or Higher Yield From Corporate Bonds? VGSH vs. VCSH",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.021,
+      "severity": 0.555,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "yahoo-finance|2026-03-26|treasury-safety-or-higher-yield-from-corporate-bonds-vgsh-vs-vcsh"
+    },
+    {
+      "id": "yahoo-finance-2026-03-26-gold-ira-fees-explained-what-you-ll-actually-pay",
+      "published_at": "2026-03-26T19:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-ira-fees-192928034.html",
+      "headline": "Gold IRA fees explained: What you'll actually pay",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.183,
+      "severity": 0.496,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "yahoo-finance|2026-03-26|gold-ira-fees-explained-what-you-ll-actually-pay"
+    },
+    {
+      "id": "globe-and-mail-2026-03-26-readers-share-their-thoughts-about-canada-reaching-nato-s-mi",
+      "published_at": "2026-03-26T21:36:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-canada-nato-military-spending-reader-comments/",
+      "headline": "Readers share their thoughts about Canada reaching NATO's military spending targets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.065,
+      "severity": 0.366,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:21:42Z",
+      "dedup_key": "globe-and-mail|2026-03-26|readers-share-their-thoughts-about-canada-reaching-nato-s-military-spending-targ"
+    }
+  ]
+}

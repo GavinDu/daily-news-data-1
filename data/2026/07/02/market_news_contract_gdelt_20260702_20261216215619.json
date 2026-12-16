@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:56:19Z",
+    "collection_window_start": "2026-07-02T00:00:00Z",
+    "collection_window_end": "2026-07-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 95 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-07-02-next-israeli-gov-t-main-issue-will-be-controlling-defense-bu",
+      "published_at": "2026-07-02T00:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/next-israeli-govt-main-issue-003924181.html",
+      "headline": "Next Israeli gov't main issue will be controlling defense budget, Bank Hapoalim CEO told conference",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.108,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "yahoo-finance|2026-07-02|next-israeli-gov-t-main-issue-will-be-controlling-defense-budget-bank-hapoalim-c"
+    },
+    {
+      "id": "mint-2026-07-02-read-between-the-lines-india-s-external-debt-isn-t-as-comfor",
+      "published_at": "2026-07-02T02:01:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/india-external-debt-rbi-foreign-exchange-reserves-forex-residual-maturity-rupee-11782912883595.html",
+      "headline": "Read between the lines: India's external debt isn't as comfort-assuring as it may seem at first glance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.27,
+      "severity": 0.417,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "mint|2026-07-02|read-between-the-lines-india-s-external-debt-isn-t-as-comfort-assuring-as-it-may"
+    },
+    {
+      "id": "mint-2026-07-02-the-world-s-top-economists-are-sounding-the-alarm-on-ai",
+      "published_at": "2026-07-02T02:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/the-world-s-top-economists-are-sounding-the-alarm-on-ai-11782959282640.html",
+      "headline": "The world's top economists are sounding the alarm on AI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "mint|2026-07-02|the-world-s-top-economists-are-sounding-the-alarm-on-ai"
+    },
+    {
+      "id": "motley-fool-2026-07-02-how-dutch-bros-stock-gained-23-8-last-month",
+      "published_at": "2026-07-02T03:34:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/01/how-dutch-bros-stock-gained-238-last-month/?source=iedfolrf0000001",
+      "headline": "How Dutch Bros Stock Gained 23.8% Last Month",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.268,
+      "severity": 0.417,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "motley-fool|2026-07-02|how-dutch-bros-stock-gained-23-8-last-month"
+    },
+    {
+      "id": "motley-fool-2026-07-02-the-stock-market-is-on-the-verge-of-doing-something-for-the-",
+      "published_at": "2026-07-02T05:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/02/the-stock-market-is-on-the-verge-of-doing-somethin/?source=iedfolrf0000001",
+      "headline": "The Stock Market Is on the Verge of Doing Something for the First Time in 155 Years, and History Is Crystal Clear on What It Could Mean for Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.052,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "motley-fool|2026-07-02|the-stock-market-is-on-the-verge-of-doing-something-for-the-first-time-in-155-ye"
+    },
+    {
+      "id": "hindu-businessline-2026-07-02-sri-lanka-upgraded-to-upper-middle-income-economy-by-world-b",
+      "published_at": "2026-07-02T05:22:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/sri-lanka-upgraded-to-upper-middle-income-economy-by-world-bank/article71173114.ece",
+      "headline": "Sri Lanka upgraded to upper-middle income economy by World Bank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.126,
+      "severity": 0.582,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "hindu-businessline|2026-07-02|sri-lanka-upgraded-to-upper-middle-income-economy-by-world-bank"
+    },
+    {
+      "id": "fortune-2026-07-02-current-refi-mortgage-rates-report-for-july-2-2026",
+      "published_at": "2026-07-02T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-07-02-2026/",
+      "headline": "Current refi mortgage rates report for July 2, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.024,
+      "severity": 0.356,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "fortune|2026-07-02|current-refi-mortgage-rates-report-for-july-2-2026"
+    },
+    {
+      "id": "motley-fool-2026-07-02-want-a-lifetime-of-passive-income-buy-realty-income-stock-in",
+      "published_at": "2026-07-02T07:20:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/02/want-a-lifetime-of-passive-income-buy-realty-incom/",
+      "headline": "Want a Lifetime of Passive Income? Buy Realty Income Stock in July and Never Sell.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.026,
+      "severity": 0.356,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "motley-fool|2026-07-02|want-a-lifetime-of-passive-income-buy-realty-income-stock-in-july-and-never-sell"
+    },
+    {
+      "id": "business-insider-2026-07-02-4-tech-stocks-that-can-weather-an-upheaval-in-the-ai-trade",
+      "published_at": "2026-07-02T09:15:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stocks-to-buy-ai-trade-hyperscaler-spending-pullback-amzn-dlr-2026-7",
+      "headline": "4 Tech Stocks That Can Weather an Upheaval in the AI Trade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.033,
+      "severity": 0.358,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "business-insider|2026-07-02|4-tech-stocks-that-can-weather-an-upheaval-in-the-ai-trade"
+    },
+    {
+      "id": "business-insider-2026-07-02-a-financially-independent-millennial-says-it-s-never-been-ea",
+      "published_at": "2026-07-02T09:35:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/financial-independence-fire-millennial-investing-multiple-income-streams-side-hustles-2026-7",
+      "headline": "A Financially Independent Millennial Says It's Never Been Easier to Hit FIRE",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.168,
+      "severity": 0.392,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "business-insider|2026-07-02|a-financially-independent-millennial-says-it-s-never-been-easier-to-hit-fire"
+    },
+    {
+      "id": "yahoo-finance-2026-07-02-us-posts-weaker-than-expected-job-growth-in-june",
+      "published_at": "2026-07-02T13:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/us-posts-weaker-expected-job-132709705.html",
+      "headline": "US posts weaker-than-expected job growth in June",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.179,
+      "severity": 0.395,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "yahoo-finance|2026-07-02|us-posts-weaker-than-expected-job-growth-in-june"
+    },
+    {
+      "id": "forbes-2026-07-02-trump-s-crypto-holdings-show-a-simple-tax-deferral-strategy",
+      "published_at": "2026-07-02T14:22:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/shehanchandrasekera/2026/07/02/trumps-crypto-holdings-show-a-simple-tax-deferral-strategy/",
+      "headline": "Trump's Crypto Holdings Show A Simple Tax Deferral Strategy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.078,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "forbes|2026-07-02|trump-s-crypto-holdings-show-a-simple-tax-deferral-strategy"
+    },
+    {
+      "id": "yahoo-finance-2026-07-02-could-this-unstoppable-vanguard-etf-make-you-a-millionaire-h",
+      "published_at": "2026-07-02T15:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/could-unstoppable-vanguard-etf-millionaire-153000236.html",
+      "headline": "Could This Unstoppable Vanguard ETF Make You a Millionaire? Here's What History Says.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.023,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "yahoo-finance|2026-07-02|could-this-unstoppable-vanguard-etf-make-you-a-millionaire-here-s-what-history-s"
+    },
+    {
+      "id": "yahoo-finance-2026-07-02-stocks-soaring-gas-falling-inside-the-july-4th-economy-every",
+      "published_at": "2026-07-02T19:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/stocks-soaring-gas-falling-inside-192432399.html",
+      "headline": "Stocks Soaring, Gas Falling: Inside the July 4th Economy Everyone's Arguing About",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.01,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "yahoo-finance|2026-07-02|stocks-soaring-gas-falling-inside-the-july-4th-economy-everyone-s-arguing-about"
+    },
+    {
+      "id": "abc-australia-2026-07-02-markets-live-asx-set-to-rise-dow-hits-record-as-us-jobs-data",
+      "published_at": "2026-07-02T21:28:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-03/asx-markets-business-news-live-updates/106872202",
+      "headline": "Markets live: ASX set to rise, Dow hits record as US jobs data dims prospect of rate hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.458,
+      "severity": 0.464,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:56:19Z",
+      "dedup_key": "abc-australia|2026-07-02|markets-live-asx-set-to-rise-dow-hits-record-as-us-jobs-data-dims-prospect-of-ra"
+    }
+  ]
+}

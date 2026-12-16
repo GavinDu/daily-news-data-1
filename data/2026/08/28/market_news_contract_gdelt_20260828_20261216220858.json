@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:08:58Z",
+    "collection_window_start": "2026-08-28T00:00:00Z",
+    "collection_window_end": "2026-08-28T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 103 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-08-28-can-foreign-markets-continue-to-beat-s-p-500-a-weak-dollar-w",
+      "published_at": "2026-08-28T11:51:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/28/markets-us-dollar-stocks.html",
+      "headline": "Can foreign markets continue to beat S&P 500? A weak dollar will help",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.014,
+      "severity": 0.453,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "cnbc|2026-08-28|can-foreign-markets-continue-to-beat-s-p-500-a-weak-dollar-will-help"
+    },
+    {
+      "id": "yahoo-finance-2026-08-28-what-are-today-s-cd-interest-rates",
+      "published_at": "2026-08-28T13:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/todays-cd-interest-rates-131045555.html",
+      "headline": "What are today's CD interest rates?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.133,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "yahoo-finance|2026-08-28|what-are-today-s-cd-interest-rates"
+    },
+    {
+      "id": "mint-2026-08-28-pulse-of-the-street-foreign-buying-fails-to-break-august-sta",
+      "published_at": "2026-08-28T13:44:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/indian-stock-market-sensex-nifty-today-11787920505576.html",
+      "headline": "Pulse of the Street: Foreign buying fails to break August stalemate in Indian equities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.04,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "mint|2026-08-28|pulse-of-the-street-foreign-buying-fails-to-break-august-stalemate-in-indian-equ"
+    },
+    {
+      "id": "morningstar-2026-08-28-european-midday-briefing-stocks-recover-jackson-hole-symposi",
+      "published_at": "2026-08-28T14:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202608282482/european-midday-briefing-stocks-recover-jackson-hole-symposium-in-focus",
+      "headline": "European Midday Briefing: Stocks Recover; Jackson Hole Symposium in Focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.074,
+      "severity": 0.368,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "morningstar|2026-08-28|european-midday-briefing-stocks-recover-jackson-hole-symposium-in-focus"
+    },
+    {
+      "id": "morningstar-2026-08-28-global-bond-yields-rise-ahead-of-fed-s-warsh-speech-10-year-",
+      "published_at": "2026-08-28T14:28:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202608282628/global-bond-yields-rise-ahead-of-feds-warsh-speech-10-year-bund-yield-hits-15-year-high",
+      "headline": "Global Bond Yields Rise Ahead of Fed's Warsh Speech; 10-Year Bund Yield Hits 15-Year High",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.154,
+      "severity": 0.589,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "morningstar|2026-08-28|global-bond-yields-rise-ahead-of-fed-s-warsh-speech-10-year-bund-yield-hits-15-y"
+    },
+    {
+      "id": "globe-and-mail-2026-08-28-warsh-is-giving-the-market-what-it-wants-what-the-street-is-",
+      "published_at": "2026-08-28T15:11:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-warsh-is-giving-the-market-what-it-wants-what-the-street-is-saying/",
+      "headline": "'Warsh is giving the market what it wants': What the Street is saying about the Fed chair's Jackson Hole speech",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.026,
+      "severity": 0.556,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "globe-and-mail|2026-08-28|warsh-is-giving-the-market-what-it-wants-what-the-street-is-saying-about-the-fed"
+    },
+    {
+      "id": "yahoo-finance-2026-08-28-fed-will-have-work-to-do-if-inflation-doesn-t-fade-warsh-say",
+      "published_at": "2026-08-28T16:08:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-inflation-doesnt-fade-warsh-154446409.html",
+      "headline": "Fed will have \"work to do\" if inflation doesn't fade, Warsh says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.013,
+      "severity": 0.553,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "yahoo-finance|2026-08-28|fed-will-have-work-to-do-if-inflation-doesn-t-fade-warsh-says"
+    },
+    {
+      "id": "yahoo-finance-2026-08-28-frontline-ltd-q2-2026-earnings-call-summary",
+      "published_at": "2026-08-28T17:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/frontline-ltd-q2-2026-earnings-171324273.html",
+      "headline": "Frontline Ltd. Q2 2026 Earnings Call Summary",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.034,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "yahoo-finance|2026-08-28|frontline-ltd-q2-2026-earnings-call-summary"
+    },
+    {
+      "id": "yahoo-finance-2026-08-28-fed-has-work-to-do-if-price-rises-don-t-ease-for-americans-w",
+      "published_at": "2026-08-28T17:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-price-rises-dont-ease-151531125.html",
+      "headline": "Fed has 'work to do' if price rises don't ease for Americans, Warsh says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.09,
+      "severity": 0.573,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "yahoo-finance|2026-08-28|fed-has-work-to-do-if-price-rises-don-t-ease-for-americans-warsh-says"
+    },
+    {
+      "id": "hindu-businessline-2026-08-28-fed-s-kevin-warsh-warns-inflation-isn-t-slowing-vows-to-reac",
+      "published_at": "2026-08-28T17:53:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/fed-chair-kevin-warsh-says-inflation-isnt-slowing-vows-to-reach-2-target/article71402050.ece",
+      "headline": "Fed's Kevin Warsh warns inflation isn't slowing, vows to reach 2% target",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.005,
+      "severity": 0.551,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "hindu-businessline|2026-08-28|fed-s-kevin-warsh-warns-inflation-isn-t-slowing-vows-to-reach-2-target"
+    },
+    {
+      "id": "motley-fool-2026-08-28-a-hawkish-fed-speech-turns-a-green-morning-red",
+      "published_at": "2026-08-28T18:13:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/28/a-hawkish-fed-speech-turns-a-green-morning-red/?source=iedfolrf0000001",
+      "headline": "A Hawkish Fed Speech Turns a Green Morning Red",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.056,
+      "severity": 0.564,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "motley-fool|2026-08-28|a-hawkish-fed-speech-turns-a-green-morning-red"
+    },
+    {
+      "id": "motley-fool-2026-08-28-as-lumentum-stock-soars-a-company-insider-dumps-nearly-40-00",
+      "published_at": "2026-08-28T18:24:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/08/28/as-lumentum-stock-soars-a-company-insider-dumps-nearly-40-000-shares-worth-usd33-million/?source=iedfolrf0000001",
+      "headline": "As Lumentum Stock Soars, a Company Insider Dumps Nearly 40,000 Shares Worth $33 Million",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "motley-fool|2026-08-28|as-lumentum-stock-soars-a-company-insider-dumps-nearly-40-000-shares-worth-33-mi"
+    },
+    {
+      "id": "abc-australia-2026-08-28-cia-chief-s-confusing-moscow-trip-reminds-us-of-the-corners-",
+      "published_at": "2026-08-28T19:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-29/cia-moscow-russia-meeting-trump-iran-putin-ukraine-russia/107076194",
+      "headline": "CIA chief's confusing Moscow trip reminds us of the corners Trump and Putin are in",
+      "summary": "and to urge the Russians to cut a deal before their military and economic situation gets worse#2137|213||preceded by fresh US intelligence indicating that the Kremlin sees the United States as weakened by the Iran war",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.223,
+      "severity": 0.406,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "abc-australia|2026-08-28|cia-chief-s-confusing-moscow-trip-reminds-us-of-the-corners-trump-and-putin-are"
+    },
+    {
+      "id": "motley-fool-2026-08-28-coinbase-ceo-brian-armstrong-says-bitcoin-could-soar-as-high",
+      "published_at": "2026-08-28T19:10:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/28/coinbase-ceo-brian-armstrong-says-bitcoin-could-so/?source=iedfolrf0000001",
+      "headline": "Coinbase CEO Brian Armstrong Says Bitcoin Could Soar as High as $400,000 By 2030. Here's Why That's Going to Happen.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COIN",
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.26,
+      "severity": 0.515,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "motley-fool|2026-08-28|coinbase-ceo-brian-armstrong-says-bitcoin-could-soar-as-high-as-400-000-by-2030"
+    },
+    {
+      "id": "business-insider-2026-08-28-i-quit-my-job-in-canada-at-22-to-flip-houses-in-the-us-i-wou",
+      "published_at": "2026-08-28T19:17:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/canadian-quit-job-to-flip-houses-usa-regrets-2026-8",
+      "headline": "I Quit My Job in Canada at 22 to Flip Houses in the US. I Wouldn't Do It Again.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.026,
+      "severity": 0.356,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:08:58Z",
+      "dedup_key": "business-insider|2026-08-28|i-quit-my-job-in-canada-at-22-to-flip-houses-in-the-us-i-wouldn-t-do-it-again"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:10:06Z",
+    "collection_window_start": "2026-02-17T00:00:00Z",
+    "collection_window_end": "2026-02-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 130 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "benzinga-2026-02-17-bitcoin-flat-ethereum-xrp-gain-while-dogecoin-slides-analyst",
+      "published_at": "2026-02-17T01:55:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/26/02/50640336/bitcoin-flat-ethereum-xrp-gain-while-dogecoin-slides-analyst-explains-why-most-awful-period",
+      "headline": "Bitcoin Flat, Ethereum, XRP Gain, While Dogecoin Slides: Analyst Explains Why 'Most Awful' Periods Could Be Best Time To Accumulate Crypto - Grayscale Bitcoin Mini Trust (BTC) (ARCA:BTC)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.178,
+      "severity": 0.494,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "benzinga|2026-02-17|bitcoin-flat-ethereum-xrp-gain-while-dogecoin-slides-analyst-explains-why-most-a"
+    },
+    {
+      "id": "coindesk-2026-02-17-bitcoin-btc-price-forecast-dollar-bearish-positioning-hits-h",
+      "published_at": "2026-02-17T05:43:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/02/17/bofa-survey-shows-record-bearish-dollar-bets-here-s-what-it-means-for-bitcoin",
+      "headline": "Bitcoin (BTC) price forecast: Dollar bearish positioning hits highest since 2012.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.214,
+      "severity": 0.503,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "coindesk|2026-02-17|bitcoin-btc-price-forecast-dollar-bearish-positioning-hits-highest-since-2012"
+    },
+    {
+      "id": "benzinga-2026-02-17-nasdaq-down-50-points-records-weekly-loss-investor-sentiment",
+      "published_at": "2026-02-17T07:26:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/02/50641128/nasdaq-down-50-points-records-weekly-loss-investor-sentiment-declines-further-greed-index-in-fea",
+      "headline": "Nasdaq Down 50 Points, Records Weekly Loss: Investor Sentiment Declines Further, Greed Index In 'Fear' Zone - Fluor (NYSE:FLR)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "FLR",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.792,
+      "severity": 0.648,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "benzinga|2026-02-17|nasdaq-down-50-points-records-weekly-loss-investor-sentiment-declines-further-gr"
+    },
+    {
+      "id": "benzinga-2026-02-17-trump-says-inflation-is-way-down-after-it-cools-to-2-4-calls",
+      "published_at": "2026-02-17T07:31:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/02/50641153/trump-says-inflation-is-way-down-after-it-cools-to-2-4-calls-markets-way-up-despite-choppy-early-20",
+      "headline": "Trump Says Inflation Is 'Way Down' After It Cools To 2.4%—Calls Markets 'Way Up' Despite Choppy Early 2026 Action - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.015,
+      "severity": 0.454,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "benzinga|2026-02-17|trump-says-inflation-is-way-down-after-it-cools-to-2-4-calls-markets-way-up-desp"
+    },
+    {
+      "id": "cnbc-2026-02-17-u-s-treasury-yields-investors-look-ahead-to-more-delayed-dat",
+      "published_at": "2026-02-17T08:46:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/17/us-treasury-yields-investors-look-ahead-to-more-delayed-data.html",
+      "headline": "U.S. Treasury yields: investors look ahead to more delayed data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.035,
+      "severity": 0.559,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "cnbc|2026-02-17|u-s-treasury-yields-investors-look-ahead-to-more-delayed-data"
+    },
+    {
+      "id": "mint-2026-02-17-how-to-become-rich-in-a-stock-market-crash-robert-kiyosaki-e",
+      "published_at": "2026-02-17T08:50:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/cant-wait-for-giant-crash-robert-kiyosaki-sees-stock-market-collapse-as-an-opportunity-to-get-rich-heres-how-11771317871022.html",
+      "headline": "How to become rich in a stock market crash? Robert Kiyosaki explains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.394,
+      "severity": 0.449,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "mint|2026-02-17|how-to-become-rich-in-a-stock-market-crash-robert-kiyosaki-explains"
+    },
+    {
+      "id": "yahoo-finance-2026-02-17-treasuries-rise-as-stocks-jitters-and-rate-bets-fuel-rally",
+      "published_at": "2026-02-17T11:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/treasuries-rally-reopen-10-yield-054645521.html",
+      "headline": "Treasuries Rise as Stocks Jitters and Rate Bets Fuel Rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.585,
+      "severity": 0.496,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "yahoo-finance|2026-02-17|treasuries-rise-as-stocks-jitters-and-rate-bets-fuel-rally"
+    },
+    {
+      "id": "yahoo-finance-2026-02-17-should-you-buy-consolidated-edison-stock-before-feb-19",
+      "published_at": "2026-02-17T11:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/buy-consolidated-edison-stock-feb-113000985.html",
+      "headline": "Should You Buy Consolidated Edison Stock Before Feb. 19?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.128,
+      "severity": 0.382,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "yahoo-finance|2026-02-17|should-you-buy-consolidated-edison-stock-before-feb-19"
+    },
+    {
+      "id": "benzinga-2026-02-17-warner-bros-stock-climbs-tuesday-what-s-happening-warner-bro",
+      "published_at": "2026-02-17T15:21:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/02/50654520/warner-bros-stock-climbs-tuesday-whats-happening",
+      "headline": "Warner Bros Stock Climbs Tuesday: What's Happening? - Warner Bros. Discovery (NASDAQ:WBD)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "WBD",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.211,
+      "severity": 0.503,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "benzinga|2026-02-17|warner-bros-stock-climbs-tuesday-what-s-happening-warner-bros-discovery-nasdaq-w"
+    },
+    {
+      "id": "nikkei-2026-02-17-japan-s-debt-servicing-costs-seen-taking-up-30-of-budget-in-",
+      "published_at": "2026-02-17T15:26:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/bonds/japan-s-debt-servicing-costs-seen-taking-up-30-of-budget-in-3-years",
+      "headline": "Japan's debt-servicing costs seen taking up 30% of budget in 3 years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "nikkei|2026-02-17|japan-s-debt-servicing-costs-seen-taking-up-30-of-budget-in-3-years"
+    },
+    {
+      "id": "globe-and-mail-2026-02-17-canadian-dollar-hits-11-day-low-as-cooler-inflation-boosts-r",
+      "published_at": "2026-02-17T17:24:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-canadian-dollar-hits-11-day-low-as-cooler-inflation-boosts-rate-cut/",
+      "headline": "Canadian dollar hits 11-day low as cooler inflation boosts rate cut bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.332,
+      "severity": 0.433,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "globe-and-mail|2026-02-17|canadian-dollar-hits-11-day-low-as-cooler-inflation-boosts-rate-cut-bets"
+    },
+    {
+      "id": "yahoo-finance-2026-02-17-where-will-enterprise-products-partners-epd-stock-be-in-5-ye",
+      "published_at": "2026-02-17T17:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/where-enterprise-products-partners-epd-172500772.html",
+      "headline": "Where Will Enterprise Products Partners (EPD) Stock Be in 5 Years?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.011,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "yahoo-finance|2026-02-17|where-will-enterprise-products-partners-epd-stock-be-in-5-years"
+    },
+    {
+      "id": "yahoo-finance-2026-02-17-lri-investments-buys-16-million-of-vanguard-0-3-month-treasu",
+      "published_at": "2026-02-17T19:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/lri-investments-buys-16-million-192525227.html",
+      "headline": "LRI Investments Buys $16 Million of Vanguard 0-3 Month Treasury Bill ETF",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.055,
+      "severity": 0.564,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "yahoo-finance|2026-02-17|lri-investments-buys-16-million-of-vanguard-0-3-month-treasury-bill-etf"
+    },
+    {
+      "id": "cnbc-2026-02-17-high-yielding-plays-for-a-new-industrial-cycle-according-to-",
+      "published_at": "2026-02-17T20:58:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/17/high-yielding-plays-for-a-new-industrial-cycle-according-to-bank-of-america.html",
+      "headline": "High yielding plays for a new industrial cycle, according to Bank of America",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.011,
+      "severity": 0.453,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "cnbc|2026-02-17|high-yielding-plays-for-a-new-industrial-cycle-according-to-bank-of-america"
+    },
+    {
+      "id": "globe-and-mail-2026-02-17-russian-cucumbers-become-symbol-of-rising-wartime-prices",
+      "published_at": "2026-02-17T21:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-russia-cucumbers-ukraine-war-inflation/",
+      "headline": "Russian cucumbers become symbol of rising wartime prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.065,
+      "severity": 0.366,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:10:06Z",
+      "dedup_key": "globe-and-mail|2026-02-17|russian-cucumbers-become-symbol-of-rising-wartime-prices"
+    }
+  ]
+}

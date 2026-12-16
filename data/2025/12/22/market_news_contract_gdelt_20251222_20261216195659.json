@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:56:59Z",
+    "collection_window_start": "2025-12-22T00:00:00Z",
+    "collection_window_end": "2025-12-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "barron-s": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 98 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2025-12-22-china-keeps-benchmark-lending-rates-steady-for-a-seventh-str",
+      "published_at": "2025-12-22T01:10:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/22/china-lpr-1-year-5-year-property-market-weak-economic-data-.html",
+      "headline": "China keeps benchmark lending rates steady for a seventh straight month",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.115,
+      "severity": 0.379,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "cnbc|2025-12-22|china-keeps-benchmark-lending-rates-steady-for-a-seventh-straight-month"
+    },
+    {
+      "id": "yahoo-finance-2025-12-22-lamb-weston-lw-reassessing-valuation-after-earnings-beat-wea",
+      "published_at": "2025-12-22T01:11:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/lamb-weston-lw-reassessing-valuation-011112329.html",
+      "headline": "Lamb Weston (LW): Reassessing Valuation After Earnings Beat, Weak Guidance and Margin Pressures",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.162,
+      "severity": 0.39,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "yahoo-finance|2025-12-22|lamb-weston-lw-reassessing-valuation-after-earnings-beat-weak-guidance-and-margi"
+    },
+    {
+      "id": "mint-2025-12-22-tariff-tensions-will-follow-investors-into-the-new-year-here",
+      "published_at": "2025-12-22T06:31:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/tariff-tensions-will-follow-investors-into-the-new-year-here-s-why-11766384813430.html",
+      "headline": "Tariff tensions will follow investors into the new year. Here's why.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.123,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "mint|2025-12-22|tariff-tensions-will-follow-investors-into-the-new-year-here-s-why"
+    },
+    {
+      "id": "barron-s-2025-12-22-treasury-yields-rise-reversing-last-week-s-fall-gdp-data-awa",
+      "published_at": "2025-12-22T08:52:00Z",
+      "source": "Barron's",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122225/card/treasury-yields-rise-reversing-last-week-s-fall-gdp-data-awaited--R9HWwBBG2Nu53sbbPO5l",
+      "headline": "Treasury Yields Rise, Reversing Last Week's Fall. GDP Data Awaited.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "barron-s|2025-12-22|treasury-yields-rise-reversing-last-week-s-fall-gdp-data-awaited"
+    },
+    {
+      "id": "barron-s-2025-12-22-markets-rising-as-tech-rally-rolls-on-stock-futures-pop",
+      "published_at": "2025-12-22T08:52:00Z",
+      "source": "Barron's",
+      "url": "https://www.barrons.com/livecoverage/stock-market-news-today-122225/card/markets-rising-as-year-end-rally-rolls-on-stock-futures-pop-gold-hits-record--8Tm8Xny7oZSXhyLAQ4Z6",
+      "headline": "Markets Rising as Tech Rally Rolls On. Stock Futures Pop.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.335,
+      "severity": 0.434,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "barron-s|2025-12-22|markets-rising-as-tech-rally-rolls-on-stock-futures-pop"
+    },
+    {
+      "id": "seeking-alpha-2025-12-22-wall-street-rises-at-the-start-of-the-holiday-shortened-trad",
+      "published_at": "2025-12-22T14:36:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4534021-wall-street-dow-sp500-nasdaq",
+      "headline": "Wall Street rises at the start of the holiday shortened trading week",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "seeking-alpha|2025-12-22|wall-street-rises-at-the-start-of-the-holiday-shortened-trading-week"
+    },
+    {
+      "id": "forbes-2025-12-22-nike-stock-drops-on-china-weakness-margin-pressure-and-outlo",
+      "published_at": "2025-12-22T14:42:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2025/12/22/why-is-nike-stock-falling/",
+      "headline": "Nike Stock Drops on China Weakness, Margin Pressure and Outlook",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "forbes|2025-12-22|nike-stock-drops-on-china-weakness-margin-pressure-and-outlook"
+    },
+    {
+      "id": "hindu-businessline-2025-12-22-overall-economic-activity-held-up-in-the-post-festival-month",
+      "published_at": "2025-12-22T15:12:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/overall-economic-activity-held-up-in-the-post-festival-month-of-november-rbi-bulletin/article70426778.ece",
+      "headline": "Overall economic activity held up in the post-festival month of November: RBI Bulletin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.092,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "hindu-businessline|2025-12-22|overall-economic-activity-held-up-in-the-post-festival-month-of-november-rbi-bul"
+    },
+    {
+      "id": "hindu-businessline-2025-12-22-retail-inflation-with-new-base-year-from-feb-new-iip-series-",
+      "published_at": "2025-12-22T15:20:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/retail-inflation-with-new-base-year-from-feb-new-iip-series-from-may/article70426570.ece",
+      "headline": "Retail inflation with new base year from Feb, new IIP series from May",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.019,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "hindu-businessline|2025-12-22|retail-inflation-with-new-base-year-from-feb-new-iip-series-from-may"
+    },
+    {
+      "id": "yahoo-finance-2025-12-22-real-estate-etf-poised-for-breakout-as-treasury-yields-drop-",
+      "published_at": "2025-12-22T15:59:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/real-estate-etf-poised-breakout-155939725.html",
+      "headline": "Real Estate ETF Poised For Breakout As Treasury Yields Drop And Cap Rates Compress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.161,
+      "severity": 0.59,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "yahoo-finance|2025-12-22|real-estate-etf-poised-for-breakout-as-treasury-yields-drop-and-cap-rates-compre"
+    },
+    {
+      "id": "benzinga-2025-12-22-price-over-earnings-overview-northern-oil-gas-northern-oil-g",
+      "published_at": "2025-12-22T17:00:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/insights/news/25/12/49542316/price-over-earnings-overview-northern-oil-gas",
+      "headline": "Price Over Earnings Overview: Northern Oil & Gas - Northern Oil & Gas (NYSE:NOG)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NOG"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.07,
+      "severity": 0.467,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "benzinga|2025-12-22|price-over-earnings-overview-northern-oil-gas-northern-oil-gas-nyse-nog"
+    },
+    {
+      "id": "benzinga-2025-12-22-12-information-technology-stocks-moving-in-monday-s-intraday",
+      "published_at": "2025-12-22T17:05:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/insights/movers/25/12/49542493/12-information-technology-stocks-moving-in-mondays-intraday-session",
+      "headline": "12 Information Technology Stocks Moving In Monday's Intraday Session - Applied Optoelectronics (NASDAQ:AAOI), Adeia (NASDAQ:ADEA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAOI",
+        "ADEA",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.063,
+      "severity": 0.466,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "benzinga|2025-12-22|12-information-technology-stocks-moving-in-monday-s-intraday-session-applied-opt"
+    },
+    {
+      "id": "benzinga-2025-12-22-12-consumer-discretionary-stocks-moving-in-monday-s-intraday",
+      "published_at": "2025-12-22T17:05:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/insights/movers/25/12/49542508/12-consumer-discretionary-stocks-moving-in-mondays-intraday-session",
+      "headline": "12 Consumer Discretionary Stocks Moving In Monday's Intraday Session - Amesite (NASDAQ:AMST), Autozi Internet Tech (NASDAQ:AZI)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMST",
+        "AZI",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.046,
+      "severity": 0.461,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "benzinga|2025-12-22|12-consumer-discretionary-stocks-moving-in-monday-s-intraday-session-amesite-nas"
+    },
+    {
+      "id": "yahoo-finance-2025-12-22-are-banks-and-post-offices-open-christmas-eve-and-christmas-",
+      "published_at": "2025-12-22T20:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/banks-post-offices-open-christmas-203159081.html",
+      "headline": "Are banks and post offices open Christmas Eve and Christmas Day?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "yahoo-finance|2025-12-22|are-banks-and-post-offices-open-christmas-eve-and-christmas-day"
+    },
+    {
+      "id": "yahoo-finance-2025-12-22-21-democratic-led-states-sue-white-house-over-consumer-prote",
+      "published_at": "2025-12-22T21:38:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/21-democratic-led-states-sue-213855799.html",
+      "headline": "21 Democratic-led states sue White House over consumer protection bureau funding",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.068,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:56:59Z",
+      "dedup_key": "yahoo-finance|2025-12-22|21-democratic-led-states-sue-white-house-over-consumer-protection-bureau-funding"
+    }
+  ]
+}

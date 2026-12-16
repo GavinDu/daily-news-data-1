@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:18:54Z",
+    "collection_window_start": "2026-10-01T00:00:00Z",
+    "collection_window_end": "2026-10-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 51 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-10-01-applied-materials-vs-taiwan-semiconductor-manufacturing-whic",
+      "published_at": "2026-10-01T01:14:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/09/30/applied-materials-vs-taiwan-semiconductor-manufacturing-which-tech-stock-is-a-better-buy-in-2026/",
+      "headline": "Applied Materials vs. Taiwan Semiconductor Manufacturing: Which Tech Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "motley-fool|2026-10-01|applied-materials-vs-taiwan-semiconductor-manufacturing-which-tech-stock-is-a-be"
+    },
+    {
+      "id": "motley-fool-2026-10-01-xometry-ceo-sells-1-500-shares-amid-a-67-one-year-return",
+      "published_at": "2026-10-01T01:42:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/09/30/xometry-ceo-sells-1-500-shares-amid-a-67-one-year-return/",
+      "headline": "Xometry CEO Sells 1,500 Shares Amid a 67% One-Year Return",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.059,
+      "severity": 0.365,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "motley-fool|2026-10-01|xometry-ceo-sells-1-500-shares-amid-a-67-one-year-return"
+    },
+    {
+      "id": "seeking-alpha-2026-10-01-biggest-stock-movers-thursday-goog-ingn-and-more",
+      "published_at": "2026-10-01T09:37:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4648880-biggest-stock-movers-thursday-goog-ingn-and-more",
+      "headline": "Biggest stock movers Thursday: GOOG, INGN, and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.185,
+      "severity": 0.396,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "seeking-alpha|2026-10-01|biggest-stock-movers-thursday-goog-ingn-and-more"
+    },
+    {
+      "id": "fortune-2026-10-01-adp-jobs-report-adds-90-000-as-hbi-warns-of-construction-ski",
+      "published_at": "2026-10-01T10:40:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/01/adp-jobs-report-construction-manufacturing-hiring-spree-skilled-wor/",
+      "headline": "ADP jobs report adds 90,000 as HBI warns of construction skill shortage",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.023,
+      "severity": 0.556,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "fortune|2026-10-01|adp-jobs-report-adds-90-000-as-hbi-warns-of-construction-skill-shortage"
+    },
+    {
+      "id": "cnbc-2026-10-01-mu-barely-budged-on-earnings-wall-street-thinks-gains-will-c",
+      "published_at": "2026-10-01T10:53:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/01/mu-barely-budged-on-earnings-wall-street-thinks-gains-will-come.html",
+      "headline": "MU barely budged on earnings. Wall Street thinks gains will come",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.123,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "cnbc|2026-10-01|mu-barely-budged-on-earnings-wall-street-thinks-gains-will-come"
+    },
+    {
+      "id": "dw-2026-10-01-trump-s-fuel-economy-rollbacks-make-cars-more-oil-dependent",
+      "published_at": "2026-10-01T11:05:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/weakened-us-fuel-efficiency-rules-and-promises-of-cheaper-cars-could-see-drivers-pay-higher-running-costs-while-also-increasing-carbon-emissions/a-79496554",
+      "headline": "Trump's fuel economy rollbacks make cars more oil dependent",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "dw|2026-10-01|trump-s-fuel-economy-rollbacks-make-cars-more-oil-dependent"
+    },
+    {
+      "id": "cnbc-2026-10-01-japan-yen-valuation-is-a-problem-intervention-efforts-disapp",
+      "published_at": "2026-10-01T11:13:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/01/japan-yen-dollar-trump-intervention.html",
+      "headline": "Japan: Yen valuation is a problem, intervention efforts disappoint",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.154,
+      "severity": 0.388,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "cnbc|2026-10-01|japan-yen-valuation-is-a-problem-intervention-efforts-disappoint"
+    },
+    {
+      "id": "cnbc-2026-10-01-this-luxury-homebuilder-s-stock-is-too-cheap-morgan-stanley-",
+      "published_at": "2026-10-01T11:24:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/01/this-luxury-homebuilders-stock-is-too-cheap-morgan-stanley-says.html",
+      "headline": "This luxury homebuilder's stock is too cheap, Morgan Stanley says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.098,
+      "severity": 0.474,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "cnbc|2026-10-01|this-luxury-homebuilder-s-stock-is-too-cheap-morgan-stanley-says"
+    },
+    {
+      "id": "business-insider-2026-10-01-bond-yields-are-surging-but-stock-investors-aren-t-panicked-",
+      "published_at": "2026-10-01T15:41:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/bond-yields-spike-why-stocks-are-at-record-highs-2026-10",
+      "headline": "Bond Yields Are Surging, but Stock Investors Aren't Panicked. Here's Why.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.005,
+      "severity": 0.351,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "business-insider|2026-10-01|bond-yields-are-surging-but-stock-investors-aren-t-panicked-here-s-why"
+    },
+    {
+      "id": "business-insider-2026-10-01-oil-prices-spike-as-china-gives-the-energy-market-another-re",
+      "published_at": "2026-10-01T16:02:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/china-oil-prices-gas-diesel-jet-fuel-global-energy-markets-2026-10",
+      "headline": "Oil Prices Spike As China  Gives the Energy Market Another Reason to Stress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.133,
+      "severity": 0.483,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "business-insider|2026-10-01|oil-prices-spike-as-china-gives-the-energy-market-another-reason-to-stress"
+    },
+    {
+      "id": "morningstar-2026-10-01-cnh-this-stock-is-outperforming-the-market-yet-still-looks-3",
+      "published_at": "2026-10-01T17:14:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/this-stock-is-outperforming-market-yet-still-looks-39-undervalued",
+      "headline": "CNH: This Stock Is Outperforming the Market yet Still Looks 39% Undervalued",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.087,
+      "severity": 0.372,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "morningstar|2026-10-01|cnh-this-stock-is-outperforming-the-market-yet-still-looks-39-undervalued"
+    },
+    {
+      "id": "seeking-alpha-2026-10-01-u-s-30-year-treasury-yield-surge-looks-tactically-exhausted-",
+      "published_at": "2026-10-01T17:26:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4649291-u-s-30-year-treasury-yield-surge-looks-tactically-exhausted-btig-says",
+      "headline": "U.S. 30-year Treasury yield surge looks tactically exhausted, BTIG says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.467,
+      "severity": 0.667,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "seeking-alpha|2026-10-01|u-s-30-year-treasury-yield-surge-looks-tactically-exhausted-btig-says"
+    },
+    {
+      "id": "arab-news-2026-10-01-arab-news-us-sanctions-iran-s-largest-automakers-major-rail-",
+      "published_at": "2026-10-01T17:29:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/us-sanctions-irans-largest-automakers-major-rail-companies-treasury-3004141",
+      "headline": "Arab News | US sanctions Iran's largest automakers, major rail companies: Treasury",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.305,
+      "severity": 0.626,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "arab-news|2026-10-01|arab-news-us-sanctions-iran-s-largest-automakers-major-rail-companies-treasury"
+    },
+    {
+      "id": "morningstar-2026-10-01-dow-jones-top-markets-headlines-at-5-pm-et-u-s-stocks-rise-a",
+      "published_at": "2026-10-01T21:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610019430/dow-jones-top-markets-headlines-at-5-pm-et-us-stocks-rise-after-bond-market-flips-in-choppy-trading-mortgage",
+      "headline": "Dow Jones Top Markets Headlines at 5 PM ET: U.S. Stocks Rise After Bond Market Flips In Choppy Trading | Mortgage ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.142,
+      "severity": 0.485,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "morningstar|2026-10-01|dow-jones-top-markets-headlines-at-5-pm-et-u-s-stocks-rise-after-bond-market-fli"
+    },
+    {
+      "id": "morningstar-2026-10-01-the-hidden-silver-lining-of-high-interest-rates-safer-cheape",
+      "published_at": "2026-10-01T21:27:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261001393/the-hidden-silver-lining-of-high-interest-rates-safer-cheaper-retirement-income",
+      "headline": "The hidden silver lining of high interest rates: Safer, cheaper retirement income",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:18:54Z",
+      "dedup_key": "morningstar|2026-10-01|the-hidden-silver-lining-of-high-interest-rates-safer-cheaper-retirement-income"
+    }
+  ]
+}

@@ -1,0 +1,307 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:38:54Z",
+    "collection_window_start": "2026-04-17T00:00:00Z",
+    "collection_window_end": "2026-04-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 205 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-04-17-crude-oil-futures-fall-as-trump-hints-at-possible-end-to-war",
+      "published_at": "2026-04-17T04:01:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/crude-oil-futures-fall-as-trump-hints-at-possible-end-to-war-with-iran/article70872237.ece",
+      "headline": "Crude oil futures fall as Trump hints at possible end to war with Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.258,
+      "severity": 0.514,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "hindu-businessline|2026-04-17|crude-oil-futures-fall-as-trump-hints-at-possible-end-to-war-with-iran"
+    },
+    {
+      "id": "hindu-businessline-2026-04-17-gold-holds-steady-eyes-fourth-weekly-gain-on-us-iran-peace-d",
+      "published_at": "2026-04-17T05:06:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-holds-steady-eyes-fourth-weekly-gain-on-us-iran-peace-deal-hopes/article70872364.ece",
+      "headline": "Gold holds steady, eyes fourth weekly gain on US-Iran peace deal hopes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.512,
+      "severity": 0.578,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "hindu-businessline|2026-04-17|gold-holds-steady-eyes-fourth-weekly-gain-on-us-iran-peace-deal-hopes"
+    },
+    {
+      "id": "globe-and-mail-2026-04-17-helping-clients-see-through-noisy-markets",
+      "published_at": "2026-04-17T05:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-helping-clients-see-through-noisy-markets/",
+      "headline": "Helping clients see through noisy markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "globe-and-mail|2026-04-17|helping-clients-see-through-noisy-markets"
+    },
+    {
+      "id": "fortune-2026-04-17-current-refi-mortgage-rates-report-for-april-17-2026",
+      "published_at": "2026-04-17T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-04-17-2026/",
+      "headline": "Current refi mortgage rates report for April 17, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "fortune|2026-04-17|current-refi-mortgage-rates-report-for-april-17-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-04-17-iiin-q1-deep-dive-weather-disruptions-tariff-pressures-and-m",
+      "published_at": "2026-04-17T07:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/iiin-q1-deep-dive-weather-072007570.html",
+      "headline": "IIIN Q1 Deep Dive: Weather Disruptions, Tariff Pressures, and Margin Recovery Plans",
+      "summary": "reduced spreads between selling prices and raw material costs",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.136,
+      "severity": 0.384,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "yahoo-finance|2026-04-17|iiin-q1-deep-dive-weather-disruptions-tariff-pressures-and-margin-recovery-plans"
+    },
+    {
+      "id": "cnbc-2026-04-17-u-s-treasury-yields-steady-as-traders-eye-middle-east-de-esc",
+      "published_at": "2026-04-17T09:11:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/17/us-treasury-yields-steady-as-traders-eye-middle-east-de-escalation-.html",
+      "headline": "U.S. Treasury yields steady as traders eye Middle East de-escalation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.142,
+      "severity": 0.586,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "cnbc|2026-04-17|u-s-treasury-yields-steady-as-traders-eye-middle-east-de-escalation"
+    },
+    {
+      "id": "fortune-2026-04-17-current-price-of-ethereum-for-april-17-2026",
+      "published_at": "2026-04-17T12:45:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/price-of-ethereum-04-17-2026/",
+      "headline": "Current price of Ethereum for April 17, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.016,
+      "severity": 0.454,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "fortune|2026-04-17|current-price-of-ethereum-for-april-17-2026"
+    },
+    {
+      "id": "yahoo-finance-2026-04-17-regions-rf-q1-2026-earnings-call-transcript",
+      "published_at": "2026-04-17T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/regions-rf-q1-2026-earnings-153108770.html",
+      "headline": "Regions (RF) Q1 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.079,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "yahoo-finance|2026-04-17|regions-rf-q1-2026-earnings-call-transcript"
+    },
+    {
+      "id": "forbes-2026-04-17-inflation-facts-price-increases-by-president-from-1979-to-to",
+      "published_at": "2026-04-17T16:19:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/mikepatton/2026/04/17/inflation-facts-price-increases-by-president-from-1979-to-today/",
+      "headline": "Inflation Facts: Price Increases, By President, From 1979 To Today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "forbes|2026-04-17|inflation-facts-price-increases-by-president-from-1979-to-today"
+    },
+    {
+      "id": "forbes-2026-04-17-bitcoin-price-prediction-banks-push-btc-toward-189k",
+      "published_at": "2026-04-17T16:50:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/04/17/banks-are-coming-wall-street-bitcoin-rush-targets-189k/",
+      "headline": "Bitcoin Price Prediction: Banks Push BTC Toward $189K",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.093,
+      "severity": 0.473,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "forbes|2026-04-17|bitcoin-price-prediction-banks-push-btc-toward-189k"
+    },
+    {
+      "id": "yahoo-finance-2026-04-17-ripple-xrp-leads-weekly-crypto-gains-as-altcoins-outperform-",
+      "published_at": "2026-04-17T17:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/ripple-xrp-leads-weekly-crypto-171401862.html",
+      "headline": "Ripple (XRP) Leads Weekly Crypto Gains as Altcoins Outperform Bitcoin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.017,
+      "severity": 0.454,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "yahoo-finance|2026-04-17|ripple-xrp-leads-weekly-crypto-gains-as-altcoins-outperform-bitcoin"
+    },
+    {
+      "id": "motley-fool-2026-04-17-the-strait-of-hormuz-is-back-open-is-the-good-news-already-p",
+      "published_at": "2026-04-17T18:19:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/17/the-strait-of-hormuz-is-back-open-is-the-good-news/",
+      "headline": "The Strait of Hormuz Is Back Open. Is the Good News Already Priced in?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.033,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "motley-fool|2026-04-17|the-strait-of-hormuz-is-back-open-is-the-good-news-already-priced-in"
+    },
+    {
+      "id": "cointelegraph-2026-04-17-payward-to-acquire-cftc-regulated-crypto-derivatives-platfor",
+      "published_at": "2026-04-17T18:27:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/kraken-parent-acquire-cftc-bitnomial",
+      "headline": "Payward To Acquire CFTC-Regulated Crypto Derivatives Platform Bitnomial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.077,
+      "severity": 0.569,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "cointelegraph|2026-04-17|payward-to-acquire-cftc-regulated-crypto-derivatives-platform-bitnomial"
+    },
+    {
+      "id": "motley-fool-2026-04-17-meet-the-glorious-gold-etf-crushing-the-s-p-500-the-nasdaq-1",
+      "published_at": "2026-04-17T20:55:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/17/meet-the-gold-etf-crushing-sp-500-nasdaq-dow-2026/?source=iedfolrf0000001",
+      "headline": "Meet the Glorious Gold ETF Crushing the S&P 500, the Nasdaq-100, and the Dow Jones in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ",
+        "DIA",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.079,
+      "severity": 0.47,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "motley-fool|2026-04-17|meet-the-glorious-gold-etf-crushing-the-s-p-500-the-nasdaq-100-and-the-dow-jones"
+    },
+    {
+      "id": "motley-fool-2026-04-17-stock-market-today-april-17-oil-prices-drop-as-strait-of-hor",
+      "published_at": "2026-04-17T21:07:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/04/17/stock-market-today-april-17-oil-stocks-drop-after-strait-of-hormuz-reopens/?source=iedfolrf0000001",
+      "headline": "Stock Market Today, April 17: Oil Prices Drop As Strait of Hormuz Reopens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.302,
+      "severity": 0.525,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "motley-fool|2026-04-17|stock-market-today-april-17-oil-prices-drop-as-strait-of-hormuz-reopens"
+    }
+  ]
+}

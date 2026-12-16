@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:38:54Z",
+    "collection_window_start": "2026-04-20T00:00:00Z",
+    "collection_window_end": "2026-04-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 114 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-04-20-uae-asks-us-for-a-wartime-financial-lifeline",
+      "published_at": "2026-04-20T01:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/uae-asks-us-for-a-wartime-financial-lifeline-11776646735023.html",
+      "headline": "UAE asks US for a wartime financial lifeline",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.158,
+      "severity": 0.389,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "mint|2026-04-20|uae-asks-us-for-a-wartime-financial-lifeline"
+    },
+    {
+      "id": "mint-2026-04-20-how-gold-turned-609-billion-of-imports-into-a-1-9-trillion-s",
+      "published_at": "2026-04-20T07:22:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/money/personal-finance/gold-turned-609-billion-imports-1-9-trillion-stockpile-11776627193211.html",
+      "headline": "How gold turned $609 billion of imports into a $1.9 trillion stockpile?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.065,
+      "severity": 0.466,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "mint|2026-04-20|how-gold-turned-609-billion-of-imports-into-a-1-9-trillion-stockpile"
+    },
+    {
+      "id": "benzinga-2026-04-20-stock-market-today-wall-street-set-to-pull-back-as-us-iran-t",
+      "published_at": "2026-04-20T08:56:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/04/51906028/stock-market-today-wall-street-set-to-pull-back-as-us-iran-tensions-flare-again-tesla-intel-unit",
+      "headline": "Stock Market Today: Wall Street Set To Pull Back As US-Iran Tensions Flare Again — Tesla, Intel, UnitedHe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA",
+        "INTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.104,
+      "severity": 0.476,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "benzinga|2026-04-20|stock-market-today-wall-street-set-to-pull-back-as-us-iran-tensions-flare-again"
+    },
+    {
+      "id": "cnbc-2026-04-20-treasury-yields-rise-as-sentiment-sours-amid-fresh-u-s-iran-",
+      "published_at": "2026-04-20T09:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/20/treasury-yields-rise-as-sentiment-sours-amid-fresh-us-iran-tensions-.html",
+      "headline": "Treasury yields rise as sentiment sours amid fresh U.S.-Iran tensions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.099,
+      "severity": 0.575,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "cnbc|2026-04-20|treasury-yields-rise-as-sentiment-sours-amid-fresh-u-s-iran-tensions"
+    },
+    {
+      "id": "forbes-2026-04-20-montreal-vs-dallas-what-church-closures-mean-for-cities",
+      "published_at": "2026-04-20T11:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/karlmoore/2026/04/20/montreal-vs-dallas-what-church-closures-mean-for-cities/",
+      "headline": "Montreal Vs. Dallas: What Church Closures Mean For Cities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.088,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "forbes|2026-04-20|montreal-vs-dallas-what-church-closures-mean-for-cities"
+    },
+    {
+      "id": "globe-and-mail-2026-04-20-barlow-s-research-roundup-these-stocks-are-biggest-winners-f",
+      "published_at": "2026-04-20T12:03:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-barlows-research-roundup-these-stocks-are-biggest-winners-from-oil/",
+      "headline": "Barlow's Research Roundup: These stocks are biggest winners from oil price volatility",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "globe-and-mail|2026-04-20|barlow-s-research-roundup-these-stocks-are-biggest-winners-from-oil-price-volati"
+    },
+    {
+      "id": "cointelegraph-2026-04-20-coinbase-expands-crypto-backed-usdc-loans-to-uk-users",
+      "published_at": "2026-04-20T12:06:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/coinbase-crypto-backed-usdc-loans-uk-morpho-fca-rules",
+      "headline": "Coinbase Expands Crypto-Backed USDC Loans to UK Users",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COIN"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.025,
+      "severity": 0.456,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "cointelegraph|2026-04-20|coinbase-expands-crypto-backed-usdc-loans-to-uk-users"
+    },
+    {
+      "id": "forbes-2026-04-20-even-for-americans-in-a-war-energy-independence-has-its-limi",
+      "published_at": "2026-04-20T13:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/arielcohen/2026/04/20/even-for-americans-in-a-war-energy-independence-has-its-limits/",
+      "headline": "Even For Americans, In A War, Energy Independence Has Its Limits",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "forbes|2026-04-20|even-for-americans-in-a-war-energy-independence-has-its-limits"
+    },
+    {
+      "id": "yahoo-finance-2026-04-20-when-oil-prices-spike-where-does-the-money-go",
+      "published_at": "2026-04-20T13:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/sectors/energy/articles/oil-prices-spike-where-does-133208237.html",
+      "headline": "When oil prices spike, where does the money go?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.018,
+      "severity": 0.454,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "yahoo-finance|2026-04-20|when-oil-prices-spike-where-does-the-money-go"
+    },
+    {
+      "id": "yahoo-finance-2026-04-20-what-are-today-s-mortgage-interest-rates-april-20-2026",
+      "published_at": "2026-04-20T14:02:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/todays-mortgage-interest-rates-april-140255247.html",
+      "headline": "What are today's mortgage interest rates: April 20, 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "yahoo-finance|2026-04-20|what-are-today-s-mortgage-interest-rates-april-20-2026"
+    },
+    {
+      "id": "coindesk-2026-04-20-crypto-adoption-in-the-u-s-is-increasing-with-bitcoin-btc-st",
+      "published_at": "2026-04-20T15:12:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/04/20/u-s-crypto-adoption-is-rebounding-bitcoin-still-dominates-deutsche-bank-says",
+      "headline": "Crypto adoption in the U.S. is increasing with bitcoin (BTC) still dominating: Deutsche Bank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.095,
+      "severity": 0.474,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "coindesk|2026-04-20|crypto-adoption-in-the-u-s-is-increasing-with-bitcoin-btc-still-dominating-deuts"
+    },
+    {
+      "id": "yahoo-finance-2026-04-20-dynex-capital-q1-earnings-call-highlights",
+      "published_at": "2026-04-20T15:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dynex-capital-q1-earnings-call-152251156.html",
+      "headline": "Dynex Capital Q1 Earnings Call Highlights",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.053,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "yahoo-finance|2026-04-20|dynex-capital-q1-earnings-call-highlights"
+    },
+    {
+      "id": "coindesk-2026-04-20-bitcoin-btc-to-face-near-term-pressure-as-liquidity-tightens",
+      "published_at": "2026-04-20T16:07:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/04/20/bitcoin-faces-near-term-pressure-as-liquidity-tightens-hilbert-group-cio-says",
+      "headline": "Bitcoin (BTC) to face near-term pressure as liquidity tightens, according to Hilbert Group CIO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.045,
+      "severity": 0.461,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "coindesk|2026-04-20|bitcoin-btc-to-face-near-term-pressure-as-liquidity-tightens-according-to-hilber"
+    },
+    {
+      "id": "coindesk-2026-04-20-bitcoin-jumps-crashes-within-minutes-of-trump-moves-and-here",
+      "published_at": "2026-04-20T16:10:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/04/20/five-times-president-trump-made-a-statement-that-moved-bitcoin-and-why-it-might-happen-again-this-week",
+      "headline": "Bitcoin jumps, crashes within minutes of Trump moves, and here is why it might happen again this week",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.048,
+      "severity": 0.462,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "coindesk|2026-04-20|bitcoin-jumps-crashes-within-minutes-of-trump-moves-and-here-is-why-it-might-hap"
+    },
+    {
+      "id": "yahoo-finance-2026-04-20-warsh-commits-to-monetary-policy-independence-says-president",
+      "published_at": "2026-04-20T17:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/article/warsh-commits-to-monetary-policy-independence-says-president-expressing-views-on-rates-isnt-a-threat-172825788.html",
+      "headline": "Warsh commits to monetary policy independence, says president expressing views on rates isn't a threat",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.074,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:38:54Z",
+      "dedup_key": "yahoo-finance|2026-04-20|warsh-commits-to-monetary-policy-independence-says-president-expressing-views-on"
+    }
+  ]
+}

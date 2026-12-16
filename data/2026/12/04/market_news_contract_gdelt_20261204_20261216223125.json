@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:31:25Z",
+    "collection_window_start": "2026-12-04T00:00:00Z",
+    "collection_window_end": "2026-12-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "financial-post": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 119 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "financial-post-2026-12-04-riocan-real-estate-investment-trust-announces-offering-of-an",
+      "published_at": "2026-12-04T00:53:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/business-wire/riocan-real-estate-investment-trust-announces-offering-of-an-additional-150-million-of-series-aq-senior-unsecured-debentures/",
+      "headline": "RioCan Real Estate Investment Trust Announces Offering of an Additional $150 Million of Series AQ Senior Unsecured Debentures",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.011,
+      "severity": 0.353,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "financial-post|2026-12-04|riocan-real-estate-investment-trust-announces-offering-of-an-additional-150-mill"
+    },
+    {
+      "id": "morningstar-2026-12-04-asian-stocks-fall-as-investors-weigh-nvidia-testimony-crypto",
+      "published_at": "2026-12-04T03:17:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026120311101/asian-stocks-fall-as-investors-weigh-nvidia-testimony-crypto-slides",
+      "headline": "Asian Stocks Fall as Investors Weigh Nvidia Testimony, Crypto Slides",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.238,
+      "severity": 0.509,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "morningstar|2026-12-04|asian-stocks-fall-as-investors-weigh-nvidia-testimony-crypto-slides"
+    },
+    {
+      "id": "abc-australia-2026-12-04-developer-backs-out-of-launceston-convention-centre-project-",
+      "published_at": "2026-12-04T03:42:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-04/launceston-convention-centre-cancelled-errol-stewart/107461572",
+      "headline": "Developer backs out of Launceston convention centre project amid 'economic climate'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.019,
+      "severity": 0.355,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "abc-australia|2026-12-04|developer-backs-out-of-launceston-convention-centre-project-amid-economic-climat"
+    },
+    {
+      "id": "hindu-businessline-2026-12-04-rbi-delivers-a-decisive-50-bps-hike-anchoring-markets-with-g",
+      "published_at": "2026-12-04T07:22:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-delivers-a-decisive-50-bps-hike-anchoring-markets-with-growth-optimism/article71776238.ece",
+      "headline": "RBI delivers a decisive 50 bps hike, anchoring markets with growth optimism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.187,
+      "severity": 0.397,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "hindu-businessline|2026-12-04|rbi-delivers-a-decisive-50-bps-hike-anchoring-markets-with-growth-optimism"
+    },
+    {
+      "id": "hindu-businessline-2026-12-04-banks-lift-markets-after-rbi-s-surprise-50-bps-rate-hike-the",
+      "published_at": "2026-12-04T08:19:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/banks-lift-markets-after-rbis-surprise-50-bps-rate-hike/article71776317.ece",
+      "headline": "Banks lift markets after RBI's surprise 50 bps rate hike - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.014,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "hindu-businessline|2026-12-04|banks-lift-markets-after-rbi-s-surprise-50-bps-rate-hike-the-hindubusinessline"
+    },
+    {
+      "id": "motley-fool-2026-12-04-the-federal-reserve-looks-certain-to-hike-interest-rates-nex",
+      "published_at": "2026-12-04T09:27:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/04/the-federal-reserve-hike-interest-rates-next-week-means-stock-market-not-good-news/?source=iedfolrf0000001",
+      "headline": "The Federal Reserve Looks Certain to Hike Interest Rates Next Week, and Here's What It Means for the Stock Market (Hint: It's Not Good News)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.047,
+      "severity": 0.562,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "motley-fool|2026-12-04|the-federal-reserve-looks-certain-to-hike-interest-rates-next-week-and-here-s-wh"
+    },
+    {
+      "id": "cbc-2026-12-04-as-inflation-outpaces-income-assistance-manitobans-struggle-",
+      "published_at": "2026-12-04T10:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/eia-inflation-cost-of-living-9.7444044",
+      "headline": "As inflation outpaces income assistance, Manitobans struggle to afford food, shelter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "cbc|2026-12-04|as-inflation-outpaces-income-assistance-manitobans-struggle-to-afford-food-shelt"
+    },
+    {
+      "id": "motley-fool-2026-12-04-the-fed-could-hike-interest-rates-yet-again-in-december-here",
+      "published_at": "2026-12-04T11:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/04/the-fed-could-hike-interest-rates-yet-again-in-december-heres-what-that-means-for-bitcoin/?source=iedfolrf0000001",
+      "headline": "The Fed Could Hike Interest Rates Yet Again in December. Here's What That Means for Bitcoin.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.088,
+      "severity": 0.672,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "motley-fool|2026-12-04|the-fed-could-hike-interest-rates-yet-again-in-december-here-s-what-that-means-f"
+    },
+    {
+      "id": "morningstar-2026-12-04-making-year-end-financial-gifts-what-to-give-and-how-taxes-f",
+      "published_at": "2026-12-04T13:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/personal-finance/making-year-end-financial-gifts-what-give-how-taxes-factor",
+      "headline": "Making Year-End Financial Gifts? What to Give and How Taxes Factor In",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "morningstar|2026-12-04|making-year-end-financial-gifts-what-to-give-and-how-taxes-factor-in"
+    },
+    {
+      "id": "morningstar-2026-12-04-stock-futures-mostly-lower-as-tech-jitters-return-update",
+      "published_at": "2026-12-04T13:30:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612043365/stock-futures-mostly-lower-as-tech-jitters-return-update",
+      "headline": "Stock Futures Mostly Lower as Tech Jitters Return — Update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.086,
+      "severity": 0.371,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "morningstar|2026-12-04|stock-futures-mostly-lower-as-tech-jitters-return-update"
+    },
+    {
+      "id": "morningstar-2026-12-04-bond-yields-are-flashing-the-warning-that-preceded-the-2008-",
+      "published_at": "2026-12-04T13:31:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261204156/bond-yields-are-flashing-the-warning-that-preceded-the-2008-crash-and-japans-real-estate-bust-says-bank-of-america-strategist",
+      "headline": "Bond yields are flashing the warning that preceded the 2008 crash and Japan's real-estate bust, says Bank of America strategist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.579,
+      "severity": 0.595,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "morningstar|2026-12-04|bond-yields-are-flashing-the-warning-that-preceded-the-2008-crash-and-japan-s-re"
+    },
+    {
+      "id": "bbc-2026-12-04-surprise-6-000-fall-in-us-jobs-in-november-ahead-of-fed-rate",
+      "published_at": "2026-12-04T14:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5y4jgzp8n3mo",
+      "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.128,
+      "severity": 0.582,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "bbc|2026-12-04|surprise-6-000-fall-in-us-jobs-in-november-ahead-of-fed-rate-decision"
+    },
+    {
+      "id": "motley-fool-2026-12-04-sentinelone-s-q3-2027-earnings-call-transcript",
+      "published_at": "2026-12-04T15:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/12/04/sentinelone-s-q3-2027-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "SentinelOne (S) Q3 2027 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.065,
+      "severity": 0.366,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "motley-fool|2026-12-04|sentinelone-s-q3-2027-earnings-call-transcript"
+    },
+    {
+      "id": "fortune-2026-12-04-jobs-report-economy-lost-6-000-jobs-and-unemployment-fell-an",
+      "published_at": "2026-12-04T17:21:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/04/jobs-report-new-zero-breakeven-payrolls-unemployment-labor-force/",
+      "headline": "Jobs report: Economy lost 6,000 jobs and unemployment fell anyway as breakeven hiring nears zero",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.384,
+      "severity": 0.646,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "fortune|2026-12-04|jobs-report-economy-lost-6-000-jobs-and-unemployment-fell-anyway-as-breakeven-hi"
+    },
+    {
+      "id": "motley-fool-2026-12-04-advisor-insights-brought-to-you-by-the-motley-fool",
+      "published_at": "2026-12-04T19:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/retirement/advisor/2026/12/04/advisor-insights-brought-to-you-by-the-motley-fool/?source=iedfolrf0000001",
+      "headline": "Advisor Insights — Brought to You By The Motley Fool",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.004,
+      "severity": 0.351,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:31:25Z",
+      "dedup_key": "motley-fool|2026-12-04|advisor-insights-brought-to-you-by-the-motley-fool"
+    }
+  ]
+}

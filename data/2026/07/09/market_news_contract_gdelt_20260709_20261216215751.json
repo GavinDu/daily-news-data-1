@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:57:51Z",
+    "collection_window_start": "2026-07-09T00:00:00Z",
+    "collection_window_end": "2026-07-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 147 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-07-09-stock-market-today-live-july-9-markets-likely-to-see-a-flat-",
+      "published_at": "2026-07-09T01:09:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-9th-july-2026/article71198232.ece",
+      "headline": "Stock Market Today Live, July 9: Markets likely to see a flat-to-positive opening amid mixed global cues",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.062,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "hindu-businessline|2026-07-09|stock-market-today-live-july-9-markets-likely-to-see-a-flat-to-positive-opening"
+    },
+    {
+      "id": "yahoo-finance-2026-07-09-spacex-stock-falls-35-from-peak-even-after-nasdaq-100-inclus",
+      "published_at": "2026-07-09T01:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-falls-35-peak-012246196.html",
+      "headline": "SpaceX Stock Falls 35% From Peak Even After Nasdaq-100 Inclusion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.071,
+      "severity": 0.468,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "yahoo-finance|2026-07-09|spacex-stock-falls-35-from-peak-even-after-nasdaq-100-inclusion"
+    },
+    {
+      "id": "abc-australia-2026-07-09-us-strikes-iran-and-reinstates-oil-sanctions-but-tehran-has-",
+      "published_at": "2026-07-09T02:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-09/iran-united-states-tehran-makes-billions-as-blockade-lifts/106884040",
+      "headline": "US strikes Iran and reinstates oil sanctions, but Tehran has already raked in billions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.24,
+      "severity": 0.41,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "abc-australia|2026-07-09|us-strikes-iran-and-reinstates-oil-sanctions-but-tehran-has-already-raked-in-bil"
+    },
+    {
+      "id": "morningstar-2026-07-09-dow-jones-top-markets-headlines-at-1-am-et-oil-prices-rise-a",
+      "published_at": "2026-07-09T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260709321/dow-jones-top-markets-headlines-at-1-am-et-oil-prices-rise-after-fresh-us-attacks-in-the-middle-east-chinas",
+      "headline": "Dow Jones Top Markets Headlines at 1 AM ET: Oil Prices Rise After Fresh U.S. Attacks in the Middle East | China's ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.025,
+      "severity": 0.456,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "morningstar|2026-07-09|dow-jones-top-markets-headlines-at-1-am-et-oil-prices-rise-after-fresh-u-s-attac"
+    },
+    {
+      "id": "yahoo-finance-2026-07-09-ufp-industries-sherwin-williams-and-vulcan-materials-stocks-",
+      "published_at": "2026-07-09T07:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/ufp-industries-sherwin-williams-vulcan-072500792.html",
+      "headline": "UFP Industries, Sherwin-Williams, and Vulcan Materials Stocks Trade Down, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.105,
+      "severity": 0.376,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "yahoo-finance|2026-07-09|ufp-industries-sherwin-williams-and-vulcan-materials-stocks-trade-down-what-you"
+    },
+    {
+      "id": "hindu-businessline-2026-07-09-gold-futures-rebound-nearly-1-to-1-44-lakh-10g-on-value-buyi",
+      "published_at": "2026-07-09T09:09:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-futures-rebound-nearly-1-to-144-lakh10g-on-value-buying/article71201592.ece",
+      "headline": "Gold futures rebound nearly 1% to ₹1.44 lakh/10g on value buying",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.298,
+      "severity": 0.524,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "hindu-businessline|2026-07-09|gold-futures-rebound-nearly-1-to-1-44-lakh-10g-on-value-buying"
+    },
+    {
+      "id": "yahoo-finance-2026-07-09-elon-musk-lost-his-trillionaire-status-as-spacex-shares-drop",
+      "published_at": "2026-07-09T15:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-lost-trillionaire-status-153500408.html",
+      "headline": "Elon Musk Lost His Trillionaire Status as SpaceX Shares Dropped 26%. Are Tesla and SpaceX Stock Still a Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.512,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "yahoo-finance|2026-07-09|elon-musk-lost-his-trillionaire-status-as-spacex-shares-dropped-26-are-tesla-and"
+    },
+    {
+      "id": "motley-fool-2026-07-09-stock-market-today-july-9-ai-chip-technology-stocks-rally-ov",
+      "published_at": "2026-07-09T16:52:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/07/09/stock-market-today-july-9-ai-chip-technology-stocks-rally-overcoming-ceasefire-worries/?source=iedfolrf0000001",
+      "headline": "Stock Market Today, July 9: AI Chip, Technology Stocks Rally, Overcoming Ceasefire Worries",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.516,
+      "severity": 0.479,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "motley-fool|2026-07-09|stock-market-today-july-9-ai-chip-technology-stocks-rally-overcoming-ceasefire-w"
+    },
+    {
+      "id": "motley-fool-2026-07-09-second-quarter-earnings-season-starts-next-week-here-s-what-",
+      "published_at": "2026-07-09T17:53:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/09/second-quarter-earnings-season-starts-expect/?source=iedfolrf0000001",
+      "headline": "Second-Quarter Earnings Season Starts Next Week. Here's What to Expect.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.216,
+      "severity": 0.404,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "motley-fool|2026-07-09|second-quarter-earnings-season-starts-next-week-here-s-what-to-expect"
+    },
+    {
+      "id": "motley-fool-2026-07-09-scho-vs-vtes-which-short-term-bond-etf-is-the-better-buy-in-",
+      "published_at": "2026-07-09T18:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/etfs/2026/07/09/scho-vs-vtes-which-short-term-bond-etf-is-the-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "SCHO vs. VTES: Which Short-Term Bond ETF Is the Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.065,
+      "severity": 0.366,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "motley-fool|2026-07-09|scho-vs-vtes-which-short-term-bond-etf-is-the-better-buy-in-2026"
+    },
+    {
+      "id": "cnbc-2026-07-09-kalshi-traders-see-roughly-50-odds-of-a-rate-hike-in-2026-as",
+      "published_at": "2026-07-09T18:21:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/09/kalshi-traders-see-roughly-50percent-odds-of-a-rate-hike-in-2026-as-fed-is-split-on-policy.html",
+      "headline": "Kalshi traders see roughly 50% odds of a rate hike in 2026 as Fed is split on policy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.06,
+      "severity": 0.565,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "cnbc|2026-07-09|kalshi-traders-see-roughly-50-odds-of-a-rate-hike-in-2026-as-fed-is-split-on-pol"
+    },
+    {
+      "id": "cnbc-2026-07-09-kevin-warsh-names-members-of-his-federal-reserve-task-forces",
+      "published_at": "2026-07-09T19:05:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/09/kevin-warsh-names-members-of-his-federal-reserve-task-forces-including-marc-andreessen-doug-mcmillon.html",
+      "headline": "Kevin Warsh names members of his Federal Reserve task forces, including Marc Andreessen, Doug McMillon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.045,
+      "severity": 0.561,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "cnbc|2026-07-09|kevin-warsh-names-members-of-his-federal-reserve-task-forces-including-marc-andr"
+    },
+    {
+      "id": "cnbc-2026-07-09-gold-had-worst-quarter-since-2013-what-that-means-for-role-a",
+      "published_at": "2026-07-09T19:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/09/gold-had-worst-quarter-since-2013-what-that-means-for-role-as-a-hedge.html",
+      "headline": "Gold had worst quarter since 2013. What that means for role as a hedge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.016,
+      "severity": 0.454,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "cnbc|2026-07-09|gold-had-worst-quarter-since-2013-what-that-means-for-role-as-a-hedge"
+    },
+    {
+      "id": "cbc-2026-07-09-conservative-party-had-85m-in-revenue-but-ended-2025-with-a-",
+      "published_at": "2026-07-09T19:57:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/conservatives-liberals-2025-spending-9.7264585",
+      "headline": "Conservative Party had $85M in revenue but ended 2025 with a $14M deficit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.036,
+      "severity": 0.359,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "cbc|2026-07-09|conservative-party-had-85m-in-revenue-but-ended-2025-with-a-14m-deficit"
+    },
+    {
+      "id": "motley-fool-2026-07-09-iyf-vs-kre-which-bank-etf-is-the-better-buy-in-2026",
+      "published_at": "2026-07-09T21:01:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/etfs/2026/07/09/iyf-vs-kre-which-financials-etf-is-the-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "IYF vs. KRE: Which Bank ETF Is the Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.064,
+      "severity": 0.366,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:57:51Z",
+      "dedup_key": "motley-fool|2026-07-09|iyf-vs-kre-which-bank-etf-is-the-better-buy-in-2026"
+    }
+  ]
+}

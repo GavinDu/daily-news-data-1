@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:27:58Z",
+    "collection_window_start": "2026-10-30T00:00:00Z",
+    "collection_window_end": "2026-10-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 65 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-10-30-indian-stocks-see-weakest-market-breadth-in-seven-months-as-",
+      "published_at": "2026-10-30T00:10:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/bse-advance-decline-ratio-fii-outflows-sensex-11793256301440.html",
+      "headline": "Indian stocks see weakest market breadth in seven months as oil prices, bond yields weigh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.128,
+      "severity": 0.482,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "mint|2026-10-30|indian-stocks-see-weakest-market-breadth-in-seven-months-as-oil-prices-bond-yiel"
+    },
+    {
+      "id": "cbc-2026-10-30-calgary-police-chief-warns-of-major-impacts-on-public-safety",
+      "published_at": "2026-10-30T00:17:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/calgary-police-chief-katie-mclellan-budget-9.7402091",
+      "headline": "Calgary police chief warns of 'major impacts' on public safety if budget ask fails",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.069,
+      "severity": 0.367,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "cbc|2026-10-30|calgary-police-chief-warns-of-major-impacts-on-public-safety-if-budget-ask-fails"
+    },
+    {
+      "id": "mint-2026-10-30-raja-venkatraman-recommends-three-stocks-for-30-october",
+      "published_at": "2026-10-30T00:41:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/raja-venkatraman-recommends-three-stocks-for-30-october-11793320052124.html",
+      "headline": "Raja Venkatraman recommends three stocks for 30 October",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.092,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "mint|2026-10-30|raja-venkatraman-recommends-three-stocks-for-30-october"
+    },
+    {
+      "id": "motley-fool-2026-10-30-anheuser-busch-inbev-3-key-takeaways-for-long-term-investors",
+      "published_at": "2026-10-30T00:55:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/takeaways/2026/10/29/anheuser-busch-inbev-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "headline": "Anheuser-Busch InBev: 3 Key Takeaways for Long-Term Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.167,
+      "severity": 0.392,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "motley-fool|2026-10-30|anheuser-busch-inbev-3-key-takeaways-for-long-term-investors"
+    },
+    {
+      "id": "motley-fool-2026-10-30-amrize-3-key-takeaways-for-long-term-investors",
+      "published_at": "2026-10-30T01:42:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/takeaways/2026/10/29/amrize-3-key-takeaways-for-long-term-investors/?source=iedfolrf0000001",
+      "headline": "Amrize: 3 Key Takeaways for Long-Term Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.218,
+      "severity": 0.404,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "motley-fool|2026-10-30|amrize-3-key-takeaways-for-long-term-investors"
+    },
+    {
+      "id": "cnbc-2026-10-30-boj-holds-rates-at-1-25-says-inflation-target-has-been-met",
+      "published_at": "2026-10-30T03:16:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/30/boj-inflation-target-rates.html",
+      "headline": "BOJ holds rates at 1.25%, says inflation target has been met",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.068,
+      "severity": 0.567,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "cnbc|2026-10-30|boj-holds-rates-at-1-25-says-inflation-target-has-been-met"
+    },
+    {
+      "id": "dw-2026-10-30-germany-s-merz-says-europe-can-lead-on-rules-based-trade",
+      "published_at": "2026-10-30T04:25:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-news-merz-in-asia-warns-against-weaponizing-trade/live-79803462",
+      "headline": "Germany's Merz says Europe can lead on rules-based trade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "dw|2026-10-30|germany-s-merz-says-europe-can-lead-on-rules-based-trade"
+    },
+    {
+      "id": "seeking-alpha-2026-10-30-australia-q3-ppi-rises-1-1-q-q-annual-producer-inflation-hol",
+      "published_at": "2026-10-30T05:12:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4661134-australia-q3-ppi-rises-11-qq-annual-producer-inflation-holds-steady-at-36",
+      "headline": "Australia Q3 PPI rises 1.1% Q/Q,annual producer inflation holds steady",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "seeking-alpha|2026-10-30|australia-q3-ppi-rises-1-1-q-q-annual-producer-inflation-holds-steady"
+    },
+    {
+      "id": "cnbc-2026-10-30-the-price-of-gold-today-oct-30-2026-and-the-best-places-to-b",
+      "published_at": "2026-10-30T13:07:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-oct-30-2026/",
+      "headline": "The Price of Gold Today, Oct. 30, 2026 — And The Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.255,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "cnbc|2026-10-30|the-price-of-gold-today-oct-30-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "cnbc-2026-10-30-big-tech-bonds-not-stocks-offer-more-opportunity-right-now-s",
+      "published_at": "2026-10-30T13:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/30/big-tech-bonds-not-stocks-offer-greater-opportunity-right-now-says-bank-of-america.html",
+      "headline": "Big Tech bonds, not stocks, offer more opportunity right now, says Bank of America",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "cnbc|2026-10-30|big-tech-bonds-not-stocks-offer-more-opportunity-right-now-says-bank-of-america"
+    },
+    {
+      "id": "cnbc-2026-10-30-what-are-va-loan-rates-roday-oct-30-2026-and-the-best-lender",
+      "published_at": "2026-10-30T14:21:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/what-are-va-loan-rates-roday-oct-30-2026/",
+      "headline": "What Are VA Loan Rates Roday, Oct. 30, 2026 — and the Best Lenders",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.237,
+      "severity": 0.409,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "cnbc|2026-10-30|what-are-va-loan-rates-roday-oct-30-2026-and-the-best-lenders"
+    },
+    {
+      "id": "motley-fool-2026-10-30-treasury-bonds-vs-corporate-bonds-breaking-down-vgit-and-vci",
+      "published_at": "2026-10-30T17:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/etfs/2026/10/30/treasury-bonds-vs-corporate-bonds-breaking-down-vgit-and-vcit/",
+      "headline": "Treasury Bonds vs. Corporate Bonds: Breaking Down VGIT and VCIT",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.013,
+      "severity": 0.553,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "motley-fool|2026-10-30|treasury-bonds-vs-corporate-bonds-breaking-down-vgit-and-vcit"
+    },
+    {
+      "id": "globe-and-mail-2026-10-30-big-tech-returns-smallest-share-of-cash-to-shareholders-in-1",
+      "published_at": "2026-10-30T17:15:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-big-tech-returns-smallest-share-of-cash-to-shareholders-in-15-years/",
+      "headline": "Big Tech returns smallest share of cash to shareholders in 15 years, given AI spending",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.02,
+      "severity": 0.355,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "globe-and-mail|2026-10-30|big-tech-returns-smallest-share-of-cash-to-shareholders-in-15-years-given-ai-spe"
+    },
+    {
+      "id": "motley-fool-2026-10-30-chevron-vs-enbridge-which-energy-giant-makes-more-money-off-",
+      "published_at": "2026-10-30T17:41:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/10/30/chevron-vs-enbridge-which-energy-giant-makes-more-money-off-the-iran-war-oil-price-shock/",
+      "headline": "Chevron vs. Enbridge: Which Energy Giant Makes More Money Off the Iran War Oil Price Shock?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "CVX"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.072,
+      "severity": 0.468,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "motley-fool|2026-10-30|chevron-vs-enbridge-which-energy-giant-makes-more-money-off-the-iran-war-oil-pri"
+    },
+    {
+      "id": "seeking-alpha-2026-10-30-catalyst-watch-election-drama-jobs-report-apple-and-mcdonald",
+      "published_at": "2026-10-30T19:00:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4661412-catalyst-watch-election-drama-jobs-report-apple-and-mcdonalds-in-the-earnings-confessional",
+      "headline": "Catalyst watch: Election drama, jobs report, Apple and McDonald's in the earnings confessional (SPY:NYSEARCA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.0,
+      "severity": 0.65,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:27:58Z",
+      "dedup_key": "seeking-alpha|2026-10-30|catalyst-watch-election-drama-jobs-report-apple-and-mcdonald-s-in-the-earnings-c"
+    }
+  ]
+}

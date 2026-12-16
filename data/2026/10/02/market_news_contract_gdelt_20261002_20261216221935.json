@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:19:35Z",
+    "collection_window_start": "2026-10-02T00:00:00Z",
+    "collection_window_end": "2026-10-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 50 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "seeking-alpha-2026-10-02-asian-equities-mostly-lower-amid-bond-volatility-oil-pressur",
+      "published_at": "2026-10-02T04:40:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4649715-asian-equities-mostly-lower-amid-bond-volatility-oil-pressures",
+      "headline": "Asian equities mostly lower amid bond volatility, oil pressures (EWJ:NYSEARCA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.1,
+      "severity": 0.375,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "seeking-alpha|2026-10-02|asian-equities-mostly-lower-amid-bond-volatility-oil-pressures-ewj-nysearca"
+    },
+    {
+      "id": "hindu-businessline-2026-10-02-gold-steadies-before-us-payrolls-data-set-for-second-weekly-",
+      "published_at": "2026-10-02T06:52:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-steadies-before-us-payrolls-data-set-for-second-weekly-loss/article71536094.ece",
+      "headline": "Gold steadies before US payrolls data, set for second weekly loss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.236,
+      "severity": 0.709,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "hindu-businessline|2026-10-02|gold-steadies-before-us-payrolls-data-set-for-second-weekly-loss"
+    },
+    {
+      "id": "fortune-2026-10-02-current-refi-mortgage-rates-report-for-oct-2-2026",
+      "published_at": "2026-10-02T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-10-02-2026/",
+      "headline": "Current refi mortgage rates report for Oct. 2, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "fortune|2026-10-02|current-refi-mortgage-rates-report-for-oct-2-2026"
+    },
+    {
+      "id": "fortune-2026-10-02-mortgage-rates-oct-2-2026",
+      "published_at": "2026-10-02T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-mortgage-rates-10-02-2026/",
+      "headline": "Mortgage rates Oct. 2, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.03,
+      "severity": 0.357,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "fortune|2026-10-02|mortgage-rates-oct-2-2026"
+    },
+    {
+      "id": "coindesk-2026-10-02-bitcoin-edges-higher-ahead-of-u-s-jobs-report-as-global-bond",
+      "published_at": "2026-10-02T08:11:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/10/02/bitcoin-tops-usd86-000-ahead-of-u-s-jobs-report",
+      "headline": "Bitcoin edges higher ahead of U.S. jobs report as global bond yields surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.195,
+      "severity": 0.699,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "coindesk|2026-10-02|bitcoin-edges-higher-ahead-of-u-s-jobs-report-as-global-bond-yields-surge"
+    },
+    {
+      "id": "globe-and-mail-2026-10-02-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-10-02T09:09:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1573/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.088,
+      "severity": 0.372,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "globe-and-mail|2026-10-02|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "globe-and-mail-2026-10-02-gen-z-s-retirement-savings-problem-could-become-an-employer-",
+      "published_at": "2026-10-02T09:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/retirement/article-gen-zs-retirement-savings-problem-could-become-an-employers-problem/",
+      "headline": "Gen Z's retirement savings problem could become an employer's problem",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.065,
+      "severity": 0.366,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "globe-and-mail|2026-10-02|gen-z-s-retirement-savings-problem-could-become-an-employer-s-problem"
+    },
+    {
+      "id": "coindesk-2026-10-02-live-updates-bitcoin-gold-and-tech-futures-edge-higher-as-ma",
+      "published_at": "2026-10-02T11:22:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2026/10/02/live-updates-bitcoin-gold-and-tech-futures-edge-higher-as-markets-await-u-s-jobs-report",
+      "headline": "Live updates: Bitcoin, gold and tech futures edge higher as markets await U.S. jobs report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.043,
+      "severity": 0.661,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "coindesk|2026-10-02|live-updates-bitcoin-gold-and-tech-futures-edge-higher-as-markets-await-u-s-jobs"
+    },
+    {
+      "id": "globe-and-mail-2026-10-02-u-s-job-growth-expected-to-slow-in-september",
+      "published_at": "2026-10-02T11:24:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-jobs-report-unemployment-september-2026/",
+      "headline": "U.S. job growth expected to slow in September",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.139,
+      "severity": 0.385,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "globe-and-mail|2026-10-02|u-s-job-growth-expected-to-slow-in-september"
+    },
+    {
+      "id": "coindesk-2026-10-02-trump-s-possible-next-ai-czar-jay-clayton-helped-pioneer-the",
+      "published_at": "2026-10-02T17:12:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/news-analysis/2026/10/02/possible-next-crypto-czar-jay-clayton-began-crypto-s-regulation-by-enforcement-at-sec",
+      "headline": "Trump's possible next AI czar, Jay Clayton, helped pioneer the SEC's crypto crackdown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.065,
+      "severity": 0.566,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "coindesk|2026-10-02|trump-s-possible-next-ai-czar-jay-clayton-helped-pioneer-the-sec-s-crypto-crackd"
+    },
+    {
+      "id": "morningstar-2026-10-02-how-bond-funds-performed-in-q3-2026",
+      "published_at": "2026-10-02T18:39:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/bonds/how-bond-funds-performed-q3-2026",
+      "headline": "How Bond Funds Performed in Q3 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "morningstar|2026-10-02|how-bond-funds-performed-in-q3-2026"
+    },
+    {
+      "id": "morningstar-2026-10-02-the-shifting-trends-that-drove-stock-funds-in-q3-2026",
+      "published_at": "2026-10-02T18:53:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/funds/shifting-trends-that-drove-stock-funds-q3-2026",
+      "headline": "The Shifting Trends That Drove Stock Funds in Q3 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.047,
+      "severity": 0.362,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "morningstar|2026-10-02|the-shifting-trends-that-drove-stock-funds-in-q3-2026"
+    },
+    {
+      "id": "cnbc-2026-10-02-cramer-s-5-stocks-to-buy-after-soft-jobs-data-cut-odds-of-an",
+      "published_at": "2026-10-02T19:33:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/02/cramers-5-stocks-to-buy-after-soft-jobs-data-cut-odds-of-an-october-fed-rate-hike.html",
+      "headline": "Cramer's 5 stocks to buy after soft jobs data cut odds of an October Fed rate hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.203,
+      "severity": 0.601,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "cnbc|2026-10-02|cramer-s-5-stocks-to-buy-after-soft-jobs-data-cut-odds-of-an-october-fed-rate-hi"
+    },
+    {
+      "id": "morningstar-2026-10-02-weekly-market-update-stocks-little-changed-tech-sector-gains",
+      "published_at": "2026-10-02T20:51:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/weekly-market-update-stocks-little-changed-tech-sector-gains-while-healthcare-falls",
+      "headline": "Weekly Market Update: Stocks Little Changed; Tech Sector Gains While Healthcare Falls",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.127,
+      "severity": 0.382,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "morningstar|2026-10-02|weekly-market-update-stocks-little-changed-tech-sector-gains-while-healthcare-fa"
+    },
+    {
+      "id": "morningstar-2026-10-02-dow-jones-top-markets-headlines-at-5-pm-et-september-hiring-",
+      "published_at": "2026-10-02T21:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610026848/dow-jones-top-markets-headlines-at-5-pm-et-september-hiring-trudged-along-but-labor-market-still-on-steady-track-us",
+      "headline": "Dow Jones Top Markets Headlines at 5 PM ET: September Hiring Trudged Along but Labor Market Still on Steady Track | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.269,
+      "severity": 0.517,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:19:35Z",
+      "dedup_key": "morningstar|2026-10-02|dow-jones-top-markets-headlines-at-5-pm-et-september-hiring-trudged-along-but-la"
+    }
+  ]
+}

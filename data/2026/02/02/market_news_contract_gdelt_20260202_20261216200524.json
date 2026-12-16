@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:05:24Z",
+    "collection_window_start": "2026-02-02T00:00:00Z",
+    "collection_window_end": "2026-02-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 125 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-02-02-cnbc-daily-open-markets-see-warsh-as-safe-pick-for-fed-chair",
+      "published_at": "2026-02-02T00:52:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/02/cnbc-daily-open-markets-see-warsh-as-safe-pick-for-fed-chair-gold-and-silver-plunged.html",
+      "headline": "CNBC Daily Open: Markets see Warsh as safe pick for Fed chair — gold and silver plunged",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.064,
+      "severity": 0.666,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "cnbc|2026-02-02|cnbc-daily-open-markets-see-warsh-as-safe-pick-for-fed-chair-gold-and-silver-plu"
+    },
+    {
+      "id": "straits-times-2026-02-02-gold-extends-biggest-fall-in-over-a-decade-rattling-asia-sto",
+      "published_at": "2026-02-02T01:08:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/gold-extends-biggest-fall-in-over-a-decade",
+      "headline": "Gold extends biggest fall in over a decade, rattling Asia stock markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.414,
+      "severity": 0.553,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "straits-times|2026-02-02|gold-extends-biggest-fall-in-over-a-decade-rattling-asia-stock-markets"
+    },
+    {
+      "id": "yahoo-finance-2026-02-02-stock-market-today-dow-s-p-500-nasdaq-futures-plunge-ahead-o",
+      "published_at": "2026-02-02T07:03:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-plunge-ahead-of-week-defined-by-trumps-fed-pick-jobs-data-002413401.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures plunge ahead of week defined by Trump's Fed pick, jobs data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.398,
+      "severity": 0.75,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "yahoo-finance|2026-02-02|stock-market-today-dow-s-p-500-nasdaq-futures-plunge-ahead-of-week-defined-by-tr"
+    },
+    {
+      "id": "yahoo-finance-2026-02-02-gold-and-silver-prices-plunge-after-friday-s-losses",
+      "published_at": "2026-02-02T09:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/gold-silver-resume-slide-fridays-063039777.html",
+      "headline": "Gold and silver prices plunge after Friday's losses",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.51,
+      "severity": 0.577,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "yahoo-finance|2026-02-02|gold-and-silver-prices-plunge-after-friday-s-losses"
+    },
+    {
+      "id": "globe-and-mail-2026-02-02-slump-in-commodities-rattles-global-markets",
+      "published_at": "2026-02-02T11:42:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-slump-in-commodities-rattles-global-markets/",
+      "headline": "Slump in commodities rattles global markets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "globe-and-mail|2026-02-02|slump-in-commodities-rattles-global-markets"
+    },
+    {
+      "id": "globe-and-mail-2026-02-02-how-soon-before-trump-dubs-kevin-warsh-clueless",
+      "published_at": "2026-02-02T11:45:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-how-soon-before-trump-dubs-kevin-warsh-clueless/",
+      "headline": "How soon before Trump dubs Kevin Warsh 'clueless'?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "globe-and-mail|2026-02-02|how-soon-before-trump-dubs-kevin-warsh-clueless"
+    },
+    {
+      "id": "yahoo-finance-2026-02-02-gold-price-today-monday-february-2-gold-slides-over-5",
+      "published_at": "2026-02-02T13:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-monday-february-2-gold-slides-over-5-130036110.html",
+      "headline": "Gold price today, Monday, February 2: Gold slides over 5%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.309,
+      "severity": 0.527,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "yahoo-finance|2026-02-02|gold-price-today-monday-february-2-gold-slides-over-5"
+    },
+    {
+      "id": "globe-and-mail-2026-02-02-copper-s-slide-from-record-reflects-reality-of-weak-demand-r",
+      "published_at": "2026-02-02T13:09:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-coppers-slide-from-record-reflects-reality-of-weak-demand-rising/",
+      "headline": "Copper's slide from record reflects reality of weak demand, rising stocks, analysts say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.639,
+      "severity": 0.51,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "globe-and-mail|2026-02-02|copper-s-slide-from-record-reflects-reality-of-weak-demand-rising-stocks-analyst"
+    },
+    {
+      "id": "yahoo-finance-2026-02-02-wall-street-holds-its-breath-for-more-rate-cuts-under-kevin-",
+      "published_at": "2026-02-02T15:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/wall-street-holds-breath-more-153419872.html",
+      "headline": "Wall Street holds its breath for more rate cuts under Kevin Warsh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.036,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "yahoo-finance|2026-02-02|wall-street-holds-its-breath-for-more-rate-cuts-under-kevin-warsh"
+    },
+    {
+      "id": "bbc-2026-02-02-warning-for-sellers-amid-rollercoaster-gold-and-silver-price",
+      "published_at": "2026-02-02T16:51:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/clymp0ngg36o",
+      "headline": "Warning for sellers amid rollercoaster gold and silver prices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.196,
+      "severity": 0.499,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "bbc|2026-02-02|warning-for-sellers-amid-rollercoaster-gold-and-silver-prices"
+    },
+    {
+      "id": "fortune-2026-02-02-morgan-stanley-us-tactics-woke-world-up-to-the-formula-for-e",
+      "published_at": "2026-02-02T17:12:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/02/trump-trade-tactics-economic-exceptionalism-formula-morgan-stanley/",
+      "headline": "Morgan Stanley: US tactics woke world up to the 'formula' for economic exceptionalism",
+      "summary": "as the world becomes multipolar and China turns to the rest of the world and exports disinflation",
+      "entities": [
+        "MS"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.027,
+      "severity": 0.457,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "fortune|2026-02-02|morgan-stanley-us-tactics-woke-world-up-to-the-formula-for-economic-exceptionali"
+    },
+    {
+      "id": "forbes-2026-02-02-the-gold-and-silver-crash-could-be-short-lived-analysts-say",
+      "published_at": "2026-02-02T18:46:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/conormurray/2026/02/02/gold-and-silver-price-plummets-dont-worry-analysts-heres-why/",
+      "headline": "The Gold And Silver Crash Could Be Short-Lived, Analysts Say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.173,
+      "severity": 0.493,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "forbes|2026-02-02|the-gold-and-silver-crash-could-be-short-lived-analysts-say"
+    },
+    {
+      "id": "fortune-2026-02-02-trump-hails-modi-breakthrough-cutting-tariffs-with-india-cut",
+      "published_at": "2026-02-02T20:21:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/02/trump-india-trade-deal-tariffs-cut-to-18-percent-no-more-russian-oil/",
+      "headline": "Trump hails Modi breakthrough, cutting tariffs with India cutting back on Russian oil",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "fortune|2026-02-02|trump-hails-modi-breakthrough-cutting-tariffs-with-india-cutting-back-on-russian"
+    },
+    {
+      "id": "abc-australia-2026-02-02-live-updates-australian-share-market-to-rise-ahead-of-rba-in",
+      "published_at": "2026-02-02T20:29:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-03/asx-markets-business-live-news-03feb-2026/106298200",
+      "headline": "Live updates: Australian share market to rise ahead of RBA interest rate decision, Wall Street rallies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.417,
+      "severity": 0.454,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "abc-australia|2026-02-02|live-updates-australian-share-market-to-rise-ahead-of-rba-interest-rate-decision"
+    },
+    {
+      "id": "morningstar-2026-02-02-silver-plunges-into-a-bear-market-for-the-first-time-since-2",
+      "published_at": "2026-02-02T21:28:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260202149/silver-plunges-into-a-bear-market-for-the-first-time-since-2022-heres-how-long-it-may-last",
+      "headline": "Silver plunges into a bear market for the first time since 2022. Here's how long it may last.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.005,
+      "severity": 0.351,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:05:24Z",
+      "dedup_key": "morningstar|2026-02-02|silver-plunges-into-a-bear-market-for-the-first-time-since-2022-here-s-how-long"
+    }
+  ]
+}

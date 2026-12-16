@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:07:23Z",
+    "collection_window_start": "2026-08-21T00:00:00Z",
+    "collection_window_end": "2026-08-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 103 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-08-21-asia-shares-downbeat-on-the-week-as-bond-yields-oil-stay-hig",
+      "published_at": "2026-08-21T01:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asia-shares-downbeat-week-bond-012255911.html",
+      "headline": "Asia shares downbeat on the week as bond yields, oil stay high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.149,
+      "severity": 0.387,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "yahoo-finance|2026-08-21|asia-shares-downbeat-on-the-week-as-bond-yields-oil-stay-high"
+    },
+    {
+      "id": "straits-times-2026-08-21-south-korea-early-exports-extend-gains-supporting-rate-hike-",
+      "published_at": "2026-08-21T01:40:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/south-korea-early-exports-extend-gains-supporting-rate-hike-case",
+      "headline": "South Korea early exports extend gains, supporting rate hike case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.04,
+      "severity": 0.36,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "straits-times|2026-08-21|south-korea-early-exports-extend-gains-supporting-rate-hike-case"
+    },
+    {
+      "id": "business-insider-2026-08-21-goldman-sachs-markets-will-be-more-volatile-with-opaque-fed",
+      "published_at": "2026-08-21T09:40:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/fed-interest-rates-kevin-warsh-market-volatility-goldman-sachs-2026-8",
+      "headline": "Goldman Sachs: Markets Will Be More Volatile With Opaque Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.242,
+      "severity": 0.711,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "business-insider|2026-08-21|goldman-sachs-markets-will-be-more-volatile-with-opaque-fed"
+    },
+    {
+      "id": "business-insider-2026-08-21-us-consumer-warning-signs-walmart-earnings-retail-sales-job-",
+      "published_at": "2026-08-21T09:50:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/us-consumer-warning-signs-walmart-retail-sales-jobs-economic-slowdown-2026-8",
+      "headline": "US Consumer Warning Signs: Walmart Earnings, Retail Sales, Job Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "WMT"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.501,
+      "severity": 0.775,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "business-insider|2026-08-21|us-consumer-warning-signs-walmart-earnings-retail-sales-job-market"
+    },
+    {
+      "id": "motley-fool-2026-08-21-bio-key-bkyi-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-21T13:58:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/21/bio-key-bkyi-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "BIO-key (BKYI) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "motley-fool|2026-08-21|bio-key-bkyi-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-08-21-star-equity-strr-q2-2026-earnings-call-transcript",
+      "published_at": "2026-08-21T14:22:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/08/21/star-equity-strr-q2-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Star Equity (STRR) Q2 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.075,
+      "severity": 0.369,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "motley-fool|2026-08-21|star-equity-strr-q2-2026-earnings-call-transcript"
+    },
+    {
+      "id": "fortune-2026-08-21-100-billion-in-tariff-refunds-have-wiped-out-all-the-revenue",
+      "published_at": "2026-08-21T14:37:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/21/100-billion-dollars-tariff-refunds-cancelled-out-tariff-revenue-since-may/",
+      "headline": "$100 billion in tariff refunds have wiped out all the revenue the import taxes brought in since May",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "fortune|2026-08-21|100-billion-in-tariff-refunds-have-wiped-out-all-the-revenue-the-import-taxes-br"
+    },
+    {
+      "id": "motley-fool-2026-08-21-all-it-takes-is-5-000-invested-in-each-of-these-3-high-yield",
+      "published_at": "2026-08-21T15:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/21/all-it-takes-is-5000-invested-in-each-of-these-3-h/?source=iedfolrf0000001",
+      "headline": "All It Takes Is $5,000 Invested in Each of These 3 High-Yield Dividend Stocks to Generate Over $800 in Yearly Dividends",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.038,
+      "severity": 0.359,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "motley-fool|2026-08-21|all-it-takes-is-5-000-invested-in-each-of-these-3-high-yield-dividend-stocks-to"
+    },
+    {
+      "id": "yahoo-finance-2026-08-21-artificial-intelligence-could-push-up-inflation-snb-s-tschud",
+      "published_at": "2026-08-21T15:24:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/artificial-intelligence-could-push-inflation-152413855.html",
+      "headline": "Artificial intelligence could push up inflation - SNB's Tschudin says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.069,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "yahoo-finance|2026-08-21|artificial-intelligence-could-push-up-inflation-snb-s-tschudin-says"
+    },
+    {
+      "id": "yahoo-finance-2026-08-21-golar-lng-glng-just-locked-in-the-world-s-scarcest-lng-capac",
+      "published_at": "2026-08-21T15:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/golar-lng-glng-just-locked-153353596.html",
+      "headline": "Golar LNG (GLNG) Just Locked In The World's Scarcest LNG Capacity",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.009,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "yahoo-finance|2026-08-21|golar-lng-glng-just-locked-in-the-world-s-scarcest-lng-capacity"
+    },
+    {
+      "id": "fortune-2026-08-21-trump-admits-tariffs-tax-america-s-love-for-burgers-and-allo",
+      "published_at": "2026-08-21T15:56:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/21/donald-trump-tariffs-300000-tons-ground-beef-imports/",
+      "headline": "Trump admits tariffs tax America's love for burgers and allows beef imports under 'market prices'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "fortune|2026-08-21|trump-admits-tariffs-tax-america-s-love-for-burgers-and-allows-beef-imports-unde"
+    },
+    {
+      "id": "morningstar-2026-08-21-dow-jones-top-markets-headlines-at-7-am-et-bond-yields-stead",
+      "published_at": "2026-08-21T16:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202608213705/dow-jones-top-markets-headlines-at-7-am-et-bond-yields-steady-as-treasury-intervention-struggles-to-convince-europe",
+      "headline": "Dow Jones Top Markets Headlines at 7 AM ET: Bond Yields Steady as Treasury Intervention Struggles to Convince | Europe, ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.058,
+      "severity": 0.664,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "morningstar|2026-08-21|dow-jones-top-markets-headlines-at-7-am-et-bond-yields-steady-as-treasury-interv"
+    },
+    {
+      "id": "fortune-2026-08-21-scott-bessent-is-playing-with-fire-as-treasury-debt-buyback-",
+      "published_at": "2026-08-21T16:32:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/21/scott-bessent-treasury-debt-buyback-dollar-debasement-trade-devaluation-spiral-yen/",
+      "headline": "Scott Bessent is 'playing with fire' as Treasury debt buyback scheme risks dollar devaluation spiral",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.198,
+      "severity": 0.6,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "fortune|2026-08-21|scott-bessent-is-playing-with-fire-as-treasury-debt-buyback-scheme-risks-dollar"
+    },
+    {
+      "id": "bbc-2026-08-21-us-borrowing-costs-rise-as-attempts-to-ease-rates-prove-shor",
+      "published_at": "2026-08-21T16:45:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvg92p3ez17o",
+      "headline": "US borrowing costs rise as attempts to ease rates prove short-lived",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.224,
+      "severity": 0.406,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "bbc|2026-08-21|us-borrowing-costs-rise-as-attempts-to-ease-rates-prove-short-lived"
+    },
+    {
+      "id": "yahoo-finance-2026-08-21-world-bank-projects-6-4-contraction-for-lebanon-s-economy",
+      "published_at": "2026-08-21T19:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/world-bank-projects-6-4-192536394.html",
+      "headline": "World Bank projects 6.4% contraction for Lebanon's economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.393,
+      "severity": 0.648,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:07:23Z",
+      "dedup_key": "yahoo-finance|2026-08-21|world-bank-projects-6-4-contraction-for-lebanon-s-economy"
+    }
+  ]
+}

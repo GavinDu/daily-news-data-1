@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:36:54Z",
+    "collection_window_start": "2026-04-09T00:00:00Z",
+    "collection_window_end": "2026-04-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 122 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-04-09-iran-war-oil-prices-rise-as-investors-eye-fragile-ceasefire-",
+      "published_at": "2026-04-09T01:31:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cq6j0rnvlzeo",
+      "headline": "Iran war: Oil prices rise as investors eye fragile ceasefire deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "bbc|2026-04-09|iran-war-oil-prices-rise-as-investors-eye-fragile-ceasefire-deal"
+    },
+    {
+      "id": "yahoo-finance-2026-04-09-crude-rises-stocks-fall-on-fears-over-nascent-iran-ceasefire",
+      "published_at": "2026-04-09T07:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/crude-rises-stocks-fall-fears-024830589.html",
+      "headline": "Crude rises, stocks fall on fears over nascent Iran ceasefire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.286,
+      "severity": 0.421,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "yahoo-finance|2026-04-09|crude-rises-stocks-fall-on-fears-over-nascent-iran-ceasefire"
+    },
+    {
+      "id": "globe-and-mail-2026-04-09-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-04-09T09:05:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1451/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.132,
+      "severity": 0.383,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "globe-and-mail|2026-04-09|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "globe-and-mail-2026-04-09-iran-chart-shows-sea-mines-in-strait-of-hormuz-as-shaky-ceas",
+      "published_at": "2026-04-09T09:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-iran-chart-shows-sea-mines-in-strait-of-hormuz-as-shaky-ceasefire/",
+      "headline": "Iran chart shows sea mines in Strait of Hormuz as shaky ceasefire holds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.047,
+      "severity": 0.362,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "globe-and-mail|2026-04-09|iran-chart-shows-sea-mines-in-strait-of-hormuz-as-shaky-ceasefire-holds"
+    },
+    {
+      "id": "fortune-2026-04-09-ceasefire-iran-tightens-its-grip-on-oil-trade-in-strait-of-h",
+      "published_at": "2026-04-09T10:33:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/04/09/iran-ceasefire-oil-price-strait-hormuz-peace-talks/",
+      "headline": "Ceasefire? Iran tightens its grip on oil trade in Strait of Hormuz on eve of peace talks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "fortune|2026-04-09|ceasefire-iran-tightens-its-grip-on-oil-trade-in-strait-of-hormuz-on-eve-of-peac"
+    },
+    {
+      "id": "fortune-2026-04-09-us-spends-88-billion-a-month-in-interest-on-national-debt-eq",
+      "published_at": "2026-04-09T11:17:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/04/09/us-goverment-speding-interest-defense-education-total/",
+      "headline": "US spends $88 billion a month in interest on national debt, equal to spend on defense and education",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.126,
+      "severity": 0.381,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "fortune|2026-04-09|us-spends-88-billion-a-month-in-interest-on-national-debt-equal-to-spend-on-defe"
+    },
+    {
+      "id": "coindesk-2026-04-09-bitcoin-80-000-play-is-now-the-most-popular-bet-in-derivativ",
+      "published_at": "2026-04-09T11:23:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/04/09/bitcoin-s-usd80-000-bull-bet-just-took-over-the-market",
+      "headline": "Bitcoin $80,000 play is now the most popular bet in derivatives",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.108,
+      "severity": 0.477,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "coindesk|2026-04-09|bitcoin-80-000-play-is-now-the-most-popular-bet-in-derivatives"
+    },
+    {
+      "id": "business-insider-2026-04-09-20-richest-people-gain-90-billion-as-stocks-surge-on-us-iran",
+      "published_at": "2026-04-09T11:53:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/richest-people-wealth-gain-us-iran-ceasefire-stocks-relief-rally-2026-4",
+      "headline": "20 Richest People Gain $90 Billion As Stocks Surge on US-Iran Ceasefire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.471,
+      "severity": 0.468,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "business-insider|2026-04-09|20-richest-people-gain-90-billion-as-stocks-surge-on-us-iran-ceasefire"
+    },
+    {
+      "id": "benzinga-2026-04-09-us-gdp-growth-slowed-to-0-5-fed-s-favorite-inflation-hit-3-b",
+      "published_at": "2026-04-09T13:23:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/economic-data/26/04/51729469/gdp-q4-final-pce-february-jobless-claims-april-2026",
+      "headline": "US GDP Growth Slowed To 0.5%, Fed's Favorite Inflation Hit 3% Before Crude Shock - State Street SPDR S&P",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.083,
+      "severity": 0.571,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "benzinga|2026-04-09|us-gdp-growth-slowed-to-0-5-fed-s-favorite-inflation-hit-3-before-crude-shock-st"
+    },
+    {
+      "id": "motley-fool-2026-04-09-3-stocks-to-buy-now-for-a-lifetime-of-passive-income-startin",
+      "published_at": "2026-04-09T13:37:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/09/stocks-buy-now-lifetime-passive-income-dividend/?source=iedfolrf0000001",
+      "headline": "3 Stocks to Buy Now for a Lifetime of Passive Income -- Starting Immediately",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.052,
+      "severity": 0.363,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "motley-fool|2026-04-09|3-stocks-to-buy-now-for-a-lifetime-of-passive-income-starting-immediately"
+    },
+    {
+      "id": "motley-fool-2026-04-09-here-s-why-i-m-buying-the-dip-the-motley-fool",
+      "published_at": "2026-04-09T14:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/04/09/heres-why-im-buying-the-dip/?source=iedfolrf0000001",
+      "headline": "Here's Why I'm Buying the Dip | The Motley Fool",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.161,
+      "severity": 0.39,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "motley-fool|2026-04-09|here-s-why-i-m-buying-the-dip-the-motley-fool"
+    },
+    {
+      "id": "benzinga-2026-04-09-carvana-stock-falls-as-weak-gdp-sticky-inflation-pressure-co",
+      "published_at": "2026-04-09T15:17:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/04/51734456/carvana-stock-falls-as-weak-gdp-sticky-inflation-pressure-consumer-outlook",
+      "headline": "Carvana Stock Falls As Weak GDP, Sticky Inflation Pressure Consumer Outlook - Carvana (NYSE:CVNA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "CVNA"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.313,
+      "severity": 0.728,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "benzinga|2026-04-09|carvana-stock-falls-as-weak-gdp-sticky-inflation-pressure-consumer-outlook-carva"
+    },
+    {
+      "id": "forbes-2026-04-09-1q26-earnings-where-street-estimates-are-too-high-who-should",
+      "published_at": "2026-04-09T16:27:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/04/09/1q26-earnings-where-street-estimates-are-too-high--who-should-miss/",
+      "headline": "1Q26 Earnings: Where Street Estimates Are Too High & Who Should Miss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "forbes|2026-04-09|1q26-earnings-where-street-estimates-are-too-high-who-should-miss"
+    },
+    {
+      "id": "benzinga-2026-04-09-eos-energy-stock-surges-after-preliminary-q1-revenue-eos-ene",
+      "published_at": "2026-04-09T19:23:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/04/51742698/eos-energy-stock-surges-after-preliminary-q1-revenue",
+      "headline": "Eos Energy Stock Surges After Preliminary Q1 Revenue - Eos Energy Enterprises (NASDAQ:EOSE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "EOSE",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.129,
+      "severity": 0.482,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "benzinga|2026-04-09|eos-energy-stock-surges-after-preliminary-q1-revenue-eos-energy-enterprises-nasd"
+    },
+    {
+      "id": "globe-and-mail-2026-04-09-iran-war-will-slow-global-economic-growth-imf-chief-says",
+      "published_at": "2026-04-09T19:39:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/international-business/article-iran-war-global-economic-growth-imf-chief/",
+      "headline": "Iran war will slow global economic growth, IMF chief says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.027,
+      "severity": 0.557,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:36:54Z",
+      "dedup_key": "globe-and-mail|2026-04-09|iran-war-will-slow-global-economic-growth-imf-chief-says"
+    }
+  ]
+}

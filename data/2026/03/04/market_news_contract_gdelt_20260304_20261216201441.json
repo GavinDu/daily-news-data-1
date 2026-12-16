@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:14:41Z",
+    "collection_window_start": "2026-03-04T00:00:00Z",
+    "collection_window_end": "2026-03-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 189 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-03-04-gold-climbs-over-1-as-widening-west-asia-war-fuels-safe-have",
+      "published_at": "2026-03-04T06:11:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/gold-climbs-over-1-as-widening-west-asia-war-fuels-safe%E2%80%90haven-demand/article70702272.ece",
+      "headline": "Gold climbs over 1% as widening West Asia war fuels safe‑haven demand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.134,
+      "severity": 0.483,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "hindu-businessline|2026-03-04|gold-climbs-over-1-as-widening-west-asia-war-fuels-safe-haven-demand"
+    },
+    {
+      "id": "benzinga-2026-03-04-gop-senators-advocate-for-200-billion-tax-cut-without-congre",
+      "published_at": "2026-03-04T08:43:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/03/51027277/gop-senators-advocate-for-200-billion-tax-cut-without-congressional-approval-ahead-of-midterms-repo",
+      "headline": "GOP Senators Advocate For $200 Billion Tax Cut Without Congressional Approval Ahead Of Midterms: Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.293,
+      "severity": 0.423,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "benzinga|2026-03-04|gop-senators-advocate-for-200-billion-tax-cut-without-congressional-approval-ahe"
+    },
+    {
+      "id": "benzinga-2026-03-04-stock-market-today-s-p-500-dow-futures-gain-as-oil-hike-pace",
+      "published_at": "2026-03-04T10:27:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/03/51028040/stock-market-today-sp-500-dow-futures-gain-as-oil-hike-pace-slows-after-trumps-order-adp-report-looms-broadcom-abercrombie-fitch-in-focus",
+      "headline": "Stock Market Today: S&P 500, Dow Futures Gain As Oil Hike Pace Slows After Trump's Order, ADP Report Looms— Broadcom, Abercrombie & Fitch In Focus - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ), State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ",
+        "SPY",
+        "AVGO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.114,
+      "severity": 0.478,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "benzinga|2026-03-04|stock-market-today-s-p-500-dow-futures-gain-as-oil-hike-pace-slows-after-trump-s"
+    },
+    {
+      "id": "cointelegraph-2026-03-04-kraken-secures-federal-reserve-master-account-wsj",
+      "published_at": "2026-03-04T11:39:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/kraken-crypto-exchange-fed-master-account",
+      "headline": "Kraken Secures Federal Reserve Master Account: WSJ",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.094,
+      "severity": 0.574,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "cointelegraph|2026-03-04|kraken-secures-federal-reserve-master-account-wsj"
+    },
+    {
+      "id": "yahoo-finance-2026-03-04-kraken-s-banking-arm-becomes-first-crypto-firm-to-secure-pay",
+      "published_at": "2026-03-04T12:01:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/kraken-wins-access-feds-core-120100901.html",
+      "headline": "Kraken's banking arm becomes first crypto firm to secure payments account with Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.146,
+      "severity": 0.587,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "yahoo-finance|2026-03-04|kraken-s-banking-arm-becomes-first-crypto-firm-to-secure-payments-account-with-f"
+    },
+    {
+      "id": "fortune-2026-03-04-trump-s-fury-at-spain-has-him-working-to-figure-out-how-to-w",
+      "published_at": "2026-03-04T13:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/04/trump-spain-iran-war-trade-war-with-country-or-eu/",
+      "headline": "Trump's fury at Spain has him working to figure out how to wage a trade war even though it's part of the EU",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.154,
+      "severity": 0.388,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "fortune|2026-03-04|trump-s-fury-at-spain-has-him-working-to-figure-out-how-to-wage-a-trade-war-even"
+    },
+    {
+      "id": "fortune-2026-03-04-nationwide-voter-revolt-over-property-taxes-collides-with-re",
+      "published_at": "2026-03-04T13:09:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/04/property-taxes-voter-revolt-nationwide-no-other-revenue-schools-government-inflation-affordability/",
+      "headline": "Nationwide voter revolt over property taxes collides with reality that every other revenue source has been slashed already",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.308,
+      "severity": 0.427,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "fortune|2026-03-04|nationwide-voter-revolt-over-property-taxes-collides-with-reality-that-every-oth"
+    },
+    {
+      "id": "cnbc-2026-03-04-private-companies-added-63-000-jobs-in-february-january-revi",
+      "published_at": "2026-03-04T13:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/04/private-companies-added-63000-jobs-in-february-january-revised-to-just-11000-additions-adp-says.html",
+      "headline": "Private companies added 63,000 jobs in February, January revised to just 11,000 additions, ADP says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.105,
+      "severity": 0.376,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "cnbc|2026-03-04|private-companies-added-63-000-jobs-in-february-january-revised-to-just-11-000-a"
+    },
+    {
+      "id": "benzinga-2026-03-04-crypto-stocks-jump-as-bitcoin-reclaims-70k-strategy-nasdaq-m",
+      "published_at": "2026-03-04T13:22:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/26/03/51032345/crypto-stocks-jump-as-bitcoin-reclaims-70k",
+      "headline": "Crypto Stocks Jump As Bitcoin Reclaims $70K - Strategy (NASDAQ:MSTR)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSTR",
+        "BTC",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.087,
+      "severity": 0.472,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "benzinga|2026-03-04|crypto-stocks-jump-as-bitcoin-reclaims-70k-strategy-nasdaq-mstr"
+    },
+    {
+      "id": "yahoo-finance-2026-03-04-oil-ticks-up-asian-stocks-fall-over-the-iran-war",
+      "published_at": "2026-03-04T13:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/oil-ticks-asian-stocks-fall-132757062.html",
+      "headline": "Oil ticks up, Asian stocks fall over the Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.494,
+      "severity": 0.473,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "yahoo-finance|2026-03-04|oil-ticks-up-asian-stocks-fall-over-the-iran-war"
+    },
+    {
+      "id": "yahoo-finance-2026-03-04-stock-market-today-dow-s-p-500-nasdaq-futures-rise-as-iran-r",
+      "published_at": "2026-03-04T13:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-futures-rise-as-iran-reportedly-calls-for-talks-to-end-conflict-234948851.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq futures rise as Iran reportedly calls for talks to end conflict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "yahoo-finance|2026-03-04|stock-market-today-dow-s-p-500-nasdaq-futures-rise-as-iran-reportedly-calls-for"
+    },
+    {
+      "id": "benzinga-2026-03-04-lagarde-s-potential-early-exit-triggers-ecb-independence-dou",
+      "published_at": "2026-03-04T13:38:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/26/03/51032850/lagardes-potential-early-exit-triggers-ecb-independence-doubts-as-iran-conflict-sparks-oil-shock",
+      "headline": "Lagarde's Potential Early Exit Triggers ECB Independence Doubts As Iran Conflict Sparks Oil Shock",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.209,
+      "severity": 0.602,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "benzinga|2026-03-04|lagarde-s-potential-early-exit-triggers-ecb-independence-doubts-as-iran-conflict"
+    },
+    {
+      "id": "yahoo-finance-2026-03-04-fed-s-miran-risks-from-iran-conflict-no-reason-to-delay-cont",
+      "published_at": "2026-03-04T15:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/feds-miran-risks-iran-conflict-153405136.html",
+      "headline": "Fed's Miran: Risks from Iran conflict no reason to delay continued rate cuts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.267,
+      "severity": 0.617,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "yahoo-finance|2026-03-04|fed-s-miran-risks-from-iran-conflict-no-reason-to-delay-continued-rate-cuts"
+    },
+    {
+      "id": "investing-com-2026-03-04-us-activity-was-surging-ahead-of-military-action",
+      "published_at": "2026-03-04T19:05:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/us-activity-was-surging-ahead-of-military-action-200676069",
+      "headline": "US Activity Was Surging Ahead of Military Action",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.171,
+      "severity": 0.393,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "investing-com|2026-03-04|us-activity-was-surging-ahead-of-military-action"
+    },
+    {
+      "id": "investing-com-2026-03-04-iran-escalation-how-markets-have-reacted-to-geopolitical-eve",
+      "published_at": "2026-03-04T20:02:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/iran-escalation-how-markets-have-reacted-to-geopolitical-events-200676076",
+      "headline": "Iran Escalation: How Markets Have Reacted to Geopolitical Events",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.26,
+      "severity": 0.415,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:14:41Z",
+      "dedup_key": "investing-com|2026-03-04|iran-escalation-how-markets-have-reacted-to-geopolitical-events"
+    }
+  ]
+}

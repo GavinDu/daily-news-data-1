@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:47:57Z",
+    "collection_window_start": "2026-05-26T00:00:00Z",
+    "collection_window_end": "2026-05-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 117 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-05-26-oil-rises-stocks-mixed-as-new-us-strikes-dampen-peace-deal-o",
+      "published_at": "2026-05-26T01:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/commodities/articles/oil-rises-stocks-mixed-us-011531729.html",
+      "headline": "Oil rises, stocks mixed as new US strikes dampen peace deal optimism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.271,
+      "severity": 0.418,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "yahoo-finance|2026-05-26|oil-rises-stocks-mixed-as-new-us-strikes-dampen-peace-deal-optimism"
+    },
+    {
+      "id": "yahoo-finance-2026-05-26-dollar-wobbles-as-markets-cling-to-hopes-for-middle-east-pea",
+      "published_at": "2026-05-26T01:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/currencies/articles/dollar-wobbles-markets-cling-hopes-011952735.html",
+      "headline": "Dollar wobbles as markets cling to hopes for Middle East peace deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.208,
+      "severity": 0.402,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "yahoo-finance|2026-05-26|dollar-wobbles-as-markets-cling-to-hopes-for-middle-east-peace-deal"
+    },
+    {
+      "id": "yahoo-finance-2026-05-26-boj-s-new-trend-gauge-shows-inflation-exceeding-target",
+      "published_at": "2026-05-26T05:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/bojs-trend-gauge-shows-inflation-051922302.html",
+      "headline": "BOJ's new trend gauge shows inflation exceeding target",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "yahoo-finance|2026-05-26|boj-s-new-trend-gauge-shows-inflation-exceeding-target"
+    },
+    {
+      "id": "hindu-businessline-2026-05-26-rbi-rating-firms-assess-iran-war-risks-on-indian-companies",
+      "published_at": "2026-05-26T07:02:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-rating-firms-assess-iran-war-risks-on-indian-companies/article71023918.ece",
+      "headline": "RBI, Rating Firms assess Iran War risks on Indian companies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "hindu-businessline|2026-05-26|rbi-rating-firms-assess-iran-war-risks-on-indian-companies"
+    },
+    {
+      "id": "hindu-businessline-2026-05-26-markets-steady-at-midday-adani-coal-india-surge-while-banks-",
+      "published_at": "2026-05-26T07:24:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/markets-steady-at-midday-adani-coal-india-surge-while-banks-healthcare-drag/article71024004.ece",
+      "headline": "Markets steady at midday; Adani, Coal India surge while banks, healthcare drag",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.185,
+      "severity": 0.396,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "hindu-businessline|2026-05-26|markets-steady-at-midday-adani-coal-india-surge-while-banks-healthcare-drag"
+    },
+    {
+      "id": "al-jazeera-2026-05-26-us-strikes-iran-again-what-we-know-and-is-the-ceasefire-over",
+      "published_at": "2026-05-26T08:27:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/26/us-strikes-iran-again-what-we-know-and-is-the-ceasefire-over",
+      "headline": "US strikes Iran again: What we know, and is the ceasefire over?",
+      "summary": "or no Deal at all#4929|183||It will only be a Great Deal for all or",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.183,
+      "severity": 0.396,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "al-jazeera|2026-05-26|us-strikes-iran-again-what-we-know-and-is-the-ceasefire-over"
+    },
+    {
+      "id": "abc-australia-2026-05-26-commonwealth-bank-boss-matt-comyn-says-government-should-rec",
+      "published_at": "2026-05-26T10:54:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-26/matt-comyn-cgt-passive-assets/106724328",
+      "headline": "Commonwealth Bank boss Matt Comyn says government should 'reconsider' CGT on non-passive assets",
+      "summary": "which means our expenses exceed our revenue#1474|131||It used to be a ballpark",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.157,
+      "severity": 0.389,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "abc-australia|2026-05-26|commonwealth-bank-boss-matt-comyn-says-government-should-reconsider-cgt-on-non-p"
+    },
+    {
+      "id": "motley-fool-2026-05-26-the-stock-market-is-flashing-a-clear-warning-to-investors-he",
+      "published_at": "2026-05-26T12:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/26/stock-market-flashing-clear-warning-history-2026/?source=iedfolrf0000001",
+      "headline": "The Stock Market Is Flashing a Clear Warning to Investors: Here's What History Says Could Happen in 2026 and Beyond",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.219,
+      "severity": 0.405,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "motley-fool|2026-05-26|the-stock-market-is-flashing-a-clear-warning-to-investors-here-s-what-history-sa"
+    },
+    {
+      "id": "business-insider-2026-05-26-sam-altman-says-he-s-delighted-to-be-wrong-about-ai-destroyi",
+      "published_at": "2026-05-26T13:04:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/sam-altman-ai-jobs-prediction-wrong-white-collar-openai-australia-2026-5",
+      "headline": "Sam Altman Says He's 'Delighted to Be Wrong' About AI Destroying Jobs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.236,
+      "severity": 0.409,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "business-insider|2026-05-26|sam-altman-says-he-s-delighted-to-be-wrong-about-ai-destroying-jobs"
+    },
+    {
+      "id": "motley-fool-2026-05-26-champion-homes-sky-q4-2026-earnings-transcript",
+      "published_at": "2026-05-26T13:40:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/26/champion-homes-sky-q4-2026-earnings-transcript/?source=iedfolrf0000001",
+      "headline": "Champion Homes (SKY) Q4 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.094,
+      "severity": 0.373,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "motley-fool|2026-05-26|champion-homes-sky-q4-2026-earnings-transcript"
+    },
+    {
+      "id": "motley-fool-2026-05-26-this-is-a-troubling-trend-for-bitcoin-the-motley-fool",
+      "published_at": "2026-05-26T14:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/26/this-is-a-troubling-trend-for-bitcoin/?source=iedfolrf0000001",
+      "headline": "This Is a Troubling Trend for Bitcoin | The Motley Fool",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.021,
+      "severity": 0.455,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "motley-fool|2026-05-26|this-is-a-troubling-trend-for-bitcoin-the-motley-fool"
+    },
+    {
+      "id": "motley-fool-2026-05-26-autozone-azo-q3-2026-earnings-call-transcript",
+      "published_at": "2026-05-26T15:19:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/05/26/autozone-azo-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "AutoZone (AZO) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.099,
+      "severity": 0.375,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "motley-fool|2026-05-26|autozone-azo-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-05-26-could-investing-10-000-in-costco-make-you-a-millionaire",
+      "published_at": "2026-05-26T15:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/could-investing-10-000-costco-153500833.html",
+      "headline": "Could Investing $10,000 in Costco Make You a Millionaire?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COST"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.072,
+      "severity": 0.468,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "yahoo-finance|2026-05-26|could-investing-10-000-in-costco-make-you-a-millionaire"
+    },
+    {
+      "id": "business-insider-2026-05-26-oil-price-moves-signal-stock-market-turmoil-is-ahead-strateg",
+      "published_at": "2026-05-26T17:36:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-today-oil-prices-us-iran-trump-investing-outlook-2026-5",
+      "headline": "Oil Price Moves Signal Stock Market Turmoil Is Ahead, Strategist Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "business-insider|2026-05-26|oil-price-moves-signal-stock-market-turmoil-is-ahead-strategist-says"
+    },
+    {
+      "id": "cnbc-2026-05-26-markets-signal-that-stocks-are-on-solid-ground-todd-gordon-s",
+      "published_at": "2026-05-26T18:37:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/26/markets-signal-that-stocks-are-on-solid-ground-todd-gordon-says.html",
+      "headline": "Markets signal that stocks are on solid ground, Todd Gordon says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.106,
+      "severity": 0.377,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:47:57Z",
+      "dedup_key": "cnbc|2026-05-26|markets-signal-that-stocks-are-on-solid-ground-todd-gordon-says"
+    }
+  ]
+}

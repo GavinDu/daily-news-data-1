@@ -1,0 +1,303 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:00:28Z",
+    "collection_window_start": "2026-07-22T00:00:00Z",
+    "collection_window_end": "2026-07-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 130 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-07-22-indigo-q1-results-preview-market-share-gains-higher-costs-an",
+      "published_at": "2026-07-22T03:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/companies/indigo-q1fy27-willie-walsh-aviation-airline-earnings-domestic-market-share-international-expansion-11784683173802.html",
+      "headline": "IndiGo Q1 results preview: Market share gains, higher costs and the Walsh transition in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.096,
+      "severity": 0.374,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "mint|2026-07-22|indigo-q1-results-preview-market-share-gains-higher-costs-and-the-walsh-transiti"
+    },
+    {
+      "id": "hindu-businessline-2026-07-22-highlights-40-companies-q1-results-today-eternal-logs-92-cr-",
+      "published_at": "2026-07-22T03:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/fy27-q1-results-today-highlights-adani-green-adani-power-ntpc-nestle-eternal-bpcl-hpcl-indusind-bank-dr-reddys-bajaj-auto-tvs-motor-adani-energy-atgl-mastek-sagility-july-22-2026/article71248906.ece",
+      "headline": "Highlights: 40 Companies Q1 Results Today - Eternal logs ₹92 cr profit in Q1, Nestlé, Adani Power, Adani Green & SRF PAT rise, Dr Reddy's Lab profit tumbles, NTPC Green, HPCL, IndusInd Bank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.584,
+      "severity": 0.496,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "hindu-businessline|2026-07-22|highlights-40-companies-q1-results-today-eternal-logs-92-cr-profit-in-q1-nestl-a"
+    },
+    {
+      "id": "business-insider-2026-07-22-how-mark-dinner-s-icw-blends-stock-picking-and-macro",
+      "published_at": "2026-07-22T09:36:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/mark-dinner-icw-hedge-fund-stock-picking-macro-2026-7",
+      "headline": "How Mark Dinner's ICW Blends Stock-Picking and Macro",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.128,
+      "severity": 0.382,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "business-insider|2026-07-22|how-mark-dinner-s-icw-blends-stock-picking-and-macro"
+    },
+    {
+      "id": "seeking-alpha-2026-07-22-am-markets-need-to-know-trump-unveils-drug-tariffs-openai-re",
+      "published_at": "2026-07-22T10:17:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4616380-am-markets-need-to-know-trump-unveils-drug-tariffs-openai-reports-ai-hack-and-more",
+      "headline": "AM Markets Need to Know: Trump unveils drug tariffs, OpenAI reports AI hack, and more (SP500:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "seeking-alpha|2026-07-22|am-markets-need-to-know-trump-unveils-drug-tariffs-openai-reports-ai-hack-and-mo"
+    },
+    {
+      "id": "dw-2026-07-22-germany-news-prosecutors-search-deutsche-bank-headquarters",
+      "published_at": "2026-07-22T10:55:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-news-prosecutors-search-deutsche-bank-headquarters/live-78063298",
+      "headline": "Germany news: Prosecutors search Deutsche Bank headquarters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.117,
+      "severity": 0.379,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "dw|2026-07-22|germany-news-prosecutors-search-deutsche-bank-headquarters"
+    },
+    {
+      "id": "seeking-alpha-2026-07-22-earnings-snapshot-at-t-tops-q2-profit-expectations-despite-r",
+      "published_at": "2026-07-22T11:18:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4616312-earnings-snapshot-att-tops-q2-profit-expectations-despite-revenue-miss-accelerates-share-repurchases",
+      "headline": "Earnings Snapshot: AT&T tops Q2 profit expectations despite revenue miss,accelerates share",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "seeking-alpha|2026-07-22|earnings-snapshot-at-t-tops-q2-profit-expectations-despite-revenue-miss-accelera"
+    },
+    {
+      "id": "al-jazeera-2026-07-22-iran-war-s-37bn-price-tag-why-does-the-pentagon-want-67bn-mo",
+      "published_at": "2026-07-22T12:05:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/7/22/iran-wars-37bn-price-tag-why-does-trump-want-67bn-more",
+      "headline": "Iran war's $37bn price tag: Why does the Pentagon want $67bn more? | US-Israel war on Iran News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.254,
+      "severity": 0.413,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "al-jazeera|2026-07-22|iran-war-s-37bn-price-tag-why-does-the-pentagon-want-67bn-more-us-israel-war-on"
+    },
+    {
+      "id": "yahoo-finance-2026-07-22-agnc-investment-just-notched-its-75th-straight-monthly-divid",
+      "published_at": "2026-07-22T15:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/agnc-investment-just-notched-75th-152000594.html",
+      "headline": "AGNC Investment Just Notched Its 75th Straight Monthly Dividend and Currently Yields 13%+. Here's What Q2 Earnings Revealed.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.023,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "yahoo-finance|2026-07-22|agnc-investment-just-notched-its-75th-straight-monthly-dividend-and-currently-yi"
+    },
+    {
+      "id": "yahoo-finance-2026-07-22-gold-prices-today-wednesday-july-22-renewed-safe-haven-deman",
+      "published_at": "2026-07-22T15:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-prices-today-wednesday-july-22-renewed-safe-haven-demand-pushes-gold-price-higher-152629042.html",
+      "headline": "Gold prices today, Wednesday, July 22: Renewed safe-haven demand pushes gold price higher",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.302,
+      "severity": 0.525,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "yahoo-finance|2026-07-22|gold-prices-today-wednesday-july-22-renewed-safe-haven-demand-pushes-gold-price"
+    },
+    {
+      "id": "yahoo-finance-2026-07-22-silver-prices-today-wednesday-july-22-2026-silver-rises-as-i",
+      "published_at": "2026-07-22T15:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/silver-prices-today-wednesday-july-22-2026-silver-rises-as-investors-look-past-inflation-risk-153031229.html",
+      "headline": "Silver prices today, Wednesday, July 22, 2026: Silver rises as investors look past inflation risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.195,
+      "severity": 0.399,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "yahoo-finance|2026-07-22|silver-prices-today-wednesday-july-22-2026-silver-rises-as-investors-look-past-i"
+    },
+    {
+      "id": "motley-fool-2026-07-22-these-2-top-high-yield-dividend-stocks-are-simplifying-here-",
+      "published_at": "2026-07-22T15:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/22/these-2-top-high-yield-dividend-stocks-are-simplyfing-heres-what-that-means-for-dividend-investors/",
+      "headline": "These 2 Top High-Yield Dividend Stocks Are Simplifying. Here's What That Means for Dividend Investors.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.165,
+      "severity": 0.391,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "motley-fool|2026-07-22|these-2-top-high-yield-dividend-stocks-are-simplifying-here-s-what-that-means-fo"
+    },
+    {
+      "id": "yahoo-finance-2026-07-22-dow-jones-shrugs-off-oil-shock-while-nasdaq-takes-a-breather",
+      "published_at": "2026-07-22T17:12:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-jones-shrugs-off-oil-171219228.html",
+      "headline": "Dow Jones Shrugs Off Oil Shock While Nasdaq Takes a Breather",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ",
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.043,
+      "severity": 0.461,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "yahoo-finance|2026-07-22|dow-jones-shrugs-off-oil-shock-while-nasdaq-takes-a-breather"
+    },
+    {
+      "id": "motley-fool-2026-07-22-alphabet-reports-q2-results-after-the-bell-today-the-number-",
+      "published_at": "2026-07-22T17:25:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/07/22/alphabet-reports-q2-results-after-the-bell-today-t/",
+      "headline": "Alphabet Reports Q2 Results After the Bell Today. The Number That Decides the Stock Isn't Revenue or Earnings -- It's Capex.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "motley-fool|2026-07-22|alphabet-reports-q2-results-after-the-bell-today-the-number-that-decides-the-sto"
+    },
+    {
+      "id": "cnbc-2026-07-22-biotech-remains-compelling-even-after-major-comeback-here-s-",
+      "published_at": "2026-07-22T20:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/22/biotech-remains-compelling-even-after-major-comeback-heres-what-investors-say-.html",
+      "headline": "Biotech remains compelling even after major comeback. Here's what investors say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "cnbc|2026-07-22|biotech-remains-compelling-even-after-major-comeback-here-s-what-investors-say"
+    },
+    {
+      "id": "cnbc-2026-07-22-john-paulson-says-we-are-in-early-stages-of-a-long-term-bull",
+      "published_at": "2026-07-22T20:41:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/22/john-paulson-says-we-are-in-early-stages-of-a-long-term-bull-market-for-gold.html",
+      "headline": "John Paulson says we are in early stages of a long-term bull market for gold",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.155,
+      "severity": 0.489,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:00:28Z",
+      "dedup_key": "cnbc|2026-07-22|john-paulson-says-we-are-in-early-stages-of-a-long-term-bull-market-for-gold"
+    }
+  ]
+}

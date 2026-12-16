@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:52:09Z",
+    "collection_window_start": "2026-06-12T00:00:00Z",
+    "collection_window_end": "2026-06-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 110 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-06-12-the-global-economy-is-threatened-again-by-trade-imbalances",
+      "published_at": "2026-06-12T01:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/global/the-global-economy-is-threatened-again-by-trade-imbalances-11781227641027.html",
+      "headline": "The global economy is threatened again by trade imbalances",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.282,
+      "severity": 0.42,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "mint|2026-06-12|the-global-economy-is-threatened-again-by-trade-imbalances"
+    },
+    {
+      "id": "yahoo-finance-2026-06-12-asia-stocks-up-oil-down-on-mideast-deal-hopes",
+      "published_at": "2026-06-12T03:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asia-stocks-oil-down-mideast-032615232.html",
+      "headline": "Asia stocks up, oil down on Mideast deal hopes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.132,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "yahoo-finance|2026-06-12|asia-stocks-up-oil-down-on-mideast-deal-hopes"
+    },
+    {
+      "id": "mint-2026-06-12-mis-selling-not-claims-is-life-insurance-s-biggest-problem-a",
+      "published_at": "2026-06-12T03:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/money/personal-finance/asit-rath-aviva-life-insurance-bancassurance-insurance-mis-selling-life-insurance-commissions-right-selling-11781077096995.html",
+      "headline": "Mis-selling, not claims, is life insurance's biggest problem: Aviva CEO Asit Rath",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.038,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "mint|2026-06-12|mis-selling-not-claims-is-life-insurance-s-biggest-problem-aviva-ceo-asit-rath"
+    },
+    {
+      "id": "nikkei-2026-06-12-indonesia-s-danantara-unit-raises-1-5bn-in-debut-dollar-bond",
+      "published_at": "2026-06-12T06:50:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/bonds/indonesia-s-danantara-unit-raises-1.5bn-in-debut-dollar-bond",
+      "headline": "Indonesia's Danantara unit raises $1.5bn in debut dollar bond",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.028,
+      "severity": 0.357,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "nikkei|2026-06-12|indonesia-s-danantara-unit-raises-1-5bn-in-debut-dollar-bond"
+    },
+    {
+      "id": "motley-fool-2026-06-12-joby-aviation-stock-sinks-on-latest-news-will-the-evtol-ever",
+      "published_at": "2026-06-12T08:36:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/12/joby-aviation-stock-sinks-on-latest-news-will-the/",
+      "headline": "Joby Aviation Stock Sinks on Latest News. Will the eVTOL Ever Recover Its Lost Value?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.115,
+      "severity": 0.379,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "motley-fool|2026-06-12|joby-aviation-stock-sinks-on-latest-news-will-the-evtol-ever-recover-its-lost-va"
+    },
+    {
+      "id": "motley-fool-2026-06-12-2-popular-ai-stocks-to-sell-before-they-drop-44-and-60-accor",
+      "published_at": "2026-06-12T09:12:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/12/2-ai-stocks-sell-before-they-drop-60-wall-street/",
+      "headline": "2 Popular AI Stocks to Sell Before They Drop 44% and 60%, According to Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.311,
+      "severity": 0.428,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "motley-fool|2026-06-12|2-popular-ai-stocks-to-sell-before-they-drop-44-and-60-according-to-wall-street"
+    },
+    {
+      "id": "globe-and-mail-2026-06-12-stock-futures-rise-on-mideast-deal-hopes-spacex-debut-in-foc",
+      "published_at": "2026-06-12T10:43:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-stock-futures-rise-on-mideast-deal-hopes-spacex-debut-in-focus/",
+      "headline": "Stock futures rise on Mideast deal hopes; SpaceX debut in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.45,
+      "severity": 0.462,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "globe-and-mail|2026-06-12|stock-futures-rise-on-mideast-deal-hopes-spacex-debut-in-focus"
+    },
+    {
+      "id": "globe-and-mail-2026-06-12-u-s-bank-regulators-increase-oversight-of-ai-use-at-financia",
+      "published_at": "2026-06-12T10:56:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-bank-regulators-scrutiny-ai-use/",
+      "headline": "U.S. bank regulators increase oversight of AI use at financial companies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.136,
+      "severity": 0.384,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "globe-and-mail|2026-06-12|u-s-bank-regulators-increase-oversight-of-ai-use-at-financial-companies"
+    },
+    {
+      "id": "globe-and-mail-2026-06-12-mark-carney-s-economic-plan-has-medium-term-goals-but-we-nee",
+      "published_at": "2026-06-12T11:01:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/young-money/article-mark-carney-economic-plan-affordability/",
+      "headline": "Mark Carney's economic plan has medium-term goals, but we need affordability now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.085,
+      "severity": 0.371,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "globe-and-mail|2026-06-12|mark-carney-s-economic-plan-has-medium-term-goals-but-we-need-affordability-now"
+    },
+    {
+      "id": "yahoo-finance-2026-06-12-adobe-q2-2026-earnings-cfo-dan-durn-exits-stock-falls",
+      "published_at": "2026-06-12T11:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/adobe-q2-2026-earnings-cfo-113128426.html",
+      "headline": "Adobe Q2 2026 earnings: CFO Dan Durn exits, stock falls",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.019,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "yahoo-finance|2026-06-12|adobe-q2-2026-earnings-cfo-dan-durn-exits-stock-falls"
+    },
+    {
+      "id": "yahoo-finance-2026-06-12-winter-is-over-standard-chartered-calls-crypto-bottom-as-bit",
+      "published_at": "2026-06-12T15:16:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/crypto/articles/winter-over-standard-chartered-calls-151608677.html",
+      "headline": "'Winter Is Over': Standard Chartered Calls Crypto Bottom as Bitcoin Recovers From $60K Fall",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.294,
+      "severity": 0.523,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "yahoo-finance|2026-06-12|winter-is-over-standard-chartered-calls-crypto-bottom-as-bitcoin-recovers-from-6"
+    },
+    {
+      "id": "hindu-businessline-2026-06-12-what-elon-musk-becoming-a-trillionaire-means-in-real-terms",
+      "published_at": "2026-06-12T17:25:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/what-elon-musks-1-trillion-wealth-means-in-real-terms/article71095047.ece",
+      "headline": "What Elon Musk becoming a trillionaire means in real terms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "hindu-businessline|2026-06-12|what-elon-musk-becoming-a-trillionaire-means-in-real-terms"
+    },
+    {
+      "id": "yahoo-finance-2026-06-12-brazil-launches-subsidized-motorcycle-credit-program-for-app",
+      "published_at": "2026-06-12T17:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/brazil-launches-subsidized-motorcycle-credit-173047483.html",
+      "headline": "Brazil launches subsidized motorcycle credit program for app-based delivery drivers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.12,
+      "severity": 0.38,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "yahoo-finance|2026-06-12|brazil-launches-subsidized-motorcycle-credit-program-for-app-based-delivery-driv"
+    },
+    {
+      "id": "cnbc-2026-06-12-goldman-nets-a-big-payday-for-spacex-ipo-plus-what-drove-our",
+      "published_at": "2026-06-12T18:52:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/12/goldman-nets-a-big-payday-for-spacex-ipo-plus-what-drove-our-winners-and-losers-this-week.html",
+      "headline": "Goldman nets a big payday for SpaceX IPO. Plus, what drove our winners and losers this week",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.073,
+      "severity": 0.468,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "cnbc|2026-06-12|goldman-nets-a-big-payday-for-spacex-ipo-plus-what-drove-our-winners-and-losers"
+    },
+    {
+      "id": "cnbc-2026-06-12-call-kevin-warsh-the-fed-chairman",
+      "published_at": "2026-06-12T20:55:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/12/fed-kevin-warsh-chairman-title.html",
+      "headline": "Call Kevin Warsh the Fed 'chairman'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.014,
+      "severity": 0.553,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:52:09Z",
+      "dedup_key": "cnbc|2026-06-12|call-kevin-warsh-the-fed-chairman"
+    }
+  ]
+}

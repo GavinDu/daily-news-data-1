@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:22:48Z",
+    "collection_window_start": "2026-10-14T00:00:00Z",
+    "collection_window_end": "2026-10-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 64 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-10-14-where-to-find-durable-dividends-in-today-s-stock-market",
+      "published_at": "2026-10-14T10:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/where-find-durable-dividends-todays-stock-market",
+      "headline": "Where to Find Durable Dividends in Today's Stock Market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.03,
+      "severity": 0.357,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "morningstar|2026-10-14|where-to-find-durable-dividends-in-today-s-stock-market"
+    },
+    {
+      "id": "morningstar-2026-10-14-the-bond-selloff-story-has-shifted-here-s-how-that-changes-t",
+      "published_at": "2026-10-14T11:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/economy/bond-selloff-story-has-shifted-heres-how-that-changes-stakes-investors",
+      "headline": "The Bond Selloff Story Has Shifted. Here's How That Changes the Stakes for Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.592,
+      "severity": 0.498,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "morningstar|2026-10-14|the-bond-selloff-story-has-shifted-here-s-how-that-changes-the-stakes-for-invest"
+    },
+    {
+      "id": "morningstar-2026-10-14-social-security-is-running-out-of-time-what-happens-then",
+      "published_at": "2026-10-14T12:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/retirement/social-security-is-running-out-time-what-happens-then",
+      "headline": "Social Security Is Running Out of Time. What Happens Then?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.021,
+      "severity": 0.355,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "morningstar|2026-10-14|social-security-is-running-out-of-time-what-happens-then"
+    },
+    {
+      "id": "morningstar-2026-10-14-september-cpi-report-shows-inflation-at-a-3-7-annual-rate",
+      "published_at": "2026-10-14T12:34:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/economy/september-cpi-report-shows-inflation-37-annual-rate",
+      "headline": "September CPI Report Shows Inflation at a 3.7% Annual Rate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.013,
+      "severity": 0.553,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "morningstar|2026-10-14|september-cpi-report-shows-inflation-at-a-3-7-annual-rate"
+    },
+    {
+      "id": "motley-fool-2026-10-14-this-etf-has-crushed-the-s-p-500-in-2026-here-s-why-i-think-",
+      "published_at": "2026-10-14T13:45:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/14/this-etf-has-crushed-the-sp-500-in-2026-heres-why/",
+      "headline": "This ETF Has Crushed the S&P 500 in 2026. Here's Why I Think It Still Has Room to Grow.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.026,
+      "severity": 0.456,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "motley-fool|2026-10-14|this-etf-has-crushed-the-s-p-500-in-2026-here-s-why-i-think-it-still-has-room-to"
+    },
+    {
+      "id": "yahoo-finance-2026-10-14-us-consumer-inflation-hotter-than-expected-as-midterms-loom",
+      "published_at": "2026-10-14T14:12:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-consumer-inflation-more-expected-133229281.html",
+      "headline": "US consumer inflation hotter than expected as midterms loom",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.012,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "yahoo-finance|2026-10-14|us-consumer-inflation-hotter-than-expected-as-midterms-loom"
+    },
+    {
+      "id": "cnbc-2026-10-14-fannie-mae-sharply-raises-mortgage-rate-forecast-for-2027",
+      "published_at": "2026-10-14T15:20:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/14/fannie-mae-sharply-raises-mortgage-rate-forecast-for-2027-.html",
+      "headline": "Fannie Mae sharply raises mortgage rate forecast for 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.026,
+      "severity": 0.356,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "cnbc|2026-10-14|fannie-mae-sharply-raises-mortgage-rate-forecast-for-2027"
+    },
+    {
+      "id": "motley-fool-2026-10-14-gas-prices-jumped-9-1-in-1-month-and-cpi-inflation-hit-3-7-h",
+      "published_at": "2026-10-14T16:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/14/gas-prices-jumped-91-in-1-month-and-cpi-inflation-hit-37-heres-what-it-means-for-consumer-stocks/?source=iedfolrf0000001",
+      "headline": "Gas Prices Jumped 9.1% in 1 Month, and CPI Inflation Hit 3.7%. Here's What It Means for Consumer Stocks.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.042,
+      "severity": 0.56,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "motley-fool|2026-10-14|gas-prices-jumped-9-1-in-1-month-and-cpi-inflation-hit-3-7-here-s-what-it-means"
+    },
+    {
+      "id": "nikkei-2026-10-14-g20-finance-chiefs-to-forgo-joint-statement-as-bessent-skips",
+      "published_at": "2026-10-14T16:07:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/politics/international-relations/g20-finance-chiefs-to-forgo-joint-statement-as-bessent-skips-meeting",
+      "headline": "G20 finance chiefs to forgo joint statement as Bessent skips meeting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "nikkei|2026-10-14|g20-finance-chiefs-to-forgo-joint-statement-as-bessent-skips-meeting"
+    },
+    {
+      "id": "motley-fool-2026-10-14-applied-materials-vs-intel-which-technology-stock-is-a-bette",
+      "published_at": "2026-10-14T16:24:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/10/14/applied-materials-vs-intel-which-technology-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "Applied Materials vs. Intel: Which Technology Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "INTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.075,
+      "severity": 0.469,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "motley-fool|2026-10-14|applied-materials-vs-intel-which-technology-stock-is-a-better-buy-in-2026"
+    },
+    {
+      "id": "motley-fool-2026-10-14-bond-market-mayhem-history-says-this-is-the-1-thing-that-mat",
+      "published_at": "2026-10-14T17:02:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/10/14/bond-market-mayhem-history-says-1-thing-matters/?source=iedfolrf0000001",
+      "headline": "Bond Market Mayhem: History Says This Is the 1 Thing That Matters Most for Investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.038,
+      "severity": 0.359,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "motley-fool|2026-10-14|bond-market-mayhem-history-says-this-is-the-1-thing-that-matters-most-for-invest"
+    },
+    {
+      "id": "globe-and-mail-2026-10-14-u-s-price-pressures-intensify-amid-rise-in-fuel-costs-fed-su",
+      "published_at": "2026-10-14T19:06:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-price-pressure-fuel-costs-fed-inflation/",
+      "headline": "U.S. price pressures intensify amid rise in fuel costs, Fed survey shows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.171,
+      "severity": 0.593,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "globe-and-mail|2026-10-14|u-s-price-pressures-intensify-amid-rise-in-fuel-costs-fed-survey-shows"
+    },
+    {
+      "id": "globe-and-mail-2026-10-14-the-bank-of-canada-hasn-t-moved-on-rates-so-why-has-your-fix",
+      "published_at": "2026-10-14T19:07:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-bank-of-canada-interest-rate-fixed-mortgage-rates-bond-yields/",
+      "headline": "The Bank of Canada hasn't moved on rates, so why has your fixed mortgage rate jumped?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "globe-and-mail|2026-10-14|the-bank-of-canada-hasn-t-moved-on-rates-so-why-has-your-fixed-mortgage-rate-jum"
+    },
+    {
+      "id": "nikkei-2026-10-14-investors-wake-up-to-japan-post-as-shares-surge-40-in-2026",
+      "published_at": "2026-10-14T19:13:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/equities/investors-wake-up-to-japan-post-as-shares-surge-40-in-2026",
+      "headline": "Investors wake up to Japan Post as shares surge 40% in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "nikkei|2026-10-14|investors-wake-up-to-japan-post-as-shares-surge-40-in-2026"
+    },
+    {
+      "id": "business-insider-2026-10-14-coreweave-stock-is-tumbling-as-its-bonds-turn-distressed",
+      "published_at": "2026-10-14T19:21:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/coreweave-stock-bond-yields-distressed-debt-ai-infrastructure-crwv-2026-10",
+      "headline": "CoreWeave Stock Is Tumbling As Its Bonds Turn Distressed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.165,
+      "severity": 0.391,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T22:22:48Z",
+      "dedup_key": "business-insider|2026-10-14|coreweave-stock-is-tumbling-as-its-bonds-turn-distressed"
+    }
+  ]
+}

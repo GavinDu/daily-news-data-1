@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:10:51Z",
+    "collection_window_start": "2026-02-19T00:00:00Z",
+    "collection_window_end": "2026-02-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 139 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-02-19-equity-markets-approach-inflection-point-on-macro-stability-",
+      "published_at": "2026-02-19T04:39:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/equity-markets-approach-inflection-point-on-macro-stability-and-trade-deals-pl-asset-management/article70650367.ece",
+      "headline": "Equity markets approach inflection point on macro stability and trade deals: PL Asset Management",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.189,
+      "severity": 0.397,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "hindu-businessline|2026-02-19|equity-markets-approach-inflection-point-on-macro-stability-and-trade-deals-pl-a"
+    },
+    {
+      "id": "bloomberg-2026-02-19-philippines-cuts-rate-as-graft-fallout-hampers-growth",
+      "published_at": "2026-02-19T06:30:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-02-19/philippines-cuts-rate-as-graft-fallout-continues-to-drag-growth",
+      "headline": "Philippines Cuts Rate as Graft Fallout Hampers Growth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "bloomberg|2026-02-19|philippines-cuts-rate-as-graft-fallout-hampers-growth"
+    },
+    {
+      "id": "bloomberg-2026-02-19-imf-encourages-south-africa-to-adopt-fiscal-rule-to-curb-deb",
+      "published_at": "2026-02-19T07:00:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-02-19/south-africa-adopting-fiscal-rule-key-to-curbing-debt-imf-says",
+      "headline": "IMF Encourages South Africa to Adopt Fiscal Rule to Curb Debt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "bloomberg|2026-02-19|imf-encourages-south-africa-to-adopt-fiscal-rule-to-curb-debt"
+    },
+    {
+      "id": "cnbc-2026-02-19-cnbc-daily-open-positive-day-for-u-s-and-european-markets-am",
+      "published_at": "2026-02-19T07:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/19/cnbc-daily-open-positive-day-for-us-and-european-markets-amid-fed-minutes-and-ecb-developments.html",
+      "headline": "CNBC Daily Open: Positive day for U.S. and European markets amid Fed minutes and ECB developments",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "cnbc|2026-02-19|cnbc-daily-open-positive-day-for-u-s-and-european-markets-amid-fed-minutes-and-e"
+    },
+    {
+      "id": "mint-2026-02-19-is-your-portfolio-too-desi-these-red-flags-say-yes",
+      "published_at": "2026-02-19T09:23:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/focus/is-your-portfolio-too-desi-these-red-flags-say-yes-11771490010730.html",
+      "headline": "Is Your Portfolio Too \"Desi\"? These Red Flags Say Yes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.025,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "mint|2026-02-19|is-your-portfolio-too-desi-these-red-flags-say-yes"
+    },
+    {
+      "id": "morningstar-2026-02-19-fed-minutes-reveal-little-appetite-for-rate-cuts",
+      "published_at": "2026-02-19T12:25:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202602195909/fed-minutes-reveal-little-appetite-for-rate-cuts",
+      "headline": "Fed Minutes Reveal Little Appetite for Rate Cuts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.093,
+      "severity": 0.573,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "morningstar|2026-02-19|fed-minutes-reveal-little-appetite-for-rate-cuts"
+    },
+    {
+      "id": "yahoo-finance-2026-02-19-deere-shares-slip-as-falling-net-income-overshadows-revenue-",
+      "published_at": "2026-02-19T13:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/deere-shares-slip-falling-net-132300211.html",
+      "headline": "Deere shares slip as falling net income overshadows revenue beat and raised full-year guidance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.35,
+      "severity": 0.438,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "yahoo-finance|2026-02-19|deere-shares-slip-as-falling-net-income-overshadows-revenue-beat-and-raised-full"
+    },
+    {
+      "id": "globe-and-mail-2026-02-19-small-caps-to-watch-earnings-from-mty-food-group-organigram-",
+      "published_at": "2026-02-19T13:35:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-small-caps-to-watch-earnings-from-mty-food-group-organigrams-german/",
+      "headline": "Small caps to watch: Earnings from MTY Food Group, Organigram's German acquisition and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.021,
+      "severity": 0.355,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "globe-and-mail|2026-02-19|small-caps-to-watch-earnings-from-mty-food-group-organigram-s-german-acquisition"
+    },
+    {
+      "id": "forbes-2026-02-19-new-data-2025-u-s-trade-set-record-at-5-59-trillion-despite-",
+      "published_at": "2026-02-19T15:22:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/kenroberts/2026/02/19/new-data-2025-us-trade-set-record-at-559-trillion-despite-tariffs/",
+      "headline": "New Data: 2025 U.S. Trade Set Record At $5.59 Trillion, Despite Tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.069,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "forbes|2026-02-19|new-data-2025-u-s-trade-set-record-at-5-59-trillion-despite-tariffs"
+    },
+    {
+      "id": "yahoo-finance-2026-02-19-bitcoin-slips-below-66-000-after-strong-us-jobless-claims-tr",
+      "published_at": "2026-02-19T15:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bitcoin-slips-below-66-000-152756027.html",
+      "headline": "Bitcoin Slips Below $66,000 After Strong US Jobless Claims & Trade Deficit Surprise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.048,
+      "severity": 0.662,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "yahoo-finance|2026-02-19|bitcoin-slips-below-66-000-after-strong-us-jobless-claims-trade-deficit-surprise"
+    },
+    {
+      "id": "cnbc-2026-02-19-walmart-shares-recover-after-initial-drop-post-earnings-here",
+      "published_at": "2026-02-19T17:11:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/19/walmart-shares-recover-after-initial-drop-post-earnings-heres-why.html",
+      "headline": "Walmart shares recover after initial drop post-earnings. Here's why",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "WMT"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.241,
+      "severity": 0.51,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "cnbc|2026-02-19|walmart-shares-recover-after-initial-drop-post-earnings-here-s-why"
+    },
+    {
+      "id": "yahoo-finance-2026-02-19-kevin-o-leary-says-this-1-rule-can-transform-your-65k-salary",
+      "published_at": "2026-02-19T17:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/kevin-o-leary-says-1-171500197.html",
+      "headline": "Kevin O'Leary says this 1 rule can transform your $65K salary into millions — here's how to harness his magic method",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "yahoo-finance|2026-02-19|kevin-o-leary-says-this-1-rule-can-transform-your-65k-salary-into-millions-here"
+    },
+    {
+      "id": "cnbc-2026-02-19-how-the-stock-market-may-move-on-the-supreme-court-s-tariff-",
+      "published_at": "2026-02-19T17:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/19/how-the-stock-market-may-move-on-the-supreme-courts-tariff-decision.html",
+      "headline": "How the stock market may move on the Supreme Court's tariff decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.033,
+      "severity": 0.358,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "cnbc|2026-02-19|how-the-stock-market-may-move-on-the-supreme-court-s-tariff-decision"
+    },
+    {
+      "id": "cnbc-2026-02-19-stocks-making-the-biggest-moves-midday-klar-owl-de-car-w",
+      "published_at": "2026-02-19T17:37:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/19/stocks-making-the-biggest-moves-midday-klar-owl-de-car-w.html",
+      "headline": "Stocks making the biggest moves midday: KLAR, OWL, DE, CAR, W",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.016,
+      "severity": 0.354,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "cnbc|2026-02-19|stocks-making-the-biggest-moves-midday-klar-owl-de-car-w"
+    },
+    {
+      "id": "yahoo-finance-2026-02-19-how-much-income-is-needed-to-afford-a-500-000-mortgage-inclu",
+      "published_at": "2026-02-19T17:44:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/income-needed-for-500k-mortgage-and-down-payment-162215694.html",
+      "headline": "How much income is needed to afford a $500,000 mortgage (including the down payment)?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.088,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:10:51Z",
+      "dedup_key": "yahoo-finance|2026-02-19|how-much-income-is-needed-to-afford-a-500-000-mortgage-including-the-down-paymen"
+    }
+  ]
+}

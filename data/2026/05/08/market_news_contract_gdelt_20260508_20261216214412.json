@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:44:12Z",
+    "collection_window_start": "2026-05-08T00:00:00Z",
+    "collection_window_end": "2026-05-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 91 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-05-08-bega-s-costs-are-up-10pc-and-customers-will-pay-a-large-chun",
+      "published_at": "2026-05-08T05:46:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-08/bega-warns-of-higher-costs-iran-war-passed-on-to-shoppers/106657670",
+      "headline": "Bega's costs are up 10pc and customers will pay 'a large chunk' of it",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.046,
+      "severity": 0.361,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "abc-australia|2026-05-08|bega-s-costs-are-up-10pc-and-customers-will-pay-a-large-chunk-of-it"
+    },
+    {
+      "id": "fortune-2026-05-08-current-refi-mortgage-rates-report-for-may-8-2026",
+      "published_at": "2026-05-08T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-05-08-2026/",
+      "headline": "Current refi mortgage rates report for May 8, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "fortune|2026-05-08|current-refi-mortgage-rates-report-for-may-8-2026"
+    },
+    {
+      "id": "hindu-businessline-2026-05-08-court-setbacks-to-trump-add-uncertainty-to-us-tariffs-may-sl",
+      "published_at": "2026-05-08T07:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/court-setbacks-to-trump-add-uncertainty-to-us-tariffs-may-slowdown-bta-talks-with-india-experts/article70954409.ece",
+      "headline": "Court setbacks to Trump add uncertainty to US tariffs, may slowdown BTA talks with India: Experts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.375,
+      "severity": 0.444,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "hindu-businessline|2026-05-08|court-setbacks-to-trump-add-uncertainty-to-us-tariffs-may-slowdown-bta-talks-wit"
+    },
+    {
+      "id": "fortune-2026-05-08-the-39-trillion-debt-is-set-to-surpass-its-wwii-peak-and-was",
+      "published_at": "2026-05-08T09:30:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/08/america-national-debt-surpass-ww2-peak-washington-budget-cuts-tax-rich-deficit/",
+      "headline": "The $39 trillion debt is set to surpass its WWII peak—and Washington can't simply cut its way out",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.51,
+      "severity": 0.477,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "fortune|2026-05-08|the-39-trillion-debt-is-set-to-surpass-its-wwii-peak-and-washington-can-t-simply"
+    },
+    {
+      "id": "business-insider-2026-05-08-dr-doom-warns-of-bear-market-recession-in-worst-case-iran-wa",
+      "published_at": "2026-05-08T09:30:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stocks-bear-market-dr-doom-nouriel-roubini-iran-war-oil-2026-5",
+      "headline": "'Dr. Doom' Warns of Bear Market, Recession in Worst-Case Iran War Outcome",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.512,
+      "severity": 0.478,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "business-insider|2026-05-08|dr-doom-warns-of-bear-market-recession-in-worst-case-iran-war-outcome"
+    },
+    {
+      "id": "yahoo-finance-2026-05-08-toyota-fy2026-earnings-miss-as-u-s-tariffs-slash-profits",
+      "published_at": "2026-05-08T11:28:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/toyota-fy2026-earnings-miss-u-112836495.html",
+      "headline": "Toyota FY2026 earnings miss as U.S. tariffs slash profits",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.376,
+      "severity": 0.444,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "yahoo-finance|2026-05-08|toyota-fy2026-earnings-miss-as-u-s-tariffs-slash-profits"
+    },
+    {
+      "id": "motley-fool-2026-05-08-the-best-dividend-stocks-to-buy-and-hold-forever-in-2026",
+      "published_at": "2026-05-08T13:13:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/08/the-best-dividend-stocks-to-buy-and-hold-forever-i/",
+      "headline": "The Best Dividend Stocks to Buy and Hold Forever in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.036,
+      "severity": 0.359,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "motley-fool|2026-05-08|the-best-dividend-stocks-to-buy-and-hold-forever-in-2026"
+    },
+    {
+      "id": "morningstar-2026-05-08-how-big-tech-s-bond-spree-and-rising-us-debt-are-creating-ri",
+      "published_at": "2026-05-08T15:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/bonds/how-big-techs-bond-spree-rising-us-debt-are-creating-risks-opportunities",
+      "headline": "How Big Tech's Bond Spree and Rising US Debt Are Creating Risks and Opportunities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "morningstar|2026-05-08|how-big-tech-s-bond-spree-and-rising-us-debt-are-creating-risks-and-opportunitie"
+    },
+    {
+      "id": "yahoo-finance-2026-05-08-acacia-research-actg-q1-2026-earnings-transcript",
+      "published_at": "2026-05-08T15:14:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/acacia-research-actg-q1-2026-151453427.html",
+      "headline": "Acacia Research (ACTG) Q1 2026 Earnings Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.066,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "yahoo-finance|2026-05-08|acacia-research-actg-q1-2026-earnings-transcript"
+    },
+    {
+      "id": "morningstar-2026-05-08-dow-jones-top-markets-headlines-at-11-am-et-u-s-adds-115-000",
+      "published_at": "2026-05-08T15:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202605087713/dow-jones-top-markets-headlines-at-11-am-et-us-adds-115000-jobs-with-solid-hiring-across-sectors-stocks",
+      "headline": "Dow Jones Top Markets Headlines at 11 AM ET: U.S. Adds 115,000 Jobs With Solid Hiring Across Sectors | Stocks ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.176,
+      "severity": 0.494,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "morningstar|2026-05-08|dow-jones-top-markets-headlines-at-11-am-et-u-s-adds-115-000-jobs-with-solid-hir"
+    },
+    {
+      "id": "morningstar-2026-05-08-here-s-the-hero-trade-that-works-if-the-treasury-radically-r",
+      "published_at": "2026-05-08T15:30:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260508148/heres-the-hero-trade-that-works-if-the-treasury-radically-restructures-debt-according-to-jeffrey-gundlach",
+      "headline": "Here's the 'hero' trade that works if the Treasury radically restructures debt, according to Jeffrey Gundlach",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.069,
+      "severity": 0.567,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "morningstar|2026-05-08|here-s-the-hero-trade-that-works-if-the-treasury-radically-restructures-debt-acc"
+    },
+    {
+      "id": "yahoo-finance-2026-05-08-bbuc-q1-2026-earnings-call-transcript",
+      "published_at": "2026-05-08T17:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bbuc-q1-2026-earnings-call-172124191.html",
+      "headline": "BBUC Q1 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.105,
+      "severity": 0.376,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "yahoo-finance|2026-05-08|bbuc-q1-2026-earnings-call-transcript"
+    },
+    {
+      "id": "yahoo-finance-2026-05-08-from-panic-to-ruin-to-revolution-how-the-1970s-oil-shock-ira",
+      "published_at": "2026-05-08T19:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/sectors/energy/articles/panic-ruin-revolution-1970s-oil-193048620.html",
+      "headline": "From Panic to Ruin to Revolution: How the 1970s Oil Shock, Iran's Upheaval, and the 1980s Crash Still Govern American Energy Power",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.521,
+      "severity": 0.48,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "yahoo-finance|2026-05-08|from-panic-to-ruin-to-revolution-how-the-1970s-oil-shock-iran-s-upheaval-and-the"
+    },
+    {
+      "id": "motley-fool-2026-05-08-shell-s-ceo-says-the-oil-market-is-short-1-billion-barrels-a",
+      "published_at": "2026-05-08T19:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/08/shells-ceo-says-the-oil-market-is-short-1-billion/",
+      "headline": "Shell's CEO Says the Oil Market Is Short 1 Billion Barrels and Getting Worse. Here's What Investors Should Do Now.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.129,
+      "severity": 0.382,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "motley-fool|2026-05-08|shell-s-ceo-says-the-oil-market-is-short-1-billion-barrels-and-getting-worse-her"
+    },
+    {
+      "id": "arab-news-2026-05-08-imf-executive-board-approves-1-2-billion-tranche-for-pakista",
+      "published_at": "2026-05-08T20:01:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2642861/pakistan",
+      "headline": "IMF executive board approves $1.2 billion tranche for Pakistan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.033,
+      "severity": 0.558,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:44:12Z",
+      "dedup_key": "arab-news|2026-05-08|imf-executive-board-approves-1-2-billion-tranche-for-pakistan"
+    }
+  ]
+}

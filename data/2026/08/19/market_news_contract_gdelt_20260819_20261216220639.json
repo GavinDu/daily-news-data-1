@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:06:39Z",
+    "collection_window_start": "2026-08-19T00:00:00Z",
+    "collection_window_end": "2026-08-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 140 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-08-19-lumentum-s-ceo-sells-5-438-shares-for-5-million-here-s-what-",
+      "published_at": "2026-08-19T02:52:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/filings/2026/08/18/lumentum-s-ceo-sells-5-438-shares-for-usd5-million-here-s-what-that-means-for-investors/?source=iedfolrf0000001",
+      "headline": "Lumentum's CEO Sells 5,438 Shares for $5 Million. Here's What That Means for Investors.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "motley-fool|2026-08-19|lumentum-s-ceo-sells-5-438-shares-for-5-million-here-s-what-that-means-for-inves"
+    },
+    {
+      "id": "motley-fool-2026-08-19-2-stocks-to-buy-that-stanley-druckenmiller-added-while-exiti",
+      "published_at": "2026-08-19T03:37:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/08/18/2-stocks-to-buy-that-stanley-druckenmiller-added-while-exiting-5-chip-and-photonics-stocks/?source=iedfolrf0000001",
+      "headline": "2 Stocks to Buy That Stanley Druckenmiller Added While Exiting 5 Chip and Photonics Stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "motley-fool|2026-08-19|2-stocks-to-buy-that-stanley-druckenmiller-added-while-exiting-5-chip-and-photon"
+    },
+    {
+      "id": "cnbc-2026-08-19-cnbc-uk-exchange-reflections-on-britain-s-tough-economic-rea",
+      "published_at": "2026-08-19T05:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/19/cnbc-uk-exchange-reflections-on-britains-tough-economic-reality.html",
+      "headline": "CNBC UK Exchange: Reflections on Britain's tough economic reality",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "cnbc|2026-08-19|cnbc-uk-exchange-reflections-on-britain-s-tough-economic-reality"
+    },
+    {
+      "id": "seeking-alpha-2026-08-19-biggest-stock-movers-wednesday-skhy-keys-lzb-and-more",
+      "published_at": "2026-08-19T09:01:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4634711-biggest-stock-movers-wednesday-keys-lzb-and-more",
+      "headline": "Biggest stock movers Wednesday: SKHY, KEYS, LZB, and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.152,
+      "severity": 0.388,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "seeking-alpha|2026-08-19|biggest-stock-movers-wednesday-skhy-keys-lzb-and-more"
+    },
+    {
+      "id": "globe-and-mail-2026-08-19-canadian-dollar-strengthens-on-prospect-of-new-trade-deal-wi",
+      "published_at": "2026-08-19T09:16:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/international-business/article-canadian-dollar-strengths-on-prospect-of-new-trade-deal-with-the/",
+      "headline": "Canadian dollar strengthens on prospect of new trade deal with U.S.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.227,
+      "severity": 0.407,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "globe-and-mail|2026-08-19|canadian-dollar-strengthens-on-prospect-of-new-trade-deal-with-u-s"
+    },
+    {
+      "id": "yahoo-finance-2026-08-19-jump-in-energy-bills-drives-uk-inflation-to-highest-rate-for",
+      "published_at": "2026-08-19T09:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/uk-inflation-rises-2-9-061251582.html",
+      "headline": "Jump in energy bills drives UK inflation to highest rate for four months",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.171,
+      "severity": 0.393,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "yahoo-finance|2026-08-19|jump-in-energy-bills-drives-uk-inflation-to-highest-rate-for-four-months"
+    },
+    {
+      "id": "globe-and-mail-2026-08-19-before-the-bell-what-every-canadian-investor-needs-to-know-t",
+      "published_at": "2026-08-19T09:38:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-before-the-bell-what-every-canadian-investor-needs-to-know-today-1543/",
+      "headline": "Before the Bell: What every Canadian investor needs to know today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "globe-and-mail|2026-08-19|before-the-bell-what-every-canadian-investor-needs-to-know-today"
+    },
+    {
+      "id": "globe-and-mail-2026-08-19-business-brief-a-tentative-trade-deal-that-s-light-on-detail",
+      "published_at": "2026-08-19T10:15:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-business-brief-a-tentative-trade-deal-thats-light-on-details/",
+      "headline": "Business Brief: A tentative trade deal that's light on details",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.173,
+      "severity": 0.393,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "globe-and-mail|2026-08-19|business-brief-a-tentative-trade-deal-that-s-light-on-details"
+    },
+    {
+      "id": "yahoo-finance-2026-08-19-wall-street-just-borrowed-500-billion-to-build-ai-here-s-wha",
+      "published_at": "2026-08-19T13:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/wall-street-just-borrowed-500-132500322.html",
+      "headline": "Wall Street just borrowed $500 billion to build AI — here's what it could mean for your 401(k). Are you ready?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.093,
+      "severity": 0.373,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "yahoo-finance|2026-08-19|wall-street-just-borrowed-500-billion-to-build-ai-here-s-what-it-could-mean-for"
+    },
+    {
+      "id": "hindu-businessline-2026-08-19-gold-silver-prices-drop-in-delhi-as-rising-crude-oil-rates-g",
+      "published_at": "2026-08-19T14:13:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-silver-prices-drop-in-delhi-as-rising-crude-oil-rates-geopolitical-worries-weigh-on-bullion/article71365539.ece",
+      "headline": "Gold, silver prices drop in Delhi as rising crude oil rates, geopolitical worries weigh on bullion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.424,
+      "severity": 0.556,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "hindu-businessline|2026-08-19|gold-silver-prices-drop-in-delhi-as-rising-crude-oil-rates-geopolitical-worries"
+    },
+    {
+      "id": "cnbc-2026-08-19-stocks-making-the-biggest-moves-midday-mrna-ppc-tgt-gdx",
+      "published_at": "2026-08-19T15:41:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/19/stocks-making-the-biggest-moves-midday-mrna-ppc-tgt-gdx.html",
+      "headline": "Stocks making the biggest moves midday: MRNA, PPC, TGT, GDX",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.13,
+      "severity": 0.382,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "cnbc|2026-08-19|stocks-making-the-biggest-moves-midday-mrna-ppc-tgt-gdx"
+    },
+    {
+      "id": "yahoo-finance-2026-08-19-home-depot-stock-jumps-2-8-as-earnings-beat-gains-traction",
+      "published_at": "2026-08-19T17:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/home-depot-stock-jumps-2-173413469.html",
+      "headline": "Home Depot Stock Jumps 2.8% as Earnings Beat Gains Traction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.232,
+      "severity": 0.408,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "yahoo-finance|2026-08-19|home-depot-stock-jumps-2-8-as-earnings-beat-gains-traction"
+    },
+    {
+      "id": "yahoo-finance-2026-08-19-warren-buffett-s-berkshire-is-buying-these-2-homebuilding-st",
+      "published_at": "2026-08-19T19:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/real-estate/articles/warren-buffett-berkshire-buying-2-192725571.html",
+      "headline": "Warren Buffett's Berkshire Is Buying These 2 Homebuilding Stocks. Housing Market Recovery Coming?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BRK.B"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.208,
+      "severity": 0.502,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "yahoo-finance|2026-08-19|warren-buffett-s-berkshire-is-buying-these-2-homebuilding-stocks-housing-market"
+    },
+    {
+      "id": "morningstar-2026-08-19-dow-jones-top-markets-headlines-at-11-am-et-u-s-to-buy-back-",
+      "published_at": "2026-08-19T20:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202608196592/dow-jones-top-markets-headlines-at-11-am-et-us-to-buy-back-more-longer-term-bonds-us",
+      "headline": "Dow Jones Top Markets Headlines at 11 AM ET: U.S. to Buy Back More Longer-Term Bonds | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.144,
+      "severity": 0.486,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "morningstar|2026-08-19|dow-jones-top-markets-headlines-at-11-am-et-u-s-to-buy-back-more-longer-term-bon"
+    },
+    {
+      "id": "seeking-alpha-2026-08-19-webull-stock-jumps-after-record-trading-volume-drives-record",
+      "published_at": "2026-08-19T20:41:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4635146-webull-stock-jumps-after-record-trading-volume-drives-record-q2-revenue",
+      "headline": "Webull stock jumps after record trading volume drives record Q2 revenue (BULL:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.179,
+      "severity": 0.495,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:06:39Z",
+      "dedup_key": "seeking-alpha|2026-08-19|webull-stock-jumps-after-record-trading-volume-drives-record-q2-revenue-bull-nas"
+    }
+  ]
+}

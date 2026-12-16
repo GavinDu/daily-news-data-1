@@ -1,0 +1,305 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:21:28Z",
+    "collection_window_start": "2026-03-24T00:00:00Z",
+    "collection_window_end": "2026-03-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 118 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-03-24-dow-jones-top-markets-headlines-at-11-pm-et-asian-equities-r",
+      "published_at": "2026-03-24T03:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202603238974/dow-jones-top-markets-headlines-at-11-pm-et-asian-equities-rebound-after-trump-says-us-to-delay-strikes-on-irans-infrastructure-brent",
+      "headline": "Dow Jones Top Markets Headlines at 11 PM ET: Asian Equities Rebound After Trump Says U.S. to Delay Strikes on Iran's Infrastructure | Brent ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.093,
+      "severity": 0.473,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "morningstar|2026-03-24|dow-jones-top-markets-headlines-at-11-pm-et-asian-equities-rebound-after-trump-s"
+    },
+    {
+      "id": "yahoo-finance-2026-03-24-ross-gerber-warns-inflation-s-persistence-diminishes-market-",
+      "published_at": "2026-03-24T03:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/ross-gerber-warns-inflations-persistence-033106608.html",
+      "headline": "Ross Gerber Warns Inflation's Persistence Diminishes Market Optimism For Stocks And Bonds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.2,
+      "severity": 0.4,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "yahoo-finance|2026-03-24|ross-gerber-warns-inflation-s-persistence-diminishes-market-optimism-for-stocks"
+    },
+    {
+      "id": "abc-australia-2026-03-24-oil-price-rises-australian-dollar-falls-as-strait-of-hormuz-",
+      "published_at": "2026-03-24T05:28:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-24/oil-price-spikes-higher-australian-dollar-falls-strait-of-hormuz/106490764",
+      "headline": "Oil price rises, Australian dollar falls as Strait of Hormuz remains effectively shut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "abc-australia|2026-03-24|oil-price-rises-australian-dollar-falls-as-strait-of-hormuz-remains-effectively"
+    },
+    {
+      "id": "fortune-2026-03-24-current-refi-mortgage-rates-report-for-march-24-2026",
+      "published_at": "2026-03-24T07:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-03-24-2026/",
+      "headline": "Current refi mortgage rates report for March 24, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "fortune|2026-03-24|current-refi-mortgage-rates-report-for-march-24-2026"
+    },
+    {
+      "id": "motley-fool-2026-03-24-should-you-buy-gold-after-its-19-correction-here-s-what-hist",
+      "published_at": "2026-03-24T08:26:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/24/should-buy-gold-after-19-correction-history-says/",
+      "headline": "Should You Buy Gold After Its 19% Correction? Here's What History Says.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.136,
+      "severity": 0.484,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "motley-fool|2026-03-24|should-you-buy-gold-after-its-19-correction-here-s-what-history-says"
+    },
+    {
+      "id": "hindu-businessline-2026-03-24-gold-trims-losses-as-investors-weigh-conflicting-signals-on-",
+      "published_at": "2026-03-24T09:10:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/incoming/gold-trims-losses-as-investors-weigh-conflicting-signals-on-west-asia-talks/article70778915.ece",
+      "headline": "Gold trims losses as investors weigh conflicting signals on West Asia talks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.453,
+      "severity": 0.563,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "hindu-businessline|2026-03-24|gold-trims-losses-as-investors-weigh-conflicting-signals-on-west-asia-talks"
+    },
+    {
+      "id": "mint-2026-03-24-3-factors-that-could-signal-a-post-war-rally-for-the-stock-m",
+      "published_at": "2026-03-24T09:43:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/3-factors-that-could-signal-a-post-war-rally-for-the-stock-market-11774345253861.html",
+      "headline": "3 factors that could signal a post-war rally for the stock market",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.224,
+      "severity": 0.406,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "mint|2026-03-24|3-factors-that-could-signal-a-post-war-rally-for-the-stock-market"
+    },
+    {
+      "id": "al-jazeera-2026-03-24-how-does-the-current-global-oil-crisis-compare-with-the-1973",
+      "published_at": "2026-03-24T11:22:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/3/24/how-does-the-current-global-oil-crisis-compare-with-the-1973-oil-embargo",
+      "headline": "How does the current global oil crisis compare with the 1973 oil embargo?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.395,
+      "severity": 0.449,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "al-jazeera|2026-03-24|how-does-the-current-global-oil-crisis-compare-with-the-1973-oil-embargo"
+    },
+    {
+      "id": "motley-fool-2026-03-24-the-first-federal-reserve-inflation-forecast-for-march-is-in",
+      "published_at": "2026-03-24T11:36:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/24/federal-reserve-inflation-forecast-for-march-is-in/",
+      "headline": "The First Federal Reserve Inflation Forecast for March Is In -- and It's Not Pretty",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.126,
+      "severity": 0.582,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "motley-fool|2026-03-24|the-first-federal-reserve-inflation-forecast-for-march-is-in-and-it-s-not-pretty"
+    },
+    {
+      "id": "morningstar-2026-03-24-dow-jones-top-markets-headlines-at-9-am-et-u-s-stock-futures",
+      "published_at": "2026-03-24T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202603244294/dow-jones-top-markets-headlines-at-9-am-et-us-stock-futures-move-lower-eurozone",
+      "headline": "Dow Jones Top Markets Headlines at 9 AM ET: U.S. Stock Futures Move Lower | Eurozone, ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.209,
+      "severity": 0.502,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "morningstar|2026-03-24|dow-jones-top-markets-headlines-at-9-am-et-u-s-stock-futures-move-lower-eurozone"
+    },
+    {
+      "id": "morningstar-2026-03-24-wall-street-bears-may-have-pushed-the-stock-market-too-far-m",
+      "published_at": "2026-03-24T13:26:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026032451/wall-street-bears-may-have-pushed-the-stock-market-too-far-making-an-april-rally-more-likely",
+      "headline": "Wall Street bears may have pushed the stock market too far, making an April rally more likely",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.228,
+      "severity": 0.407,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "morningstar|2026-03-24|wall-street-bears-may-have-pushed-the-stock-market-too-far-making-an-april-rally"
+    },
+    {
+      "id": "yahoo-finance-2026-03-24-stock-market-today-dow-s-p-500-nasdaq-retreat-after-rally-as",
+      "published_at": "2026-03-24T13:36:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-retreat-after-rally-as-iran-war-drags-on-133207325.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq retreat after rally as Iran war drags on",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.071,
+      "severity": 0.468,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "yahoo-finance|2026-03-24|stock-market-today-dow-s-p-500-nasdaq-retreat-after-rally-as-iran-war-drags-on"
+    },
+    {
+      "id": "yahoo-finance-2026-03-24-as-rate-cuts-loom-retirees-rethink-income-strategy",
+      "published_at": "2026-03-24T17:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/rate-cuts-loom-retirees-rethink-173023475.html",
+      "headline": "As rate cuts loom, retirees rethink income strategy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.051,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "yahoo-finance|2026-03-24|as-rate-cuts-loom-retirees-rethink-income-strategy"
+    },
+    {
+      "id": "fortune-2026-03-24-iran-the-39-trillion-national-debt-and-dedollarization-how-t",
+      "published_at": "2026-03-24T21:02:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/24/iran-hormuz-petrodollar-national-debt-trump/",
+      "headline": "Iran, the $39 trillion national debt and dedollarization: How Trump exposed America's Achilles Heel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.174,
+      "severity": 0.393,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "fortune|2026-03-24|iran-the-39-trillion-national-debt-and-dedollarization-how-trump-exposed-america"
+    },
+    {
+      "id": "globe-and-mail-2026-03-24-manitoba-plans-improved-health-care-tax-cuts-despite-project",
+      "published_at": "2026-03-24T21:32:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-manitoba-budget-sala-health-care-tax-deficit/",
+      "headline": "Manitoba plans improved health care, tax cuts despite projected $1.67-billion budget deficit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:21:28Z",
+      "dedup_key": "globe-and-mail|2026-03-24|manitoba-plans-improved-health-care-tax-cuts-despite-projected-1-67-billion-budg"
+    }
+  ]
+}

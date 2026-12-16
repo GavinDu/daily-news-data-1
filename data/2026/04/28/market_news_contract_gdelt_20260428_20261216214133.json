@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:41:33Z",
+    "collection_window_start": "2026-04-28T00:00:00Z",
+    "collection_window_end": "2026-04-28T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 138 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-04-28-india-s-heat-wave-creates-new-inflation-risks-after-oil-surg",
+      "published_at": "2026-04-28T05:23:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/indias-heat-wave-creates-new-inflation-risks-after-oil-surge/article70914876.ece",
+      "headline": "India's heat wave creates new inflation risks after oil surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.062,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "hindu-businessline|2026-04-28|india-s-heat-wave-creates-new-inflation-risks-after-oil-surge"
+    },
+    {
+      "id": "hindu-businessline-2026-04-28-gold-edges-down-with-us-iran-talks-central-bank-decisions-in",
+      "published_at": "2026-04-28T05:59:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-edges-down-with-us-iran-talks-central-bank-decisions-in-focus/article70914816.ece",
+      "headline": "Gold edges down with US-Iran talks, central bank decisions in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.028,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "hindu-businessline|2026-04-28|gold-edges-down-with-us-iran-talks-central-bank-decisions-in-focus"
+    },
+    {
+      "id": "mint-2026-04-28-fiscal-opacity-distorts-the-financial-picture-that-india-s-f",
+      "published_at": "2026-04-28T06:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/fiscal-opacity-financial-india-finance-commissions-taxation-indian-data-revenues-gst-11777291474816.html",
+      "headline": "Fiscal opacity distorts the financial picture that India's Finance Commissions need to do their role justice",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.156,
+      "severity": 0.389,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "mint|2026-04-28|fiscal-opacity-distorts-the-financial-picture-that-india-s-finance-commissions-n"
+    },
+    {
+      "id": "mint-2026-04-28-is-china-the-big-winner-of-the-us-iran-conflict-seen-from-th",
+      "published_at": "2026-04-28T07:00:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/china-winner-us-iran-conflict-21st-century-cold-war-israel-economics-geopolitics-tehran-11777291581536.html",
+      "headline": "Is China the big winner of the US-Iran conflict? Seen from the prism of a 21st century cold war, plausibly",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.258,
+      "severity": 0.414,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "mint|2026-04-28|is-china-the-big-winner-of-the-us-iran-conflict-seen-from-the-prism-of-a-21st-ce"
+    },
+    {
+      "id": "cnbc-2026-04-28-treasury-yields-rise-as-u-s-iran-peace-talks-hit-an-impasse",
+      "published_at": "2026-04-28T09:07:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/28/treasury-yields-us-iran-peace-talks-at-impasse.html",
+      "headline": "Treasury yields rise as U.S.-Iran peace talks hit an impasse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.06,
+      "severity": 0.565,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "cnbc|2026-04-28|treasury-yields-rise-as-u-s-iran-peace-talks-hit-an-impasse"
+    },
+    {
+      "id": "yahoo-finance-2026-04-28-gold-and-silver-prices-today-tuesday-april-28-prices-fall-as",
+      "published_at": "2026-04-28T11:08:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-and-silver-prices-today-tuesday-april-28-prices-fall-as-inflation-pressure-mounts-110827405.html",
+      "headline": "Gold and silver prices today, Tuesday, April 28: Prices fall as inflation pressure mounts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.12,
+      "severity": 0.48,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "yahoo-finance|2026-04-28|gold-and-silver-prices-today-tuesday-april-28-prices-fall-as-inflation-pressure"
+    },
+    {
+      "id": "yahoo-finance-2026-04-28-fed-chair-nominee-kevin-warsh-just-threw-jerome-powell-under",
+      "published_at": "2026-04-28T11:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-chair-nominee-kevin-warsh-112600305.html",
+      "headline": "Fed Chair Nominee Kevin Warsh Just Threw Jerome Powell Under the Bus and Signaled a Major Shift at the Central Bank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.02,
+      "severity": 0.555,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "yahoo-finance|2026-04-28|fed-chair-nominee-kevin-warsh-just-threw-jerome-powell-under-the-bus-and-signale"
+    },
+    {
+      "id": "cnbc-2026-04-28-openai-reportedly-missed-revenue-targets-shares-of-oracle-an",
+      "published_at": "2026-04-28T11:36:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/28/openai-reportedly-missed-revenue-targets-shares-of-oracle-and-these-chip-stocks-are-falling.html",
+      "headline": "OpenAI reportedly missed revenue targets. Shares of Oracle and these chip stocks are falling",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.289,
+      "severity": 0.522,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "cnbc|2026-04-28|openai-reportedly-missed-revenue-targets-shares-of-oracle-and-these-chip-stocks"
+    },
+    {
+      "id": "globe-and-mail-2026-04-28-united-arab-emirates-to-leave-oil-producer-group-opec-starti",
+      "published_at": "2026-04-28T12:35:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/industry-news/energy-and-resources/article-uae-to-leave-opec-and-opec/",
+      "headline": "United Arab Emirates to leave oil producer group OPEC starting May 1",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.069,
+      "severity": 0.567,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "globe-and-mail|2026-04-28|united-arab-emirates-to-leave-oil-producer-group-opec-starting-may-1"
+    },
+    {
+      "id": "yahoo-finance-2026-04-28-global-inflation-worries-stir-on-energy-price-flare-up-but-s",
+      "published_at": "2026-04-28T13:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/global-inflation-worries-stir-energy-131542125.html",
+      "headline": "Global inflation worries stir on energy price flare-up, but still relatively subdued: Reuters poll",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.095,
+      "severity": 0.374,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "yahoo-finance|2026-04-28|global-inflation-worries-stir-on-energy-price-flare-up-but-still-relatively-subd"
+    },
+    {
+      "id": "yahoo-finance-2026-04-28-is-the-ishares-slqd-etf-a-buy-after-investment-advisor-ndwm-",
+      "published_at": "2026-04-28T13:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/options/articles/ishares-slqd-etf-buy-investment-132101894.html",
+      "headline": "Is the iShares SLQD ETF a Buy After Investment Advisor NDWM Scooped Up Shares Worth $4.7 Million?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "yahoo-finance|2026-04-28|is-the-ishares-slqd-etf-a-buy-after-investment-advisor-ndwm-scooped-up-shares-wo"
+    },
+    {
+      "id": "business-insider-2026-04-28-stock-market-today-tech-stocks-tank-on-report-openai-missed-",
+      "published_at": "2026-04-28T13:40:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-today-tech-stocks-selloff-openai-revenue-targets-orcl-2026-4",
+      "headline": "Stock Market Today: Tech Stocks Tank on Report OpenAI Missed Targets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.367,
+      "severity": 0.442,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "business-insider|2026-04-28|stock-market-today-tech-stocks-tank-on-report-openai-missed-targets"
+    },
+    {
+      "id": "straits-times-2026-04-28-explainer-what-is-opec-and-how-does-it-affect-oil-prices",
+      "published_at": "2026-04-28T17:03:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/middle-east/explainer-what-is-opec-and-how-does-it-affect-oil-prices",
+      "headline": "Explainer-What is OPEC+ and how does it affect oil prices?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.187,
+      "severity": 0.697,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "straits-times|2026-04-28|explainer-what-is-opec-and-how-does-it-affect-oil-prices"
+    },
+    {
+      "id": "cnbc-2026-04-28-defense-stocks-have-floundered-since-the-iran-war-began-here",
+      "published_at": "2026-04-28T17:23:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/28/defense-stocks-have-floundered-since-the-iran-war-began-heres-why.html",
+      "headline": "Defense stocks have floundered since the Iran war began. Here's why",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "cnbc|2026-04-28|defense-stocks-have-floundered-since-the-iran-war-began-here-s-why"
+    },
+    {
+      "id": "cnbc-2026-04-28-these-bonds-protect-against-inflation-how-to-optimize-them-f",
+      "published_at": "2026-04-28T19:28:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/28/these-bonds-protect-against-inflation-how-to-optimize-them-for-your-portfolio.html",
+      "headline": "These bonds protect against inflation. How to optimize them for your portfolio",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:41:33Z",
+      "dedup_key": "cnbc|2026-04-28|these-bonds-protect-against-inflation-how-to-optimize-them-for-your-portfolio"
+    }
+  ]
+}

@@ -1,0 +1,295 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:50:18Z",
+    "collection_window_start": "2026-06-04T00:00:00Z",
+    "collection_window_end": "2026-06-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 94 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-06-04-crowdstrike-just-announced-a-4-for-1-stock-split-and-robust-",
+      "published_at": "2026-06-04T01:08:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/03/crowdstrike-4-for-1-stock-split-stock-a-buy/?source=iedfolrf0000001",
+      "headline": "CrowdStrike Just Announced a 4-for-1 Stock Split and Robust Results. Is the Stock a Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.012,
+      "severity": 0.353,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "motley-fool|2026-06-04|crowdstrike-just-announced-a-4-for-1-stock-split-and-robust-results-is-the-stock"
+    },
+    {
+      "id": "motley-fool-2026-06-04-canaan-vs-cleanspark-which-technology-stock-is-a-better-buy-",
+      "published_at": "2026-06-04T01:12:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/06/03/canaan-vs-cleanspark-which-technology-stock-is-a-better-buy-in-2026/?source=iedfolrf0000001",
+      "headline": "Canaan vs. CleanSpark: Which Technology Stock Is a Better Buy in 2026?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.076,
+      "severity": 0.369,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "motley-fool|2026-06-04|canaan-vs-cleanspark-which-technology-stock-is-a-better-buy-in-2026"
+    },
+    {
+      "id": "motley-fool-2026-06-04-the-s-p-500-index-has-only-traded-at-this-high-a-valuation-1",
+      "published_at": "2026-06-04T03:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/06/03/the-sp-500-index-has-only-traded-at-this-high-a-va/?source=iedfolrf0000001",
+      "headline": "The S&P 500 Index Has Only Traded at This High a Valuation 1 Other Time in Its 69-Year Existence. History Couldn't Be Any Clearer on What Happens Next.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.065,
+      "severity": 0.466,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "motley-fool|2026-06-04|the-s-p-500-index-has-only-traded-at-this-high-a-valuation-1-other-time-in-its-6"
+    },
+    {
+      "id": "yahoo-finance-2026-06-04-western-alliance-bancorporation-and-nbt-bancorp-shares-plumm",
+      "published_at": "2026-06-04T03:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/western-alliance-bancorporation-nbt-bancorp-031933846.html",
+      "headline": "Western Alliance Bancorporation and NBT Bancorp Shares Plummet, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "yahoo-finance|2026-06-04|western-alliance-bancorporation-and-nbt-bancorp-shares-plummet-what-you-need-to"
+    },
+    {
+      "id": "yahoo-finance-2026-06-04-asian-shares-retreat-as-us-stocks-halt-their-record-breaking",
+      "published_at": "2026-06-04T03:23:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-shares-retreat-us-stocks-032322864.html",
+      "headline": "Asian shares retreat as US stocks halt their record-breaking rally, while oil prices fall back",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.495,
+      "severity": 0.574,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "yahoo-finance|2026-06-04|asian-shares-retreat-as-us-stocks-halt-their-record-breaking-rally-while-oil-pri"
+    },
+    {
+      "id": "yahoo-finance-2026-06-04-coastal-financial-and-triumph-financial-stocks-trade-down-wh",
+      "published_at": "2026-06-04T03:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/coastal-financial-triumph-financial-stocks-032733495.html",
+      "headline": "Coastal Financial and Triumph Financial Stocks Trade Down, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.069,
+      "severity": 0.367,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "yahoo-finance|2026-06-04|coastal-financial-and-triumph-financial-stocks-trade-down-what-you-need-to-know"
+    },
+    {
+      "id": "hindu-businessline-2026-06-04-rbi-mpc-meet-june-2026-date-time-expectations-live-details",
+      "published_at": "2026-06-04T03:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-mpc-meet-june-2026-date-time-expectations-live-details/article71057348.ece",
+      "headline": "RBI MPC Meet June 2026: Date, Time, Expectations & live details",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.366,
+      "severity": 0.442,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "hindu-businessline|2026-06-04|rbi-mpc-meet-june-2026-date-time-expectations-live-details"
+    },
+    {
+      "id": "yahoo-finance-2026-06-04-stocks-drop-on-ai-rate-hike-worries-as-lebanon-deal-hits-oil",
+      "published_at": "2026-06-04T07:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-drop-ai-rate-hike-030621040.html",
+      "headline": "Stocks drop on AI, rate hike worries as Lebanon deal hits oil",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.138,
+      "severity": 0.384,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "yahoo-finance|2026-06-04|stocks-drop-on-ai-rate-hike-worries-as-lebanon-deal-hits-oil"
+    },
+    {
+      "id": "seeking-alpha-2026-06-04-sealsq-is-the-most-undervalued-quantum-stock-ahead-of-quanti",
+      "published_at": "2026-06-04T12:14:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4600642-sealsq-is-the-most-undervalued-quantum-stock-ahead-of-quantinuum-listing",
+      "headline": "SEALSQ is the most undervalued quantum stock ahead of Quantinuum listing (QTUM:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.074,
+      "severity": 0.468,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "seeking-alpha|2026-06-04|sealsq-is-the-most-undervalued-quantum-stock-ahead-of-quantinuum-listing-qtum-na"
+    },
+    {
+      "id": "cnbc-2026-06-04-higher-mortgage-rates-push-application-denial-rates-up-st-lo",
+      "published_at": "2026-06-04T12:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/04/higher-mortgage-rates-push-application-denial-rates-up.html",
+      "headline": "Higher mortgage rates push application denial rates up: St. Louis Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.267,
+      "severity": 0.617,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "cnbc|2026-06-04|higher-mortgage-rates-push-application-denial-rates-up-st-louis-fed"
+    },
+    {
+      "id": "cnbc-2026-06-04-thursday-analyst-calls-with-stocks-like-nvidia",
+      "published_at": "2026-06-04T12:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/04/thursday-analyst-calls-with-stocks-like-nvidia.html",
+      "headline": "Thursday analyst calls with stocks like Nvidia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.164,
+      "severity": 0.491,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "cnbc|2026-06-04|thursday-analyst-calls-with-stocks-like-nvidia"
+    },
+    {
+      "id": "cnbc-2026-06-04-oil-prices-fall-3-on-report-trump-reluctant-to-restart-iran-",
+      "published_at": "2026-06-04T12:47:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/04/oil-price-today-iran-war-hormuz-trump-israel-lebanon.html",
+      "headline": "Oil prices fall 3% on report Trump reluctant to restart Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.62,
+      "severity": 0.605,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "cnbc|2026-06-04|oil-prices-fall-3-on-report-trump-reluctant-to-restart-iran-war"
+    },
+    {
+      "id": "seeking-alpha-2026-06-04-10-8b-paper-loss-raises-question-did-strategy-misjudge-the-b",
+      "published_at": "2026-06-04T13:05:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4600665-108b-paper-loss-raises-questiondid-strategy-misjudge-the-bitcoin-cycle",
+      "headline": "$10.8B paper loss raises question—Did Strategy misjudge the Bitcoin cycle? (MSTR:NASDAQ)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.538,
+      "severity": 0.585,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "seeking-alpha|2026-06-04|10-8b-paper-loss-raises-question-did-strategy-misjudge-the-bitcoin-cycle-mstr-na"
+    },
+    {
+      "id": "cbc-2026-06-04-finance-minister-stands-his-ground-as-budget-watchdog-predic",
+      "published_at": "2026-06-04T18:22:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/champagne-debt-parliamentary-budget-officer-9.7223618",
+      "headline": "Finance minister stands his ground as budget watchdog predicts higher deficits",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "cbc|2026-06-04|finance-minister-stands-his-ground-as-budget-watchdog-predicts-higher-deficits"
+    },
+    {
+      "id": "cnbc-2026-06-04-the-may-jobs-report-will-be-released-friday-here-s-what-to-e",
+      "published_at": "2026-06-04T19:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/04/the-may-jobs-report-will-be-released-friday-heres-what-to-expect.html",
+      "headline": "The May jobs report will be released Friday. Here's what to expect",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.161,
+      "severity": 0.59,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:50:18Z",
+      "dedup_key": "cnbc|2026-06-04|the-may-jobs-report-will-be-released-friday-here-s-what-to-expect"
+    }
+  ]
+}

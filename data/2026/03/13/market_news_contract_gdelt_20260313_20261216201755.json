@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:17:55Z",
+    "collection_window_start": "2026-03-13T00:00:00Z",
+    "collection_window_end": "2026-03-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 201 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2026-03-13-affirm-houlihan-lokey-shift4-fiserv-and-paymentus-stocks-tra",
+      "published_at": "2026-03-13T01:21:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/affirm-houlihan-lokey-shift4-fiserv-012151732.html",
+      "headline": "Affirm, Houlihan Lokey, Shift4, Fiserv, and Paymentus Stocks Trade Down, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "yahoo-finance|2026-03-13|affirm-houlihan-lokey-shift4-fiserv-and-paymentus-stocks-trade-down-what-you-nee"
+    },
+    {
+      "id": "yahoo-finance-2026-03-13-main-street-capital-and-artisan-partners-shares-are-falling-",
+      "published_at": "2026-03-13T01:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/main-street-capital-artisan-partners-012651765.html",
+      "headline": "Main Street Capital and Artisan Partners Shares Are Falling, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "yahoo-finance|2026-03-13|main-street-capital-and-artisan-partners-shares-are-falling-what-you-need-to-kno"
+    },
+    {
+      "id": "bbc-2026-03-13-uk-economy-failed-to-grow-in-january-ahead-of-iran-war",
+      "published_at": "2026-03-13T07:07:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c75e06e0kd7o",
+      "headline": "UK economy failed to grow in January ahead of Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.139,
+      "severity": 0.385,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "bbc|2026-03-13|uk-economy-failed-to-grow-in-january-ahead-of-iran-war"
+    },
+    {
+      "id": "cnbc-2026-03-13-uk-economy-fails-to-grow-in-january",
+      "published_at": "2026-03-13T07:28:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/13/uk-economy-fails-to-grow-in-january-.html",
+      "headline": "UK economy fails to grow in January",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.237,
+      "severity": 0.409,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "cnbc|2026-03-13|uk-economy-fails-to-grow-in-january"
+    },
+    {
+      "id": "benzinga-2026-03-13-stock-market-today-dow-jones-s-p-500-futures-drop-as-trump-t",
+      "published_at": "2026-03-13T08:57:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/equities/26/03/51234570/stock-market-today-dow-jones-sp-500-futures-drop-as-trump-threatens-iran-to-watch-what-happens-a",
+      "headline": "Stock Market Today: Dow Jones, S&P 500 Futures Drop As Trump Threatens Iran To 'Watch What Happens'—Adobe, Mosaic, Zumiez In Focus - State Street SPDR S&P 500 ETF Trust (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "DIA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.285,
+      "severity": 0.521,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "benzinga|2026-03-13|stock-market-today-dow-jones-s-p-500-futures-drop-as-trump-threatens-iran-to-wat"
+    },
+    {
+      "id": "motley-fool-2026-03-13-stock-market-today-live-adobe-ceo-steps-down-iran-and-oil-tu",
+      "published_at": "2026-03-13T12:49:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/13/stock-market-today-live-coverage/",
+      "headline": "Stock Market Today (LIVE): Adobe CEO Steps Down; Iran and Oil Turmoil Spells A Volatile Friday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.097,
+      "severity": 0.374,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "motley-fool|2026-03-13|stock-market-today-live-adobe-ceo-steps-down-iran-and-oil-turmoil-spells-a-volat"
+    },
+    {
+      "id": "globe-and-mail-2026-03-13-u-s-consumer-spending-and-core-pce-inflation-rise-slightly-i",
+      "published_at": "2026-03-13T13:07:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/economy/article-us-consumer-spending-core-pce-inflation-january/",
+      "headline": "U.S. consumer spending and core PCE inflation rise slightly in January",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.17,
+      "severity": 0.392,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "globe-and-mail|2026-03-13|u-s-consumer-spending-and-core-pce-inflation-rise-slightly-in-january"
+    },
+    {
+      "id": "yahoo-finance-2026-03-13-stock-market-today-dow-s-p-500-nasdaq-give-up-gains-as-oil-r",
+      "published_at": "2026-03-13T17:45:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-give-up-gains-as-oil-rises-gdp-growth-slows-more-than-expected-225332847.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq give up gains as oil rises, GDP growth slows more than expected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.042,
+      "severity": 0.66,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "yahoo-finance|2026-03-13|stock-market-today-dow-s-p-500-nasdaq-give-up-gains-as-oil-rises-gdp-growth-slow"
+    },
+    {
+      "id": "motley-fool-2026-03-13-lennar-len-q1-2026-earnings-call-transcript",
+      "published_at": "2026-03-13T18:55:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/03/13/lennar-len-q1-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Lennar (LEN) Q1 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.094,
+      "severity": 0.373,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "motley-fool|2026-03-13|lennar-len-q1-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-03-13-the-best-blue-chip-stock-to-buy-after-this-year-s-market-pul",
+      "published_at": "2026-03-13T18:57:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/03/13/best-x-blue-chip-stocks-to-buy-after-this-years-ma/?source=iedfolrf0000001",
+      "headline": "The Best Blue Chip Stock to Buy After This Year's Market Pullback",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.01,
+      "severity": 0.352,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "motley-fool|2026-03-13|the-best-blue-chip-stock-to-buy-after-this-year-s-market-pullback"
+    },
+    {
+      "id": "morningstar-2026-03-13-dow-jones-top-markets-headlines-at-3-pm-et-economy-was-even-",
+      "published_at": "2026-03-13T19:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202603136757/dow-jones-top-markets-headlines-at-3-pm-et-economy-was-even-slower-in-fourth-quarter-new-estimate-shows-underlying",
+      "headline": "Dow Jones Top Markets Headlines at 3 PM ET: Economy Was Even Slower in Fourth Quarter, New Estimate Shows | Underlying ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.179,
+      "severity": 0.495,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "morningstar|2026-03-13|dow-jones-top-markets-headlines-at-3-pm-et-economy-was-even-slower-in-fourth-qua"
+    },
+    {
+      "id": "morningstar-2026-03-13-investors-are-shunning-u-s-debt-as-a-haven-play-during-the-i",
+      "published_at": "2026-03-13T19:30:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260313219/investors-are-shunning-us-debt-as-a-haven-play-during-the-iran-conflict",
+      "headline": "Investors are shunning U.S. debt as a haven play during the Iran conflict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.15,
+      "severity": 0.387,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "morningstar|2026-03-13|investors-are-shunning-u-s-debt-as-a-haven-play-during-the-iran-conflict"
+    },
+    {
+      "id": "abc-australia-2026-03-13-australian-trade-in-jeopardy-as-middle-east-war-risk-costs-s",
+      "published_at": "2026-03-13T19:35:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-14/middle-east-war-disrupts-australian-exports/106420656",
+      "headline": "Australian trade in jeopardy as Middle East 'war risk' costs surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "abc-australia|2026-03-13|australian-trade-in-jeopardy-as-middle-east-war-risk-costs-surge"
+    },
+    {
+      "id": "business-insider-2026-03-13-judge-tosses-subpoenas-targeting-fed-chair-jerome-powell",
+      "published_at": "2026-03-13T19:50:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/judge-tosses-federal-reserve-chair-jerome-powell-2026-3",
+      "headline": "Judge Tosses Subpoenas Targeting Fed Chair Jerome Powell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.225,
+      "severity": 0.606,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "business-insider|2026-03-13|judge-tosses-subpoenas-targeting-fed-chair-jerome-powell"
+    },
+    {
+      "id": "mint-2026-03-13-em-eyes-back-to-back-weekly-slump-as-iran-war-sparks-risk-of",
+      "published_at": "2026-03-13T21:04:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/em-eyes-back-to-back-weekly-slump-as-iran-war-sparks-riskoff-11773435898598.html",
+      "headline": "EM Eyes Back-to-Back Weekly Slump as Iran War Sparks Risk-Off",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.505,
+      "severity": 0.476,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:17:55Z",
+      "dedup_key": "mint|2026-03-13|em-eyes-back-to-back-weekly-slump-as-iran-war-sparks-risk-off"
+    }
+  ]
+}

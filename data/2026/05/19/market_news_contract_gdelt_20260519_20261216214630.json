@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:46:30Z",
+    "collection_window_start": "2026-05-19T00:00:00Z",
+    "collection_window_end": "2026-05-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 105 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "motley-fool-2026-05-19-tbux-vs-tlt-which-bond-fund-is-the-better-buy",
+      "published_at": "2026-05-19T02:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/18/tbux-vs-tlt-which-bond-fund-is-better-buy/?source=iedfolrf0000001",
+      "headline": "TBUX vs. TLT: Which Bond Fund Is the Better Buy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "motley-fool|2026-05-19|tbux-vs-tlt-which-bond-fund-is-the-better-buy"
+    },
+    {
+      "id": "cnbc-2026-05-19-after-u-s-sec-treasury-and-justice-departments-offer-adani-l",
+      "published_at": "2026-05-19T03:23:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/19/adani-treasury-justice-department-sec-settlement.html",
+      "headline": "After U.S. SEC, Treasury and Justice departments offer Adani legal relief",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.266,
+      "severity": 0.617,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "cnbc|2026-05-19|after-u-s-sec-treasury-and-justice-departments-offer-adani-legal-relief"
+    },
+    {
+      "id": "yahoo-finance-2026-05-19-japan-economy-grows-faster-than-expected-in-first-quarter",
+      "published_at": "2026-05-19T03:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/articles/japan-economy-grows-faster-expected-032522667.html",
+      "headline": "Japan economy grows faster than expected in first quarter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.186,
+      "severity": 0.396,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "yahoo-finance|2026-05-19|japan-economy-grows-faster-than-expected-in-first-quarter"
+    },
+    {
+      "id": "forbes-2026-05-19-the-case-for-real-estate-amid-higher-inflation",
+      "published_at": "2026-05-19T04:56:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/davidzhang/2026/05/19/the-case-for-real-estate-amid-higher-inflation/",
+      "headline": "The Case For Real Estate Amid Higher Inflation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.048,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "forbes|2026-05-19|the-case-for-real-estate-amid-higher-inflation"
+    },
+    {
+      "id": "yahoo-finance-2026-05-19-hot-take-president-donald-trump-is-going-to-miss-former-fed-",
+      "published_at": "2026-05-19T11:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/hot-president-donald-trump-going-112000312.html",
+      "headline": "Hot Take: President Donald Trump Is Going to Miss Former Fed Chair Jerome Powell More Than He Thinks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.373,
+      "severity": 0.643,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "yahoo-finance|2026-05-19|hot-take-president-donald-trump-is-going-to-miss-former-fed-chair-jerome-powell"
+    },
+    {
+      "id": "cnbc-2026-05-19-indian-stock-exchange-ceo-domestic-investors-helped-avert-sl",
+      "published_at": "2026-05-19T11:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/19/india-stock-exchange-bse-domestic-investors-market-slump.html",
+      "headline": "Indian stock exchange CEO: Domestic investors helped avert slump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "cnbc|2026-05-19|indian-stock-exchange-ceo-domestic-investors-helped-avert-slump"
+    },
+    {
+      "id": "motley-fool-2026-05-19-hold-these-3-high-yield-pipeline-stocks-forever-and-let-the-",
+      "published_at": "2026-05-19T13:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/05/19/hold-these-3-high-yield-pipeline-stocks-forever-an/",
+      "headline": "Hold These 3 High-Yield Pipeline Stocks Forever and Let the Income Roll In",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.124,
+      "severity": 0.381,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "motley-fool|2026-05-19|hold-these-3-high-yield-pipeline-stocks-forever-and-let-the-income-roll-in"
+    },
+    {
+      "id": "al-jazeera-2026-05-19-us-extends-sanctions-waiver-on-russian-oil-why-it-matters",
+      "published_at": "2026-05-19T13:40:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/19/us-extends-sanctions-waiver-on-russian-oil-why-it-matters",
+      "headline": "US extends sanctions waiver on Russian oil: Why it matters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.161,
+      "severity": 0.39,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "al-jazeera|2026-05-19|us-extends-sanctions-waiver-on-russian-oil-why-it-matters"
+    },
+    {
+      "id": "hindu-businessline-2026-05-19-rbi-seeks-more-granular-risk-capital-disclosures-from-banks",
+      "published_at": "2026-05-19T15:16:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbi-seeks-more-granular-risk-capital-disclosures-from-banks/article70999118.ece",
+      "headline": "RBI seeks more granular risk, capital disclosures from banks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.306,
+      "severity": 0.426,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "hindu-businessline|2026-05-19|rbi-seeks-more-granular-risk-capital-disclosures-from-banks"
+    },
+    {
+      "id": "yahoo-finance-2026-05-19-treasury-yields-hit-highest-level-since-2007-here-s-why-anal",
+      "published_at": "2026-05-19T15:30:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/treasury-yields-hit-highest-level-153058723.html",
+      "headline": "Treasury Yields Hit Highest Level Since 2007—Here's Why Analysts Worry About U.S. Debt",
+      "summary": "what stops bond yields from going up in a world of high inflation",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.066,
+      "severity": 0.567,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "yahoo-finance|2026-05-19|treasury-yields-hit-highest-level-since-2007-here-s-why-analysts-worry-about-u-s"
+    },
+    {
+      "id": "yahoo-finance-2026-05-19-stock-market-today-dow-s-p-500-nasdaq-fall-as-rising-bond-yi",
+      "published_at": "2026-05-19T15:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-fall-as-rising-bond-yields-maintain-pressure-tech-stocks-slide-222343685.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq fall as rising bond yields maintain pressure, tech stocks slide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.593,
+      "severity": 0.598,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "yahoo-finance|2026-05-19|stock-market-today-dow-s-p-500-nasdaq-fall-as-rising-bond-yields-maintain-pressu"
+    },
+    {
+      "id": "cbc-2026-05-19-canadian-mining-company-sherritt-international-halts-plans-t",
+      "published_at": "2026-05-19T19:51:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/business/sherritt-international-halts-cuba-dissolution-9.7204914",
+      "headline": "Canadian mining company Sherritt International halts plans to dissolve Cuba business amid sanctions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.323,
+      "severity": 0.431,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "cbc|2026-05-19|canadian-mining-company-sherritt-international-halts-plans-to-dissolve-cuba-busi"
+    },
+    {
+      "id": "seeking-alpha-2026-05-19-3-things-to-look-out-for-on-wednesday-sp500-sp500-sp500-sp50",
+      "published_at": "2026-05-19T20:47:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4595058-3-things-to-look-out-for-on-wednesday",
+      "headline": "3 things to look out for on Wednesday (SP500:) (SP500:) (SP500:) (SP500:) (SP500:) (SP500:) (SP500:)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.083,
+      "severity": 0.371,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "seeking-alpha|2026-05-19|3-things-to-look-out-for-on-wednesday-sp500-sp500-sp500-sp500-sp500-sp500-sp500"
+    },
+    {
+      "id": "seeking-alpha-2026-05-19-toll-brothers-trades-higher-after-fq2-earnings-beat-guidance",
+      "published_at": "2026-05-19T21:06:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4595042-toll-brothers-trades-higher-after-fq2-earnings-beat-guidance-raise",
+      "headline": "Toll Brothers trades higher after FQ2 earnings beat, guidance raise (TOL:NYSE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "seeking-alpha|2026-05-19|toll-brothers-trades-higher-after-fq2-earnings-beat-guidance-raise-tol-nyse"
+    },
+    {
+      "id": "seeking-alpha-2026-05-19-stocks-to-watch-on-tuesday-after-hours-rblx-keys-cava-rblx-n",
+      "published_at": "2026-05-19T21:09:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4595087-stocks-to-watch-on-tuesday-after-hours-rblx-keys-cava",
+      "headline": "Stocks to watch on Tuesday after hours: RBLX, KEYS, CAVA (RBLX:NYSE)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T21:46:30Z",
+      "dedup_key": "seeking-alpha|2026-05-19|stocks-to-watch-on-tuesday-after-hours-rblx-keys-cava-rblx-nyse"
+    }
+  ]
+}

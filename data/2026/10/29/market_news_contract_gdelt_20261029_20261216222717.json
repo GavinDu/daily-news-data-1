@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:27:17Z",
+    "collection_window_start": "2026-10-29T00:00:00Z",
+    "collection_window_end": "2026-10-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 133 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-10-29-dow-jones-top-markets-headlines-at-9-pm-et-the-fed-held-stea",
+      "published_at": "2026-10-29T01:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026102817623/dow-jones-top-markets-headlines-at-9-pm-et-the-fed-held-steady-on-rates-leaving-investors-to-sit-tight-too-fed",
+      "headline": "Dow Jones Top Markets Headlines at 9 PM ET: The Fed Held Steady on Rates, Leaving Investors to Sit Tight, Too | Fed ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.122,
+      "severity": 0.68,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "morningstar|2026-10-29|dow-jones-top-markets-headlines-at-9-pm-et-the-fed-held-steady-on-rates-leaving"
+    },
+    {
+      "id": "hindu-businessline-2026-10-29-gold-slips-as-markets-assess-fed-signals-await-us-inflation-",
+      "published_at": "2026-10-29T05:11:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-slips-as-markets-assess-fed-signals-await-us-inflation-data/article71639033.ece",
+      "headline": "Gold slips as markets assess Fed signals, await US inflation data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.08,
+      "severity": 0.67,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "hindu-businessline|2026-10-29|gold-slips-as-markets-assess-fed-signals-await-us-inflation-data"
+    },
+    {
+      "id": "cbc-2026-10-29-ontario-to-provide-fiscal-update-as-tariff-fight-bites-into-",
+      "published_at": "2026-10-29T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/ontario-fall-economic-statement-9.7399960",
+      "headline": "Ontario to provide fiscal update as tariff fight bites into budget",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.114,
+      "severity": 0.379,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "cbc|2026-10-29|ontario-to-provide-fiscal-update-as-tariff-fight-bites-into-budget"
+    },
+    {
+      "id": "arab-news-2026-10-29-arab-news-gcc-central-banks-hold-rates-after-fed-keeps-bench",
+      "published_at": "2026-10-29T08:52:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/finance/gcc-central-banks-hold-rates-after-fed-keeps-benchmark-unchanged-3008805",
+      "headline": "Arab News | GCC central banks hold rates after Fed keeps benchmark unchanged",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.086,
+      "severity": 0.572,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "arab-news|2026-10-29|arab-news-gcc-central-banks-hold-rates-after-fed-keeps-benchmark-unchanged"
+    },
+    {
+      "id": "cbc-2026-10-29-toronto-housing-market-faces-fresh-uncertainty-after-bank-of",
+      "published_at": "2026-10-29T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/toronto-housing-market-faces-fresh-uncertainty-after-bank-of-canada-rate-hike-9.7399919",
+      "headline": "Toronto housing market faces fresh uncertainty after Bank of Canada rate hike, real estate experts say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.098,
+      "severity": 0.374,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "cbc|2026-10-29|toronto-housing-market-faces-fresh-uncertainty-after-bank-of-canada-rate-hike-re"
+    },
+    {
+      "id": "cnbc-2026-10-29-kevin-warsh-is-learning-to-wield-the-fed-s-power-without-sho",
+      "published_at": "2026-10-29T09:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/29/kevin-warsh-fed-october-rate-decision-december-hike.html",
+      "headline": "Kevin Warsh is learning to wield the Fed's power without showing his hand --analysis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.019,
+      "severity": 0.555,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "cnbc|2026-10-29|kevin-warsh-is-learning-to-wield-the-fed-s-power-without-showing-his-hand-analys"
+    },
+    {
+      "id": "hindu-businessline-2026-10-29-india-s-growth-outlook-for-fy27-remains-resilient-amid-infla",
+      "published_at": "2026-10-29T10:09:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/indian-economy-may-sustain-expansion-through-fy27-says-finance-ministrys-monthly-economic-review/article71639965.ece",
+      "headline": "India's growth outlook for FY27 remains resilient amid inflation risks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.139,
+      "severity": 0.385,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "hindu-businessline|2026-10-29|india-s-growth-outlook-for-fy27-remains-resilient-amid-inflation-risks"
+    },
+    {
+      "id": "cointelegraph-2026-10-29-bitcoin-price-spikes-to-81-500-after-strong-us-macro-data",
+      "published_at": "2026-10-29T15:39:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-reaction-to-pce-data",
+      "headline": "Bitcoin Price Spikes to $81,500 After Strong US Macro Data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.24,
+      "severity": 0.51,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "cointelegraph|2026-10-29|bitcoin-price-spikes-to-81-500-after-strong-us-macro-data"
+    },
+    {
+      "id": "globe-and-mail-2026-10-29-as-economic-storm-clouds-gather-remember-lines-of-credit-are",
+      "published_at": "2026-10-29T17:17:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/personal-finance/article-economic-storm-clouds-lines-of-credit/",
+      "headline": "As economic storm clouds gather, remember: Lines of credit are fair-weather friends",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.087,
+      "severity": 0.372,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "globe-and-mail|2026-10-29|as-economic-storm-clouds-gather-remember-lines-of-credit-are-fair-weather-friend"
+    },
+    {
+      "id": "globe-and-mail-2026-10-29-spooky-statistics-the-five-scariest-charts-in-economics",
+      "published_at": "2026-10-29T18:40:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-spooky-statistics-the-five-scariest-charts-in-economics/",
+      "headline": "Spooky statistics: The five scariest charts in economics",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.288,
+      "severity": 0.422,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "globe-and-mail|2026-10-29|spooky-statistics-the-five-scariest-charts-in-economics"
+    },
+    {
+      "id": "globe-and-mail-2026-10-29-loonie-hits-six-week-high-as-canada-u-s-yield-gap-narrows",
+      "published_at": "2026-10-29T19:05:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-loonie-hits-six-week-high-as-canada-us-yield-gap-narrows/",
+      "headline": "Loonie hits six-week high as Canada-U.S. yield gap narrows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.043,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "globe-and-mail|2026-10-29|loonie-hits-six-week-high-as-canada-u-s-yield-gap-narrows"
+    },
+    {
+      "id": "motley-fool-2026-10-29-gatx-gatx-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-29T19:23:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/gatx-gatx-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "GATX (GATX) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.102,
+      "severity": 0.376,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "motley-fool|2026-10-29|gatx-gatx-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-10-29-amrize-amrz-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-29T19:28:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/amrize-amrz-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Amrize (AMRZ) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.099,
+      "severity": 0.375,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "motley-fool|2026-10-29|amrize-amrz-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-10-29-forbright-frbt-q3-2026-earnings-call-transcript",
+      "published_at": "2026-10-29T19:38:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/forbright-frbt-q3-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Forbright (FRBT) Q3 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.107,
+      "severity": 0.377,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "motley-fool|2026-10-29|forbright-frbt-q3-2026-earnings-call-transcript"
+    },
+    {
+      "id": "motley-fool-2026-10-29-forestar-for-q4-2026-earnings-call-transcript",
+      "published_at": "2026-10-29T19:38:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/29/forestar-for-q4-2026-earnings-call-transcript/?source=iedfolrf0000001",
+      "headline": "Forestar (FOR) Q4 2026 Earnings Call Transcript",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.032,
+      "severity": 0.358,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:27:17Z",
+      "dedup_key": "motley-fool|2026-10-29|forestar-for-q4-2026-earnings-call-transcript"
+    }
+  ]
+}

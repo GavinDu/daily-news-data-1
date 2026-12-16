@@ -1,0 +1,315 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T19:58:08Z",
+    "collection_window_start": "2025-12-30T00:00:00Z",
+    "collection_window_end": "2025-12-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 131 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2025-12-30-here-s-what-cuts-and-fee-hikes-are-proposed-in-windsor-s-0-t",
+      "published_at": "2025-12-30T00:39:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/windsor/windsor-zero-taxes-increase-cuts-reductions-9.7029585",
+      "headline": "Here's what cuts and fee hikes are proposed in Windsor's 0% tax increase budget",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.008,
+      "severity": 0.352,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "cbc|2025-12-30|here-s-what-cuts-and-fee-hikes-are-proposed-in-windsor-s-0-tax-increase-budget"
+    },
+    {
+      "id": "yahoo-finance-2025-12-30-the-federal-reserve-is-raising-red-flags-and-the-s-p-500-is-",
+      "published_at": "2025-12-30T01:20:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/federal-raising-red-flags-p-012000823.html",
+      "headline": "The Federal Reserve Is Raising Red Flags and the S&P 500 Is Ringing the Alarm Heading Into 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.175,
+      "severity": 0.694,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "yahoo-finance|2025-12-30|the-federal-reserve-is-raising-red-flags-and-the-s-p-500-is-ringing-the-alarm-he"
+    },
+    {
+      "id": "japan-times-2025-12-30-trump-says-he-still-might-fire-powell-as-fed-chair-pick-loom",
+      "published_at": "2025-12-30T02:03:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2025/12/30/markets/trump-fed-chair-pick/",
+      "headline": "Trump says he still might fire Powell as Fed chair pick looms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.043,
+      "severity": 0.561,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "japan-times|2025-12-30|trump-says-he-still-might-fire-powell-as-fed-chair-pick-looms"
+    },
+    {
+      "id": "business-insider-2025-12-30-trump-says-he-d-still-like-to-fire-jerome-powell",
+      "published_at": "2025-12-30T05:02:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/donald-trump-jerome-powell-fire-fed-chair-2025-12",
+      "headline": "Trump Says He'd Still Like to Fire Jerome Powell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.153,
+      "severity": 0.388,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "business-insider|2025-12-30|trump-says-he-d-still-like-to-fire-jerome-powell"
+    },
+    {
+      "id": "al-jazeera-2025-12-30-iran-s-president-calls-on-gov-t-to-hear-legitimate-demands-o",
+      "published_at": "2025-12-30T07:29:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2025/12/30/irans-president-calls-on-govt-to-hear-legitimate-demands-of-protesters",
+      "headline": "Iran's president calls on gov't to hear 'legitimate demands' of protesters | Business and Economy News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.359,
+      "severity": 0.44,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "al-jazeera|2025-12-30|iran-s-president-calls-on-gov-t-to-hear-legitimate-demands-of-protesters-busines"
+    },
+    {
+      "id": "fortune-2025-12-30-current-refi-mortgage-rates-report-for-dec-30-2025",
+      "published_at": "2025-12-30T08:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-12-30-2025/",
+      "headline": "Current refi mortgage rates report for Dec. 30, 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "fortune|2025-12-30|current-refi-mortgage-rates-report-for-dec-30-2025"
+    },
+    {
+      "id": "mint-2025-12-30-central-bank-independence-the-us-federal-reserve-should-serv",
+      "published_at": "2025-12-30T08:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/central-bank-independence-us-federal-reserve-lender-of-last-resort-not-immediate-liquidity-rescue-banks-11766996513941.html",
+      "headline": "Central bank independence: The US Federal Reserve should serve as a lender of last resort, not immediate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.303,
+      "severity": 0.626,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "mint|2025-12-30|central-bank-independence-the-us-federal-reserve-should-serve-as-a-lender-of-las"
+    },
+    {
+      "id": "yahoo-finance-2025-12-30-italy-s-parliament-approves-2026-budget-with-deficit-cutting",
+      "published_at": "2025-12-30T15:29:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/italys-parliament-approves-2026-budget-152920496.html",
+      "headline": "Italy's Parliament approves 2026 budget with deficit-cutting measures",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.23,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "yahoo-finance|2025-12-30|italy-s-parliament-approves-2026-budget-with-deficit-cutting-measures"
+    },
+    {
+      "id": "yahoo-finance-2025-12-30-8-tips-for-getting-the-lowest-mortgage-rates-in-2026",
+      "published_at": "2025-12-30T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/8-tips-for-getting-the-lowest-mortgage-rates-in-2026-224601424.html",
+      "headline": "8 tips for getting the lowest mortgage rates in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "yahoo-finance|2025-12-30|8-tips-for-getting-the-lowest-mortgage-rates-in-2026"
+    },
+    {
+      "id": "yahoo-finance-2025-12-30-stock-market-today-dow-s-p-500-nasdaq-waver-as-fed-minutes-s",
+      "published_at": "2025-12-30T19:44:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-waver-as-fed-minutes-show-division-over-december-rate-cut-193434670.html",
+      "headline": "Stock market today: Dow, S&P 500, Nasdaq waver as Fed minutes show division over December rate cut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.379,
+      "severity": 0.745,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "yahoo-finance|2025-12-30|stock-market-today-dow-s-p-500-nasdaq-waver-as-fed-minutes-show-division-over-de"
+    },
+    {
+      "id": "benzinga-2025-12-30-bitcoin-s-apollo-13-moment-sets-up-a-2026-surge-says-mike-no",
+      "published_at": "2025-12-30T21:01:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/crypto/cryptocurrency/25/12/49639307/bitcoins-apollo-13-moment-sets-up-a-2026-surge-says-mike-novogratz",
+      "headline": "Bitcoin's 'Apollo 13 Moment' Sets Up A 2026 Surge, Says Mike Novogratz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.132,
+      "severity": 0.483,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "benzinga|2025-12-30|bitcoin-s-apollo-13-moment-sets-up-a-2026-surge-says-mike-novogratz"
+    },
+    {
+      "id": "benzinga-2025-12-30-12-health-care-stocks-moving-in-tuesday-s-after-market-sessi",
+      "published_at": "2025-12-30T21:05:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/insights/movers/25/12/49639605/12-health-care-stocks-moving-in-tuesdays-after-market-session",
+      "headline": "12 Health Care Stocks Moving In Tuesday's After-Market Session - Anebulo Pharmaceuticals (NASDAQ:ANEB), Aspire Biopharma Hldgs (NASDAQ:ASBP)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ANEB",
+        "ASBP",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.175,
+      "severity": 0.494,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "benzinga|2025-12-30|12-health-care-stocks-moving-in-tuesday-s-after-market-session-anebulo-pharmaceu"
+    },
+    {
+      "id": "benzinga-2025-12-30-12-information-technology-stocks-moving-in-tuesday-s-after-m",
+      "published_at": "2025-12-30T21:05:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/insights/movers/25/12/49639596/12-information-technology-stocks-moving-in-tuesdays-after-market-session",
+      "headline": "12 Information Technology Stocks Moving In Tuesday's After-Market Session - ReAlpha Tech (NASDAQ:AIRE), Sphere 3D (NASDAQ:ANY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AIRE",
+        "ANY",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.064,
+      "severity": 0.466,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "benzinga|2025-12-30|12-information-technology-stocks-moving-in-tuesday-s-after-market-session-realph"
+    },
+    {
+      "id": "benzinga-2025-12-30-12-industrials-stocks-moving-in-tuesday-s-after-market-sessi",
+      "published_at": "2025-12-30T21:05:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/insights/movers/25/12/49639598/12-industrials-stocks-moving-in-tuesdays-after-market-session",
+      "headline": "12 Industrials Stocks Moving In Tuesday's After-Market Session - Agroz (NASDAQ:AGRZ), Brenmiller Energy (NASDAQ:BNRG)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AGRZ",
+        "BNRG",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.142,
+      "severity": 0.485,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "benzinga|2025-12-30|12-industrials-stocks-moving-in-tuesday-s-after-market-session-agroz-nasdaq-agrz"
+    },
+    {
+      "id": "globe-and-mail-2025-12-30-canada-is-a-gold-exporting-powerhouse-but-how-much-is-that-b",
+      "published_at": "2025-12-30T21:28:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-canada-gold-exporting-powerhouse-economy-benefits/",
+      "headline": "Canada is a gold-exporting powerhouse. But how much is that benefiting the economy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.145,
+      "severity": 0.486,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T19:58:08Z",
+      "dedup_key": "globe-and-mail|2025-12-30|canada-is-a-gold-exporting-powerhouse-but-how-much-is-that-benefiting-the-econom"
+    }
+  ]
+}

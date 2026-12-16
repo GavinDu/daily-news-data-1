@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T22:10:40Z",
+    "collection_window_start": "2026-09-03T00:00:00Z",
+    "collection_window_end": "2026-09-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 188 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-09-03-indian-shares-eye-rebound-after-3-day-slide-oil-caps-gains",
+      "published_at": "2026-09-03T02:54:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/indian-shares-likely-to-rebound-after-three-day-slide-oil-and-west-asia-risks-cap-gains/article71422208.ece",
+      "headline": "Indian shares eye rebound after 3-day slide; Oil caps gains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.126,
+      "severity": 0.381,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "hindu-businessline|2026-09-03|indian-shares-eye-rebound-after-3-day-slide-oil-caps-gains"
+    },
+    {
+      "id": "hindu-businessline-2026-09-03-indian-govt-bonds-on-course-for-stable-opening-short-end-deb",
+      "published_at": "2026-09-03T03:18:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/indian-govt-bonds-on-course-for-stable-opening-short-end-debt-may-notch-some-gains/article71422216.ece",
+      "headline": "Indian govt bonds on course for stable opening, short-end debt may notch some gains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.024,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "hindu-businessline|2026-09-03|indian-govt-bonds-on-course-for-stable-opening-short-end-debt-may-notch-some-gai"
+    },
+    {
+      "id": "yahoo-finance-2026-09-03-shares-bonds-rally-as-markets-await-fed-signals-yen-jumps",
+      "published_at": "2026-09-03T05:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/shares-bonds-rally-markets-await-020740389.html",
+      "headline": "Shares, bonds rally as markets await Fed signals; yen jumps",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.25,
+      "severity": 0.613,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "yahoo-finance|2026-09-03|shares-bonds-rally-as-markets-await-fed-signals-yen-jumps"
+    },
+    {
+      "id": "motley-fool-2026-09-03-president-donald-trump-claims-kevin-warsh-will-do-what-he-ha",
+      "published_at": "2026-09-03T08:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/03/trump-kevin-warsh-rate-hike-throw-fed-under-bus/?source=iedfolrf0000001",
+      "headline": "President Donald Trump Claims Kevin Warsh Will \"Do What He Has to Do\" Over Interest Rates, but Keeps Throwing the Fed Under the Bus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.044,
+      "severity": 0.561,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "motley-fool|2026-09-03|president-donald-trump-claims-kevin-warsh-will-do-what-he-has-to-do-over-interes"
+    },
+    {
+      "id": "fortune-2026-09-03-u-s-energy-secretary-chris-wright-s-oil-numbers-don-t-add-up",
+      "published_at": "2026-09-03T10:18:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/09/03/us-energy-secretary-chris-wrights-oil-numbers-dont-add-up/",
+      "headline": "U.S. energy secretary Chris Wright's oil numbers don't add up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.098,
+      "severity": 0.374,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "fortune|2026-09-03|u-s-energy-secretary-chris-wright-s-oil-numbers-don-t-add-up"
+    },
+    {
+      "id": "yahoo-finance-2026-09-03-the-fed-s-waller-says-he-d-hold-rates-steady-but-his-if-is-d",
+      "published_at": "2026-09-03T15:18:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/fed-waller-says-d-hold-151812767.html",
+      "headline": "The Fed's Waller Says He'd Hold Rates Steady — But His \"If\" Is Doing a Lot of Heavy Lifting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.097,
+      "severity": 0.574,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "yahoo-finance|2026-09-03|the-fed-s-waller-says-he-d-hold-rates-steady-but-his-if-is-doing-a-lot-of-heavy"
+    },
+    {
+      "id": "cnbc-2026-09-03-cramer-says-microsoft-s-improved-cloud-transparency-is-a-win",
+      "published_at": "2026-09-03T16:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/03/cramer-says-microsofts-improved-cloud-transparency-is-a-win-for-investors-.html",
+      "headline": "Cramer says Microsoft's improved cloud transparency is a win for investors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSFT"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.071,
+      "severity": 0.468,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "cnbc|2026-09-03|cramer-says-microsoft-s-improved-cloud-transparency-is-a-win-for-investors"
+    },
+    {
+      "id": "motley-fool-2026-09-03-fed-governor-chris-waller-just-significantly-upped-the-stake",
+      "published_at": "2026-09-03T16:41:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/03/fed-governor-chris-waller-just-significantly-upped-the-stakes-for-the-sept-11-inflation-report-it-could-decide-whether-there-is-a-rate-hike-at-the-fed-s-upcoming-meeting/",
+      "headline": "Fed Governor Chris Waller Just Significantly Upped the Stakes for the Sept. 11 Inflation Report. It Could Decide Whether There is a Rate Hike at the Fed's Upcoming Meeting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.091,
+      "severity": 0.573,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "motley-fool|2026-09-03|fed-governor-chris-waller-just-significantly-upped-the-stakes-for-the-sept-11-in"
+    },
+    {
+      "id": "motley-fool-2026-09-03-if-you-re-holding-nvidia-stock-into-september-history-has-a-",
+      "published_at": "2026-09-03T17:09:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/09/03/if-youre-holding-nvidia-stock-into-september-histo/",
+      "headline": "If You're Holding Nvidia Stock Into September, History Has a Clear Warning",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.282,
+      "severity": 0.52,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "motley-fool|2026-09-03|if-you-re-holding-nvidia-stock-into-september-history-has-a-clear-warning"
+    },
+    {
+      "id": "yahoo-finance-2026-09-03-when-will-mortgage-rates-go-down-the-signs-to-watch-for",
+      "published_at": "2026-09-03T17:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/when-will-mortgage-rates-go-down-the-signs-to-watch-for-190610094.html",
+      "headline": "When will mortgage rates go down? The signs to watch for.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.048,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "yahoo-finance|2026-09-03|when-will-mortgage-rates-go-down-the-signs-to-watch-for"
+    },
+    {
+      "id": "morningstar-2026-09-03-dow-jones-top-markets-headlines-at-3-pm-et-fed-s-waller-hint",
+      "published_at": "2026-09-03T19:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202609037197/dow-jones-top-markets-headlines-at-3-pm-et-feds-waller-hints-at-september-rate-pause-if-august-inflation-plays-along-us",
+      "headline": "Dow Jones Top Markets Headlines at 3 PM ET: Fed's Waller Hints at September Rate Pause-If August Inflation Plays Along | U.S. ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.02,
+      "severity": 0.655,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "morningstar|2026-09-03|dow-jones-top-markets-headlines-at-3-pm-et-fed-s-waller-hints-at-september-rate"
+    },
+    {
+      "id": "cnbc-2026-09-03-vance-says-fed-should-lower-interest-rates-would-be-nice-to-",
+      "published_at": "2026-09-03T19:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/03/vance-fed-interest-rates-trump-bond-yields.html",
+      "headline": "Vance says Fed should lower interest rates: 'Would be nice to have some help'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.11,
+      "severity": 0.578,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "cnbc|2026-09-03|vance-says-fed-should-lower-interest-rates-would-be-nice-to-have-some-help"
+    },
+    {
+      "id": "cnbc-2026-09-03-august-2026-jobs-report-payrolls-projected-up-53-000",
+      "published_at": "2026-09-03T19:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/03/august-2026-jobs-report-payrolls.html",
+      "headline": "August 2026 jobs report: Payrolls projected up 53,000",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.179,
+      "severity": 0.595,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "cnbc|2026-09-03|august-2026-jobs-report-payrolls-projected-up-53-000"
+    },
+    {
+      "id": "globe-and-mail-2026-09-03-bessent-s-revisit-of-operation-twist-will-be-a-failure",
+      "published_at": "2026-09-03T20:57:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/investment-ideas/article-bessents-revisit-of-operation-twist-will-be-a-failure/",
+      "headline": "Bessent's revisit of 'Operation Twist' will be a failure",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "globe-and-mail|2026-09-03|bessent-s-revisit-of-operation-twist-will-be-a-failure"
+    },
+    {
+      "id": "motley-fool-2026-09-03-crypto-market-today-sept-3-bitcoin-reclaims-81-000-on-fed-ra",
+      "published_at": "2026-09-03T21:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/09/03/crypto-market-today-sept-3-bitcoin-reclaims-usd81-000-on-fed-rate-pause-signals/?source=iedfolrf0000001",
+      "headline": "Crypto Market Today, Sept. 3: Bitcoin Reclaims $81,000 on Fed Rate Pause Signals",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.086,
+      "severity": 0.671,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-16T22:10:40Z",
+      "dedup_key": "motley-fool|2026-09-03|crypto-market-today-sept-3-bitcoin-reclaims-81-000-on-fed-rate-pause-signals"
+    }
+  ]
+}

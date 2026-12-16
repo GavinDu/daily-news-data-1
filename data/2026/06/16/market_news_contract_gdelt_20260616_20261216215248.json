@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T21:52:48Z",
+    "collection_window_start": "2026-06-16T00:00:00Z",
+    "collection_window_end": "2026-06-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 120 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "al-jazeera-2026-06-16-us-fuel-prices-to-take-months-to-normalise-after-us-iran-dea",
+      "published_at": "2026-06-16T00:13:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/6/16/us-fuel-prices-to-take-months-to-normalise-after-us-iran-deal-to-end-war",
+      "headline": "US fuel prices to take 'months' to normalise after US-Iran deal to end war | US-Israel war on Iran News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.108,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "al-jazeera|2026-06-16|us-fuel-prices-to-take-months-to-normalise-after-us-iran-deal-to-end-war-us-isra"
+    },
+    {
+      "id": "hindu-businessline-2026-06-16-india-needs-a-supply-chain-resilience-fund-the-hindubusiness",
+      "published_at": "2026-06-16T00:45:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/india-needs-a-supply-chain-resilience-fund/article71105813.ece",
+      "headline": "India needs a supply chain resilience fund - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "hindu-businessline|2026-06-16|india-needs-a-supply-chain-resilience-fund-the-hindubusinessline"
+    },
+    {
+      "id": "yahoo-finance-2026-06-16-japan-raises-interest-rate-to-highest-since-1995",
+      "published_at": "2026-06-16T03:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/japan-raises-interest-rate-highest-032532560.html",
+      "headline": "Japan raises interest rate to highest since 1995",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.252,
+      "severity": 0.413,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "yahoo-finance|2026-06-16|japan-raises-interest-rate-to-highest-since-1995"
+    },
+    {
+      "id": "coindesk-2026-06-16-bitcoin-rises-after-bank-of-japan-hikes-interest-rates-to-a-",
+      "published_at": "2026-06-16T04:30:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/06/16/bitcoin-rises-after-bank-of-japan-hikes-interest-rates-to-a-31-year-high",
+      "headline": "Bitcoin rises after Bank of Japan hikes interest rates to a 31-year high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.054,
+      "severity": 0.663,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "coindesk|2026-06-16|bitcoin-rises-after-bank-of-japan-hikes-interest-rates-to-a-31-year-high"
+    },
+    {
+      "id": "nikkei-2026-06-16-boj-hikes-rates-to-highest-level-since-1995",
+      "published_at": "2026-06-16T04:46:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/economy/bank-of-japan/boj-hikes-rates-to-highest-level-since-1995",
+      "headline": "BOJ hikes rates to highest level since 1995",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "nikkei|2026-06-16|boj-hikes-rates-to-highest-level-since-1995"
+    },
+    {
+      "id": "coindesk-2026-06-16-btc-eth-sol-price-news-bitcoin-back-under-67-000-as-traders-",
+      "published_at": "2026-06-16T04:48:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/06/16/profit-taking-across-bitcoin-ether-solana-as-traders-wait-on-the-iran-signing",
+      "headline": "BTC, ETH, SOL price news: Bitcoin back under $67,000 as traders warn of Trump reversal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.301,
+      "severity": 0.525,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "coindesk|2026-06-16|btc-eth-sol-price-news-bitcoin-back-under-67-000-as-traders-warn-of-trump-revers"
+    },
+    {
+      "id": "yahoo-finance-2026-06-16-nxp-semiconductors-and-texas-instruments-stocks-trade-up-wha",
+      "published_at": "2026-06-16T05:16:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nxp-semiconductors-texas-instruments-stocks-051607040.html",
+      "headline": "NXP Semiconductors and Texas Instruments Stocks Trade Up, What You Need To Know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.036,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "yahoo-finance|2026-06-16|nxp-semiconductors-and-texas-instruments-stocks-trade-up-what-you-need-to-know"
+    },
+    {
+      "id": "yahoo-finance-2026-06-16-dollar-drifts-no-respite-for-yen-after-boj-hikes-rates-as-ex",
+      "published_at": "2026-06-16T09:13:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/dollar-sways-near-10-day-010359872.html",
+      "headline": "Dollar drifts, no respite for yen after BOJ hikes rates as expected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.104,
+      "severity": 0.576,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "yahoo-finance|2026-06-16|dollar-drifts-no-respite-for-yen-after-boj-hikes-rates-as-expected"
+    },
+    {
+      "id": "cnbc-2026-06-16-2026-america-s-top-states-for-business-how-we-rank-all-50-us",
+      "published_at": "2026-06-16T11:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/16/2026-americas-top-states-business-rankings-methodology.html",
+      "headline": "2026 America's Top States for Business: How we rank all 50 US states",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.063,
+      "severity": 0.366,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "cnbc|2026-06-16|2026-america-s-top-states-for-business-how-we-rank-all-50-us-states"
+    },
+    {
+      "id": "cnbc-2026-06-16-5-things-to-know-before-the-stock-market-opens-tuesday",
+      "published_at": "2026-06-16T12:22:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/16/5-things-to-know-before-the-stock-market-opens.html",
+      "headline": "5 things to know before the stock market opens Tuesday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "cnbc|2026-06-16|5-things-to-know-before-the-stock-market-opens-tuesday"
+    },
+    {
+      "id": "cnbc-2026-06-16-this-will-be-the-summer-of-the-everything-rally-says-wells-f",
+      "published_at": "2026-06-16T13:17:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/16/this-will-be-the-summer-of-the-everything-rally-says-wells-fargo.html",
+      "headline": "This will be the summer of the 'everything rally,' says Wells Fargo",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.305,
+      "severity": 0.426,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "cnbc|2026-06-16|this-will-be-the-summer-of-the-everything-rally-says-wells-fargo"
+    },
+    {
+      "id": "yahoo-finance-2026-06-16-opinion-trump-s-newest-trade-war-threat-could-force-the-fed-",
+      "published_at": "2026-06-16T15:26:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/economy/policy/articles/opinion-trump-newest-trade-war-152658222.html",
+      "headline": "Opinion: Trump's Newest Trade War Threat Could Force the Fed to Act Tomorrow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.113,
+      "severity": 0.578,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "yahoo-finance|2026-06-16|opinion-trump-s-newest-trade-war-threat-could-force-the-fed-to-act-tomorrow"
+    },
+    {
+      "id": "cnbc-2026-06-16-wells-fargo-s-asset-cap-removal-has-not-been-the-silver-bull",
+      "published_at": "2026-06-16T16:53:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/16/wells-fargos-asset-cap-removal-has-not-been-the-silver-bullet-we-expected-what-to-do-next.html",
+      "headline": "Wells Fargo's asset cap removal has not been the silver bullet we expected. What to do next",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.014,
+      "severity": 0.353,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "cnbc|2026-06-16|wells-fargo-s-asset-cap-removal-has-not-been-the-silver-bullet-we-expected-what"
+    },
+    {
+      "id": "forbes-2026-06-16-20-economic-indicators-mainstream-forecasts-may-be-missing-r",
+      "published_at": "2026-06-16T17:15:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/councils/forbesfinancecouncil/2026/06/16/20-economic-indicators-mainstream-forecasts-may-be-missing-right-now/",
+      "headline": "20 Economic Indicators Mainstream Forecasts May Be Missing Right Now",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.049,
+      "severity": 0.362,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "forbes|2026-06-16|20-economic-indicators-mainstream-forecasts-may-be-missing-right-now"
+    },
+    {
+      "id": "forbes-2026-06-16-bhutan-crypto-bank-dk-bank-targets-crypto-debanking",
+      "published_at": "2026-06-16T17:16:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/boazsobrado/2026/06/16/the-most-ready-bank-bhutan-built-a-crypto-bank-to-solve-debanking/",
+      "headline": "Bhutan Crypto Bank: DK Bank Targets Crypto Debanking",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.014,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T21:52:48Z",
+      "dedup_key": "forbes|2026-06-16|bhutan-crypto-bank-dk-bank-targets-crypto-debanking"
+    }
+  ]
+}

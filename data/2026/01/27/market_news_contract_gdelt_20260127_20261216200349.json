@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T20:03:49Z",
+    "collection_window_start": "2026-01-27T00:00:00Z",
+    "collection_window_end": "2026-01-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 152 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-01-27-i-need-to-spend-15k-on-my-roof-should-i-take-it-from-my-roth",
+      "published_at": "2026-01-27T01:25:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20260126325/i-need-to-spend-15k-on-my-roof-should-i-take-it-from-my-roth-ira-401k-ira-or-money-market-account",
+      "headline": "I need to spend $15K on my roof. Should I take it from my Roth IRA, 401(k), IRA or money-market account?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.115,
+      "severity": 0.379,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "morningstar|2026-01-27|i-need-to-spend-15k-on-my-roof-should-i-take-it-from-my-roth-ira-401-k-ira-or-mo"
+    },
+    {
+      "id": "hindu-businessline-2026-01-27-markets-trade-higher-on-eu-trade-deal-optimism-budget-expect",
+      "published_at": "2026-01-27T04:48:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/markets-trade-higher-on-eu-trade-deal-optimism-budget-expectations-kotak-bank-slides-over-4/article70555222.ece",
+      "headline": "Markets trade higher on EU trade deal optimism, budget expectations; Kotak Bank slides over 4%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.196,
+      "severity": 0.399,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "hindu-businessline|2026-01-27|markets-trade-higher-on-eu-trade-deal-optimism-budget-expectations-kotak-bank-sl"
+    },
+    {
+      "id": "hindu-businessline-2026-01-27-us-federal-reserve-to-keep-rates-unchanged-as-powell-pivots-",
+      "published_at": "2026-01-27T05:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/news/world/us-federal-reserve-to-keep-rates-unchanged-as-powell-pivots-back-to-economics/article70555328.ece",
+      "headline": "US Federal Reserve to keep rates unchanged as Powell pivots back to economics",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.183,
+      "severity": 0.596,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "hindu-businessline|2026-01-27|us-federal-reserve-to-keep-rates-unchanged-as-powell-pivots-back-to-economics"
+    },
+    {
+      "id": "japan-times-2026-01-27-tokyo-condo-prices-hit-record-high-on-tight-supply-and-surgi",
+      "published_at": "2026-01-27T05:31:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/01/27/economy/tokyo-condo-prices-record-high/",
+      "headline": "Tokyo condo prices hit record high on tight supply and surging building costs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.162,
+      "severity": 0.39,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "japan-times|2026-01-27|tokyo-condo-prices-hit-record-high-on-tight-supply-and-surging-building-costs"
+    },
+    {
+      "id": "abc-australia-2026-01-27-immigration-was-at-the-centre-of-donald-trump-s-2024-win-but",
+      "published_at": "2026-01-27T05:57:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-27/trumps-immigration-policy-mired-in-controversy/106273482",
+      "headline": "Immigration was at the centre of Donald Trump's 2024 win, but it's now mired in controversy",
+      "summary": "where our allies share our desire for a free and open regional order",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "abc-australia|2026-01-27|immigration-was-at-the-centre-of-donald-trump-s-2024-win-but-it-s-now-mired-in-c"
+    },
+    {
+      "id": "cnbc-2026-01-27-gold-rises-as-investors-seek-safety-amid-u-s-policy-jitters",
+      "published_at": "2026-01-27T06:11:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/27/gold-silver-rise-to-near-record-highs-on-safe-haven-demand.html",
+      "headline": "Gold rises as investors seek safety amid U.S. policy jitters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.035,
+      "severity": 0.459,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "cnbc|2026-01-27|gold-rises-as-investors-seek-safety-amid-u-s-policy-jitters"
+    },
+    {
+      "id": "al-jazeera-2026-01-27-us-dollar-wounded-hegemon-or-secure-as-most-powerful-currenc",
+      "published_at": "2026-01-27T06:53:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/1/27/us-dollar-wounded-hegemon-or-secure-as-most-powerful-currency-on-earth",
+      "headline": "US dollar: 'Wounded hegemon' or secure as most powerful currency on earth? | International Trade News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.061,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "al-jazeera|2026-01-27|us-dollar-wounded-hegemon-or-secure-as-most-powerful-currency-on-earth-internati"
+    },
+    {
+      "id": "yahoo-finance-2026-01-27-philippine-vehicle-sales-rise-2-in-december",
+      "published_at": "2026-01-27T09:34:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/philippine-vehicle-sales-rise-2-093459169.html",
+      "headline": "Philippine vehicle sales rise 2% in December",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "yahoo-finance|2026-01-27|philippine-vehicle-sales-rise-2-in-december"
+    },
+    {
+      "id": "yahoo-finance-2026-01-27-stock-market-today-s-p-500-nasdaq-futures-rise-as-dow-lags-w",
+      "published_at": "2026-01-27T09:46:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/stock-market-today-sp-500-nasdaq-futures-rise-as-dow-lags-with-fed-meeting-gm-earnings-on-deck-235706803.html",
+      "headline": "Stock market today: S&P 500, Nasdaq futures rise as Dow lags with Fed meeting, GM earnings on deck",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY",
+        "QQQ"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.297,
+      "severity": 0.724,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "yahoo-finance|2026-01-27|stock-market-today-s-p-500-nasdaq-futures-rise-as-dow-lags-with-fed-meeting-gm-e"
+    },
+    {
+      "id": "benzinga-2026-01-27-is-realty-income-s-5-5-yield-safe-a-beginner-s-checklist-rea",
+      "published_at": "2026-01-27T13:04:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/26/01/50153160/is-realty-income-yield-safe-a-beginners-checklist",
+      "headline": "Is Realty Income's 5.5% Yield Safe? A Beginner's Checklist - Realty Income (NYSE:O)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "O"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.094,
+      "severity": 0.473,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "benzinga|2026-01-27|is-realty-income-s-5-5-yield-safe-a-beginner-s-checklist-realty-income-nyse-o"
+    },
+    {
+      "id": "yahoo-finance-2026-01-27-trump-administration-far-better-for-crypto-than-joe-biden-or",
+      "published_at": "2026-01-27T13:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/trump-administration-far-better-crypto-133107361.html",
+      "headline": "Trump Administration 'Far Better' For Crypto Than Joe Biden Or Kamala Harris, Says Anthony Scaramucci: 'Got To Give Credit Where It's Due'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.163,
+      "severity": 0.391,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "yahoo-finance|2026-01-27|trump-administration-far-better-for-crypto-than-joe-biden-or-kamala-harris-says"
+    },
+    {
+      "id": "investing-com-2026-01-27-us-sentiment-slides-again-as-consumer-pressures-mount",
+      "published_at": "2026-01-27T21:07:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/us-sentiment-slides-again-as-consumer-pressures-mount-200673952",
+      "headline": "US Sentiment Slides Again as Consumer Pressures Mount",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.13,
+      "severity": 0.382,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "investing-com|2026-01-27|us-sentiment-slides-again-as-consumer-pressures-mount"
+    },
+    {
+      "id": "investing-com-2026-01-27-plunging-consumer-confidence-sends-a-clear-signal-to-the-fed",
+      "published_at": "2026-01-27T21:18:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/plunging-consumer-confidence-sends-a-clear-signal-to-the-fed-200673953",
+      "headline": "Plunging Consumer Confidence Sends a Clear Signal to the Fed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.12,
+      "severity": 0.58,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "investing-com|2026-01-27|plunging-consumer-confidence-sends-a-clear-signal-to-the-fed"
+    },
+    {
+      "id": "yahoo-finance-2026-01-27-earnings-live-unitedhealth-stock-falls-19-american-airlines-",
+      "published_at": "2026-01-27T21:39:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/live/earnings-live-unitedhealth-stock-falls-19-american-airlines-slides-northrop-grumman-rises-213941121.html",
+      "headline": "Earnings live: UnitedHealth stock falls 19%, American Airlines slides, Northrop Grumman rises",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "yahoo-finance|2026-01-27|earnings-live-unitedhealth-stock-falls-19-american-airlines-slides-northrop-grum"
+    },
+    {
+      "id": "investing-com-2026-01-27-a-cold-january-but-the-stock-barometer-remains-positive",
+      "published_at": "2026-01-27T21:41:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/a-cold-january-but-the-stock-barometer-remains-positive-200673954",
+      "headline": "A Cold January, but the Stock Barometer Remains Positive",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T20:03:49Z",
+      "dedup_key": "investing-com|2026-01-27|a-cold-january-but-the-stock-barometer-remains-positive"
+    }
+  ]
+}
