@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T20:58:13Z",
+    "collection_window_start": "2025-12-25T00:00:00Z",
+    "collection_window_end": "2025-12-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 0,
+    "unique_dedup_keys": 0,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "no_qualifying_event_verified",
+        "verified_event_count": 0,
+        "notes": "No qualifying Reuters story was verified for this date; U.S. cash equity markets were closed for Christmas."
+      },
+      "TradingView": {
+        "status": "not_verified",
+        "verified_event_count": 0,
+        "notes": "No additional separately timestamp-verifiable unique event was confirmed."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Envelope and event fields, UTC window, event-type enum, numeric bounds and dedup-key uniqueness were checked structurally. Canonical RFA NewsEvent Pydantic validation was not executed."
+    },
+    "limitations": [
+      "Christmas Day: U.S. cash equity markets were closed. No qualifying, timestamp-verifiable story from the configured source set was collected for this publication date; an empty snapshot is retained to preserve the required weekday date coverage.",
+      "TradingView and Unusual Whales historical coverage was not independently verified for this date.",
+      "Reuters publication times displayed in U.S. Eastern Time were normalized to UTC; source display did not include an explicit UTC offset."
+    ]
+  },
+  "events": []
+}
