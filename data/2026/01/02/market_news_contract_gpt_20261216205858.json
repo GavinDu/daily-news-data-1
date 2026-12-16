@@ -1,0 +1,64 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T20:58:58Z",
+    "collection_window_start": "2026-01-02T00:00:00Z",
+    "collection_window_end": "2026-01-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "accessed",
+        "verified_event_count": 1,
+        "notes": "One Reuters story with a date-matched publication timestamp was verified; displayed U.S. Eastern time normalized to UTC."
+      },
+      "TradingView": {
+        "status": "not_verified",
+        "verified_event_count": 0,
+        "notes": "No additional separately timestamp-verifiable unique event confirmed for this date."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Required envelope/event fields, timestamp window, event type, numeric ranges, and dedup-key uniqueness checked structurally; canonical RFA Pydantic validation not run."
+    },
+    "limitations": [
+      "Only one verified story collected; 100 is a target, not a quota.",
+      "TradingView and Unusual Whales historical coverage not independently verified for this date.",
+      "Displayed Reuters publication times normalized from U.S. Eastern time to UTC."
+    ]
+  },
+  "events": [
+    {
+      "id": "reuters-2026-01-02-wall-street-mixed-first-session-treasury-yields",
+      "published_at": "2026-01-02T20:05:00Z",
+      "source": "Reuters",
+      "url": "https://ca.investing.com/news/stock-market-news/stocks-make-upbeat-start-to-2026-precious-metals-extend-sparkling-rally-4382974",
+      "headline": "Wall Street ends mixed at the top of the new year; Treasury yields move higher",
+      "summary": "U.S. stocks finished mixed on the first trading day of 2026 as the Dow and S&P 500 advanced while the Nasdaq slipped under pressure from technology megacaps. Treasury yields and the dollar rose as investors awaited delayed economic releases and upcoming employment data; all three major indexes recorded losses over the holiday-shortened week.",
+      "entities": [
+        "DJI",
+        "SPX",
+        "IXIC",
+        "USD",
+        "XAU",
+        "XAG"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.12,
+      "severity": 0.48,
+      "reliability": 0.95,
+      "dedup_key": "reuters|2026-01-02|wall-street-mixed-new-year-treasury-yields-higher",
+      "fetched_at": "2026-12-16T20:58:58Z"
+    }
+  ]
+}
