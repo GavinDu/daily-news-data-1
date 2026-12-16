@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T20:58:51Z",
+    "collection_window_start": "2025-12-30T00:00:00Z",
+    "collection_window_end": "2025-12-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "accessed",
+        "verified_event_count": 1,
+        "notes": "One Reuters story with a date-matched publication timestamp was verified; displayed U.S. Eastern time normalized to UTC."
+      },
+      "TradingView": {
+        "status": "not_verified",
+        "verified_event_count": 0,
+        "notes": "No additional separately timestamp-verifiable unique event confirmed for this date."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Required envelope/event fields, timestamp window, event type, numeric ranges, and dedup-key uniqueness checked structurally; canonical RFA Pydantic validation not run."
+    },
+    "limitations": [
+      "Only one verified story collected; 100 is a target, not a quota.",
+      "TradingView and Unusual Whales historical coverage not independently verified for this date.",
+      "Displayed Reuters publication times normalized from U.S. Eastern time to UTC."
+    ]
+  },
+  "events": [
+    {
+      "id": "reuters-2025-12-30-sp-nasdaq-lower-thin-trading-meta-manus",
+      "published_at": "2025-12-30T15:41:00Z",
+      "source": "Reuters",
+      "url": "https://ca.investing.com/news/economy-news/wall-street-inches-lower-as-tech-shares-see-renewed-pressure-4381378",
+      "headline": "S&P 500, Nasdaq end slightly down in holiday-thin trade, Meta gains on deal",
+      "summary": "The S&P 500 and Nasdaq ended fractionally lower in thin holiday trading as technology and financial shares weighed on the market. Meta gained after announcing an agreement to acquire AI startup Manus, supporting communication-services shares.",
+      "entities": [
+        "SPX",
+        "IXIC",
+        "META"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.28,
+      "severity": 0.42,
+      "reliability": 0.94,
+      "dedup_key": "reuters|2025-12-30|sp500-nasdaq-slightly-down-holiday-thin-trade-meta-deal",
+      "fetched_at": "2026-12-16T20:58:51Z"
+    }
+  ]
+}
