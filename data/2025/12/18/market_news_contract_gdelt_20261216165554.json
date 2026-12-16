@@ -1,0 +1,299 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T16:55:54Z",
+    "collection_window_start": "2025-12-18T00:00:00Z",
+    "collection_window_end": "2025-12-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "pass",
+      "canonical_validation": "pass",
+      "notes": "Validated against schemas/news-event.schema.json and loaded through NewsSnapshotDirectoryProvider (reflexive-financial-analyst-public, PR #126) with backfill=true, status partial."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 186 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2025-12-18-trump-touts-accomplishments-attacks-democrats-amid-persisten",
+      "published_at": "2025-12-18T03:37:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://www.yahoo.com/news/articles/trump-touts-accomplishments-attacks-democrats-033759315.html",
+      "headline": "Trump touts accomplishments, attacks Democrats amid persistent concerns over economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "yahoo-finance|2025-12-18|trump-touts-accomplishments-attacks-democrats-amid-persistent-concerns-over-econ"
+    },
+    {
+      "id": "straits-times-2025-12-18-trump-vows-economic-boom-blames-biden-in-national-address",
+      "published_at": "2025-12-18T03:54:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/trump-vows-economic-boom-blames-biden-in-address-to-nation",
+      "headline": "Trump vows economic boom, blames Biden in national address",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.049,
+      "severity": 0.362,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "straits-times|2025-12-18|trump-vows-economic-boom-blames-biden-in-national-address"
+    },
+    {
+      "id": "yahoo-finance-2025-12-18-3-european-dividend-stocks-to-watch-with-up-to-5-8-yield",
+      "published_at": "2025-12-18T05:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/3-european-dividend-stocks-watch-053159546.html",
+      "headline": "3 European Dividend Stocks To Watch With Up To 5.8% Yield",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.105,
+      "severity": 0.376,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "yahoo-finance|2025-12-18|3-european-dividend-stocks-to-watch-with-up-to-5-8-yield"
+    },
+    {
+      "id": "hindu-businessline-2025-12-18-meesho-shares-fall-after-hitting-record-high-profit-booking-",
+      "published_at": "2025-12-18T07:25:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/stock-markets/meesho-shares-fall-after-hitting-record-high-profit-booking-emerges-amid-market-volatility/article70410624.ece",
+      "headline": "Meesho shares fall after hitting record high, profit booking emerges amid market volatility",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.207,
+      "severity": 0.402,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "hindu-businessline|2025-12-18|meesho-shares-fall-after-hitting-record-high-profit-booking-emerges-amid-market"
+    },
+    {
+      "id": "seeking-alpha-2025-12-18-gold-soared-65-this-year-here-are-the-stocks-that-rode-the-r",
+      "published_at": "2025-12-18T11:08:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4532776-gold-soared-65-this-yearhere-are-the-stocks-that-rode-the-rally",
+      "headline": "Gold soared 65% this year—here are the stocks that rode the rally (GLD:NYSEARCA)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.161,
+      "severity": 0.49,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "seeking-alpha|2025-12-18|gold-soared-65-this-year-here-are-the-stocks-that-rode-the-rally-gld-nysearca"
+    },
+    {
+      "id": "morningstar-2025-12-18-boe-cuts-rates-to-near-three-year-low-markets-await-ecb-deci",
+      "published_at": "2025-12-18T12:26:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202512183626/boe-cuts-rates-to-near-three-year-low-markets-await-ecb-decision-and-delayed-inflation-report",
+      "headline": "BOE Cuts Rates to Near Three-Year Low; Markets Await ECB Decision and Delayed Inflation Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.148,
+      "severity": 0.587,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "morningstar|2025-12-18|boe-cuts-rates-to-near-three-year-low-markets-await-ecb-decision-and-delayed-inf"
+    },
+    {
+      "id": "yahoo-finance-2025-12-18-bank-of-england-cuts-rates-while-ecb-holds-steady",
+      "published_at": "2025-12-18T13:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/bank-england-cuts-rates-near-121100694.html",
+      "headline": "Bank of England Cuts Rates While ECB Holds Steady",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.036,
+      "severity": 0.559,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "yahoo-finance|2025-12-18|bank-of-england-cuts-rates-while-ecb-holds-steady"
+    },
+    {
+      "id": "yahoo-finance-2025-12-18-inflation-pressures-ease-in-november-as-consumer-prices-cloc",
+      "published_at": "2025-12-18T13:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/inflation-pressures-ease-in-november-as-consumer-prices-clock-27-annual-rise-133224769.html",
+      "headline": "Inflation pressures ease in November as consumer prices clock 2.7% annual rise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.227,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "yahoo-finance|2025-12-18|inflation-pressures-ease-in-november-as-consumer-prices-clock-2-7-annual-rise"
+    },
+    {
+      "id": "forbes-2025-12-18-early-in-the-new-year-trump-issues-2026-boom-prediction-as-t",
+      "published_at": "2025-12-18T13:49:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2025/12/18/early-in-the-new-year-trump-issues-2026-boom-prediction-as-traders-ramp-up-bitcoin-price-bets/",
+      "headline": "'Early In The New Year'—Trump Issues 2026 'Boom' Prediction As Traders Ramp Up Bitcoin Price Bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.018,
+      "severity": 0.454,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "forbes|2025-12-18|early-in-the-new-year-trump-issues-2026-boom-prediction-as-traders-ramp-up-bitco"
+    },
+    {
+      "id": "forbes-2025-12-18-what-s-happening-with-oracle-stock",
+      "published_at": "2025-12-18T13:56:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2025/12/18/whats-happening-with-oracle-stock/",
+      "headline": "What's Happening With Oracle Stock?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.055,
+      "severity": 0.464,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "forbes|2025-12-18|what-s-happening-with-oracle-stock"
+    },
+    {
+      "id": "investing-com-2025-12-18-cpi-surprise-eases-inflation-fears-and-gives-stocks-a-fresh-",
+      "published_at": "2025-12-18T16:21:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/cpi-surprise-eases-inflation-fears-and-gives-stocks-a-fresh-tailwind-200672058",
+      "headline": "CPI Surprise Eases Inflation Fears and Gives Stocks a Fresh Tailwind",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.05,
+      "severity": 0.562,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "investing-com|2025-12-18|cpi-surprise-eases-inflation-fears-and-gives-stocks-a-fresh-tailwind"
+    },
+    {
+      "id": "investing-com-2025-12-18-3-new-year-s-resolution-stocks-that-could-turn-around-in-202",
+      "published_at": "2025-12-18T17:03:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/3-new-years-resolution-stocks-that-could-turn-around-in-2026-200672061",
+      "headline": "3 New Year's Resolution Stocks That Could Turn Around in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.033,
+      "severity": 0.358,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "investing-com|2025-12-18|3-new-year-s-resolution-stocks-that-could-turn-around-in-2026"
+    },
+    {
+      "id": "fortune-2025-12-18-trump-suggests-warrior-dividends-will-be-partly-paid-for-by-",
+      "published_at": "2025-12-18T17:29:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2025/12/18/trump-warrior-dividends-financed-tariff-revenue-lagging-behind-estimates/",
+      "headline": "Trump suggests 'warrior dividends' will be partly paid for by tariff revenue, $100B below goal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "fortune|2025-12-18|trump-suggests-warrior-dividends-will-be-partly-paid-for-by-tariff-revenue-100b"
+    },
+    {
+      "id": "seeking-alpha-2025-12-18-wall-street-lunch-trump-media-goes-nuclear-nasdaq-djt",
+      "published_at": "2025-12-18T18:44:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/article/4854440-wall-street-lunch-trump-media-goes-nuclear",
+      "headline": "Wall Street Lunch: Trump Media Goes Nuclear (NASDAQ:DJT)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DJT",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.091,
+      "severity": 0.473,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "seeking-alpha|2025-12-18|wall-street-lunch-trump-media-goes-nuclear-nasdaq-djt"
+    },
+    {
+      "id": "fortune-2025-12-18-top-economists-pan-inflation-report-that-effectively-assumed",
+      "published_at": "2025-12-18T19:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2025/12/18/inflation-report-october-2025-shutdown-distorted-diane-swonk/",
+      "headline": "Top economists pan inflation report that effectively assumed housing inflation was zero",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.132,
+      "severity": 0.383,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T16:55:54Z",
+      "dedup_key": "fortune|2025-12-18|top-economists-pan-inflation-report-that-effectively-assumed-housing-inflation-w"
+    }
+  ]
+}

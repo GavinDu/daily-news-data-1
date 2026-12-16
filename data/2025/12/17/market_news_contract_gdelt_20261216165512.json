@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T16:55:12Z",
+    "collection_window_start": "2025-12-17T00:00:00Z",
+    "collection_window_end": "2025-12-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "pass",
+      "canonical_validation": "pass",
+      "notes": "Validated against schemas/news-event.schema.json and loaded through NewsSnapshotDirectoryProvider (reflexive-financial-analyst-public, PR #126) with backfill=true, status partial."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 191 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cointelegraph-2025-12-17-canada-to-only-approve-good-money-stablecoins",
+      "published_at": "2025-12-17T00:03:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/canada-reveals-standard-good-money-stablecoins",
+      "headline": "Canada to Only Approve 'Good Money' Stablecoins",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.167,
+      "severity": 0.392,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "cointelegraph|2025-12-17|canada-to-only-approve-good-money-stablecoins"
+    },
+    {
+      "id": "investing-com-2025-12-17-labour-market-wobbles-as-shutdown-delayed-us-jobs-data-deliv",
+      "published_at": "2025-12-17T08:43:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/labour-market-wobbles-as-shutdowndelayed-us-jobs-data-delivers-mixed-signals-200671951",
+      "headline": "Labour Market Wobbles as Shutdown-Delayed US Jobs Data Delivers Mixed Signals",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.115,
+      "severity": 0.379,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "investing-com|2025-12-17|labour-market-wobbles-as-shutdown-delayed-us-jobs-data-delivers-mixed-signals"
+    },
+    {
+      "id": "mint-2025-12-17-the-us-fed-can-t-reduce-long-term-bond-yields-and-the-use-of",
+      "published_at": "2025-12-17T09:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/opinion/online-views/us-fed-long-term-bond-yields-financial-repression-jerome-powell-federal-reserve-11765861609461.html",
+      "headline": "The US Fed can't reduce long-term bond yields and the use of force will cause more problems than it solves",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.169,
+      "severity": 0.592,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "mint|2025-12-17|the-us-fed-can-t-reduce-long-term-bond-yields-and-the-use-of-force-will-cause-mo"
+    },
+    {
+      "id": "globe-and-mail-2025-12-17-three-fund-managers-share-smaller-cap-picks-for-canada-and-t",
+      "published_at": "2025-12-17T09:40:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-funds/article-three-fund-managers-share-smaller-cap-picks-for-canada-and-the-us/",
+      "headline": "Three fund managers share smaller-cap picks for Canada and the U.S.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.04,
+      "severity": 0.36,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "globe-and-mail|2025-12-17|three-fund-managers-share-smaller-cap-picks-for-canada-and-the-u-s"
+    },
+    {
+      "id": "benzinga-2025-12-17-gop-megadonor-ken-griffin-blames-tariffs-for-sticky-inflatio",
+      "published_at": "2025-12-17T11:16:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/macro-economic-events/25/12/49442998/gop-megadonor-ken-griffin-blames-tariffs-for-sticky-inflation-sees-this-trump-policy-as-future-relief-a-timing-issue",
+      "headline": "GOP Megadonor Ken Griffin Blames Tariffs For 'Sticky' Inflation, Sees This Trump Policy As Future Relief: 'A Timing Issue...'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.188,
+      "severity": 0.397,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "benzinga|2025-12-17|gop-megadonor-ken-griffin-blames-tariffs-for-sticky-inflation-sees-this-trump-po"
+    },
+    {
+      "id": "yahoo-finance-2025-12-17-gold-price-today-wednesday-december-17-gold-opens-above-4-30",
+      "published_at": "2025-12-17T13:22:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/investing/article/gold-price-today-wednesday-december-17-gold-opens-above-4300-rises-after-shaky-employment-report-125044562.html",
+      "headline": "Gold price today, Wednesday, December 17: Gold opens above $4,300, rises after shaky employment report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.297,
+      "severity": 0.524,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "yahoo-finance|2025-12-17|gold-price-today-wednesday-december-17-gold-opens-above-4-300-rises-after-shaky"
+    },
+    {
+      "id": "coindesk-2025-12-17-fed-s-latest-liquidity-program-not-necessarily-the-jolt-bitc",
+      "published_at": "2025-12-17T13:47:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2025/12/17/don-t-call-it-qe-the-fed-s-usd40-billion-of-bill-purchases-may-not-shake-crypto-out-of-its-slump",
+      "headline": "Fed's latest liquidity program not necessarily the jolt bitcoin (BTC) needs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.075,
+      "severity": 0.669,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "coindesk|2025-12-17|fed-s-latest-liquidity-program-not-necessarily-the-jolt-bitcoin-btc-needs"
+    },
+    {
+      "id": "benzinga-2025-12-17-labor-data-takes-center-stage-as-markets-stay-on-edge-invesc",
+      "published_at": "2025-12-17T14:06:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/25/12/49448081/labor-data-takes-center-stage-as-markets-stay-on-edge",
+      "headline": "Labor Data Takes Center Stage As Markets Stay On Edge - Invesco QQQ Trust, Series 1 (NASDAQ:QQQ), SPDR S&P 500 (ARCA:SPY)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ",
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.366,
+      "severity": 0.541,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "benzinga|2025-12-17|labor-data-takes-center-stage-as-markets-stay-on-edge-invesco-qqq-trust-series-1"
+    },
+    {
+      "id": "coindesk-2025-12-17-bitcoin-price-btc-news-early-u-s-surge-above-90-000",
+      "published_at": "2025-12-17T15:19:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2025/12/17/bitcoin-re-takes-usd90-000-as-price-spikes-early-in-u-s-session",
+      "headline": "Bitcoin Price (BTC) news: Early U.S. surge above $90,000",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.36,
+      "severity": 0.54,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "coindesk|2025-12-17|bitcoin-price-btc-news-early-u-s-surge-above-90-000"
+    },
+    {
+      "id": "yahoo-finance-2025-12-17-should-you-buy-rivian-while-it-s-below-20",
+      "published_at": "2025-12-17T15:25:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/buy-rivian-while-below-20-152500741.html",
+      "headline": "Should You Buy Rivian While It's Below $20?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.023,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "yahoo-finance|2025-12-17|should-you-buy-rivian-while-it-s-below-20"
+    },
+    {
+      "id": "benzinga-2025-12-17-easy-income-portfolio-december-2025-edition-banc-of-californ",
+      "published_at": "2025-12-17T15:42:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/Opinion/25/12/49452672/easy-income-portfolio-december-2025-edition",
+      "headline": "Easy Income Portfolio: December 2025 Edition - Banc of California (NYSE:BANC), Princeton Bancorp (NASDAQ:BPRN)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BANC",
+        "BPRN",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.033,
+      "severity": 0.458,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "benzinga|2025-12-17|easy-income-portfolio-december-2025-edition-banc-of-california-nyse-banc-princet"
+    },
+    {
+      "id": "coindesk-2025-12-17-the-protocol-bug-that-can-drain-all-your-tokens-impacting-th",
+      "published_at": "2025-12-17T16:20:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/tech/2025/12/17/the-protocol-bug-that-can-drain-all-your-tokens-impacting-thousands-sites",
+      "headline": "The Protocol: Bug that can drain all your tokens impacting 'thousands' of sites",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "coindesk|2025-12-17|the-protocol-bug-that-can-drain-all-your-tokens-impacting-thousands-of-sites"
+    },
+    {
+      "id": "coindesk-2025-12-17-crypto-stocks-pare-gains-as-bitcoin-btc-price-retreats-after",
+      "published_at": "2025-12-17T16:51:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2025/12/17/crypto-stocks-pare-gains-as-bitcoin-retreats-from-usd90-000-rally",
+      "headline": "Crypto stocks pare gains as bitcoin (BTC) price retreats after rally to $90,000",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.173,
+      "severity": 0.493,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "coindesk|2025-12-17|crypto-stocks-pare-gains-as-bitcoin-btc-price-retreats-after-rally-to-90-000"
+    },
+    {
+      "id": "yahoo-finance-2025-12-17-3-high-yield-dividend-etfs-to-buy-before-the-next-rate-cut",
+      "published_at": "2025-12-17T17:09:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/3-high-yield-dividend-etfs-170911052.html",
+      "headline": "3 High Yield Dividend ETFs To Buy Before The Next Rate Cut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.15,
+      "severity": 0.387,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "yahoo-finance|2025-12-17|3-high-yield-dividend-etfs-to-buy-before-the-next-rate-cut"
+    },
+    {
+      "id": "yahoo-finance-2025-12-17-i-m-not-selling-any-of-my-stuff-husband-insists-as-family-su",
+      "published_at": "2025-12-17T21:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/im-not-selling-stuff-husband-213108015.html",
+      "headline": "'I'm Not Selling Any Of My Stuff,' Husband Insists As Family Survives On $36K — Wife Uncovers $209K In Credit Cards And Fears Financial Collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.108,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:55:12Z",
+      "dedup_key": "yahoo-finance|2025-12-17|i-m-not-selling-any-of-my-stuff-husband-insists-as-family-survives-on-36k-wife-u"
+    }
+  ]
+}
