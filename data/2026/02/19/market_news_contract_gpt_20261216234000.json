@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:40:00Z",
+    "collection_window_start": "2026-02-19T00:00:00Z",
+    "collection_window_end": "2026-02-20T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "TradingView News and Unusual Whales did not yield additional separately timestamp-verified unique rows in this pass.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "global-stocks-earnings-us-iran-tensions-oil-feb19",
+      "published_at": "2026-02-19T09:40:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/global-stocks-tread-water-as-ai-fears-wane-but-us-iran-tensions-simmer-ce7e5ddfd08bf424",
+      "headline": "Global stocks slip as earnings disappoint and U.S.-Iran tensions support oil",
+      "summary": "European shares and U.S. futures fell as investors assessed corporate earnings and renewed geopolitical tension between the United States and Iran. Disappointing results from Airbus and Rio Tinto weighed on European equities, while concern about potential oil-supply disruption supported crude prices and gold.",
+      "entities": [
+        "STOXX 600",
+        "Airbus",
+        "Rio Tinto",
+        "Walmart",
+        "Crude oil",
+        "Gold",
+        "United States",
+        "Iran"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.43,
+      "severity": 0.75,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-02-19|global-stocks-earnings-us-iran-tensions-oil-feb19",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    },
+    {
+      "id": "wall-street-lower-mixed-data-us-iran-crude-feb19",
+      "published_at": "2026-02-19T22:03:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/trading-day-wall-sreet-ends-modestly-lower-while-usiran-tensions-boost-crude-prices-4514954",
+      "headline": "Wall Street ends lower as mixed data and U.S.-Iran tensions lift crude",
+      "summary": "U.S. stocks posted modest losses as mixed economic releases and U.S.-Iran tensions kept investors cautious. The goods trade deficit widened to a record, while a larger-than-expected fall in initial jobless claims suggested labor-market resilience; geopolitical supply concerns helped keep crude prices elevated.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "Initial jobless claims",
+        "U.S. goods trade",
+        "Crude oil",
+        "Iran"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.36,
+      "severity": 0.72,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-19|wall-street-lower-mixed-data-us-iran-crude-feb19",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    }
+  ]
+}
