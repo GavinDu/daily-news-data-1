@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:40:00Z",
+    "collection_window_start": "2026-02-17T00:00:00Z",
+    "collection_window_end": "2026-02-18T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "TradingView News and Unusual Whales did not yield additional separately timestamp-verified unique rows in this pass.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "global-stocks-ai-jitters-us-iran-talks-feb17",
+      "published_at": "2026-02-17T10:34:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/global-stocks-steady-as-us-iran-talks-ai-keep-market-on-edge-ce7e5dd8de8df222",
+      "headline": "Global stocks muted as AI jitters and U.S.-Iran talks keep investors cautious",
+      "summary": "Global shares were subdued as investors questioned the scale and returns of AI investment and assessed possible disruption to established business models. U.S. equity futures fell, while nuclear negotiations between Washington and Tehran remained a geopolitical focus.",
+      "entities": [
+        "Nasdaq 100",
+        "S&P 500",
+        "AI",
+        "United States",
+        "Iran"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.42,
+      "severity": 0.76,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-02-17|global-stocks-ai-jitters-us-iran-talks-feb17",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    },
+    {
+      "id": "wall-street-modest-gains-ai-iran-talks-progress",
+      "published_at": "2026-02-17T05:53:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/asia-markets-cautious-ahead-of-usiran-nuclear-talks-4507891",
+      "headline": "Wall Street edges higher as AI concerns persist and U.S.-Iran talks progress",
+      "summary": "U.S. stocks ended Tuesday with modest gains after a volatile session as investors balanced AI-related disruption concerns against signs of progress in U.S.-Iran nuclear talks. Gold fell to a one-week low, crude dipped and the dollar strengthened.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "Gold",
+        "Crude oil",
+        "United States",
+        "Iran"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.12,
+      "severity": 0.66,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-02-17|wall-street-modest-gains-ai-iran-talks-progress",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    }
+  ]
+}
