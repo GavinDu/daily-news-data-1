@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T20:58:10Z",
+    "collection_window_start": "2025-12-24T00:00:00Z",
+    "collection_window_end": "2025-12-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "accessed",
+        "verified_event_count": 1,
+        "notes": "One Reuters report with a date-matched publication time was verified. Displayed U.S. Eastern publication time was normalized to UTC."
+      },
+      "TradingView": {
+        "status": "not_verified",
+        "verified_event_count": 0,
+        "notes": "No additional separately timestamp-verifiable unique event was confirmed."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Envelope and event fields, UTC window, event-type enum, numeric bounds and dedup-key uniqueness were checked structurally. Canonical RFA NewsEvent Pydantic validation was not executed."
+    },
+    "limitations": [
+      "Only one independently timestamp-verifiable Reuters story was collected for this date; no padding.",
+      "TradingView and Unusual Whales historical coverage was not independently verified for this date.",
+      "Reuters publication times displayed in U.S. Eastern Time were normalized to UTC; source display did not include an explicit UTC offset."
+    ]
+  },
+  "events": [
+    {
+      "id": "reuters-2025-12-24-dow-sp500-record-highs-santa-rally",
+      "published_at": "2025-12-24T11:29:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/futures-dip-in-shortened-christmas-eve-trading-4422450",
+      "headline": "Dow, S&P 500 close at record highs as Santa rally starts",
+      "summary": "U.S. stocks rose in a shortened Christmas Eve session, with the Dow and S&P 500 reaching record closing highs and all three major indexes extending their winning streaks. Technology shares continued to recover from the prior week's selloff as investors responded to easing inflation concerns and improving sentiment toward AI-related names.",
+      "entities": [
+        "DJI",
+        "SPX",
+        "IXIC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.66,
+      "severity": 0.42,
+      "reliability": 0.94,
+      "dedup_key": "reuters|2025-12-24|dow-sp500-record-highs-santa-rally-starts",
+      "fetched_at": "2026-12-16T20:58:10Z"
+    }
+  ]
+}
