@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T19:57:53Z",
+    "collection_window_start": "2025-12-17T00:00:00Z",
+    "collection_window_end": "2025-12-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "accessed",
+        "verified_event_count": 1,
+        "notes": "One Reuters story with a date-matched publication timestamp was verified."
+      },
+      "TradingView": {
+        "status": "not_verified",
+        "verified_event_count": 0,
+        "notes": "No additional separately timestamp-verifiable unique story was confirmed for this date."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Envelope and required event fields, timestamp window, enumerations, numeric bounds, and dedup-key uniqueness were checked structurally. Canonical RFA NewsEvent Pydantic validation was not executed."
+    },
+    "limitations": [
+      "Only one verified event was collected; the 100-event target is not a quota and was not padded.",
+      "TradingView did not yield an additional separately timestamp-verifiable unique event; Unusual Whales historical coverage was not verifiable.",
+      "Displayed Reuters publication time was normalized from U.S. Eastern Time to UTC; the displayed source time did not itself include a UTC offset."
+    ]
+  },
+  "events": [
+    {
+      "id": "reuters-2025-12-17-trading-day-tech-slumps-oil-spikes",
+      "published_at": "2025-12-17T22:02:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/trading-day-tech-slumps-oil-spikes-4413831",
+      "headline": "Trading Day: Tech slumps, oil spikes",
+      "summary": "U.S. shares sank as renewed concerns about AI valuations and financing weighed on technology stocks, while a U.S. blockade of sanctioned Venezuelan oil tankers lifted crude prices. Oracle and other AI-linked names came under pressure after a reported $10 billion financing agreement involving Blue Owl and Oracle broke down, adding to concerns about debt-funded AI infrastructure spending.",
+      "entities": [
+        "ORCL",
+        "PLTR",
+        "SMCI",
+        "GE",
+        "WBD"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.72,
+      "severity": 0.76,
+      "reliability": 0.95,
+      "fetched_at": "2026-12-16T19:57:53Z",
+      "dedup_key": "reuters|2025-12-17|trading-day-tech-slumps-oil-spikes"
+    }
+  ]
+}
