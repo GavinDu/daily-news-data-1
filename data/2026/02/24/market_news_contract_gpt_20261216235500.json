@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:55:00Z",
+    "collection_window_start": "2026-02-24T00:00:00Z",
+    "collection_window_end": "2026-02-25T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "Newsquawk": "Timestamped market-news briefing included where its UTC publication time fell within the collection window.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "wall-street-rebounds-ai-fears-ease-feb24",
+      "published_at": "2026-02-24T11:16:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-mondays-battering-tariffs-ai-concerns-dominate-4520915",
+      "headline": "Wall Street rebounds as technology shares recover and AI fears ease",
+      "summary": "U.S. stocks closed higher as technology shares led a rebound, with investors treating some recent fears about AI-driven disruption as overstated. The recovery followed the previous session's tariff-related selloff, although uncertainty over the administration's replacement tariffs remained.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "AI",
+        "Tariffs"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.48,
+      "severity": 0.78,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-24|wall-street-rebounds-ai-fears-ease-feb24",
+      "fetched_at": "2026-12-16T23:55:00Z"
+    },
+    {
+      "id": "oil-eases-iran-signals-readiness-for-nuclear-deal-feb24",
+      "published_at": "2026-02-24T01:55:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/commodities-news/oil-hovers-below-sevenmonth-high-as-traders-eye-usiran-talks-trade-policy-4520389",
+      "headline": "Oil prices ease as Iran signals willingness to pursue a deal with the United States",
+      "summary": "Crude prices fell around 1% after Iran said it was prepared to take necessary steps toward a nuclear agreement with the United States. Traders continued to weigh the risk of supply disruption amid heightened U.S. military deployments and upcoming negotiations.",
+      "entities": [
+        "Brent crude",
+        "WTI",
+        "Iran",
+        "United States",
+        "OPEC"
+      ],
+      "event_type": "commodities",
+      "sentiment": 0.18,
+      "severity": 0.71,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-24|oil-eases-iran-signals-readiness-for-nuclear-deal-feb24",
+      "fetched_at": "2026-12-16T23:55:00Z"
+    }
+  ]
+}
