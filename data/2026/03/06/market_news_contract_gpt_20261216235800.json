@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:58:00Z",
+    "collection_window_start": "2026-03-06T00:00:00Z",
+    "collection_window_end": "2026-03-07T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication date and UTC day could be established.",
+      "TradingView": "No additional independently timestamp-verified unique rows retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks cover required fields, UTC timestamps, day boundaries, uniqueness, allowed event types, numeric ranges and HTTPS URLs. Canonical NewsEvent Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "Partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "No additional independently timestamp-verified unique public rows from TradingView or Unusual Whales were retained.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "us-stocks-fall-weak-jobs-oil-surge",
+      "published_at": "2026-03-06T15:48:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/wall-st-futures-slip-middle-east-conflict-rages-jobs-data-focus-2026-03-06/",
+      "headline": "U.S. stocks fall as weak jobs report and oil surge deepen growth concerns",
+      "summary": "U.S. stocks declined after February payrolls unexpectedly fell by 92,000 and unemployment rose to 4.4%, while crude oil surged amid the conflict and shipping disruption. The combination of weaker employment and higher energy costs complicated the Federal Reserve's policy outlook.",
+      "entities": [
+        "Nonfarm payrolls",
+        "Unemployment rate",
+        "Federal Reserve",
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "WTI",
+        "Brent crude"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.78,
+      "severity": 0.96,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-06|us-stocks-fall-weak-jobs-oil-surge",
+      "fetched_at": "2026-12-16T23:58:00Z"
+    },
+    {
+      "id": "global-bond-markets-losses-inflation-war-oil",
+      "published_at": "2026-03-06T11:01:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/worlds-big-bond-markets-left-battered-and-bruised-after-week-of-war-in-middle-east-4546360",
+      "headline": "Global bond markets suffer steep weekly losses on inflation fears",
+      "summary": "Government bond markets faced one of their worst weekly performances in months as the Middle East conflict raised concerns about renewed inflation and more hawkish central-bank policy. Oil was on track for its strongest weekly gain since the pandemic-era volatility of 2020 as shipping and energy exports were disrupted.",
+      "entities": [
+        "U.S. Treasuries",
+        "German Bunds",
+        "Central banks",
+        "Brent crude",
+        "Strait of Hormuz"
+      ],
+      "event_type": "fixed_income",
+      "sentiment": -0.7,
+      "severity": 0.91,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-06|global-bond-markets-losses-inflation-war-oil",
+      "fetched_at": "2026-12-16T23:58:00Z"
+    }
+  ]
+}
