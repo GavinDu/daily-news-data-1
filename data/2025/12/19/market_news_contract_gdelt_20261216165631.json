@@ -1,0 +1,309 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T16:56:31Z",
+    "collection_window_start": "2025-12-19T00:00:00Z",
+    "collection_window_end": "2025-12-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "pass",
+      "canonical_validation": "pass",
+      "notes": "Validated against schemas/news-event.schema.json and loaded through NewsSnapshotDirectoryProvider (reflexive-financial-analyst-public, PR #126) with backfill=true, status partial."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 125 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "forbes-2025-12-19-from-gold-to-bitcoin-what-investors-get-wrong-about-value-st",
+      "published_at": "2025-12-19T00:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2025/12/18/from-gold-to-bitcoin-what-investors-get-wrong-about-value-storage/",
+      "headline": "From Gold To Bitcoin: What Investors Get Wrong About Value Storage",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC",
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.064,
+      "severity": 0.466,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "forbes|2025-12-19|from-gold-to-bitcoin-what-investors-get-wrong-about-value-storage"
+    },
+    {
+      "id": "coindesk-2025-12-19-two-trump-appointees-confirmed-to-take-over-core-crypto-regu",
+      "published_at": "2025-12-19T01:27:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2025/12/11/senate-confirms-trump-crypto-friendly-nominees-to-take-over-cftc-fdic",
+      "headline": "Two Trump Appointees Confirmed to Take Over Core Crypto Regulators CFTC, FDIC",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.047,
+      "severity": 0.562,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "coindesk|2025-12-19|two-trump-appointees-confirmed-to-take-over-core-crypto-regulators-cftc-fdic"
+    },
+    {
+      "id": "cnbc-2025-12-19-bank-of-japan-raises-short-term-interest-rates-to-highest-in",
+      "published_at": "2025-12-19T03:26:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/19/bank-of-japan-boj-rate-cpi-inflation-takaichi-ueda.html",
+      "headline": "Bank of Japan raises short-term interest rates to highest in 30 years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.129,
+      "severity": 0.582,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "cnbc|2025-12-19|bank-of-japan-raises-short-term-interest-rates-to-highest-in-30-years"
+    },
+    {
+      "id": "bbc-2025-12-19-japan-hikes-interest-rate-to-highest-level-since-1995-as-inf",
+      "published_at": "2025-12-19T03:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c2dz11pykwno",
+      "headline": "Japan hikes interest rate to highest level since 1995 as inflation bites",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.08,
+      "severity": 0.37,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "bbc|2025-12-19|japan-hikes-interest-rate-to-highest-level-since-1995-as-inflation-bites"
+    },
+    {
+      "id": "straits-times-2025-12-19-baht-soars-to-3-year-high-against-singdollar-but-can-its-str",
+      "published_at": "2025-12-19T07:31:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/companies-markets/baht-soars-to-3-year-high-against-singdollar-but-can-its-strength-persist",
+      "headline": "Baht soars to 3-year high against Singdollar – but can its strength persist?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "straits-times|2025-12-19|baht-soars-to-3-year-high-against-singdollar-but-can-its-strength-persist"
+    },
+    {
+      "id": "morningstar-2025-12-19-private-credit-quality-likely-to-deteriorate-in-2026-morning",
+      "published_at": "2025-12-19T11:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/bonds/private-credit-quality-likely-deteriorate-2026-morningstar-dbrs-outlook-shows",
+      "headline": "Private Credit Quality Likely to Deteriorate in 2026, Morningstar DBRS Outlook Shows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.136,
+      "severity": 0.384,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "morningstar|2025-12-19|private-credit-quality-likely-to-deteriorate-in-2026-morningstar-dbrs-outlook-sh"
+    },
+    {
+      "id": "yahoo-finance-2025-12-19-ceo-and-president-of-transocean-sells-66-000-shares-does-tha",
+      "published_at": "2025-12-19T11:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ceo-president-transocean-sells-66-112759402.html",
+      "headline": "CEO and President of Transocean Sells 66,000 Shares. Does That Signal Pessimism?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "yahoo-finance|2025-12-19|ceo-and-president-of-transocean-sells-66-000-shares-does-that-signal-pessimism"
+    },
+    {
+      "id": "globe-and-mail-2025-12-19-navigating-land-mines-desjardins-securities-reveals-its-top-",
+      "published_at": "2025-12-19T13:06:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/article-navigating-land-mines-desjardins-securities-reveals-its-top-tsx-stock/",
+      "headline": "'Navigating land mines': Desjardins Securities reveals its top TSX stock picks for the year ahead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.087,
+      "severity": 0.372,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "globe-and-mail|2025-12-19|navigating-land-mines-desjardins-securities-reveals-its-top-tsx-stock-picks-for"
+    },
+    {
+      "id": "coindesk-2025-12-19-wall-street-bank-jpmorgan-jpm-says-stablecoin-market-could-g",
+      "published_at": "2025-12-19T14:54:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2025/12/19/wall-street-bank-jpmorgan-says-stablecoin-market-could-grow-to-usd600-billion-by-2028",
+      "headline": "Wall Street bank JPMorgan (JPM) says stablecoin market could grow to $600 billion by 2028",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.031,
+      "severity": 0.458,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "coindesk|2025-12-19|wall-street-bank-jpmorgan-jpm-says-stablecoin-market-could-grow-to-600-billion-b"
+    },
+    {
+      "id": "benzinga-2025-12-19-dow-gains-over-200-points-conagra-shares-fall-after-q2-resul",
+      "published_at": "2025-12-19T15:09:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/market-summary/25/12/49508753/dow-gains-over-200-points-conagra-shares-fall-after-q2-results",
+      "headline": "Dow Gains Over 200 Points; Conagra Shares Fall After Q2 Results - Autozi Internet Tech (NASDAQ:AZI), Conagra Brands (NYSE:CAG)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AZI",
+        "CAG",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.205,
+      "severity": 0.501,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "benzinga|2025-12-19|dow-gains-over-200-points-conagra-shares-fall-after-q2-results-autozi-internet-t"
+    },
+    {
+      "id": "yahoo-finance-2025-12-19-gold-silver-near-record-highs-as-us-data-support-rate-cut-be",
+      "published_at": "2025-12-19T15:15:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/gold-silver-near-record-highs-045218752.html",
+      "headline": "Gold, Silver Near Record Highs as US Data Support Rate-Cut Bets",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.226,
+      "severity": 0.506,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "yahoo-finance|2025-12-19|gold-silver-near-record-highs-as-us-data-support-rate-cut-bets"
+    },
+    {
+      "id": "yahoo-finance-2025-12-19-mortgage-lenders-with-the-best-rates-this-week-dec-15-21-202",
+      "published_at": "2025-12-19T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/personal-finance/mortgages/article/mortgage-lenders-with-the-best-rates-this-week-dec-15-21-2025-170834652.html",
+      "headline": "Mortgage lenders with the best rates this week, Dec. 15-21, 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.078,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "yahoo-finance|2025-12-19|mortgage-lenders-with-the-best-rates-this-week-dec-15-21-2025"
+    },
+    {
+      "id": "yahoo-finance-2025-12-19-officials-issue-sobering-warning-about-major-economic-threat",
+      "published_at": "2025-12-19T17:00:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/officials-issue-sobering-warning-major-170000979.html",
+      "headline": "Officials issue sobering warning about major economic threat: 'We're already seeing the impact'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.663,
+      "severity": 0.516,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "yahoo-finance|2025-12-19|officials-issue-sobering-warning-about-major-economic-threat-we-re-already-seein"
+    },
+    {
+      "id": "globe-and-mail-2025-12-19-marvellous-emerging-markets-primed-for-another-stellar-year-",
+      "published_at": "2025-12-19T17:31:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-marvellous-emerging-markets-primed-for-another-stellar-year-in-2026/",
+      "headline": "'Marvellous' emerging markets primed for another stellar year in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.013,
+      "severity": 0.353,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "globe-and-mail|2025-12-19|marvellous-emerging-markets-primed-for-another-stellar-year-in-2026"
+    },
+    {
+      "id": "mint-2025-12-19-stocks-rise-with-tech-boost-yen-weakens-after-japan-rate-hik",
+      "published_at": "2025-12-19T20:53:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-rise-with-tech-boost-yen-weakens-after-japan-rate-hike-11766177637597.html",
+      "headline": "Stocks rise with tech boost, yen weakens after Japan rate hike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:56:31Z",
+      "dedup_key": "mint|2025-12-19|stocks-rise-with-tech-boost-yen-weakens-after-japan-rate-hike"
+    }
+  ]
+}

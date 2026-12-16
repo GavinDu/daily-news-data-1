@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T16:54:30Z",
+    "collection_window_start": "2025-12-16T00:00:00Z",
+    "collection_window_end": "2025-12-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "investing-com": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "pass",
+      "canonical_validation": "pass",
+      "notes": "Validated against schemas/news-event.schema.json and loaded through NewsSnapshotDirectoryProvider (reflexive-financial-analyst-public, PR #126) with backfill=true, status partial."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 110 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "yahoo-finance-2025-12-16-asian-shares-us-futures-sink-ahead-of-us-jobs-report",
+      "published_at": "2025-12-16T05:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asian-shares-us-futures-sink-053139453.html",
+      "headline": "Asian shares, US futures sink ahead of US jobs report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.183,
+      "severity": 0.596,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "yahoo-finance|2025-12-16|asian-shares-us-futures-sink-ahead-of-us-jobs-report"
+    },
+    {
+      "id": "hindu-businessline-2025-12-16-sebi-panel-to-recommend-easing-rules-for-commodity-derivativ",
+      "published_at": "2025-12-16T06:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/commodities/sebi-panel-to-recommend-easing-rules-for-commodity-derivatives-sources-say/article70401782.ece",
+      "headline": "SEBI panel to recommend easing rules for commodity derivatives, sources say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.031,
+      "severity": 0.358,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "hindu-businessline|2025-12-16|sebi-panel-to-recommend-easing-rules-for-commodity-derivatives-sources-say"
+    },
+    {
+      "id": "fortune-2025-12-16-current-refi-mortgage-rates-report-for-dec-16-2025",
+      "published_at": "2025-12-16T08:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-12-16-2025/",
+      "headline": "Current refi mortgage rates report for Dec. 16, 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "fortune|2025-12-16|current-refi-mortgage-rates-report-for-dec-16-2025"
+    },
+    {
+      "id": "fortune-2025-12-16-current-mortgage-rates-report-for-dec-16-2025-rates-tick-bac",
+      "published_at": "2025-12-16T08:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-mortgage-rates-12-16-2025/",
+      "headline": "Current mortgage rates report for Dec. 16, 2025: Rates tick back up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.024,
+      "severity": 0.356,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "fortune|2025-12-16|current-mortgage-rates-report-for-dec-16-2025-rates-tick-back-up"
+    },
+    {
+      "id": "investing-com-2025-12-16-usd-jpy-compression-points-to-a-bigger-move-as-boj-and-nfp-l",
+      "published_at": "2025-12-16T08:09:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/usdjpy-compression-points-to-a-bigger-move-as-boj-and-nfp-loom-200671873",
+      "headline": "USD/JPY Compression Points to a Bigger Move as BoJ and NFP Loom",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.043,
+      "severity": 0.561,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "investing-com|2025-12-16|usd-jpy-compression-points-to-a-bigger-move-as-boj-and-nfp-loom"
+    },
+    {
+      "id": "investing-com-2025-12-16-nfp-preview-why-the-delayed-jobs-report-could-lead-to-a-us-d",
+      "published_at": "2025-12-16T09:09:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/nfp-preview-why-the-delayed-jobs-report-could-lead-to-a-us-dollar-rally-200671852",
+      "headline": "NFP Preview: Why the Delayed Jobs Report Could Lead to a US Dollar Rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.105,
+      "severity": 0.576,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "investing-com|2025-12-16|nfp-preview-why-the-delayed-jobs-report-could-lead-to-a-us-dollar-rally"
+    },
+    {
+      "id": "hindu-businessline-2025-12-16-gold-silver-futures-drop-as-investors-book-profits-ahead-of-",
+      "published_at": "2025-12-16T09:28:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold-silver-futures-drop-as-investors-book-profits-ahead-of-us-data/article70402347.ece",
+      "headline": "Gold, silver futures drop as investors book profits ahead of US data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.241,
+      "severity": 0.51,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "hindu-businessline|2025-12-16|gold-silver-futures-drop-as-investors-book-profits-ahead-of-us-data"
+    },
+    {
+      "id": "yahoo-finance-2025-12-16-following-bank-of-america-mark-your-calendars-for-jan-14",
+      "published_at": "2025-12-16T11:33:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/following-bank-america-mark-calendars-113300956.html",
+      "headline": "Following Bank of America? Mark Your Calendars for Jan. 14.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.097,
+      "severity": 0.474,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "yahoo-finance|2025-12-16|following-bank-of-america-mark-your-calendars-for-jan-14"
+    },
+    {
+      "id": "yahoo-finance-2025-12-16-the-5-best-monthly-pay-etfs-are-dream-passive-income-investm",
+      "published_at": "2025-12-16T13:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/5-best-monthly-pay-etfs-131932880.html",
+      "headline": "The 5 Best Monthly Pay ETFs Are Dream Passive Income Investments for Boomers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.028,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "yahoo-finance|2025-12-16|the-5-best-monthly-pay-etfs-are-dream-passive-income-investments-for-boomers"
+    },
+    {
+      "id": "business-insider-2025-12-16-november-jobs-report-growth-above-forecast-unemployment-at-4",
+      "published_at": "2025-12-16T13:32:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/november-jobs-report-unemployment-rate-employment-federal-reserve-interest-rates-2025-12",
+      "headline": "November Jobs Report: Growth Above Forecast, Unemployment at 4.6%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.018,
+      "severity": 0.554,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "business-insider|2025-12-16|november-jobs-report-growth-above-forecast-unemployment-at-4-6"
+    },
+    {
+      "id": "morningstar-2025-12-16-are-more-fed-rate-cuts-on-the-way-new-jobs-data-could-trigge",
+      "published_at": "2025-12-16T18:34:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/economy/labor-market-cooled-further-november-are-more-fed-cuts-cards",
+      "headline": "Are More Fed Rate Cuts on the Way? New Jobs Data Could Trigger a More Aggressive Approach",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.242,
+      "severity": 0.611,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "morningstar|2025-12-16|are-more-fed-rate-cuts-on-the-way-new-jobs-data-could-trigger-a-more-aggressive"
+    },
+    {
+      "id": "morningstar-2025-12-16-lyle-fitterer-the-state-of-the-municipal-bond-market-today",
+      "published_at": "2025-12-16T19:31:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/personal-finance/lyle-fitterer-state-municipal-bond-market-today",
+      "headline": "Lyle Fitterer: The State of the Municipal Bond Market Today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.025,
+      "severity": 0.356,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "morningstar|2025-12-16|lyle-fitterer-the-state-of-the-municipal-bond-market-today"
+    },
+    {
+      "id": "yahoo-finance-2025-12-16-tom-lee-predicts-10-15-downside-for-stocks-in-early-2026-her",
+      "published_at": "2025-12-16T19:32:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/tom-lee-predicts-10-15-193238141.html",
+      "headline": "Tom Lee Predicts 10-15% Downside For Stocks In Early 2026: Here Is Why The Ethereum Bull Sees Crypto's 'Best Years' Ahead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ETH"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "yahoo-finance|2025-12-16|tom-lee-predicts-10-15-downside-for-stocks-in-early-2026-here-is-why-the-ethereu"
+    },
+    {
+      "id": "investing-com-2025-12-16-job-slowdown-continues-keeping-pressure-on-the-fed-for-more-",
+      "published_at": "2025-12-16T20:51:00Z",
+      "source": "Investing.com",
+      "url": "https://www.investing.com/analysis/job-slowdown-continues-keeping-pressure-on-the-fed-for-more-rate-cuts-200671920",
+      "headline": "Job Slowdown Continues, Keeping Pressure on the Fed for More Rate Cuts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.431,
+      "severity": 0.658,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "investing-com|2025-12-16|job-slowdown-continues-keeping-pressure-on-the-fed-for-more-rate-cuts"
+    },
+    {
+      "id": "cnbc-2025-12-16-santoli-s-tuesday-stock-wrap-up-market-gears-rotation-slip-a",
+      "published_at": "2025-12-16T21:24:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/16/santolis-tuesday-stock-wrap-up-market-gears-rotation-slip-a-bit.html",
+      "headline": "Santoli's Tuesday stock wrap-up: Market gears, rotation slip a bit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.121,
+      "severity": 0.38,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T16:54:30Z",
+      "dedup_key": "cnbc|2025-12-16|santoli-s-tuesday-stock-wrap-up-market-gears-rotation-slip-a-bit"
+    }
+  ]
+}
