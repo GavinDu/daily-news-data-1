@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:55:00Z",
+    "collection_window_start": "2026-02-23T00:00:00Z",
+    "collection_window_end": "2026-02-24T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "Newsquawk": "Timestamped market-news briefing included where its UTC publication time fell within the collection window.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "wall-street-falls-tariff-uncertainty-tech-losses-feb23",
+      "published_at": "2026-02-23T15:23:00Z",
+      "source": "Reuters",
+      "url": "https://ca.investing.com/news/economy-news/wall-st-declines-with-tech-leading-losses-as-tariff-uncertainty-weighs-4472435",
+      "headline": "Wall Street declines as tariff uncertainty and technology losses weigh",
+      "summary": "U.S. stocks fell, led by heavyweight technology shares, after the administration announced a new global tariff following the Supreme Court decision striking down earlier levies. Investors faced renewed uncertainty over the scope and durability of trade policy.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "Donald Trump",
+        "U.S. Supreme Court",
+        "Tariffs"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.55,
+      "severity": 0.86,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-23|wall-street-falls-tariff-uncertainty-tech-losses-feb23",
+      "fetched_at": "2026-12-16T23:55:00Z"
+    },
+    {
+      "id": "tariff-chaos-ai-fears-safe-havens-feb23",
+      "published_at": "2026-02-23T22:01:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/trading-day-trump-tariff-chaos-hits-us-stocks-hardest-ce7e5dd3db81f324",
+      "headline": "Tariff uncertainty and AI disruption fears drive investors toward safe havens",
+      "summary": "Wall Street fell sharply as renewed tariff uncertainty and software-related AI concerns pressured equities. Investors moved toward gold, U.S. Treasuries and the Swiss franc as markets reassessed the inflation and growth implications of shifting trade policy.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Gold",
+        "U.S. Treasuries",
+        "Swiss franc",
+        "AI",
+        "Tariffs"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.62,
+      "severity": 0.84,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-23|tariff-chaos-ai-fears-safe-havens-feb23",
+      "fetched_at": "2026-12-16T23:55:00Z"
+    }
+  ]
+}
