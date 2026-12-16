@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:55:00Z",
+    "collection_window_start": "2026-02-27T00:00:00Z",
+    "collection_window_end": "2026-02-28T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "Newsquawk": "Timestamped market-news briefing included where its UTC publication time fell within the collection window.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "dollar-rises-hotter-ppi-us-iran-tensions-feb27",
+      "published_at": "2026-02-27T15:46:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/us-dollar-rises-on-higher-ppi-and-usiran-tensions-4532162",
+      "headline": "Dollar rises after hotter-than-expected U.S. producer price data",
+      "summary": "The U.S. dollar strengthened after January producer prices rose 0.5%, above the 0.3% increase economists had expected. Persistent inflation concerns and heightened U.S.-Iran tensions supported the currency, while investors weighed whether price pressures would delay monetary easing.",
+      "entities": [
+        "U.S. dollar",
+        "Producer Price Index",
+        "Federal Reserve",
+        "Iran",
+        "U.S. Treasury"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.38,
+      "severity": 0.81,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-27|dollar-rises-hotter-ppi-us-iran-tensions-feb27",
+      "fetched_at": "2026-12-16T23:55:00Z"
+    },
+    {
+      "id": "wall-street-monthly-declines-ai-tariffs-geopolitics-feb27",
+      "published_at": "2026-02-27T21:01:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/wall-st-notches-monthly-declines-on-combined-ai-tariff-geopolitical-uncertainty-ce7e5cdfdf89f323",
+      "headline": "Wall Street posts steep monthly declines amid AI, tariff and geopolitical uncertainty",
+      "summary": "U.S. stocks fell as investors remained concerned about AI-related disruption and spending, renewed tariff uncertainty and geopolitical tensions. The S&P 500 and Nasdaq recorded their steepest monthly declines since March 2025, while crude oil rose on concerns about potential supply disruption.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "AI",
+        "Tariffs",
+        "Iran",
+        "Crude oil"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.72,
+      "severity": 0.91,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-27|wall-street-monthly-declines-ai-tariffs-geopolitics-feb27",
+      "fetched_at": "2026-12-16T23:55:00Z"
+    }
+  ]
+}
