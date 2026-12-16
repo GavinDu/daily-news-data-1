@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:40:00Z",
+    "collection_window_start": "2026-02-18T00:00:00Z",
+    "collection_window_end": "2026-02-19T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "TradingView News and Unusual Whales did not yield additional separately timestamp-verified unique rows in this pass.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "global-shares-recover-ai-jitters-lagarde-report",
+      "published_at": "2026-02-18T10:13:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/global-shares-regain-footing-as-ai-jitters-abate-investors-digest-lagarde-exit-report-ce7e5ddeda80f424",
+      "headline": "Global shares recover as AI concerns ease; ECB leadership report weighs on euro",
+      "summary": "Global equities rebounded as investors took a pause from the recent AI-driven selloff. Europe's STOXX 600 reached a record, while U.S. stocks advanced; a report that ECB President Christine Lagarde might leave early pressured the euro and supported the dollar.",
+      "entities": [
+        "STOXX 600",
+        "S&P 500",
+        "Nasdaq",
+        "Christine Lagarde",
+        "European Central Bank",
+        "EUR",
+        "USD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.38,
+      "severity": 0.72,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-02-18|global-shares-recover-ai-jitters-lagarde-report",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    },
+    {
+      "id": "fed-minutes-policy-split-rate-hike-risk-ai-feb18",
+      "published_at": "2026-02-18T19:04:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/fed-minutes-show-division-and-talk-of-rate-hikes-beneath-january-pause-ce7e5ddfd98ef520",
+      "headline": "Fed minutes reveal divided outlook, with some officials open to rate hikes",
+      "summary": "Minutes from the Federal Reserve's January meeting showed broad agreement to hold rates but disagreement about the next move. Some policymakers were open to rate increases if inflation remained elevated, while others anticipated cuts if inflation eased; officials also discussed AI's economic implications.",
+      "entities": [
+        "Federal Reserve",
+        "FOMC",
+        "Jerome Powell",
+        "Kevin Warsh",
+        "AI",
+        "U.S. rates"
+      ],
+      "event_type": "central_bank",
+      "sentiment": -0.22,
+      "severity": 0.88,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-18|fed-minutes-policy-split-rate-hike-risk-ai-feb18",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    }
+  ]
+}
