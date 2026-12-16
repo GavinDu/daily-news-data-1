@@ -1,0 +1,61 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T16:48:23Z",
+    "collection_window_start": "2025-12-12T00:00:00Z",
+    "collection_window_end": "2025-12-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "backfill": true,
+    "source_status": {
+      "reuters": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "tradingview": {
+        "status": "not_verified",
+        "verified_events": 0,
+        "notes": "No independently timestamp-verifiable historical rows retrieved for this UTC date."
+      },
+      "unusual_whales": {
+        "status": "access_limited",
+        "verified_events": 0,
+        "notes": "Public historical news archive for 2025-12-12 was not retrievable in this run."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Fields and timestamps checked against the published news snapshot contract; canonical NewsEvent model not executed here."
+    },
+    "limitations": [
+      "Only one independently timestamp-verifiable event was collected; this is not a complete daily archive.",
+      "Reuters article timestamp was displayed as Dec 11, 2025 8:35 PM ET, equivalent to Dec 12, 2025 01:35 UTC.",
+      "TradingView and Unusual Whales historical coverage for this date remains unverified.",
+      "Sentiment, severity and reliability were assessed from the article text only, without using subsequent market outcomes."
+    ]
+  },
+  "events": [
+    {
+      "id": "reuters-2025-12-12-stocks-ai-exuberance-yields-jump",
+      "published_at": "2025-12-12T01:35:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/asian-stocks-cautiously-higher-as-tech-sector-rattled-by-oracle-4404865",
+      "headline": "Stocks drop as AI exuberance worries linger; US yields jump",
+      "summary": "U.S. equities fell as investors reassessed AI-related spending and earnings risks following Oracle's weak outlook and Broadcom's margin warning. Technology shares led the decline, while the 10-year Treasury yield rose as several Federal Reserve officials emphasized persistent inflation concerns; the Nasdaq fell 1.69% and the S&P 500 fell 1.07%.",
+      "entities": [
+        "NVDA",
+        "ORCL",
+        "AVGO"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.65,
+      "severity": 0.72,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T16:48:23Z",
+      "dedup_key": "reuters|2025-12-12|stocks-drop-ai-exuberance-worries-us-yields-jump"
+    }
+  ]
+}
