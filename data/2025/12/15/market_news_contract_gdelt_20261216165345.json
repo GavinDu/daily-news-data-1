@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-16T16:53:45Z",
+    "collection_window_start": "2025-12-15T00:00:00Z",
+    "collection_window_end": "2025-12-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "yahoo-finance": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "benzinga": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "pass",
+      "canonical_validation": "pass",
+      "notes": "Validated against schemas/news-event.schema.json and loaded through NewsSnapshotDirectoryProvider (reflexive-financial-analyst-public, PR #126) with backfill=true, status partial."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 145 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "straits-times-2025-12-15-china-vanke-s-paths-to-avoid-default-narrow-after-failing-to",
+      "published_at": "2025-12-15T01:22:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/property/china-vankes-paths-to-avoid-default-narrow-after-failing-to-win-approval-to-delay-366m-bond-payment",
+      "headline": "China Vanke's paths to avoid default narrow after failing to win approval to delay $366m bond payment",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": -0.313,
+      "severity": 0.428,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "straits-times|2025-12-15|china-vanke-s-paths-to-avoid-default-narrow-after-failing-to-win-approval-to-del"
+    },
+    {
+      "id": "yahoo-finance-2025-12-15-asian-markets-drop-with-wall-st-as-tech-fears-revive",
+      "published_at": "2025-12-15T03:19:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/asian-markets-drop-wall-st-031944500.html",
+      "headline": "Asian markets drop with Wall St as tech fears revive",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.427,
+      "severity": 0.457,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "yahoo-finance|2025-12-15|asian-markets-drop-with-wall-st-as-tech-fears-revive"
+    },
+    {
+      "id": "coindesk-2025-12-15-doha-bank-issues-150m-digital-bond-with-instant-settlement",
+      "published_at": "2025-12-15T06:58:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2025/12/15/doha-bank-issues-usd150m-digital-bond-using-euroclear-s-dlt-platform",
+      "headline": "Doha Bank Issues $150M Digital Bond With Instant Settlement",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.028,
+      "severity": 0.357,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "coindesk|2025-12-15|doha-bank-issues-150m-digital-bond-with-instant-settlement"
+    },
+    {
+      "id": "cnbc-2025-12-15-european-markets-on-dec-15-2025-stoxx-600-ftse-cac-dax",
+      "published_at": "2025-12-15T07:03:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/15/european-markets-on-dec-15-2025-stoxx-600-ftse-cac-dax.html",
+      "headline": "European markets on Dec 15. 2025: Stoxx 600, FTSE, CAC, DAX,",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "cnbc|2025-12-15|european-markets-on-dec-15-2025-stoxx-600-ftse-cac-dax"
+    },
+    {
+      "id": "hindu-businessline-2025-12-15-rbi-s-5-billion-fx-to-sail-through-high-hedging-costs-cloud-",
+      "published_at": "2025-12-15T08:53:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/money-and-banking/rbis-5-billion-fx-to-sail-through-high-hedging-costs-cloud-corporate-appetite/article70398359.ece",
+      "headline": "RBI's $5 billion FX to sail through, high hedging costs cloud corporate appetite",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.012,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "hindu-businessline|2025-12-15|rbi-s-5-billion-fx-to-sail-through-high-hedging-costs-cloud-corporate-appetite"
+    },
+    {
+      "id": "benzinga-2025-12-15-us-housing-market-enters-rare-reset-as-affordability-improve",
+      "published_at": "2025-12-15T10:23:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/real-estate/25/12/49386431/us-housing-market-enters-rare-reset-as-affordability-improves-amid-rising-incomes-stable-mortgage-rat",
+      "headline": "US Housing Market Enters Rare Reset As Affordability Improves Amid Rising Incomes, Stable Mortgage Rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.145,
+      "severity": 0.386,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "benzinga|2025-12-15|us-housing-market-enters-rare-reset-as-affordability-improves-amid-rising-income"
+    },
+    {
+      "id": "yahoo-finance-2025-12-15-morning-bid-stocks-catch-a-break-after-bruising-ai-selloff",
+      "published_at": "2025-12-15T11:35:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/morning-bid-stocks-catch-break-113521972.html",
+      "headline": "Morning Bid: Stocks catch a break after bruising AI selloff",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.295,
+      "severity": 0.424,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "yahoo-finance|2025-12-15|morning-bid-stocks-catch-a-break-after-bruising-ai-selloff"
+    },
+    {
+      "id": "yahoo-finance-2025-12-15-ai-bubble-hold-back-santa-rally-in-stocks-analyst",
+      "published_at": "2025-12-15T15:27:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/ai-bubble-fears-holding-back-152723408.html",
+      "headline": "AI bubble hold back 'Santa Rally' in stocks: analyst",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.186,
+      "severity": 0.396,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "yahoo-finance|2025-12-15|ai-bubble-hold-back-santa-rally-in-stocks-analyst"
+    },
+    {
+      "id": "yahoo-finance-2025-12-15-williams-says-fed-policy-in-good-position-sees-inflation-mod",
+      "published_at": "2025-12-15T15:31:00Z",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/news/williams-says-fed-policy-good-153127922.html",
+      "headline": "Williams says Fed policy in good position, sees inflation moderating in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.216,
+      "severity": 0.604,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "yahoo-finance|2025-12-15|williams-says-fed-policy-in-good-position-sees-inflation-moderating-in-2026"
+    },
+    {
+      "id": "coindesk-2025-12-15-bank-of-america-stablecoin-rules-mark-start-of-multi-year-on",
+      "published_at": "2025-12-15T16:19:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2025/12/15/bank-of-america-says-u-s-banks-are-heading-for-an-onchain-future",
+      "headline": "Bank of America: Stablecoin Rules Mark Start of Multi-Year Onchain Shift by U.S. Banks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.126,
+      "severity": 0.481,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "coindesk|2025-12-15|bank-of-america-stablecoin-rules-mark-start-of-multi-year-onchain-shift-by-u-s-b"
+    },
+    {
+      "id": "coindesk-2025-12-15-strategy-s-strd-credit-spread-tightens-as-weekly-atm-issuanc",
+      "published_at": "2025-12-15T18:03:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2025/12/14/strategy-s-strd-draws-scrutiny-after-advocate-questions-whether-its-yield-is-mispriced",
+      "headline": "Strategy's STRD credit spread tightens as weekly ATM issuance hits record high",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.403,
+      "severity": 0.451,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "coindesk|2025-12-15|strategy-s-strd-credit-spread-tightens-as-weekly-atm-issuance-hits-record-high"
+    },
+    {
+      "id": "benzinga-2025-12-15-from-ai-to-au-why-investors-are-piling-into-gold-etfs-again-",
+      "published_at": "2025-12-15T19:00:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/etfs/sector-etfs/25/12/49402814/from-ai-to-au-why-investors-are-piling-into-gold-etfs-again",
+      "headline": "From AI To Au: Why Investors Are Piling Into Gold ETFs Again - SPDR Gold Shares (ARCA:GLD)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.158,
+      "severity": 0.489,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "benzinga|2025-12-15|from-ai-to-au-why-investors-are-piling-into-gold-etfs-again-spdr-gold-shares-arc"
+    },
+    {
+      "id": "benzinga-2025-12-15-cipher-mining-stock-is-sliding-today-what-s-happening-cipher",
+      "published_at": "2025-12-15T19:26:00Z",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/trading-ideas/movers/25/12/49403540/cipher-mining-stock-is-sliding-today-whats-happening",
+      "headline": "Cipher Mining Stock Is Sliding Today: What's Happening? - Cipher Mining (NASDAQ:CIFR)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "CIFR",
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.113,
+      "severity": 0.478,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "benzinga|2025-12-15|cipher-mining-stock-is-sliding-today-what-s-happening-cipher-mining-nasdaq-cifr"
+    },
+    {
+      "id": "coindesk-2025-12-15-u-s-sec-chief-warns-watchdogs-need-to-be-limited-in-tapping-",
+      "published_at": "2025-12-15T19:34:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/policy/2025/12/15/u-s-sec-chief-warns-watchdogs-need-to-be-limited-in-tapping-crypto-s-power-to-snoop",
+      "headline": "U.S. SEC chief warns watchdogs need to be limited in tapping crypto's power to snoop",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.578,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "coindesk|2025-12-15|u-s-sec-chief-warns-watchdogs-need-to-be-limited-in-tapping-crypto-s-power-to-sn"
+    },
+    {
+      "id": "cnbc-2025-12-15-trump-confirms-potential-drug-reclassification-but-stocks-sl",
+      "published_at": "2025-12-15T21:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/15/trump-pot-executive-order-reclassification.html",
+      "headline": "Trump confirms potential drug reclassification, but stocks slide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T16:53:45Z",
+      "dedup_key": "cnbc|2025-12-15|trump-confirms-potential-drug-reclassification-but-stocks-slide"
+    }
+  ]
+}
