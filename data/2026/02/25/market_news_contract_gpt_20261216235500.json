@@ -1,0 +1,89 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:55:00Z",
+    "collection_window_start": "2026-02-25T00:00:00Z",
+    "collection_window_end": "2026-02-26T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "Newsquawk": "Timestamped market-news briefing included where its UTC publication time fell within the collection window.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "global-shares-rise-tech-rally-nvidia-results-feb25",
+      "published_at": "2026-02-25T02:16:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/asia-markets-rise-on-better-ai-sentiment-trump-speech-awaited-4523155",
+      "headline": "Global shares rise as technology stocks rally ahead of Nvidia results",
+      "summary": "Global equities advanced, supported by technology shares and improved sentiment toward AI-related investments. Nvidia reported quarterly revenue growth that exceeded analyst expectations, while investors also monitored U.S. trade policy and the president's State of the Union address.",
+      "entities": [
+        "Nvidia",
+        "S&P 500",
+        "Nasdaq",
+        "MSCI World",
+        "AI",
+        "Donald Trump"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.55,
+      "severity": 0.82,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-25|global-shares-rise-tech-rally-nvidia-results-feb25",
+      "fetched_at": "2026-12-16T23:55:00Z"
+    },
+    {
+      "id": "european-equities-hsbc-earnings-nvidia-ahead-feb25",
+      "published_at": "2026-02-25T11:05:00Z",
+      "source": "Newsquawk",
+      "url": "https://www.newsquawk.com/headlines/newsquawk-daily-us-opening-news---25th-february-2026",
+      "headline": "European equities firm as HSBC earnings lift banks; markets await Nvidia and U.S. data",
+      "summary": "European shares advanced, led by banks after HSBC reported stronger revenue and raised its return-on-tangible-equity outlook. U.S. equity futures held gains as investors awaited Nvidia results, while currencies and bonds reflected mixed central-bank and geopolitical signals.",
+      "entities": [
+        "HSBC",
+        "STOXX 600",
+        "Nvidia",
+        "U.S. equity futures",
+        "DXY",
+        "JPY",
+        "U.S. Treasuries"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.43,
+      "severity": 0.72,
+      "reliability": 0.96,
+      "dedup_key": "newsquawk|2026-02-25|european-equities-hsbc-earnings-nvidia-ahead-feb25",
+      "fetched_at": "2026-12-16T23:55:00Z"
+    }
+  ]
+}
