@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:40:00Z",
+    "collection_window_start": "2026-02-16T00:00:00Z",
+    "collection_window_end": "2026-02-17T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks were applied to required event fields, UTC publication dates, uniqueness and numeric ranges. The canonical NewsEvent Pydantic model was not available; canonical Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "This is a partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "TradingView News and Unusual Whales did not yield additional separately timestamp-verified unique rows in this pass.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "global-shares-steady-holiday-thin-trading-japan-gdp-miss",
+      "published_at": "2026-02-16T02:43:00Z",
+      "source": "Reuters",
+      "url": "https://za.investing.com/news/economy-news/asia-shares-becalmed-by-holidays-dire-japan-data-4115918",
+      "headline": "Thin holiday trading steadies global shares as Japan growth disappoints",
+      "summary": "Global shares steadied after an AI-related selloff as Lunar New Year and Presidents Day closures thinned trading. Japan's fourth-quarter GDP grew at an annualised 0.2%, well below the 1.6% forecast, while European shares edged higher and U.S. futures were modestly firmer.",
+      "entities": [
+        "MSCI World",
+        "STOXX 600",
+        "Japan GDP",
+        "Nikkei",
+        "S&P 500"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.18,
+      "severity": 0.68,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-16|global-shares-steady-holiday-thin-trading-japan-gdp-miss",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    },
+    {
+      "id": "yen-weakens-japan-gdp-miss-dollar-steady",
+      "published_at": "2026-02-16T05:58:00Z",
+      "source": "Reuters",
+      "url": "https://ca.investing.com/news/economy-news/yen-eases-after-strong-week-dollar-steady-as-traders-weigh-rate-outlook-4460409",
+      "headline": "Yen falls after weak Japanese growth; dollar holds steady",
+      "summary": "The yen weakened after Japan reported only 0.2% annualised economic growth in the fourth quarter. The dollar was broadly steady as markets weighed recent U.S. inflation data and the outlook for Federal Reserve rate cuts; holiday closures kept liquidity thin.",
+      "entities": [
+        "JPY",
+        "USD",
+        "Bank of Japan",
+        "Federal Reserve",
+        "Japan GDP"
+      ],
+      "event_type": "fx",
+      "sentiment": -0.32,
+      "severity": 0.61,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-02-16|yen-weakens-japan-gdp-miss-dollar-steady",
+      "fetched_at": "2026-12-16T23:40:00Z"
+    }
+  ]
+}
