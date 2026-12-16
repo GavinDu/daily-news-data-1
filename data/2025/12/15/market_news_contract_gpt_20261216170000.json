@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T17:00:12Z",
+    "collection_window_start": "2025-12-15T00:00:00Z",
+    "collection_window_end": "2025-12-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "accessed",
+        "verified_event_count": 2,
+        "notes": "Two Reuters reports were verified through publicly accessible syndication pages. Displayed publication times were treated as US Eastern Time and normalized to UTC."
+      },
+      "TradingView": {
+        "status": "partially_accessed",
+        "verified_event_count": 0,
+        "notes": "A date-matched TradingView item was found, but the accessible result exposed a calendar date without a precise publication time; excluded under timestamp-verification rules."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Required envelope and event fields, enumerations, timestamp offsets, numeric ranges, and dedup-key uniqueness were checked structurally. Canonical RFA NewsEvent Pydantic validation was not executed."
+    },
+    "limitations": [
+      "Only two independently timestamp-verifiable Reuters stories were collected; the 100-event target is not a quota and was not padded.",
+      "TradingView date-matched material without a precise publication time was excluded.",
+      "Unusual Whales historical coverage could not be verified.",
+      "Publication times displayed by the syndication pages were normalized from US Eastern Time to UTC; source pages did not print an explicit UTC offset."
+    ]
+  },
+  "events": [
+    {
+      "id": "reuters-2025-12-15-global-stocks-central-bank-data-focus",
+      "published_at": "2025-12-15T23:06:00Z",
+      "source": "Reuters",
+      "url": "https://www.kitco.com/news/off-the-wire/2025-12-15/global-stock-index-close-flat-ahead-key-central-bank-decisions-us-data",
+      "headline": "Global stock index close to flat ahead of key central bank decisions, US data",
+      "summary": "Global equities edged higher and U.S. Treasury yields eased as investors awaited delayed U.S. employment and inflation data and a busy week of central-bank decisions. U.S. stocks were little changed around midday, while the dollar weakened and oil prices fell amid competing supply and geopolitical concerns.",
+      "entities": [
+        "SPX",
+        "DJI",
+        "IXIC",
+        "USD",
+        "BTC",
+        "XAU"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.05,
+      "severity": 0.38,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T17:00:12Z",
+      "dedup_key": "reuters|2025-12-15|global-stock-index-close-flat-central-bank-decisions-us-data"
+    },
+    {
+      "id": "reuters-2025-12-15-wall-street-closes-lower-data-week",
+      "published_at": "2025-12-15T22:05:00Z",
+      "source": "Reuters",
+      "url": "https://ca.investing.com/news/economy-news/wall-st-futures-edge-higher-at-start-of-datapacked-week-4364628",
+      "headline": "Wall St closes lower as investors position for busy week of data",
+      "summary": "U.S. stocks ended lower as investors awaited delayed payroll, retail-sales and inflation reports and assessed uncertainty around the next Federal Reserve chair. The Nasdaq fell 0.59% and the S&P 500 fell 0.16%; technology shares weakened, with ServiceNow dropping after a report of acquisition talks, while healthcare stocks advanced.",
+      "entities": [
+        "SPX",
+        "IXIC",
+        "DJI",
+        "NOW"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.42,
+      "severity": 0.55,
+      "reliability": 0.93,
+      "fetched_at": "2026-12-16T17:00:12Z",
+      "dedup_key": "reuters|2025-12-15|wall-st-closes-lower-investors-position-busy-week-data"
+    }
+  ]
+}
