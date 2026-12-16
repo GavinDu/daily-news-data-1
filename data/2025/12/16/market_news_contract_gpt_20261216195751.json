@@ -1,0 +1,63 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T19:57:51Z",
+    "collection_window_start": "2025-12-16T00:00:00Z",
+    "collection_window_end": "2025-12-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "accessed",
+        "verified_event_count": 1,
+        "notes": "One Reuters story with a date-matched publication timestamp was verified."
+      },
+      "TradingView": {
+        "status": "not_verified",
+        "verified_event_count": 0,
+        "notes": "No additional separately timestamp-verifiable unique story was confirmed for this date."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Envelope and required event fields, timestamp window, enumerations, numeric bounds, and dedup-key uniqueness were checked structurally. Canonical RFA NewsEvent Pydantic validation was not executed."
+    },
+    "limitations": [
+      "Only one verified event was collected; the 100-event target is not a quota and was not padded.",
+      "TradingView did not yield an additional separately timestamp-verifiable unique event; Unusual Whales historical coverage was not verifiable.",
+      "Displayed Reuters publication time was normalized from U.S. Eastern Time to UTC; the displayed source time did not itself include a UTC offset."
+    ]
+  },
+  "events": [
+    {
+      "id": "reuters-2025-12-16-trading-day-us-unemployment-casts-its-shadow",
+      "published_at": "2025-12-16T22:03:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/trading-day-us-unemployment-casts-its-shadow-4411575",
+      "headline": "Trading Day: U.S. unemployment casts its shadow",
+      "summary": "U.S. equities were mostly lower after November unemployment rose to 4.6%, its highest level in more than four years, while the dollar and Treasury yields declined. Investors weighed a softening labor market against uncertainty in the shutdown-distorted data, alongside falling oil prices and renewed questions about China's willingness to provide stronger fiscal stimulus.",
+      "entities": [
+        "IXIC",
+        "TSLA",
+        "CMCSA",
+        "UAL",
+        "PSX"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.42,
+      "severity": 0.58,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T19:57:51Z",
+      "dedup_key": "reuters|2025-12-16|trading-day-us-unemployment-casts-its-shadow"
+    }
+  ]
+}
