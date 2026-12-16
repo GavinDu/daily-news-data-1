@@ -1,0 +1,87 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:58:00Z",
+    "collection_window_start": "2026-03-03T00:00:00Z",
+    "collection_window_end": "2026-03-04T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained when publication date and UTC day could be established.",
+      "TradingView": "No additional independently timestamp-verified unique rows retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks cover required fields, UTC timestamps, day boundaries, uniqueness, allowed event types, numeric ranges and HTTPS URLs. Canonical NewsEvent Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "Partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "No additional independently timestamp-verified unique public rows from TradingView or Unusual Whales were retained.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "global-stocks-energy-price-inflation-fears",
+      "published_at": "2026-03-03T17:13:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/stocks-tumble-as-energy-price-jump-ignites-inflation-fears-ce7e5cd2dc8bf02c",
+      "headline": "Global stocks tumble as energy-price surge intensifies inflation fears",
+      "summary": "Global equity indexes fell and government bonds rallied as the widening Middle East conflict pushed oil prices sharply higher for a second day. Investors grew concerned that sustained energy-price increases could reignite inflation and complicate central-bank rate decisions.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq 100",
+        "Dow Jones",
+        "Brent crude",
+        "WTI",
+        "U.S. Treasury"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.72,
+      "severity": 0.91,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-03-03|global-stocks-energy-price-inflation-fears",
+      "fetched_at": "2026-12-16T23:58:00Z"
+    },
+    {
+      "id": "fed-officials-inflation-growth-risks-middle-east",
+      "published_at": "2026-03-03T14:47:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/iran-fallout-pushes-market-views-of-next-fed-rate-cut-further-away-4538273",
+      "headline": "Fed officials assess inflation and growth risks from Middle East conflict",
+      "summary": "Federal Reserve officials began assessing how a widening Middle East conflict could affect U.S. inflation and economic growth. Higher energy costs could lift prices in the near term while falling asset prices and trade disruption could weigh on activity.",
+      "entities": [
+        "Federal Reserve",
+        "John Williams",
+        "U.S. inflation",
+        "U.S. growth",
+        "Crude oil"
+      ],
+      "event_type": "central_bank",
+      "sentiment": -0.24,
+      "severity": 0.82,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-03|fed-officials-inflation-growth-risks-middle-east",
+      "fetched_at": "2026-12-16T23:58:00Z"
+    }
+  ]
+}
