@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T20:58:55Z",
+    "collection_window_start": "2026-01-01T00:00:00Z",
+    "collection_window_end": "2026-01-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 0,
+    "unique_dedup_keys": 0,
+    "backfill": true,
+    "source_status": {
+      "Reuters": {
+        "status": "no_qualifying_event_verified",
+        "verified_event_count": 0,
+        "notes": "New Year's Day: U.S. cash equity markets were closed; no qualifying event was collected for this publication date."
+      },
+      "TradingView": {
+        "status": "not_verified",
+        "verified_event_count": 0,
+        "notes": "No additional separately timestamp-verifiable unique event confirmed for this date."
+      },
+      "Unusual Whales": {
+        "status": "access_limited",
+        "verified_event_count": 0,
+        "notes": "No verifiable historical article row for this date was retrieved."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Required envelope/event fields, timestamp window, event type, numeric ranges, and dedup-key uniqueness checked structurally; canonical RFA Pydantic validation not run."
+    },
+    "limitations": [
+      "New Year's Day holiday; zero-event snapshot retained for date coverage, without fabricated stories.",
+      "TradingView and Unusual Whales historical coverage not independently verified for this date.",
+      "Displayed Reuters publication times normalized from U.S. Eastern time to UTC."
+    ]
+  },
+  "events": []
+}
