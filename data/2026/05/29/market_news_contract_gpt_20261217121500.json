@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-05-29T00:00:00Z",
+    "collection_window_end": "2026-05-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260529-001",
+      "published_at": "2026-05-29T09:42:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/oil-tumbles-stocks-gain-on-us-iran-deal-hopes-ce7f5ddbda89f32c",
+      "headline": "Wall Street follows world stocks higher, crude prices ease on potential US-Iran truce extension",
+      "summary": "Global shares and U.S. equity futures advanced as hopes grew for progress toward a U.S.-Iran agreement and an extension of the ceasefire. Oil prices retreated, Treasury yields dipped, and the S&P 500 was poised for a ninth consecutive weekly gain.",
+      "entities": [
+        "S&P 500",
+        "U.S.",
+        "Iran",
+        "Brent crude",
+        "Treasury"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.6,
+      "severity": 0.6,
+      "reliability": 0.94,
+      "dedup_key": "reuters|2026-05-29|stocks-oil-us-iran-truce-extension",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
