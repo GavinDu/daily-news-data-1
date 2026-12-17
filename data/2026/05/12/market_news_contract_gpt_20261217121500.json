@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-05-12T00:00:00Z",
+    "collection_window_end": "2026-05-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260512-001",
+      "published_at": "2026-05-12T20:00:00Z",
+      "source": "Reuters",
+      "url": "https://www.fidelity.com/news/article/mergers-and-acquisitions/202605121600RTRSNEWSCOMBINED_L6N41P1D9_1",
+      "headline": "S&P 500, Nasdaq end lower as inflation and Iran tensions weigh",
+      "summary": "Reuters reported that the S&P 500 and Nasdaq fell as hotter-than-expected April consumer inflation and a fragile U.S.-Iran ceasefire prompted investors to reduce risk. Technology weakness weighed on the Nasdaq, while healthcare shares helped the Dow outperform.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "U.S. Consumer Price Index",
+        "Federal Reserve",
+        "Iran"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.58,
+      "severity": 0.77,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-05-12|stocks-lower-inflation-iran-tensions",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    },
+    {
+      "id": "gpt-20260512-002",
+      "published_at": "2026-05-12T21:06:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/trading-day-inflation-up-chips-down-4682677?ampMode=1",
+      "headline": "Trading Day: Inflation up, chips down",
+      "summary": "Reuters described a sharp decline in semiconductor shares alongside rising oil prices and stronger U.S. inflation, which pushed bond yields higher and erased market expectations for Federal Reserve rate cuts. Investors increasingly questioned whether monetary easing would be possible while energy costs and consumer prices remained elevated.",
+      "entities": [
+        "Semiconductor stocks",
+        "Brent crude",
+        "U.S. Treasury yields",
+        "Federal Reserve",
+        "U.S. inflation",
+        "S&P 500",
+        "Nasdaq Composite"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.64,
+      "severity": 0.74,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-05-12|trading-day-inflation-up-chips-down",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
