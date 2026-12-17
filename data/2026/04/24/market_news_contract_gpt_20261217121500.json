@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-04-24T00:00:00Z",
+    "collection_window_end": "2026-04-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260424-001",
+      "published_at": "2026-04-24T09:30:00Z",
+      "source": "Reuters",
+      "url": "https://ca.investing.com/news/stock-market-news/intel-set-for-record-high-as-aidriven-cpu-demand-powers-upbeat-forecast-4585301",
+      "headline": "Intel set for record high as AI-driven CPU demand powers upbeat forecast",
+      "summary": "Intel shares surged in premarket trading after its stronger revenue outlook signaled robust demand for CPUs used in advanced AI systems. The report highlighted a potential shift in the AI hardware cycle, with inference workloads increasing demand for central processors alongside the graphics processors that have dominated AI training.",
+      "entities": [
+        "Intel",
+        "Advanced Micro Devices",
+        "Arm",
+        "Nvidia",
+        "Artificial intelligence",
+        "Central processing units",
+        "AI inference"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.76,
+      "severity": 0.74,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-04-24|intel-ai-cpu-demand-upbeat-forecast",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    },
+    {
+      "id": "gpt-20260424-002",
+      "published_at": "2026-04-24T10:06:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/soaring-us-stocks-face-pivotal-week-of-techled-earnings-fed-meeting-4635059",
+      "headline": "Soaring US stocks face pivotal week of technology earnings and Fed meeting",
+      "summary": "Reuters reported that the sharp April rebound in US equities faced a major test from upcoming results by large technology companies and a Federal Reserve meeting that could be Jerome Powell's last as chair. As of Thursday, the S&P 500 had risen 12% since March 30 and the Nasdaq more than 17%, putting earnings, guidance and the Fed's policy outlook at the center of investor attention.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Federal Reserve",
+        "Jerome Powell",
+        "Microsoft",
+        "Alphabet",
+        "Amazon",
+        "Apple",
+        "Meta"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.36,
+      "severity": 0.65,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-04-24|soaring-us-stocks-tech-earnings-fed-meeting",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
