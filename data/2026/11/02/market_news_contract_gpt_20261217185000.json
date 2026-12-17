@@ -1,0 +1,397 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T18:50:00Z",
+    "collection_window_start": "2026-10-31T00:00:00Z",
+    "collection_window_end": "2026-11-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 17,
+    "unique_dedup_keys": 17,
+    "source_status": {
+      "Reuters": "17 unique timestamped events retained across the three-day UTC window.",
+      "TradingView News": "not_checked_for_full_three_day_window",
+      "Unusual Whales": "not_checked_for_full_three_day_window"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Events were carried forward from the existing timestamp-verified 24-hour baseline or added from date-stamped Reuters reporting; required fields, UTC window, unique IDs, URLs and deduplication keys, allowed event types, and numeric ranges were checked. Canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "This is the separate three-day historical backfill requested by the repository README, not a replacement for the original November 2 rolling 24-hour baseline snapshot.",
+      "The three-day snapshot contains 17 verified Reuters events, below the 100-event target; no events were fabricated.",
+      "TradingView News and Unusual Whales were not independently checked across the full three-day window.",
+      "Canonical NewsEvent Pydantic validation remains unverified."
+    ]
+  },
+  "events": [
+    {
+      "id": "iranian-envoys-meet-qatari-mediators-as-talks-continue",
+      "published_at": "2026-10-31T14:57:00Z",
+      "source": "Reuters",
+      "headline": "Iranian envoys meet Qatari mediators as threat looms of US strikes after midterms",
+      "url": "https://www.reuters.com/world/middle-east/iranian-envoys-meet-qatari-mediators-threat-looms-us-strikes-after-midterms-2026-10-31/",
+      "event_type": "geopolitical",
+      "entities": [
+        "Iran",
+        "Qatar",
+        "United States",
+        "Donald Trump",
+        "Marco Rubio",
+        "JD Vance",
+        "Strait of Hormuz"
+      ],
+      "summary": "Iranian negotiators held talks in Doha with Qatari mediators as regional diplomats sought to avert renewed fighting after the U.S. midterm elections. Secretary of State Marco Rubio said President Donald Trump had not decided whether to launch further strikes and preferred a diplomatic solution. The talks followed extended discussions in Tehran; the two sides remained far apart over conditions for reopening the Strait of Hormuz and broader negotiations.",
+      "sentiment": 0.18,
+      "severity": 0.78,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T18:50:00Z",
+      "dedup_key": "reuters|2026-10-31|iran-qatar-mediated-talks"
+    },
+    {
+      "id": "meta-humanoid-robot-prototype-with-fourier-reported",
+      "published_at": "2026-10-31T16:13:00Z",
+      "source": "Reuters",
+      "headline": "Meta builds humanoid robot with Chinese startup Fourier, The Information says",
+      "url": "https://www.reuters.com/world/china/meta-builds-humanoid-robot-with-chinese-startup-fourier-information-says-2026-10-31/",
+      "event_type": "tech",
+      "entities": [
+        "Meta Platforms",
+        "Fourier",
+        "Humanoid robotics",
+        "Artificial intelligence"
+      ],
+      "summary": "Meta has reportedly built a humanoid-robot prototype with Chinese startup Fourier and is working on a second version, according to The Information, citing people familiar with the initiative. Reuters said it could not immediately verify the report, so the development remains attributed rather than independently confirmed.",
+      "sentiment": 0.28,
+      "severity": 0.47,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T18:50:00Z",
+      "dedup_key": "reuters|2026-10-31|meta-fourier-humanoid-prototype"
+    },
+    {
+      "id": "opec-plus-holds-december-output-targets-in-principle",
+      "published_at": "2026-10-31T16:40:00Z",
+      "source": "Reuters",
+      "headline": "OPEC+ agrees in principle to keep oil output targets steady in December, sources say",
+      "url": "https://www.reuters.com/business/energy/opec-set-keep-production-targets-unchanged-december-source-says-2026-10-31/",
+      "event_type": "energy",
+      "entities": [
+        "OPEC+",
+        "Saudi Arabia",
+        "Russia",
+        "Iraq",
+        "Kuwait",
+        "Algeria",
+        "Kazakhstan",
+        "Oman",
+        "Brent crude",
+        "Iran"
+      ],
+      "summary": "OPEC+ agreed in principle to keep December oil production targets unchanged, according to three sources ahead of the group's online meeting. The expected hold reflects the producers' focus on negotiating 2027 quotas while Gulf exports remain disrupted by the Iran war. Most members remain below production targets, and a separate layer of output cuts is still scheduled to remain in place through the end of 2026.",
+      "sentiment": 0.12,
+      "severity": 0.64,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T18:50:00Z",
+      "dedup_key": "reuters|2026-10-31|opec-plus-december-output-hold"
+    },
+    {
+      "id": "ukraine-russia-strikes-hit-energy-and-industrial-infrastructure",
+      "published_at": "2026-11-01T11:35:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/europe/russian-strikes-cut-power-thousands-ukraine-drones-damage-russian-facility-2026-11-01/",
+      "headline": "Russian strikes cut power to Ukrainian households as drones damage a Russian industrial site",
+      "summary": "Russian attacks hit power infrastructure in four Ukrainian regions, leaving hundreds of thousands of households without electricity, while Russian authorities reported significant damage at an industrial facility after Ukrainian drone attacks. The site was not identified, but the region hosts a major refinery, creating a possible fuel-supply channel that remains unconfirmed.",
+      "entities": [
+        "BZ=F",
+        "CL=F",
+        "TTF=F",
+        "XLE",
+        "EUR"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.58,
+      "severity": 0.76,
+      "reliability": 0.95,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-01|ukraine-russia-strikes-hit-energy-and-industrial-infrastructure"
+    },
+    {
+      "id": "venture-global-plaquemines-phase-one-enters-commercial-operations",
+      "published_at": "2026-11-01T14:24:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/venture-global-begins-supplying-plaquemines-phase-1-customers-under-long-term-2026-11-01/",
+      "headline": "Venture Global's Plaquemines LNG Phase 1 enters commercial operations",
+      "summary": "Venture Global said Plaquemines Phase 1 completed commissioning and entered commercial operations, with Shell receiving the first cargo under a long-term contract. Other customers include Orlen, Sinopec, CNOOC Gas and EDF; contracted pricing is expected to be materially below current spot benchmarks in Europe and Asia.",
+      "entities": [
+        "VG",
+        "SHEL",
+        "TTF=F",
+        "JKM",
+        "LNG"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.49,
+      "severity": 0.72,
+      "reliability": 0.98,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-01|venture-global-plaquemines-phase-one-enters-commercial-operations"
+    },
+    {
+      "id": "new-zealand-two-speed-economy-raises-election-risk",
+      "published_at": "2026-11-01T17:07:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/new-zealands-two-speed-economy-poses-election-dilemma-ruling-national-party-2026-11-01/",
+      "headline": "New Zealand's uneven recovery complicates the November 7 election outlook",
+      "summary": "Reuters reported that rural areas have benefited from tourism and agricultural exports while Auckland and Wellington continue to struggle with weak consumer spending, job losses and depressed house prices. The divergence is complicating the ruling party's campaign and highlights how aggregate growth can mask household-level weakness.",
+      "entities": [
+        "NZD/USD",
+        "NZ10Y",
+        "NZX50"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.29,
+      "severity": 0.51,
+      "reliability": 0.95,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-01|new-zealand-two-speed-economy-raises-election-risk"
+    },
+    {
+      "id": "china-humanoid-makers-race-to-build-robot-ai-brains",
+      "published_at": "2026-11-01T23:08:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/chinas-robot-makers-have-mastered-moves-now-comes-race-brains-2026-11-01/",
+      "headline": "China's humanoid-robot industry shifts from hardware demonstrations to AI brains",
+      "summary": "Chinese embodied-AI companies raised 93.5 billion yuan across 322 deals in the first half of 2026, five times the year-earlier amount, as developers focus on robot intelligence, real-world task data and simulation. The competitive bottleneck is generalizable manipulation and reliable performance in unfamiliar environments; chip export controls, data quality and crowded valuations remain constraints.",
+      "entities": [
+        "NVDA",
+        "USD/CNY",
+        "ROBOTICS",
+        "PHYSICAL_AI"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.48,
+      "severity": 0.82,
+      "reliability": 0.97,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-01|china-humanoid-makers-race-to-build-robot-ai-brains"
+    },
+    {
+      "id": "oil-pulls-back-on-iran-qatar-diplomacy",
+      "published_at": "2026-11-01T23:13:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/oil-slips-more-than-1-talks-continue-ending-iran-war-2026-11-01/",
+      "headline": "Oil falls about 3% as Iranian and Qatari officials continue diplomacy",
+      "summary": "Brent fell about 3% to $110 a barrel and WTI dropped roughly 3.4% as Iranian and Qatari officials held a third straight day of talks aimed at ending the conflict. Tanker attacks near the Strait of Hormuz continued, and OPEC+ kept December output targets unchanged, leaving the price decline vulnerable to renewed escalation.",
+      "entities": [
+        "BZ=F",
+        "CL=F",
+        "TTF=F",
+        "XLE",
+        "USD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.16,
+      "severity": 0.88,
+      "reliability": 0.98,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-01|oil-pulls-back-on-iran-qatar-diplomacy"
+    },
+    {
+      "id": "bank-of-england-seen-hiking-as-energy-inflation-persists",
+      "published_at": "2026-11-02T00:03:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/uk/bank-england-poised-raise-rates-may-push-back-bets-more-2026-11-02/",
+      "headline": "Bank of England is expected to raise rates to 4% as energy inflation persists",
+      "summary": "Economists polled by Reuters expect the Bank of England to raise Bank Rate from 3.75% to 4% on Thursday, its first increase since August 2023. September inflation was 3.5%, above the Bank's earlier forecast, but policymakers may resist market pricing for three or four further hikes in 2027 because of spare capacity and uncertainty about second-round wage effects.",
+      "entities": [
+        "GBP",
+        "GBP/USD",
+        "UK10Y",
+        "DXY",
+        "BZ=F"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.32,
+      "severity": 0.82,
+      "reliability": 0.98,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|bank-of-england-seen-hiking-as-energy-inflation-persists"
+    },
+    {
+      "id": "ai-capex-cash-flow-repricing-ahead-of-apple-earnings",
+      "published_at": "2026-11-02T00:41:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-11-02/",
+      "headline": "Stocks bounce as Apple earnings near, but AI capital spending weighs on risk appetite",
+      "summary": "Asian equities and US futures rebounded as investors looked to Apple results for reassurance after a sharp technology selloff. Reuters reported that hyperscaler capital expenditure could reach $800 billion in 2026 and $1.2 trillion in 2027, while earnings growth is expected to slow and concerns about negative cash flow have widened corporate-default protection costs.",
+      "entities": [
+        "AAPL",
+        "NVDA",
+        "INTC",
+        "AMD",
+        "SPX",
+        "NDX",
+        "HYG"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.42,
+      "severity": 0.93,
+      "reliability": 0.99,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|ai-capex-cash-flow-repricing-ahead-of-apple-earnings"
+    },
+    {
+      "id": "dollar-holds-ahead-of-us-midterms-as-crypto-flows-stabilize",
+      "published_at": "2026-11-02T00:57:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/dollar-rangebound-ahead-us-midterms-bitcoin-reels-crypto-heist-2026-11-02/",
+      "headline": "Dollar holds ahead of US midterms while crypto markets absorb Binance withdrawals",
+      "summary": "Major currencies traded in narrow ranges ahead of US midterm elections, October jobs data and several central-bank decisions, while bitcoin and ether edged higher after last week's Binance breach. Binance customers withdrew $3.64 billion, or 2.1% of assets, but the exchange said flows were stabilizing; a Democratic sweep could also complicate data-centre and AI infrastructure plans.",
+      "entities": [
+        "DXY",
+        "EUR/USD",
+        "USD/JPY",
+        "BTC/USD",
+        "ETH/USD",
+        "BNB/USD"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.24,
+      "severity": 0.79,
+      "reliability": 0.98,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|dollar-holds-ahead-of-us-midterms-as-crypto-flows-stabilize"
+    },
+    {
+      "id": "pboc-shifts-policy-anchor-to-overnight-repo",
+      "published_at": "2026-11-02T01:39:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/china-cbank-injects-cash-shifts-overnight-rate-key-policy-lever-2026-11-02/",
+      "headline": "China shifts its main policy-rate anchor to overnight funding and injects 541 billion yuan",
+      "summary": "The People's Bank of China injected 541 billion yuan through overnight reverse repos at 1.25% as it formally shifted its main policy-rate anchor to the overnight rate. Analysts said the change lowers the effective funding floor by about 15 basis points and may ease bond-market conditions, although it is not a conventional policy-rate cut.",
+      "entities": [
+        "CNY",
+        "CSI300",
+        "CGB10Y",
+        "DR001",
+        "DR007"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.28,
+      "severity": 0.77,
+      "reliability": 0.99,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|pboc-shifts-policy-anchor-to-overnight-repo"
+    },
+    {
+      "id": "indian-equities-rise-as-reliance-beats-and-oil-eases",
+      "published_at": "2026-11-02T02:42:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/india/indian-shares-set-positive-start-talks-end-iran-war-strong-reliance-earnings-2026-11-02/",
+      "headline": "Indian shares rise as Reliance earnings beat and crude prices retreat",
+      "summary": "The Nifty 50 rose 1.08% and the Sensex gained 1.27% as lower oil prices improved sentiment and Reliance Industries jumped 6% after a better-than-expected quarterly profit. Fifteen of sixteen major sectors advanced, while investors continued to weigh inflation exposure from high crude prices and weaker rainfall.",
+      "entities": [
+        "NIFTY",
+        "SENSEX",
+        "RELIANCE.NS",
+        "IOC.NS",
+        "USD/INR",
+        "BZ=F"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.56,
+      "severity": 0.69,
+      "reliability": 0.99,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|indian-equities-rise-as-reliance-beats-and-oil-eases"
+    },
+    {
+      "id": "bangladesh-garment-factories-reopen-after-wage-protests",
+      "published_at": "2026-11-02T05:08:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/asia-pacific/bangladesh-garment-factories-reopen-wage-protests-keep-industry-edge-2026-11-02/",
+      "headline": "Bangladesh garment factories reopen after wage protests disrupt production",
+      "summary": "Factories reopened after protests disrupted 529 plants and affected nearly one million workers in Bangladesh's garment industry, which accounts for more than 80% of export earnings. Workers are seeking a minimum monthly wage of 30,000 taka versus 12,500 currently; further disruption could affect shipments, buyer confidence and exporter margins.",
+      "entities": [
+        "USD/BDT",
+        "BGD",
+        "NKE",
+        "H&M",
+        "GAP"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.42,
+      "severity": 0.68,
+      "reliability": 0.98,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|bangladesh-garment-factories-reopen-after-wage-protests"
+    },
+    {
+      "id": "adnoc-warns-global-energy-inventory-buffers-depleted",
+      "published_at": "2026-11-02T06:38:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/nearly-1-billion-oil-barrels-drained-global-inventories-since-hormuz-disruption-2026-11-02/",
+      "headline": "ADNOC warns nearly one billion barrels have been drawn from global oil inventories",
+      "summary": "ADNOC's chief executive said nearly one billion barrels had been drawn from global inventories since the Iran conflict disrupted Strait of Hormuz shipping. Diesel stocks in some regions are at 35-year seasonal lows and an LNG supply gap of about 600 billion cubic feet is emerging, while shipping and logistics have risen to 30% of a barrel's cost from 5% before the war.",
+      "entities": [
+        "BZ=F",
+        "CL=F",
+        "TTF=F",
+        "XLE",
+        "2222.SE",
+        "SHEL"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.61,
+      "severity": 0.95,
+      "reliability": 0.97,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|adnoc-warns-global-energy-inventory-buffers-depleted"
+    },
+    {
+      "id": "adnoc-g42-sign-ai-operations-deal-with-openai",
+      "published_at": "2026-11-02T06:40:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/abu-dhabis-adnoc-g42-sign-deal-with-openai-sam-altman-travels-uae-2026-11-02/",
+      "headline": "ADNOC and G42 sign an agreement with OpenAI to integrate AI across energy operations",
+      "summary": "Abu Dhabi state energy company ADNOC and AI firm G42 signed an agreement with OpenAI to integrate advanced AI capabilities across ADNOC operations. The announcement did not disclose deployment scope, economics or a timeline, so the commercial significance will depend on which operational workflows move beyond pilots and produce measurable productivity or reliability gains.",
+      "entities": [
+        "ADNOC",
+        "G42",
+        "OPENAI",
+        "XOM",
+        "CVX",
+        "BZ=F"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.55,
+      "severity": 0.72,
+      "reliability": 0.98,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|adnoc-g42-sign-ai-operations-deal-with-openai"
+    },
+    {
+      "id": "taiwan-seeks-maritime-intelligence-amid-chinese-grey-zone-pressure",
+      "published_at": "2026-11-02T07:48:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/facing-chinese-pressure-taiwan-says-it-must-be-master-of-its-own-maritime-2026-11-02/",
+      "headline": "Taiwan calls for stronger maritime intelligence amid Chinese grey-zone pressure",
+      "summary": "Taiwan's Coast Guard chief said the island needs more equipment, ocean surveys and independent maritime information as Chinese Coast Guard and research vessels increase pressure around its waters. Taiwan's leaders stressed that its sea lanes carry critical energy and supply-chain flows, making maritime awareness a broader economic-security issue.",
+      "entities": [
+        "TSM",
+        "2330.TW",
+        "USD/TWD",
+        "EWT",
+        "SOXX"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.51,
+      "severity": 0.84,
+      "reliability": 0.98,
+      "fetched_at": "2026-11-02T08:35:16Z",
+      "dedup_key": "reuters|2026-11-02|taiwan-seeks-maritime-intelligence-amid-chinese-grey-zone-pressure"
+    }
+  ]
+}
