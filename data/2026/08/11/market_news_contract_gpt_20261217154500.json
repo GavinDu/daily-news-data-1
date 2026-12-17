@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T15:45:00Z",
+    "collection_window_start": "2026-08-11T00:00:00Z",
+    "collection_window_end": "2026-08-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Required fields, allowed event type, UTC publication date, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one independently verified Reuters report was included for this UTC date.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "The 100-event target was not met; no events were fabricated."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260811-001",
+      "published_at": "2026-08-11T07:43:00Z",
+      "source": "Reuters",
+      "url": "https://www.fidelity.com/news/article/default/202608110443RTRSNEWSCOMBINED_L6N44806I_1",
+      "headline": "U.S.-Iran standoff sends oil up, dents stocks",
+      "summary": "Oil prices rose as negotiations between the United States and Iran over a peace deal and reopening the Strait of Hormuz stalled. Brent crude had gained about 5% over two days, rekindling inflation concerns and tempering global equity sentiment. Markets priced roughly even odds of a September Federal Reserve rate hike, while Australia's central bank held rates but left the door open to further tightening.",
+      "entities": [
+        "Brent crude",
+        "WTI crude",
+        "Strait of Hormuz",
+        "United States",
+        "Iran",
+        "Federal Reserve",
+        "Reserve Bank of Australia",
+        "Global equities"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.55,
+      "severity": 0.7,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T15:45:00Z",
+      "dedup_key": "reuters|2026-08-11|daily-global-markets"
+    }
+  ]
+}
