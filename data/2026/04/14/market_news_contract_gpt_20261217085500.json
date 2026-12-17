@@ -1,0 +1,76 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T08:55:00Z",
+    "collection_window_start": "2026-04-14T00:00:00Z",
+    "collection_window_end": "2026-04-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, timestamp window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time inside the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated or added to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260414-001",
+      "published_at": "2026-04-14T10:37:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/jpmorgan-profit-rises-as-volatile-markets-drive-trading-division-ce7e50dfd889ff2c",
+      "headline": "JPMorgan profit beats expectations on record trading revenue, strong dealmaking",
+      "summary": "JPMorgan Chase reported a 13% year-over-year increase in first-quarter profit as market volatility lifted trading revenue to a record. Markets revenue rose 20% to $11.6 billion, with fixed-income revenue up 21% and equity markets revenue up 17%; the bank also cited stronger dealmaking while warning of geopolitical and macroeconomic risks.",
+      "entities": [
+        "JPMorgan Chase",
+        "Jamie Dimon",
+        "US banking",
+        "Fixed-income trading",
+        "Equity trading",
+        "Mergers and acquisitions"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.48,
+      "severity": 0.68,
+      "reliability": 0.97,
+      "dedup_key": "reuters|2026-04-14|jpmorgan-profit-record-trading-revenue-dealmaking",
+      "fetched_at": "2026-12-17T08:55:00Z"
+    },
+    {
+      "id": "gpt-20260414-002",
+      "published_at": "2026-04-14T18:52:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/wall-street-gains-oil-drops-on-hopes-for-renewed-us-iran-talks-ce7e50dfde88ff2c",
+      "headline": "Wall Street gains, oil drops on hopes for renewed US-Iran talks",
+      "summary": "US stocks extended gains as signs that Washington and Tehran might resume negotiations reduced some geopolitical risk premiums. Oil prices fell and the dollar's safe-haven appeal weakened, while investors monitored the continuing blockade of Iranian ports and the possible impact on energy flows through the Strait of Hormuz.",
+      "entities": [
+        "S&P 500",
+        "Dow Jones Industrial Average",
+        "Nasdaq Composite",
+        "Crude oil",
+        "US dollar",
+        "United States",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.32,
+      "severity": 0.72,
+      "reliability": 0.96,
+      "dedup_key": "reuters|2026-04-14|wall-street-gains-oil-drops-renewed-us-iran-talks",
+      "fetched_at": "2026-12-17T08:55:00Z"
+    }
+  ]
+}
