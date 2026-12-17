@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T00:55:00Z",
+    "collection_window_start": "2026-03-17T00:00:00Z",
+    "collection_window_end": "2026-03-18T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained where publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks cover required fields, UTC timestamps, day boundaries, uniqueness, allowed event types, numeric ranges and HTTPS URLs. Canonical NewsEvent Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "Partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "No additional independently timestamp-verified unique public rows from TradingView or Unusual Whales were retained.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "dollar-slips-second-session-central-bank-decisions-march17",
+      "published_at": "2026-03-17T01:41:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/currency-markets-drift-ahead-of-rba-meeting-as-oil-uncertainty-weighs-4564430",
+      "headline": "Dollar slips for a second session as markets await central-bank decisions",
+      "summary": "The dollar weakened against major currencies as investors positioned ahead of a week of central-bank decisions. Markets expected the Fed, ECB, Bank of England and Bank of Japan to hold rates, but watched for signals about inflation and the growth outlook amid the energy shock from the Iran conflict.",
+      "entities": [
+        "U.S. dollar",
+        "Federal Reserve",
+        "European Central Bank",
+        "Bank of England",
+        "Bank of Japan",
+        "Reserve Bank of Australia"
+      ],
+      "event_type": "fx",
+      "sentiment": 0.28,
+      "severity": 0.71,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-17|dollar-slips-second-session-central-bank-decisions-march17",
+      "fetched_at": "2026-12-17T00:55:00Z"
+    },
+    {
+      "id": "global-stocks-rise-oil-backs-off-earlier-gains-march17",
+      "published_at": "2026-03-17T18:45:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/stocks-climb-as-oil-prices-back-off-earlier-gains-ce7e5ed8db88f227",
+      "headline": "Global stocks rise for a second session as oil backs off earlier gains",
+      "summary": "Global equities advanced for a second consecutive session even as the Iran conflict continued to threaten energy supplies. Oil prices remained elevated but retreated from earlier gains, while investors awaited policy decisions from major central banks for clues about how policymakers would respond to renewed inflation pressure.",
+      "entities": [
+        "MSCI World",
+        "S&P 500",
+        "STOXX 600",
+        "Brent crude",
+        "WTI",
+        "Federal Reserve",
+        "European Central Bank",
+        "Bank of Japan"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.36,
+      "severity": 0.75,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-17|global-stocks-rise-oil-backs-off-earlier-gains-march17",
+      "fetched_at": "2026-12-17T00:55:00Z"
+    }
+  ]
+}
