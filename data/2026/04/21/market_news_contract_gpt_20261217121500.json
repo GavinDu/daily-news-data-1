@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-04-21T00:00:00Z",
+    "collection_window_end": "2026-04-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260421-001",
+      "published_at": "2026-04-21T01:45:56Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-04-21/",
+      "headline": "US stocks end lower, oil gains as Iran rejects peace talks",
+      "summary": "US stocks fell as Iran rejected a second round of negotiations unless Washington abandoned its pressure campaign, following the seizure of an Iranian-flagged ship by US forces. The Dow lost 0.59%, the S&P 500 fell 0.63% and the Nasdaq declined 0.59%. Oil reversed earlier losses, while March retail sales beat expectations partly because gasoline-station receipts surged amid higher fuel prices. Kevin Warsh also called for changes to the Federal Reserve's inflation framework and communications.",
+      "entities": [
+        "Dow Jones Industrial Average",
+        "S&P 500",
+        "Nasdaq Composite",
+        "WTI crude",
+        "Brent crude",
+        "Iran",
+        "Kevin Warsh",
+        "Federal Reserve",
+        "US retail sales"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.48,
+      "severity": 0.82,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-04-21|us-stocks-lower-oil-higher-iran-rejects-talks",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    },
+    {
+      "id": "gpt-20260421-002",
+      "published_at": "2026-04-21T17:30:00Z",
+      "source": "Reuters",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-04-21/us-stock-futures-climb-ai-optimism-earnings-counter-middle-east",
+      "headline": "US stock futures climb as AI optimism and earnings counter Middle East concerns",
+      "summary": "US equity futures rose as renewed AI enthusiasm and strong corporate earnings offset geopolitical uncertainty. JPMorgan raised its year-end S&P 500 target on AI- and technology-driven earnings, while Amazon's planned investment of up to $25 billion in Anthropic highlighted continued Big Tech spending on AI. Investors also watched Kevin Warsh's Senate confirmation hearing and questions about Federal Reserve independence.",
+      "entities": [
+        "S&P 500",
+        "JPMorgan Chase",
+        "Amazon",
+        "Anthropic",
+        "Artificial intelligence",
+        "Kevin Warsh",
+        "Federal Reserve"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.42,
+      "severity": 0.66,
+      "reliability": 0.97,
+      "dedup_key": "reuters|2026-04-21|futures-ai-optimism-earnings-middle-east",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
