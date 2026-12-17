@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T16:30:00Z",
+    "collection_window_start": "2026-11-24T00:00:00Z",
+    "collection_window_end": "2026-11-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 1,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 1,
+        "note": "Reuters-origin items with explicit publication times were retained; no timestamp was inferred."
+      },
+      "tradingview_news": {
+        "status": "not_checked",
+        "verified_event_count": 0
+      },
+      "unusual_whales": {
+        "status": "not_checked",
+        "verified_event_count": 0
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "json_schema": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 1,
+      "schema_path": "schemas/news-event.schema.json",
+      "notes": "Required fields, event enum, UTC timestamps, numeric bounds, unique URLs and deduplication keys were checked against the repository JSON Schema contract. Canonical Pydantic validation was not run."
+    },
+    "limitations": [
+      "Snapshot is a date-bounded partial backfill, not a complete 100-event collection.",
+      "Only timestamp-verifiable Reuters items found in the reviewed sources were included; no records were fabricated or padded.",
+      "TradingView News and Unusual Whales were not checked for this snapshot.",
+      "Canonical Pydantic validation remains NOT_VERIFIED.",
+      "Reuters timestamp displayed as 10:01 AM ET was converted to 15:01 UTC (EST, UTC-5)."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261124-dollar-ai-rally-fades",
+      "published_at": "2026-11-24T15:01:00Z",
+      "source": "Reuters",
+      "url": "https://www.fidelity.com/news/article/international/202611241001RTRSNEWSCOMBINED_L2N4750LK_1",
+      "headline": "Dollar slips as Nvidia-fueled AI rally fades",
+      "summary": "The dollar gave back much of its prior-session gains as a sharp AI-stock rally faded and investors questioned whether the greenback had advanced too far. Markets continued to price a high probability of another Federal Reserve rate increase, while German business sentiment and extreme bearish positioning in the Australian dollar shaped currency trading.",
+      "entities": [
+        "US dollar",
+        "Nvidia",
+        "Federal Reserve",
+        "EUR",
+        "JPY",
+        "AUD"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.2,
+      "severity": 0.62,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:30:00Z",
+      "dedup_key": "reuters|2026-11-24|dollar-slips-as-nvidia-ai-rally-fades"
+    }
+  ]
+}
