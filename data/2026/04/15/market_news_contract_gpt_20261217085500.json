@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T08:55:00Z",
+    "collection_window_start": "2026-04-15T00:00:00Z",
+    "collection_window_end": "2026-04-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, timestamp window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time inside the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated or added to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260415-001",
+      "published_at": "2026-04-15T09:24:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/wall-street-futures-hold-steady-earnings-in-focus-4614501",
+      "headline": "Wall Street futures hold steady with earnings in focus",
+      "summary": "US stock-index futures were little changed as investors assessed Middle East developments, awaited corporate earnings and listened for Federal Reserve signals. Hopes for renewed US-Iran negotiations supported equities, while the IMF's lower global growth outlook and elevated oil prices kept recession and inflation risks in focus.",
+      "entities": [
+        "S&P 500 futures",
+        "Nasdaq 100 futures",
+        "Dow futures",
+        "Federal Reserve",
+        "International Monetary Fund",
+        "Bank of America",
+        "Morgan Stanley",
+        "Iran"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.08,
+      "severity": 0.55,
+      "reliability": 0.96,
+      "dedup_key": "reuters|2026-04-15|wall-street-futures-steady-earnings-focus",
+      "fetched_at": "2026-12-17T08:55:00Z"
+    },
+    {
+      "id": "gpt-20260415-002",
+      "published_at": "2026-04-15T20:47:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/nasdaq-sets-record-highs-as-investors-return-to-tech-stocks-4616614",
+      "headline": "Nasdaq sets record highs as investors return to tech stocks",
+      "summary": "The Nasdaq Composite rose 1.6%, setting a fresh intraday high above 24,020 and a record closing high as investors returned to technology and AI-related shares. Improving risk appetite followed weeks of concern about war-related disruption, lofty valuations, AI's potential impact on software businesses and the returns on major technology companies' capital spending.",
+      "entities": [
+        "Nasdaq Composite",
+        "S&P 500",
+        "Technology stocks",
+        "Artificial intelligence",
+        "Nvidia",
+        "Amazon",
+        "Software and services"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.58,
+      "severity": 0.67,
+      "reliability": 0.97,
+      "dedup_key": "reuters|2026-04-15|nasdaq-record-highs-investors-return-tech-stocks",
+      "fetched_at": "2026-12-17T08:55:00Z"
+    }
+  ]
+}
