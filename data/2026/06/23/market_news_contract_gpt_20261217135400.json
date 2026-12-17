@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T13:54:00Z",
+    "collection_window_start": "2026-06-23T00:00:00Z",
+    "collection_window_end": "2026-06-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260623-001",
+      "published_at": "2026-06-23T09:28:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/stocks-hit-by-fed-rate-reality-check-oil-slips-ce7f5fdada8ff22d",
+      "headline": "Stocks drop as Fed rate bets hit tech royalty; dollar gains",
+      "summary": "Global stocks fell as technology shares came under broad pressure, with investors increasingly expecting the Federal Reserve to be more aggressive in responding to inflation. Nasdaq futures pointed to further losses after the prior session's decline; SpaceX, Alphabet, Meta Platforms and Microsoft were among the names under pressure. The shift toward tighter U.S. rate expectations supported bonds and the dollar even as oil prices slipped.",
+      "entities": [
+        "Federal Reserve",
+        "SpaceX",
+        "Alphabet",
+        "Meta Platforms",
+        "Microsoft",
+        "Nasdaq",
+        "U.S. dollar",
+        "U.S. Treasury"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.55,
+      "severity": 0.78,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T13:54:00Z",
+      "dedup_key": "reuters|2026-06-23|001"
+    }
+  ]
+}
