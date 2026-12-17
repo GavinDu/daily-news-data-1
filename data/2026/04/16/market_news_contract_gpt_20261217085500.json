@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T08:55:00Z",
+    "collection_window_start": "2026-04-16T00:00:00Z",
+    "collection_window_end": "2026-04-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, timestamp window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time inside the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated or added to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260416-001",
+      "published_at": "2026-04-16T00:05:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/tsmc-lifts-revenue-forecast-pledges-more-capital-spending-to-meet-ai-chip-demand-4616954",
+      "headline": "TSMC lifts revenue forecast, pledges more capital spending to meet AI chip demand",
+      "summary": "TSMC raised its annual revenue outlook and said it would increase capital spending to meet strong demand for advanced AI chips. First-quarter profit rose 58% to a record T$572.5 billion, or about $18.2 billion, while management described AI-related demand as extremely robust despite macroeconomic uncertainty from the Middle East conflict.",
+      "entities": [
+        "Taiwan Semiconductor Manufacturing Company",
+        "TSMC",
+        "Nvidia",
+        "AI accelerators",
+        "Semiconductors",
+        "Advanced packaging"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.78,
+      "severity": 0.77,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-04-16|tsmc-raises-outlook-capex-ai-chip-demand",
+      "fetched_at": "2026-12-17T08:55:00Z"
+    },
+    {
+      "id": "gpt-20260416-002",
+      "published_at": "2026-04-16T10:46:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/strong-asml-tsmc-forecasts-signal-ai-spending-boom-is-intact-ce7e50dddc8cf122",
+      "headline": "Strong ASML, TSMC forecasts signal AI spending boom is intact",
+      "summary": "Outlooks from ASML and TSMC pointed to continued heavy investment by cloud providers securing advanced chips for AI infrastructure. Strong demand for AI processors supports chip designers and equipment suppliers, but manufacturing capacity constraints and dependence on a concentrated supplier base remain important limits on near-term expansion.",
+      "entities": [
+        "ASML",
+        "TSMC",
+        "Nvidia",
+        "Advanced Micro Devices",
+        "Broadcom",
+        "Cloud computing",
+        "AI infrastructure"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.72,
+      "severity": 0.66,
+      "reliability": 0.97,
+      "dedup_key": "reuters|2026-04-16|asml-tsmc-forecasts-ai-spending-boom",
+      "fetched_at": "2026-12-17T08:55:00Z"
+    }
+  ]
+}
