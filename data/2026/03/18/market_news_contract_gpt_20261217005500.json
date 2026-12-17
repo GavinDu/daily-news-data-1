@@ -1,0 +1,91 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T00:55:00Z",
+    "collection_window_start": "2026-03-18T00:00:00Z",
+    "collection_window_end": "2026-03-19T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained where publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks cover required fields, UTC timestamps, day boundaries, uniqueness, allowed event types, numeric ranges and HTTPS URLs. Canonical NewsEvent Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "Partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "No additional independently timestamp-verified unique public rows from TradingView or Unusual Whales were retained.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "stocks-slump-fed-holds-oil-rises-producer-inflation-march18",
+      "published_at": "2026-03-18T19:00:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-03-18/",
+      "headline": "Stocks slump after Fed holds rates as oil rises and producer inflation runs hot",
+      "summary": "Global stocks fell after the Federal Reserve kept rates unchanged and projected only one quarter-point cut by year-end. U.S. producer prices rose 0.7% in February, the largest monthly increase since July, while Brent crude climbed amid attacks on energy infrastructure. Treasury yields and the dollar advanced as investors reassessed the rate outlook.",
+      "entities": [
+        "Federal Reserve",
+        "FOMC",
+        "Brent crude",
+        "WTI",
+        "U.S. producer prices",
+        "Treasury yields",
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones"
+      ],
+      "event_type": "central_bank",
+      "sentiment": -0.72,
+      "severity": 0.95,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-18|stocks-slump-fed-holds-oil-rises-producer-inflation-march18",
+      "fetched_at": "2026-12-17T00:55:00Z"
+    },
+    {
+      "id": "powell-current-economy-far-from-1970s-stagflation-march18",
+      "published_at": "2026-03-18T19:53:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/us/powell-says-stagflation-is-1970s-term-not-what-we-face-today-2026-03-18/",
+      "headline": "Powell says current U.S. economy is far from 1970s-style stagflation",
+      "summary": "Federal Reserve Chair Jerome Powell said the U.S. economy was far removed from the stagflation of the 1970s, despite the energy-price shock from the Iran war. He pointed to inflation only modestly above target and low unemployment, while acknowledging uncertainty around the economic outlook.",
+      "entities": [
+        "Jerome Powell",
+        "Federal Reserve",
+        "Inflation",
+        "Unemployment",
+        "Iran",
+        "Energy prices"
+      ],
+      "event_type": "central_bank",
+      "sentiment": 0.12,
+      "severity": 0.77,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-18|powell-current-economy-far-from-1970s-stagflation-march18",
+      "fetched_at": "2026-12-17T00:55:00Z"
+    }
+  ]
+}
