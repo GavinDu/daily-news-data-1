@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T20:00:00Z",
+    "collection_window_start": "2026-04-07T00:00:00Z",
+    "collection_window_end": "2026-04-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure and required fields validated; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only timestamped and source-verifiable events included.",
+      "Not a complete 100-event collection."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260407-001",
+      "published_at": "2026-04-07T15:28:00Z",
+      "source": "Reuters",
+      "url": "https://fixedincome.fidelity.com/ftgw/fi/FINewsArticle?id=202604071128RTRSNEWSCOMBINED_L6N40Q0UT_1",
+      "headline": "US Treasury yields edge higher as Iran deadline approaches",
+      "summary": "Treasury yields advanced modestly as the deadline for Iran to reopen the Strait of Hormuz approached, with higher oil prices weakening safe-haven demand and Federal Reserve officials warning that the conflict could add to inflation.",
+      "entities": [
+        "US Treasuries",
+        "US Treasury yields",
+        "Federal Reserve",
+        "John Williams",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "event_type": "fixed_income",
+      "sentiment": -0.28,
+      "severity": 0.72,
+      "reliability": 0.96,
+      "dedup_key": "2026-04-07-reuters-treasury-yields-iran-deadline",
+      "fetched_at": "2026-12-16T20:00:00Z"
+    },
+    {
+      "id": "gpt-20260407-002",
+      "published_at": "2026-04-07T21:57:00Z",
+      "source": "Reuters",
+      "url": "https://www.kitco.com/news/off-the-wire/2026-04-07/stocks-fall-oil-rallies-trumps-iran-deadline-nears",
+      "headline": "Stocks fall and oil rallies as Trump's Iran deadline nears",
+      "summary": "Global equities slipped and US crude traded above $115 as investors braced for the outcome of the US-Iran standoff; uncertainty over the Strait of Hormuz heightened concerns about inflation and slower global growth.",
+      "entities": [
+        "MSCI World",
+        "US equities",
+        "WTI crude",
+        "Brent crude",
+        "Iran",
+        "United States",
+        "Strait of Hormuz"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.62,
+      "severity": 0.86,
+      "reliability": 0.96,
+      "dedup_key": "2026-04-07-reuters-stocks-fall-oil-rallies-iran-deadline",
+      "fetched_at": "2026-12-16T20:00:00Z"
+    }
+  ]
+}
