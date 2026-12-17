@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-05-07T00:00:00Z",
+    "collection_window_end": "2026-05-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260507-001",
+      "published_at": "2026-05-07T09:02:00Z",
+      "source": "Reuters",
+      "url": "https://www.lse.co.uk/news/global-markets-stocks-trade-around-record-highs-oil-falls-on-peace-optimism-617i7arh9hzzskt.html",
+      "headline": "Global markets: Stocks trade around record highs, oil falls on peace optimism",
+      "summary": "Reuters reported that global equities traded near record highs as optimism about a U.S.-Iran peace agreement supported risk appetite and pushed oil lower. Asia-Pacific shares outside Japan reached a record, while Japan's Nikkei crossed 62,000 for the first time after an extended holiday weekend; uncertainty around the Strait of Hormuz remained unresolved.",
+      "entities": [
+        "MSCI All-Country World Index",
+        "STOXX 600",
+        "Nikkei 225",
+        "United States",
+        "Iran",
+        "Brent crude",
+        "Strait of Hormuz"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.63,
+      "severity": 0.69,
+      "reliability": 0.97,
+      "dedup_key": "reuters|2026-05-07|global-stocks-records-oil-peace-optimism",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    },
+    {
+      "id": "gpt-20260507-002",
+      "published_at": "2026-05-07T21:59:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/trading-day-markets-draw-breath-4670328",
+      "headline": "Trading Day: Markets draw breath",
+      "summary": "Reuters reported that stocks retreated from record levels as chip shares surrendered some recent gains and doubts about a U.S.-Iran peace deal pushed Brent back above $100 a barrel. Investors were also focused on the upcoming U.S. nonfarm payrolls report and the difficult balance between labor-market resilience and inflation risks facing the Federal Reserve.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Brent crude",
+        "United States",
+        "Iran",
+        "Federal Reserve",
+        "U.S. labor market"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.36,
+      "severity": 0.63,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-05-07|trading-day-markets-draw-breath",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
