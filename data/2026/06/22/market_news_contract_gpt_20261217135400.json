@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T13:54:00Z",
+    "collection_window_start": "2026-06-22T00:00:00Z",
+    "collection_window_end": "2026-06-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260622-001",
+      "published_at": "2026-06-22T19:45:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/energy/global-markets-wrapup-1-pix-2026-06-22/",
+      "headline": "Stocks flat, oil falls as rate worries offset Iran talks optimism",
+      "summary": "Global stocks were little changed as optimism about U.S.-Iran negotiations and lower oil prices was offset by concerns about higher interest rates. Washington authorized Iranian crude and petroleum-product sales through August 21 while pursuing a broader agreement on nuclear inspections and safe passage through the Strait of Hormuz. Brent fell 3.38% to $77.90 a barrel; the Dow rose 0.29%, while the S&P 500 fell 0.37% and Nasdaq fell 1.32%. Treasury yields climbed after the Federal Reserve held rates steady but signaled a possible hike later in the year.",
+      "entities": [
+        "U.S.",
+        "Iran",
+        "Strait of Hormuz",
+        "Brent crude",
+        "Federal Reserve",
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones Industrial Average"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0,
+      "severity": 0.72,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T13:54:00Z",
+      "dedup_key": "reuters|2026-06-22|001"
+    }
+  ]
+}
