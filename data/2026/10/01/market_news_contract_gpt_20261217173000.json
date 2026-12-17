@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T17:30:00Z",
+    "collection_window_start": "2026-10-01T00:00:00Z",
+    "collection_window_end": "2026-10-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Required fields, allowed event type, UTC publication date, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one Reuters market report was included for this UTC date.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "The 100-event target was not met; no events were fabricated."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20261001-001",
+      "published_at": "2026-10-01T19:48:00Z",
+      "source": "Reuters",
+      "url": "https://www.lse.co.uk/news/us-stocks-equities-turn-higher-as-treasury-yields-drop-from-highs-km1nmn049iuqirx.html",
+      "headline": "Equities turn higher as Treasury yields drop from highs",
+      "summary": "U.S. stocks recovered in choppy trading after a global bond selloff pushed Treasury yields to multi-decade highs before yields retreated. Strong economic data, including lower-than-expected jobless claims, reinforced concerns about persistent price pressures. Constellation Energy gained after signing a long-term power agreement with Amazon, while investors awaited the next employment report.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "U.S. Treasury",
+        "Constellation Energy",
+        "Amazon",
+        "Accenture",
+        "U.S. jobless claims"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.2,
+      "severity": 0.61,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T17:30:00Z",
+      "dedup_key": "reuters|2026-10-01|daily-global-markets"
+    }
+  ]
+}
