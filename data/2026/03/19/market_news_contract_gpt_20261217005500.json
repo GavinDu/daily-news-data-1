@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T00:55:00Z",
+    "collection_window_start": "2026-03-19T00:00:00Z",
+    "collection_window_end": "2026-03-20T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained where publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks cover required fields, UTC timestamps, day boundaries, uniqueness, allowed event types, numeric ranges and HTTPS URLs. Canonical NewsEvent Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "Partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "No additional independently timestamp-verified unique public rows from TradingView or Unusual Whales were retained.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "wall-street-lower-oil-inflation-rate-cut-hopes-march19",
+      "published_at": "2026-03-19T09:57:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-soaring-oil-prices-fed-outlook-spook-investors-4570046",
+      "headline": "Wall Street ends lower as oil-driven inflation fears erase rate-cut hopes",
+      "summary": "U.S. stocks ended lower as surging oil prices and warnings from Federal Reserve Chair Jerome Powell about the uncertain outlook dampened expectations for future rate cuts. Investors also assessed the impact of the Iran conflict on energy supplies and the prospect that central banks might need to keep policy restrictive for longer.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "Micron Technology",
+        "Tesla",
+        "Federal Reserve",
+        "Jerome Powell",
+        "Brent crude"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.64,
+      "severity": 0.88,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-19|wall-street-lower-oil-inflation-rate-cut-hopes-march19",
+      "fetched_at": "2026-12-17T00:55:00Z"
+    },
+    {
+      "id": "global-stocks-fall-crude-spikes-central-banks-hold-march19",
+      "published_at": "2026-03-19T18:54:00Z",
+      "source": "Reuters",
+      "url": "https://www.livemint.com/market/stocks-fall-crude-gains-as-central-banks-hold-steady-11773946475912.html",
+      "headline": "Global stocks fall as crude spikes and major central banks hold rates",
+      "summary": "Global equities slumped after attacks on Iran's South Pars gas field and energy infrastructure in the Gulf pushed Brent crude above $119 a barrel intraday. Major central banks held rates steady while assessing the inflation shock, and higher yields reinforced concerns about tighter financial conditions.",
+      "entities": [
+        "STOXX 600",
+        "S&P 500",
+        "Brent crude",
+        "WTI",
+        "Federal Reserve",
+        "European Central Bank",
+        "Bank of England",
+        "Bank of Japan",
+        "Iran"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.78,
+      "severity": 0.96,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-19|global-stocks-fall-crude-spikes-central-banks-hold-march19",
+      "fetched_at": "2026-12-17T00:55:00Z"
+    }
+  ]
+}
