@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T23:59:00Z",
+    "collection_window_start": "2026-03-12T00:00:00Z",
+    "collection_window_end": "2026-03-13T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained where publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks cover required fields, UTC timestamps, day boundaries, uniqueness, allowed event types, numeric ranges and HTTPS URLs. Canonical NewsEvent Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "Partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "No additional independently timestamp-verified unique public rows from TradingView or Unusual Whales were retained.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "gulf-vessel-attacks-hormuz-oil-supply-disruption-march12",
+      "published_at": "2026-03-12T07:04:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/six-vessels-attacked-in-gulf-strait-of-hormuz-as-war-puts-merchant-ships-on-front-lines-4556082",
+      "headline": "Attacks on Gulf shipping deepen fears of a prolonged oil supply disruption",
+      "summary": "Reports of attacks on commercial vessels in Gulf waters and near the Strait of Hormuz heightened concern about the security of energy shipments. Shipping through the key oil corridor had nearly stalled, adding to the risk premium in crude and the potential for a renewed global inflation shock.",
+      "entities": [
+        "Strait of Hormuz",
+        "Iran",
+        "Gulf shipping",
+        "Brent crude",
+        "WTI",
+        "Global energy supply"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.76,
+      "severity": 0.96,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-12|gulf-vessel-attacks-hormuz-oil-supply-disruption-march12",
+      "fetched_at": "2026-12-16T23:59:00Z"
+    },
+    {
+      "id": "oil-returns-100-hormuz-shipping-threat-march12",
+      "published_at": "2026-03-12T04:27:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/oil-surges-brent-back-at-100-as-iran-steps-up-attacks-on-gulf-shipping-ce7e5fdddb81f32c",
+      "headline": "Oil returns to $100 as Iran conflict threatens Strait of Hormuz shipping",
+      "summary": "Crude futures surged as attacks on energy and transport facilities intensified and Iran's leadership vowed to keep the Strait of Hormuz shut. The International Energy Agency warned of an unprecedented supply disruption, amplifying inflation concerns and weighing on risk assets.",
+      "entities": [
+        "Brent crude",
+        "WTI",
+        "Strait of Hormuz",
+        "International Energy Agency",
+        "Iran",
+        "U.S. energy markets"
+      ],
+      "event_type": "commodities",
+      "sentiment": -0.82,
+      "severity": 0.97,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-12|oil-returns-100-hormuz-shipping-threat-march12",
+      "fetched_at": "2026-12-16T23:59:00Z"
+    }
+  ]
+}
