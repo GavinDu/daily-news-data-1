@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-05-27T00:00:00Z",
+    "collection_window_end": "2026-05-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260527-001",
+      "published_at": "2026-05-27T04:59:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-05-27/",
+      "headline": "Stocks eke out record closing highs, oil slides as markets eye US-Iran peace progress",
+      "summary": "Wall Street's major indexes edged to record closing levels as investors weighed uncertain U.S.-Iran peace negotiations. Crude prices fell sharply on hopes of reopening the Strait of Hormuz, and Treasury yields eased.",
+      "entities": [
+        "Dow Jones Industrial Average",
+        "S&P 500",
+        "Nasdaq",
+        "U.S.",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.45,
+      "severity": 0.7,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-05-27|record-stocks-oil-slides-iran-peace",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
