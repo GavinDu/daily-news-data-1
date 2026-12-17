@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T16:00:00Z",
+    "collection_window_start": "2026-08-19T00:00:00Z",
+    "collection_window_end": "2026-08-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Required fields, allowed event type, UTC publication date, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one independently verified Reuters report was included for this UTC date.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "The 100-event target was not met; no events were fabricated."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260819-001",
+      "published_at": "2026-08-19T14:00:00Z",
+      "source": "Reuters",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-steady-tech-104804699.html",
+      "headline": "US stock futures steady after tech slump; investors focus on Middle East tensions",
+      "summary": "U.S. stock futures steadied after a technology-led selloff as investors refocused on inflation and geopolitical risks. Uncertainty over U.S.-Iran negotiations lifted Brent crude to a three-week high, while long-dated Treasury yields remained near multi-year highs amid concerns about government debt and the cost of borrowing.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Brent crude",
+        "U.S. Treasury",
+        "United States",
+        "Iran",
+        "Strait of Hormuz",
+        "Technology shares"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.37,
+      "severity": 0.64,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T16:00:00Z",
+      "dedup_key": "reuters|2026-08-19|daily-global-markets"
+    }
+  ]
+}
