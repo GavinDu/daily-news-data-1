@@ -1,0 +1,90 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T16:30:00Z",
+    "collection_window_start": "2026-12-17T00:00:00Z",
+    "collection_window_end": "2026-12-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 2,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 2,
+        "note": "Reuters-origin items with explicit publication times were retained; no timestamp was inferred."
+      },
+      "tradingview_news": {
+        "status": "not_checked",
+        "verified_event_count": 0
+      },
+      "unusual_whales": {
+        "status": "not_checked",
+        "verified_event_count": 0
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "json_schema": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 2,
+      "schema_path": "schemas/news-event.schema.json",
+      "notes": "Required fields, event enum, UTC timestamps, numeric bounds, unique URLs and deduplication keys were checked against the repository JSON Schema contract. Canonical Pydantic validation was not run."
+    },
+    "limitations": [
+      "Snapshot is a date-bounded partial backfill, not a complete 100-event collection.",
+      "Only timestamp-verifiable Reuters items found in the reviewed sources were included; no records were fabricated or padded.",
+      "TradingView News and Unusual Whales were not checked for this snapshot.",
+      "Canonical Pydantic validation remains NOT_VERIFIED.",
+      "Reuters timestamps displayed as 6:00 AM and 6:33 AM ET were converted to UTC (EST, UTC-5)."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261217-global-markets-tech-central-banks",
+      "published_at": "2026-12-17T11:00:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/tech-bounce-lifts-stocks-ahead-of-ecb-boe-rate-decisions-5092134",
+      "headline": "Tech bounce lifts stocks ahead of ECB and BoE rate decisions",
+      "summary": "AI and technology shares helped global equities rebound from multi-month lows as investors awaited European central-bank decisions. The ECB raised rates by 25 basis points to 2.75%, while the Bank of England held rates unexpectedly; oil climbed toward $90 a barrel after tanker attacks renewed supply concerns, and bond yields rose.",
+      "entities": [
+        "ECB",
+        "Bank of England",
+        "AI",
+        "technology shares",
+        "Brent crude",
+        "US Treasury yields"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.15,
+      "severity": 0.82,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:30:00Z",
+      "dedup_key": "reuters|2026-12-17|tech-bounce-stocks-ecb-boe-decisions"
+    },
+    {
+      "id": "evt-20261217-eu-big-tech-probes",
+      "published_at": "2026-12-17T11:33:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/factboxmajor-european-regulatory-probes-into-big-tech-5092208",
+      "headline": "Factbox: Major European regulatory probes into Big Tech",
+      "summary": "Reuters reviewed major European antitrust, privacy and online-safety investigations involving large technology companies. The cases highlight continuing regulatory exposure for Microsoft, Google, Apple, Amazon and Meta across competition, data protection and platform governance.",
+      "entities": [
+        "Microsoft",
+        "Google",
+        "Apple",
+        "Amazon",
+        "Meta",
+        "European Commission"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.58,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:30:00Z",
+      "dedup_key": "reuters|2026-12-17|major-european-regulatory-probes-big-tech"
+    }
+  ]
+}
