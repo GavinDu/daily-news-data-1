@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T16:45:00Z",
+    "collection_window_start": "2026-09-09T00:00:00Z",
+    "collection_window_end": "2026-09-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Required fields, allowed event type, UTC publication date, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one Reuters market report was included for this UTC date.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "The 100-event target was not met; no events were fabricated."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260909-001",
+      "published_at": "2026-09-09T19:13:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-muted-as-oil-tops-100-for-first-time-since-july-4892997",
+      "headline": "S&P 500 ends down as oil tops $100 per barrel",
+      "summary": "U.S. stocks closed lower as Brent crude rose above $100 a barrel for the first time since July, intensifying inflation concerns ahead of U.S. consumer price data. Escalating Middle East conflict and shipping attacks threatened global oil supplies, while Treasury yields climbed toward multi-year highs. Energy shares outperformed as most other S&P 500 sectors declined.",
+      "entities": [
+        "S&P 500",
+        "Dow Jones Industrial Average",
+        "Nasdaq Composite",
+        "Brent crude",
+        "U.S. Treasury",
+        "Apple",
+        "Federal Reserve",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.66,
+      "severity": 0.81,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T16:45:00Z",
+      "dedup_key": "reuters|2026-09-09|daily-global-markets"
+    }
+  ]
+}
