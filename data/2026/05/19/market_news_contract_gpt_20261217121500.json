@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-05-19T00:00:00Z",
+    "collection_window_end": "2026-05-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260519-001",
+      "published_at": "2026-05-19T04:27:00Z",
+      "source": "Reuters",
+      "url": "https://www.fidelity.com/news/article/default/202605190127RTRSNEWSCOMBINED_L1N41W056_1",
+      "headline": "Global markets wobble as oil eases on Trump's Iran comments",
+      "summary": "Reuters reported that global shares were on shaky footing and bonds steadied after a steep selloff, as President Trump paused a planned attack on Iran and said there was a good chance of a nuclear deal. Oil prices eased on the prospect of negotiations, while U.S. and European futures remained unsettled and the dollar traded near 159 yen amid intervention concerns.",
+      "entities": [
+        "Global equities",
+        "U.S. Treasury bonds",
+        "Brent crude",
+        "WTI",
+        "United States",
+        "Iran",
+        "Japanese yen",
+        "U.S. dollar"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.18,
+      "severity": 0.76,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-05-19|global-markets-wobble-oil-eases-trump-iran-comments",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    },
+    {
+      "id": "gpt-20260519-002",
+      "published_at": "2026-05-19T19:51:00Z",
+      "source": "Reuters",
+      "url": "https://www.lse.co.uk/news/global-markets-stocks-fall-as-us-bond-yields-climb-oil-eases-after-latest-iran-war-headlines-54j9re49pezcswe.html",
+      "headline": "Global stocks fall as U.S. bond yields climb and oil eases after Iran war headlines",
+      "summary": "Reuters reported that global equities fell and U.S. bond yields rose as investors weighed conflicting signals about U.S.-Iran negotiations. Oil prices eased, with Brent settling at $111.28 a barrel, but renewed warnings about possible military action kept geopolitical risk and inflation concerns elevated.",
+      "entities": [
+        "Global equities",
+        "U.S. Treasury yields",
+        "Brent crude",
+        "WTI",
+        "United States",
+        "Iran",
+        "Federal Reserve"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.47,
+      "severity": 0.74,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-05-19|global-stocks-fall-yields-climb-iran-headlines",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
