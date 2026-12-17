@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:20:57Z",
+    "collection_window_start": "2026-08-14T00:00:00Z",
+    "collection_window_end": "2026-08-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 248 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-conversation-2026-08-14-fiji-s-hiv-outbreak-is-a-public-health-emergency-pacific-nei",
+      "published_at": "2026-08-14T00:02:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/fijis-hiv-outbreak-is-a-public-health-emergency-pacific-neighbours-must-step-up-286066",
+      "headline": "Fiji's HIV outbreak is a public health emergency. Pacific neighbours must step up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.138,
+      "severity": 0.384,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "the-conversation|general|2026-08-14|fiji-s-hiv-outbreak-is-a-public-health-emergency-pacific-neighbours-must-step-up"
+    },
+    {
+      "id": "cnbc-2026-08-14-cnbc-daily-open-an-indefinite-war-and-a-record-breaking-rall",
+      "published_at": "2026-08-14T01:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/14/us-iran-war-hormuz-ai-south-korea-openai-anthropic-meta-.html",
+      "headline": "CNBC Daily Open: An 'indefinite' war, and a record-breaking rally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.123,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "cnbc|general|2026-08-14|cnbc-daily-open-an-indefinite-war-and-a-record-breaking-rally"
+    },
+    {
+      "id": "bbc-2026-08-14-us-says-dozens-of-countries-helped-china-dodge-trump-s-tarif",
+      "published_at": "2026-08-14T03:09:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c78gy6ep3n5o",
+      "headline": "US says dozens of countries helped China dodge Trump's tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.075,
+      "severity": 0.419,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "bbc|general|2026-08-14|us-says-dozens-of-countries-helped-china-dodge-trump-s-tariffs"
+    },
+    {
+      "id": "bbc-2026-08-14-japan-record-rains-in-chiba-kill-four-people-as-thousands-st",
+      "published_at": "2026-08-14T04:54:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq561gpen8lo",
+      "headline": "Japan: Record rains in Chiba kill four people as thousands stranded at Narita Airport",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.251,
+      "severity": 0.463,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "bbc|general|2026-08-14|japan-record-rains-in-chiba-kill-four-people-as-thousands-stranded-at-narita-air"
+    },
+    {
+      "id": "bbc-2026-08-14-how-a-major-oil-slick-started-washing-up-on-iran-s-beaches",
+      "published_at": "2026-08-14T05:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr7kpdkg13zo",
+      "headline": "How a major oil slick started washing up on Iran's beaches",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "bbc|general|2026-08-14|how-a-major-oil-slick-started-washing-up-on-iran-s-beaches"
+    },
+    {
+      "id": "bbc-2026-08-14-australian-golfer-jessica-bang-18-dies-after-brain-haemorrha",
+      "published_at": "2026-08-14T06:43:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/golf/articles/cp8elkd2353o",
+      "headline": "Australian golfer Jessica Bang, 18, dies after brain haemorrhage",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.2,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "bbc|general|2026-08-14|australian-golfer-jessica-bang-18-dies-after-brain-haemorrhage"
+    },
+    {
+      "id": "nbc-news-2026-08-14-hurricane-warning-issued-for-the-big-island-of-hawaii-as-tro",
+      "published_at": "2026-08-14T07:28:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/hurricane-warning-issued-big-island-hawaii-tropical-storm-lala-floods-rcna592498",
+      "headline": "Hurricane warning issued for the Big Island of Hawaii as Tropical Storm Lala approaches",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.614,
+      "severity": 0.503,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "nbc-news|general|2026-08-14|hurricane-warning-issued-for-the-big-island-of-hawaii-as-tropical-storm-lala-app"
+    },
+    {
+      "id": "nbc-news-2026-08-14-alabama-man-put-to-death-for-the-murder-of-a-5-year-old-girl",
+      "published_at": "2026-08-14T07:47:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/alabama-man-put-death-murder-5-year-old-girl-last-three-us-executions-rcna592501",
+      "headline": "Alabama man put to death for the murder of a 5-year-old girl in last of three U.S. executions in a day",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.238,
+      "severity": 0.409,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "nbc-news|general|2026-08-14|alabama-man-put-to-death-for-the-murder-of-a-5-year-old-girl-in-last-of-three-u"
+    },
+    {
+      "id": "the-independent-2026-08-14-christians-in-israel-fear-rising-harassment-amid-violent-ass",
+      "published_at": "2026-08-14T08:01:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/christians-israel-jerusalem-old-city-b3032979.html",
+      "headline": "Christians in Israel fear rising harassment amid violent assaults",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.383,
+      "severity": 0.496,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "the-independent|general|2026-08-14|christians-in-israel-fear-rising-harassment-amid-violent-assaults"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-14-hostage-diplomacy-and-torture-australia-needs-to-do-better-t",
+      "published_at": "2026-08-14T09:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/australians-are-held-hostage-and-tortured-overseas-and-we-play-roulette-with-them-20260805-p60lln.html",
+      "headline": "Hostage diplomacy and torture: Australia needs to do better than its Senate committee and occasional envoys",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.279,
+      "severity": 0.42,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-14|hostage-diplomacy-and-torture-australia-needs-to-do-better-than-its-senate-commi"
+    },
+    {
+      "id": "cbc-2026-08-14-record-rainfall-in-japan-leaves-at-least-8-dead-strands-trav",
+      "published_at": "2026-08-14T10:14:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/japan-narita-rain-flood-9.7306982",
+      "headline": "Record rainfall in Japan leaves at least 8 dead, strands travellers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.255,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "cbc|general|2026-08-14|record-rainfall-in-japan-leaves-at-least-8-dead-strands-travellers"
+    },
+    {
+      "id": "globe-and-mail-2026-08-14-u-s-warns-iran-it-will-step-up-economic-pressure-two-more-sh",
+      "published_at": "2026-08-14T11:28:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-us-warns-iran-it-will-step-up-economic-pressure-two-more-ships/",
+      "headline": "U.S. warns Iran it will step up economic pressure; two more ships attacked in Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.275,
+      "severity": 0.469,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "globe-and-mail|general|2026-08-14|u-s-warns-iran-it-will-step-up-economic-pressure-two-more-ships-attacked-in-horm"
+    },
+    {
+      "id": "globe-and-mail-2026-08-14-british-cyclist-finlay-tarling-dies-in-volta-a-portugal-acci",
+      "published_at": "2026-08-14T17:35:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-british-cyclist-finlay-tarling-dies-in-volta-a-portugal-accident/",
+      "headline": "British cyclist Finlay Tarling dies in Volta a Portugal accident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.379,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "globe-and-mail|general|2026-08-14|british-cyclist-finlay-tarling-dies-in-volta-a-portugal-accident"
+    },
+    {
+      "id": "bbc-2026-08-14-dozens-injured-and-thousands-evacuated-in-croatia-wildfire",
+      "published_at": "2026-08-14T20:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9342wn2x27o",
+      "headline": "Dozens injured and thousands evacuated in Croatia wildfire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.385,
+      "severity": 0.446,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "bbc|general|2026-08-14|dozens-injured-and-thousands-evacuated-in-croatia-wildfire"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-14-cambridge-university-scholar-jason-arday-found-dead-followin",
+      "published_at": "2026-08-14T21:19:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/europe/former-cambridge-professor-jason-arday-who-resigned-amid-plagiarism-row-found-dead-20260815-p60oka.html",
+      "headline": "Cambridge University scholar Jason Arday found dead following plagiarism scandal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.293,
+      "severity": 0.423,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:57Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-14|cambridge-university-scholar-jason-arday-found-dead-following-plagiarism-scandal"
+    }
+  ]
+}

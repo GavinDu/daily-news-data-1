@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:36:51Z",
+    "collection_window_start": "2026-02-24T00:00:00Z",
+    "collection_window_end": "2026-02-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 515 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-02-24-antisemitism-royal-commission-begins",
+      "published_at": "2026-02-24T02:44:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/antisemitism-royal-commission-begins/106361220",
+      "headline": "Antisemitism Royal Commission begins",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "abc-australia|general|2026-02-24|antisemitism-royal-commission-begins"
+    },
+    {
+      "id": "indian-express-2026-02-24-mexico-deploys-10-000-troops-after-el-mencho-killed-in-jalis",
+      "published_at": "2026-02-24T03:36:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/us-news/el-mencho-dead-mexico-jalisco-new-generation-cartel-violence-troops-deployment-10548485/",
+      "headline": "Mexico Deploys 10,000 Troops After El Mencho Killed in Jalisco",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.29,
+      "severity": 0.422,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "indian-express|general|2026-02-24|mexico-deploys-10-000-troops-after-el-mencho-killed-in-jalisco"
+    },
+    {
+      "id": "japan-times-2026-02-24-where-do-ukraine-and-russia-stand-after-four-years-of-war",
+      "published_at": "2026-02-24T05:17:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/02/24/world/ukraine-war-four-years/",
+      "headline": "Where do Ukraine and Russia stand after four years of war?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "japan-times|general|2026-02-24|where-do-ukraine-and-russia-stand-after-four-years-of-war"
+    },
+    {
+      "id": "sydney-morning-herald-2026-02-24-p-r-raineri-s-continental-deli-founder-peter-raineri-dies-ag",
+      "published_at": "2026-02-24T05:24:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/shop-came-first-everything-else-second-the-man-behind-sydney-s-viral-15-sandwich-store-dies-20260223-p5o4r4.html",
+      "headline": "P&R Raineri's Continental Deli: Founder Peter Raineri dies aged 90",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.008,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "sydney-morning-herald|general|2026-02-24|p-r-raineri-s-continental-deli-founder-peter-raineri-dies-aged-90"
+    },
+    {
+      "id": "haaretz-2026-02-24-behind-the-numbers-the-truth-about-gaza-s-death-list-gaza-ne",
+      "published_at": "2026-02-24T09:37:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/gaza/2026-02-24/ty-article-static/.premium/behind-the-numbers-the-truth-about-gazas-death-list/0000019c-756b-d759-a7bf-fffba5a50000",
+      "headline": "Behind the Numbers: The Truth About Gaza's Death List - Gaza News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.368,
+      "severity": 0.442,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "haaretz|general|2026-02-24|behind-the-numbers-the-truth-about-gaza-s-death-list-gaza-news"
+    },
+    {
+      "id": "forbes-2026-02-24-does-living-near-a-nuclear-plant-increase-deaths-from-cancer",
+      "published_at": "2026-02-24T11:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/victoriaforster/2026/02/24/does-living-near-a-nuclear-plant-increase-deaths-from-cancer/",
+      "headline": "Does Living Near A Nuclear Plant Increase Deaths From Cancer?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "forbes|general|2026-02-24|does-living-near-a-nuclear-plant-increase-deaths-from-cancer"
+    },
+    {
+      "id": "forbes-2026-02-24-bomb-cyclone-produced-historic-snow-totals-and-hurricane-lik",
+      "published_at": "2026-02-24T13:09:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/marshallshepherd/2026/02/24/bomb-cyclone-produced-historic-snowfall-and-hurricane-like-winds/",
+      "headline": "Bomb Cyclone Produced Historic Snow Totals And Hurricane-Like Winds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.244,
+      "severity": 0.411,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "forbes|general|2026-02-24|bomb-cyclone-produced-historic-snow-totals-and-hurricane-like-winds"
+    },
+    {
+      "id": "the-hindu-2026-02-24-crash-in-tobacco-prices-yaduveer-seeks-union-commerce-minist",
+      "published_at": "2026-02-24T13:21:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/crash-in-tobacco-prices-yaduveer-seeks-union-commerce-ministers-immediate-intervention/article70670889.ece",
+      "headline": "Crash in tobacco prices: Yaduveer seeks Union Commerce Minister's immediate intervention",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.432,
+      "severity": 0.458,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "the-hindu|general|2026-02-24|crash-in-tobacco-prices-yaduveer-seeks-union-commerce-minister-s-immediate-inter"
+    },
+    {
+      "id": "forbes-2026-02-24-critical-bitcoin-price-crash-warning-sparks-serious-violent-",
+      "published_at": "2026-02-24T15:19:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/digital-assets/2026/02/24/critical-bitcoin-price-crash-warning-sparks-serious-violent-cascading-liquidations-prediction/",
+      "headline": "'Critical' Bitcoin Price Crash Warning Sparks Serious 'Violent Cascading Liquidations' Prediction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.744,
+      "severity": 0.636,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "forbes|general|2026-02-24|critical-bitcoin-price-crash-warning-sparks-serious-violent-cascading-liquidatio"
+    },
+    {
+      "id": "the-hindu-2026-02-24-man-found-dead-in-belagavi-after-he-stabs-pregnant-wife",
+      "published_at": "2026-02-24T15:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/man-found-dead-in-belagavi-after-he-stabs-pregnant-wife/article70672305.ece",
+      "headline": "Man found dead in Belagavi after he stabs pregnant wife",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.412,
+      "severity": 0.453,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "the-hindu|general|2026-02-24|man-found-dead-in-belagavi-after-he-stabs-pregnant-wife"
+    },
+    {
+      "id": "cnn-2026-02-24-tyler-robinson-judge-declines-to-dismiss-prosecutors-from-th",
+      "published_at": "2026-02-24T17:59:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/02/24/us/tyler-robinson-case-prosecutors-charlie-kirk",
+      "headline": "Tyler Robinson: Judge declines to dismiss prosecutors from the case against alleged Charlie Kirk shooter Tyler Robinson",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.427,
+      "severity": 0.507,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "cnn|general|2026-02-24|tyler-robinson-judge-declines-to-dismiss-prosecutors-from-the-case-against-alleg"
+    },
+    {
+      "id": "sydney-morning-herald-2026-02-24-iran-strike-us-secretary-of-state-briefs-congress-amid-attac",
+      "published_at": "2026-02-24T18:58:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/iran-speculation-spikes-as-rubio-briefs-gang-of-eight-ahead-of-trump-speech-20260225-p5o573.html",
+      "headline": "Iran strike: US secretary of state briefs Congress amid attack speculation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "sydney-morning-herald|general|2026-02-24|iran-strike-us-secretary-of-state-briefs-congress-amid-attack-speculation"
+    },
+    {
+      "id": "washington-examiner-2026-02-24-here-are-trump-s-state-of-the-union-guests",
+      "published_at": "2026-02-24T19:55:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/white-house/4469367/trump-state-of-the-union-guests/",
+      "headline": "Here are Trump's State of the Union guests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.033,
+      "severity": 0.508,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "washington-examiner|general|2026-02-24|here-are-trump-s-state-of-the-union-guests"
+    },
+    {
+      "id": "nbc-news-2026-02-24-4-people-dead-in-stabbing-in-washington-state",
+      "published_at": "2026-02-24T20:43:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/4-people-dead-stabbing-washington-state-rcna260500",
+      "headline": "4 people dead in stabbing in Washington State",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.224,
+      "severity": 0.406,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "nbc-news|general|2026-02-24|4-people-dead-in-stabbing-in-washington-state"
+    },
+    {
+      "id": "washington-examiner-2026-02-24-tony-gonzales-won-t-resign-after-texts-with-dead-staffer-exp",
+      "published_at": "2026-02-24T21:18:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/house/4469480/tony-gonzales-will-not-resign-alleged-staffer-affair/",
+      "headline": "Tony Gonzales won't resign after texts with dead staffer exposed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.112,
+      "severity": 0.378,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:36:51Z",
+      "dedup_key": "washington-examiner|general|2026-02-24|tony-gonzales-won-t-resign-after-texts-with-dead-staffer-exposed"
+    }
+  ]
+}

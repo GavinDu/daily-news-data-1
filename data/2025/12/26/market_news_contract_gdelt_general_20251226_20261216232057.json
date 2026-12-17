@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:20:57Z",
+    "collection_window_start": "2025-12-26T00:00:00Z",
+    "collection_window_end": "2025-12-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "global-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 323 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "global-news-2025-12-26-iio-investigating-after-woman-struck-and-killed-by-surrey-po",
+      "published_at": "2025-12-26T00:42:00Z",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/11591084/iio-investigating-after-woman-struck-and-killed-by-surrey-police-vehicle/",
+      "headline": "IIO investigating after woman struck and killed by Surrey Police vehicle - BC",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.224,
+      "severity": 0.406,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "global-news|general|2025-12-26|iio-investigating-after-woman-struck-and-killed-by-surrey-police-vehicle-bc"
+    },
+    {
+      "id": "indian-express-2025-12-26-j-k-hc-raps-administration-after-dead-person-named-in-petiti",
+      "published_at": "2025-12-26T01:36:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/jk-hc-raps-administration-after-dead-person-named-in-petition-such-is-the-state-of-desperation-10439178/",
+      "headline": "J&K HC raps administration after dead person named in petition – 'Such is the state of desperation' | India News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "indian-express|general|2025-12-26|j-k-hc-raps-administration-after-dead-person-named-in-petition-such-is-the-state"
+    },
+    {
+      "id": "the-hindu-2025-12-26-suspicious-death-of-16-year-old-girl-turns-out-to-be-case-of",
+      "published_at": "2025-12-26T05:16:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/suspicious-death-of-16-year-old-girl-turns-out-to-be-case-of-honour-killing/article70437702.ece",
+      "headline": "Suspicious death of 16-year-old girl turns out to be case of 'honour killing'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.476,
+      "severity": 0.469,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "the-hindu|general|2025-12-26|suspicious-death-of-16-year-old-girl-turns-out-to-be-case-of-honour-killing"
+    },
+    {
+      "id": "the-hindu-2025-12-26-papa-i-cannot-bear-pain-indian-origin-man-dies-after-8-hour-",
+      "published_at": "2025-12-26T05:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/papa-i-cannot-bear-pain-indian-origin-man-dies-after-8-hour-wait-at-canada-hospital/article70438916.ece",
+      "headline": "'Papa, I cannot bear pain': Indian-origin man dies after 8-hour wait at Canada hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.144,
+      "severity": 0.386,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "the-hindu|general|2025-12-26|papa-i-cannot-bear-pain-indian-origin-man-dies-after-8-hour-wait-at-canada-hospi"
+    },
+    {
+      "id": "sydney-morning-herald-2025-12-26-we-expect-and-deserve-answers-after-the-bondi-attack",
+      "published_at": "2025-12-26T07:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/we-expect-and-deserve-answers-after-the-bondi-attack-20251226-p5nq47.html",
+      "headline": "We expect and deserve answers after the Bondi attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.106,
+      "severity": 0.377,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-26|we-expect-and-deserve-answers-after-the-bondi-attack"
+    },
+    {
+      "id": "bbc-2025-12-26-three-arrests-after-fatal-tractor-crash-near-lincolnshire-fa",
+      "published_at": "2025-12-26T07:49:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cly539zx0v5o",
+      "headline": "Three arrests after fatal tractor crash near Lincolnshire farm",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.604,
+      "severity": 0.501,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "bbc|general|2025-12-26|three-arrests-after-fatal-tractor-crash-near-lincolnshire-farm"
+    },
+    {
+      "id": "bbc-2025-12-26-tributes-as-leicester-s-manjula-sood-uk-s-first-female-asian",
+      "published_at": "2025-12-26T10:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cgjn9n6dvn8o",
+      "headline": "Tributes as Leicester's Manjula Sood - UK's first female Asian lord mayor - dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.139,
+      "severity": 0.435,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "bbc|general|2025-12-26|tributes-as-leicester-s-manjula-sood-uk-s-first-female-asian-lord-mayor-dies"
+    },
+    {
+      "id": "bbc-2025-12-26-man-dies-after-being-found-injured-on-glasgow-street-on-chri",
+      "published_at": "2025-12-26T11:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/czj0xg03927o",
+      "headline": "Man dies after being found injured on Glasgow street on Christmas Day",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.205,
+      "severity": 0.401,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "bbc|general|2025-12-26|man-dies-after-being-found-injured-on-glasgow-street-on-christmas-day"
+    },
+    {
+      "id": "cnn-2025-12-26-two-people-killed-in-suspected-palestinian-attack-in-norther",
+      "published_at": "2025-12-26T12:13:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2025/12/26/middleeast/israel-ramming-knife-attack-palestinian-suspect-intl",
+      "headline": "Two people killed in suspected Palestinian attack in northern Israel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "cnn|general|2025-12-26|two-people-killed-in-suspected-palestinian-attack-in-northern-israel"
+    },
+    {
+      "id": "bbc-2025-12-26-zelensky-plans-to-meet-trump-on-sunday-for-talks-on-peace-de",
+      "published_at": "2025-12-26T14:21:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cp8zg25p26zo",
+      "headline": "Zelensky plans to meet Trump on Sunday for talks on peace deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.203,
+      "severity": 0.451,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "bbc|general|2025-12-26|zelensky-plans-to-meet-trump-on-sunday-for-talks-on-peace-deal"
+    },
+    {
+      "id": "forbes-2025-12-26-linkedin-hack-attack-alert-1-2-billion-users-must-watch-for-",
+      "published_at": "2025-12-26T14:49:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/daveywinder/2025/12/26/linkedin-hack-attack-alert---12-billion-users-must-watch-for-red-flags/",
+      "headline": "LinkedIn Hack Attack Alert — 1.2 Billion Users Must Watch For Red Flags",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.09,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "forbes|general|2025-12-26|linkedin-hack-attack-alert-1-2-billion-users-must-watch-for-red-flags"
+    },
+    {
+      "id": "forbes-2025-12-26-yankees-dodgers-former-outfielder-with-historic-mickey-mantl",
+      "published_at": "2025-12-26T14:54:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/peterchawaga/2025/12/26/yankees-dodgers-former-outfielder-with-historic-mickey-mantle-link-dies-at-84/",
+      "headline": "Yankees, Dodgers Former Outfielder With Historic Mickey Mantle Link Dies At 84",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "forbes|general|2025-12-26|yankees-dodgers-former-outfielder-with-historic-mickey-mantle-link-dies-at-84"
+    },
+    {
+      "id": "bbc-2025-12-26-ballymena-man-killed-in-county-antrim-house-fire",
+      "published_at": "2025-12-26T14:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvg1x0q4ny2o",
+      "headline": "Ballymena: Man killed in County Antrim house fire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.385,
+      "severity": 0.446,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "bbc|general|2025-12-26|ballymena-man-killed-in-county-antrim-house-fire"
+    },
+    {
+      "id": "bbc-2025-12-26-homs-deadly-explosion-during-friday-prayers-inside-syrian-mo",
+      "published_at": "2025-12-26T15:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx25387dj8no",
+      "headline": "Homs: Deadly explosion during Friday prayers inside Syrian mosque",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.491,
+      "severity": 0.473,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "bbc|general|2025-12-26|homs-deadly-explosion-during-friday-prayers-inside-syrian-mosque"
+    },
+    {
+      "id": "daily-mail-2025-12-26-nigerian-official-refuses-to-rule-out-american-troops-on-the",
+      "published_at": "2025-12-26T17:30:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15414573/Trump-Nigeria-bombing-ISIS-troops-ground-military.html",
+      "headline": "Nigerian official refuses to rule out AMERICAN troops on the ground after working with Trump to bomb ISIS",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.205,
+      "severity": 0.401,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:20:57Z",
+      "dedup_key": "daily-mail|general|2025-12-26|nigerian-official-refuses-to-rule-out-american-troops-on-the-ground-after-workin"
+    }
+  ]
+}

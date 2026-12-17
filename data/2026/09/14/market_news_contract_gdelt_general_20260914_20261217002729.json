@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:27:29Z",
+    "collection_window_start": "2026-09-14T00:00:00Z",
+    "collection_window_end": "2026-09-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 194 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-09-14-swedish-election-ends-in-near-dead-heat-preliminary-results-",
+      "published_at": "2026-09-14T01:11:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/swedish-election-ends-in-near-dead-heat-preliminary-results-give-opposition-1-seat-majority/article71465312.ece",
+      "headline": "Swedish election ends in near dead heat; preliminary results give opposition 1-seat majority",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "the-hindu|general|2026-09-14|swedish-election-ends-in-near-dead-heat-preliminary-results-give-opposition-1-se"
+    },
+    {
+      "id": "morningstar-2026-09-14-dow-jones-top-company-headlines-at-9-pm-et-amazon-pauses-ope",
+      "published_at": "2026-09-14T01:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260913678/dow-jones-top-company-headlines-at-9-pm-et-amazon-pauses-operations-with-21-air-after-miami-crash-pfizer",
+      "headline": "Dow Jones Top Company Headlines at 9 PM ET: Amazon Pauses Operations With 21 Air After Miami Crash | Pfizer ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMZN",
+        "DIA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.367,
+      "severity": 0.542,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "morningstar|general|2026-09-14|dow-jones-top-company-headlines-at-9-pm-et-amazon-pauses-operations-with-21-air"
+    },
+    {
+      "id": "arab-news-2026-09-14-arab-news-one-dead-25-missing-in-migrant-boat-sinking-off-gr",
+      "published_at": "2026-09-14T07:25:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/one-dead-25-missing-in-migrant-boat-sinking-off-greece-coast-guard-3001645",
+      "headline": "Arab News | One dead, 25 missing in migrant boat sinking off Greece: coast guard",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "arab-news|general|2026-09-14|arab-news-one-dead-25-missing-in-migrant-boat-sinking-off-greece-coast-guard"
+    },
+    {
+      "id": "the-independent-2026-09-14-amazon-cuts-ties-with-cargo-airline-after-deadly-runway-cras",
+      "published_at": "2026-09-14T08:08:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/amazon-21-air-miami-crash-b3049655.html",
+      "headline": "Amazon cuts ties with cargo airline after deadly runway crash killed five",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMZN"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.384,
+      "severity": 0.546,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "the-independent|general|2026-09-14|amazon-cuts-ties-with-cargo-airline-after-deadly-runway-crash-killed-five"
+    },
+    {
+      "id": "bbc-2026-09-14-man-denies-role-in-huyton-crash-that-killed-four-including-h",
+      "published_at": "2026-09-14T10:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cy8z45y7y0xo",
+      "headline": "Man denies role in Huyton crash that killed four including his brother",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.616,
+      "severity": 0.504,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "bbc|general|2026-09-14|man-denies-role-in-huyton-crash-that-killed-four-including-his-brother"
+    },
+    {
+      "id": "the-independent-2026-09-14-kennedy-center-warns-of-financial-collapse-unless-trump-s-na",
+      "published_at": "2026-09-14T11:04:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/kennedy-center-trump-financial-collapse-b3049764.html",
+      "headline": "Kennedy Center warns of financial collapse unless Trump's name reinstated – reports",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "the-independent|general|2026-09-14|kennedy-center-warns-of-financial-collapse-unless-trump-s-name-reinstated-report"
+    },
+    {
+      "id": "bbc-2026-09-14-anthrax-outbreak-zambians-warned-not-to-eat-dead-wildlife",
+      "published_at": "2026-09-14T11:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ce8en6v3601o",
+      "headline": "Anthrax outbreak: Zambians warned not to eat dead wildlife",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.472,
+      "severity": 0.468,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "bbc|general|2026-09-14|anthrax-outbreak-zambians-warned-not-to-eat-dead-wildlife"
+    },
+    {
+      "id": "cbc-2026-09-14-man-killed-by-police-after-woman-baby-reportedly-shot-in-wes",
+      "published_at": "2026-09-14T14:18:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/edmonton/police-shooting-west-edmonton-9.7342935",
+      "headline": "Man killed by police after woman, baby reportedly shot in west Edmonton home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.186,
+      "severity": 0.396,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "cbc|general|2026-09-14|man-killed-by-police-after-woman-baby-reportedly-shot-in-west-edmonton-home"
+    },
+    {
+      "id": "arab-news-2026-09-14-arab-news-un-warns-key-humanitarian-network-in-sudan-could-c",
+      "published_at": "2026-09-14T14:52:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/un-warns-key-humanitarian-network-in-sudan-could-collapse-within-weeks-3001692",
+      "headline": "Arab News | UN warns key humanitarian network in Sudan could 'collapse within weeks'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.241,
+      "severity": 0.41,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "arab-news|general|2026-09-14|arab-news-un-warns-key-humanitarian-network-in-sudan-could-collapse-within-weeks"
+    },
+    {
+      "id": "dw-2026-09-14-yemen-s-houthis-attack-saudis-seize-crucial-red-sea-islands",
+      "published_at": "2026-09-14T15:30:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/yemens-houthis-attack-saudis-seize-crucial-red-sea-islands/a-79263838",
+      "headline": "Yemen's Houthis attack Saudis, seize crucial Red Sea islands",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.271,
+      "severity": 0.418,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "dw|general|2026-09-14|yemen-s-houthis-attack-saudis-seize-crucial-red-sea-islands"
+    },
+    {
+      "id": "cbc-2026-09-14-bob-mackie-fashion-designer-and-costumer-to-the-stars-dead-a",
+      "published_at": "2026-09-14T16:42:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/entertainment/obit-mackie-bob-9.7343245",
+      "headline": "Bob Mackie, fashion designer and costumer to the stars, dead at 87",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.259,
+      "severity": 0.465,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "cbc|general|2026-09-14|bob-mackie-fashion-designer-and-costumer-to-the-stars-dead-at-87"
+    },
+    {
+      "id": "washington-examiner-2026-09-14-david-petraeus-boris-johnson-narrowly-escape-russian-drone-a",
+      "published_at": "2026-09-14T17:32:00Z",
+      "source": "Washington Examiner",
+      "url": "http://www.washingtonexaminer.com/news/world/4725920/david-petraeus-boris-johnson-caught-up-russian-drone-attack/",
+      "headline": "David Petraeus, Boris Johnson narrowly escape Russian drone attack in Ukraine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.165,
+      "severity": 0.391,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "washington-examiner|general|2026-09-14|david-petraeus-boris-johnson-narrowly-escape-russian-drone-attack-in-ukraine"
+    },
+    {
+      "id": "nz-herald-2026-09-14-taane-natana-murder-trial-jury-hears-facebook-live-made-afte",
+      "published_at": "2026-09-14T19:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/taane-natana-murder-trial-jury-hears-facebook-live-made-after-ruatoki-shooting/premium/52KLIRLA5VFARDNW42OEL5RN6Q/",
+      "headline": "Taane Natana murder trial: Jury hears Facebook Live made after Ruatoki shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.231,
+      "severity": 0.408,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "nz-herald|general|2026-09-14|taane-natana-murder-trial-jury-hears-facebook-live-made-after-ruatoki-shooting"
+    },
+    {
+      "id": "bbc-2026-09-14-macklemore-dropped-from-ed-sheeran-tour-after-free-palestine",
+      "published_at": "2026-09-14T19:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq0m3pkmgg1ko",
+      "headline": "Macklemore dropped from Ed Sheeran tour after 'free Palestine' speech",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.456,
+      "severity": 0.514,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "bbc|general|2026-09-14|macklemore-dropped-from-ed-sheeran-tour-after-free-palestine-speech"
+    },
+    {
+      "id": "nz-herald-2026-09-14-fundraiser-launched-for-children-of-woman-who-died-in-nelson",
+      "published_at": "2026-09-14T19:30:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/fundraiser-launched-for-children-of-woman-who-died-in-nelson/FKOU6XYDVZGSRFK7AS7IHDNCXI/",
+      "headline": "Fundraiser launched for children of woman who died in Nelson",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.284,
+      "severity": 0.421,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:27:29Z",
+      "dedup_key": "nz-herald|general|2026-09-14|fundraiser-launched-for-children-of-woman-who-died-in-nelson"
+    }
+  ]
+}

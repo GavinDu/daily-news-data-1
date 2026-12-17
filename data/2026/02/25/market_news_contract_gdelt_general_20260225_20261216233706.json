@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:37:06Z",
+    "collection_window_start": "2026-02-25T00:00:00Z",
+    "collection_window_end": "2026-02-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nyt": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 493 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "daily-mail-2026-02-25-wild-moment-man-is-arrested-pantless-after-alleged-bungled-m",
+      "published_at": "2026-02-25T02:52:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15590067/chris-baghsarian-kidnapped-arrest.html",
+      "headline": "Wild moment man is arrested pantless after alleged bungled mistaken identity kidnapping death of 85-year-old grandfather",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.327,
+      "severity": 0.432,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "daily-mail|general|2026-02-25|wild-moment-man-is-arrested-pantless-after-alleged-bungled-mistaken-identity-kid"
+    },
+    {
+      "id": "daily-mail-2026-02-25-designated-survivor-for-trump-s-state-of-the-union-revealed",
+      "published_at": "2026-02-25T03:26:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15588957/Designated-survivor-Trumps-State-Union-revealed.html",
+      "headline": "Designated survivor for Trump's State of the Union revealed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.023,
+      "severity": 0.606,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "daily-mail|general|2026-02-25|designated-survivor-for-trump-s-state-of-the-union-revealed"
+    },
+    {
+      "id": "bloomberg-2026-02-25-climate-change-net-zero-is-dead-long-live-renewable-energy",
+      "published_at": "2026-02-25T04:00:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/opinion/articles/2026-02-25/climate-change-net-zero-is-dead-long-live-renewable-energy",
+      "headline": "Climate Change: Net Zero Is Dead. Long Live Renewable Energy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.083,
+      "severity": 0.371,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "bloomberg|general|2026-02-25|climate-change-net-zero-is-dead-long-live-renewable-energy"
+    },
+    {
+      "id": "nyt-2026-02-25-did-king-s-lynn-town-deliberately-flood-their-pitch-to-have-",
+      "published_at": "2026-02-25T05:08:00Z",
+      "source": "NYT",
+      "url": "https://www.nytimes.com/athletic/7068202/2026/02/25/sprinkler-kings-lynn-town-waterlogged/",
+      "headline": "Did King's Lynn Town deliberately flood their pitch to have a game postponed?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "nyt|general|2026-02-25|did-king-s-lynn-town-deliberately-flood-their-pitch-to-have-a-game-postponed"
+    },
+    {
+      "id": "the-hindu-2026-02-25-army-pilot-wounded-in-maduro-raid-gets-congressional-medal-o",
+      "published_at": "2026-02-25T06:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/trump-state-of-union-speech-army-pilot-wounded-maduro-raid-congressional-medal-of-honour/article70674416.ece",
+      "headline": "Army pilot wounded in Maduro raid gets Congressional Medal of Honour during Trump's speech",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.158,
+      "severity": 0.439,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "the-hindu|general|2026-02-25|army-pilot-wounded-in-maduro-raid-gets-congressional-medal-of-honour-during-trum"
+    },
+    {
+      "id": "bbc-2026-02-25-modi-s-israel-visit-to-test-india-s-priorities-in-the-middle",
+      "published_at": "2026-02-25T07:17:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cy4wrlnr031o",
+      "headline": "Modi's Israel visit to test India's priorities in the Middle East",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.465,
+      "severity": 0.516,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "bbc|general|2026-02-25|modi-s-israel-visit-to-test-india-s-priorities-in-the-middle-east"
+    },
+    {
+      "id": "bbc-2026-02-25-ugandan-police-detain-two-women-for-allegedly-kissing-in-pub",
+      "published_at": "2026-02-25T09:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvg1vdze5l0o",
+      "headline": "Ugandan police detain two women for allegedly kissing in public under strict anti‑gay law",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.227,
+      "severity": 0.457,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "bbc|general|2026-02-25|ugandan-police-detain-two-women-for-allegedly-kissing-in-public-under-strict-ant"
+    },
+    {
+      "id": "straits-times-2026-02-25-record-129-journalists-and-media-workers-killed-in-2025-most",
+      "published_at": "2026-02-25T13:37:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/record-129-journalists-and-media-workers-killed-in-2025-mostly-by-israel-says-cpj",
+      "headline": "Record 129 journalists and media workers killed in 2025, mostly by Israel, says CPJ",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.437,
+      "severity": 0.459,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "straits-times|general|2026-02-25|record-129-journalists-and-media-workers-killed-in-2025-mostly-by-israel-says-cp"
+    },
+    {
+      "id": "bbc-2026-02-25-man-34-arrested-following-woman-s-death-in-dornoch",
+      "published_at": "2026-02-25T14:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cp9m8y99kjgo",
+      "headline": "Man, 34, arrested following woman's death in Dornoch",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "bbc|general|2026-02-25|man-34-arrested-following-woman-s-death-in-dornoch"
+    },
+    {
+      "id": "time-2026-02-25-iran-accuses-u-s-of-spreading-big-lies-after-trump-speech",
+      "published_at": "2026-02-25T14:31:00Z",
+      "source": "TIME",
+      "url": "https://time.com/7381094/iran-united-states-conflict-trump-nuclear-weapons-program/",
+      "headline": "Iran Accuses U.S. of Spreading 'Big Lies' After Trump Speech",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.239,
+      "severity": 0.46,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "time|general|2026-02-25|iran-accuses-u-s-of-spreading-big-lies-after-trump-speech"
+    },
+    {
+      "id": "globe-and-mail-2026-02-25-former-u-s-treasury-secretary-larry-summers-to-resign-from-h",
+      "published_at": "2026-02-25T17:41:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-larry-summers-resign-harvard-epstein/",
+      "headline": "Former U.S. Treasury Secretary Larry Summers to resign from Harvard amid Epstein fallout",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.049,
+      "severity": 0.612,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "globe-and-mail|general|2026-02-25|former-u-s-treasury-secretary-larry-summers-to-resign-from-harvard-amid-epstein"
+    },
+    {
+      "id": "bbc-2026-02-25-four-shot-dead-on-us-registered-speedboat-by-border-guard-cu",
+      "published_at": "2026-02-25T19:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c24drvj8yl2o",
+      "headline": "Four shot dead on US-registered speedboat by border guard, Cuba says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.262,
+      "severity": 0.415,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "bbc|general|2026-02-25|four-shot-dead-on-us-registered-speedboat-by-border-guard-cuba-says"
+    },
+    {
+      "id": "washington-examiner-2026-02-25-trump-s-surgeon-general-nominee-gets-grilled-at-senate-heari",
+      "published_at": "2026-02-25T19:20:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/senate/4471909/takeaways-hearing-surgeon-general-nominee-casey-means/",
+      "headline": "Trump's surgeon general nominee gets grilled at Senate hearing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.008,
+      "severity": 0.452,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "washington-examiner|general|2026-02-25|trump-s-surgeon-general-nominee-gets-grilled-at-senate-hearing"
+    },
+    {
+      "id": "indian-express-2026-02-25-delhi-hc-notice-to-centre-du-police-on-plea-against-month-lo",
+      "published_at": "2026-02-25T21:10:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/delhi/delhi-hc-notice-to-centre-du-police-on-plea-against-month-long-ban-on-protest-after-ugc-stir-10552621/",
+      "headline": "Delhi HC notice to Centre, DU, police on plea against month-long ban on protest after UGC stir",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.327,
+      "severity": 0.432,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "indian-express|general|2026-02-25|delhi-hc-notice-to-centre-du-police-on-plea-against-month-long-ban-on-protest-af"
+    },
+    {
+      "id": "nz-herald-2026-02-25-te-kauwhata-shooting-three-arrested-after-man-turns-up-at-ho",
+      "published_at": "2026-02-25T21:24:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/te-kauwhata-shooting-three-arrested-after-man-turns-up-at-hospital/MF7FXGG4FNCZ5CYBYNA6MSP2MM/",
+      "headline": "Te Kauwhata shooting: Three arrested after man turns up at hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.374,
+      "severity": 0.444,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:37:06Z",
+      "dedup_key": "nz-herald|general|2026-02-25|te-kauwhata-shooting-three-arrested-after-man-turns-up-at-hospital"
+    }
+  ]
+}

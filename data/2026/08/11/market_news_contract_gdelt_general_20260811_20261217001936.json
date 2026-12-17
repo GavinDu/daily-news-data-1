@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:19:36Z",
+    "collection_window_start": "2026-08-11T00:00:00Z",
+    "collection_window_end": "2026-08-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 249 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-08-11-multiple-blasts-heard-in-kyiv-after-missile-alert",
+      "published_at": "2026-08-11T00:32:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/russia-ukraine-war-kyiv-missile-attack-injuries/article71330155.ece",
+      "headline": "Multiple blasts heard in Kyiv after missile alert",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.348,
+      "severity": 0.437,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "the-hindu|general|2026-08-11|multiple-blasts-heard-in-kyiv-after-missile-alert"
+    },
+    {
+      "id": "the-hindu-2026-08-11-morning-digest-at-least-10-people-injured-by-pellets-during-",
+      "published_at": "2026-08-11T00:53:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/morning-digest-august-11-2026/article71330822.ece",
+      "headline": "Morning Digest: At least 10 people injured by pellets during Jantar Mantar CJP protests, shows RTI response; at least 111 people dead in Colombia earthquake, and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.136,
+      "severity": 0.384,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "the-hindu|general|2026-08-11|morning-digest-at-least-10-people-injured-by-pellets-during-jantar-mantar-cjp-pr"
+    },
+    {
+      "id": "abc-australia-2026-08-11-volodymyr-zelenskyy-warns-of-north-korea-russia-alliance-aft",
+      "published_at": "2026-08-11T04:24:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-11/zelenskyy-warns-of-north-korea-russia-alliance/107022944",
+      "headline": "Volodymyr Zelenskyy warns of North Korea-Russia alliance after family's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "abc-australia|general|2026-08-11|volodymyr-zelenskyy-warns-of-north-korea-russia-alliance-after-family-s-death"
+    },
+    {
+      "id": "arab-news-2026-08-11-car-bomb-kills-eastern-libyan-military-intelligence-chief-so",
+      "published_at": "2026-08-11T05:11:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2654178/middle-east",
+      "headline": "Car bomb kills eastern Libyan military intelligence chief, sources say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.38,
+      "severity": 0.445,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "arab-news|general|2026-08-11|car-bomb-kills-eastern-libyan-military-intelligence-chief-sources-say"
+    },
+    {
+      "id": "nz-herald-2026-08-11-father-s-death-leads-to-house-of-shem-brothers-spiralling-in",
+      "published_at": "2026-08-11T07:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/death-of-father-sees-house-of-shem-brothers-spiral-into-200k-combined-benefit-fraud/LHZN2KJLOZEJVFVNH4FEL36CEQ/",
+      "headline": "Father's death leads to House of Shem brothers spiralling into $200k combined benefit fraud",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.134,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "nz-herald|general|2026-08-11|father-s-death-leads-to-house-of-shem-brothers-spiralling-into-200k-combined-ben"
+    },
+    {
+      "id": "abc-australia-2026-08-11-syria-sentences-absent-former-leader-bashar-al-assad-to-deat",
+      "published_at": "2026-08-11T11:09:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-11/bashar-al-assad-former-syrian-leader-sentenced-to-death/107026136",
+      "headline": "Syria sentences absent former leader Bashar al-Assad to death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "abc-australia|general|2026-08-11|syria-sentences-absent-former-leader-bashar-al-assad-to-death"
+    },
+    {
+      "id": "bbc-2026-08-11-mangione-back-in-new-york-court-with-less-than-a-month-until",
+      "published_at": "2026-08-11T11:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cgje05wd1v4o",
+      "headline": "Mangione back in New York court with less than a month until trial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.492,
+      "severity": 0.523,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "bbc|general|2026-08-11|mangione-back-in-new-york-court-with-less-than-a-month-until-trial"
+    },
+    {
+      "id": "bbc-2026-08-11-four-dead-after-ethiopia-drone-strike-on-school-in-tigray",
+      "published_at": "2026-08-11T13:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c24m8ge0qnpo",
+      "headline": "Four dead after Ethiopia drone strike on school in Tigray",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.425,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "bbc|general|2026-08-11|four-dead-after-ethiopia-drone-strike-on-school-in-tigray"
+    },
+    {
+      "id": "bbc-2026-08-11-houthis-reportedly-kill-four-in-first-deadly-attack-since-st",
+      "published_at": "2026-08-11T13:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckg9wpmzmlno",
+      "headline": "Houthis reportedly kill four in first deadly attack since start of Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "bbc|general|2026-08-11|houthis-reportedly-kill-four-in-first-deadly-attack-since-start-of-iran-war"
+    },
+    {
+      "id": "straits-times-2026-08-11-lebanon-abolishes-death-penalty-in-first-for-region",
+      "published_at": "2026-08-11T15:19:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/middle-east/lebanon-abolishes-death-penalty-in-first-for-region",
+      "headline": "Lebanon abolishes death penalty in first for region",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.411,
+      "severity": 0.453,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "straits-times|general|2026-08-11|lebanon-abolishes-death-penalty-in-first-for-region"
+    },
+    {
+      "id": "straits-times-2026-08-11-russian-anti-war-party-s-election-ban-dismays-some-voters",
+      "published_at": "2026-08-11T15:29:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/russian-anti-war-partys-election-ban-dismays-some-voters",
+      "headline": "Russian anti-war party's election ban dismays some voters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.46,
+      "severity": 0.465,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "straits-times|general|2026-08-11|russian-anti-war-party-s-election-ban-dismays-some-voters"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-11-lachlan-murdoch-s-key-adviser-linda-norquay-dies-just-months",
+      "published_at": "2026-08-11T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/cbd/lachlan-murdoch-s-key-adviser-dies-just-months-after-big-promotion-20260811-p60ncp.html",
+      "headline": "Lachlan Murdoch's key adviser Linda Norquay dies just months after her big promotion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-11|lachlan-murdoch-s-key-adviser-linda-norquay-dies-just-months-after-her-big-promo"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-11-capital-gains-tax-labor-s-changes-have-created-a-problem-for",
+      "published_at": "2026-08-11T19:01:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/money/planning-and-budgeting/is-there-a-secret-death-tax-hidden-in-labor-s-cgt-changes-20260811-p60n6q.html",
+      "headline": "Capital gains tax: Labor's changes have created a problem for deaths, divorces and disasters that needs to be fixed before July 1, 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.11,
+      "severity": 0.378,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-11|capital-gains-tax-labor-s-changes-have-created-a-problem-for-deaths-divorces-and"
+    },
+    {
+      "id": "bbc-2026-08-11-rescuers-scramble-for-survivors-with-180-dead-in-colombia-ea",
+      "published_at": "2026-08-11T19:09:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c20dqd9qwq4o",
+      "headline": "Rescuers scramble for survivors with 180 dead in Colombia earthquake",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.429,
+      "severity": 0.457,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "bbc|general|2026-08-11|rescuers-scramble-for-survivors-with-180-dead-in-colombia-earthquake"
+    },
+    {
+      "id": "bbc-2026-08-11-anguish-of-colombian-brother-at-rubble-of-building-being-sea",
+      "published_at": "2026-08-11T21:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/czxerlglgw5o",
+      "headline": "Anguish of Colombian brother at rubble of building being searched for earthquake survivors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:19:36Z",
+      "dedup_key": "bbc|general|2026-08-11|anguish-of-colombian-brother-at-rubble-of-building-being-searched-for-earthquake"
+    }
+  ]
+}

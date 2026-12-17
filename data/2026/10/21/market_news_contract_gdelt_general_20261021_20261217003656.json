@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:36:56Z",
+    "collection_window_start": "2026-10-21T00:00:00Z",
+    "collection_window_end": "2026-10-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 209 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-10-21-new-windsor-dog-attack-owner-sentenced-after-pit-bull-mauled",
+      "published_at": "2026-10-21T01:10:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/auckland/new-windsor-dog-attack-owner-sentenced-after-pit-bull-mauled-elderly-woman/MIJNA3I42BGS5ABT3CMR75JOYI/",
+      "headline": "New Windsor dog attack: Owner sentenced after pit bull mauled elderly woman",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.379,
+      "severity": 0.445,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "nz-herald|general|2026-10-21|new-windsor-dog-attack-owner-sentenced-after-pit-bull-mauled-elderly-woman"
+    },
+    {
+      "id": "nz-herald-2026-10-21-man-faces-court-after-alleged-whang-rei-shooting-incident",
+      "published_at": "2026-10-21T01:11:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/northern-advocate/news/man-faces-court-after-alleged-whangarei-shooting-incident/ILLEJ6G56RDSDEXTFD4T2UU44Q/",
+      "headline": "Man faces court after alleged Whangārei shooting incident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.292,
+      "severity": 0.423,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "nz-herald|general|2026-10-21|man-faces-court-after-alleged-whang-rei-shooting-incident"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-21-got-away-with-murder-man-faces-trial-over-2014-death-of-kirr",
+      "published_at": "2026-10-21T05:17:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/got-away-with-murder-man-faces-trial-over-2014-death-of-kirra-lea-mcloughlin-20261021-p617gs.html",
+      "headline": "'Got away with murder': Man faces trial over 2014 death of Kirra-Lea McLoughlin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.286,
+      "severity": 0.421,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-21|got-away-with-murder-man-faces-trial-over-2014-death-of-kirra-lea-mcloughlin"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-21-haines-attack-is-rare-but-not-without-a-precedent",
+      "published_at": "2026-10-21T07:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/haines-attack-is-rare-but-not-without-a-precedent-20261021-p617be.html",
+      "headline": "Haines attack is rare but not without a precedent",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.157,
+      "severity": 0.389,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-21|haines-attack-is-rare-but-not-without-a-precedent"
+    },
+    {
+      "id": "globe-and-mail-2026-10-21-putin-hosts-trump-envoy-witkoff-for-ukraine-talks-frees-u-s-",
+      "published_at": "2026-10-21T09:55:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-putin-witkoff-meet-for-ukraine-talks-stephen-hubbard-released/",
+      "headline": "Putin hosts Trump envoy Witkoff for Ukraine talks, frees U.S. citizen held in Russia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.041,
+      "severity": 0.41,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "globe-and-mail|general|2026-10-21|putin-hosts-trump-envoy-witkoff-for-ukraine-talks-frees-u-s-citizen-held-in-russ"
+    },
+    {
+      "id": "globe-and-mail-2026-10-21-australian-lawmaker-helen-haines-has-both-legs-amputated-aft",
+      "published_at": "2026-10-21T10:47:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-australian-lawmaker-helen-haines-vehicle-attack/",
+      "headline": "Australian lawmaker Helen Haines has both legs amputated after vehicle attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.246,
+      "severity": 0.411,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "globe-and-mail|general|2026-10-21|australian-lawmaker-helen-haines-has-both-legs-amputated-after-vehicle-attack"
+    },
+    {
+      "id": "nbc-news-2026-10-21-off-duty-con-ed-worker-killed-in-gwb-apparent-road-rage-shoo",
+      "published_at": "2026-10-21T12:27:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/-duty-con-ed-worker-killed-gwb-apparent-road-rage-shooting-rcna604746",
+      "headline": "Off-duty Con Ed worker killed in GWB apparent road rage shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.445,
+      "severity": 0.461,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "nbc-news|general|2026-10-21|off-duty-con-ed-worker-killed-in-gwb-apparent-road-rage-shooting"
+    },
+    {
+      "id": "the-hindu-2026-10-21-woman-killed-one-injured-in-cracker-godown-blast-in-vellore",
+      "published_at": "2026-10-21T13:43:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/woman-killed-one-injured-in-cracker-godown-blast-in-vellore/article71607156.ece",
+      "headline": "Woman killed, one injured in cracker godown blast in Vellore",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.329,
+      "severity": 0.432,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "the-hindu|general|2026-10-21|woman-killed-one-injured-in-cracker-godown-blast-in-vellore"
+    },
+    {
+      "id": "cbc-2026-10-21-psychologists-group-calls-for-repeal-of-regulatory-legislati",
+      "published_at": "2026-10-21T15:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/hpoa-psychologists-b-c-election-9.7387894",
+      "headline": "Psychologists group calls for repeal of regulatory legislation ahead of B.C. election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.048,
+      "severity": 0.362,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "cbc|general|2026-10-21|psychologists-group-calls-for-repeal-of-regulatory-legislation-ahead-of-b-c-elec"
+    },
+    {
+      "id": "the-hindu-2026-10-21-visakhapatnam-collector-calls-for-stronger-monitoring-of-hig",
+      "published_at": "2026-10-21T15:14:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/visakhapatnam-collector-calls-for-stronger-monitoring-of-high-risk-pregnancies-after-six-maternal-deaths-in-2026/article71607724.ece",
+      "headline": "Visakhapatnam Collector calls for stronger monitoring of high-risk pregnancies after six maternal deaths in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "the-hindu|general|2026-10-21|visakhapatnam-collector-calls-for-stronger-monitoring-of-high-risk-pregnancies-a"
+    },
+    {
+      "id": "bbc-2026-10-21-google-staff-resign-in-backlash-over-its-ai-contracts-with-m",
+      "published_at": "2026-10-21T15:41:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmreyvepnv0po",
+      "headline": "Google staff resign in backlash over its AI contracts with military",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.153,
+      "severity": 0.488,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "bbc|general|2026-10-21|google-staff-resign-in-backlash-over-its-ai-contracts-with-military"
+    },
+    {
+      "id": "cbc-2026-10-21-mother-orca-who-carried-her-dead-calf-for-17-days-in-2018-ha",
+      "published_at": "2026-10-21T17:17:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/new-southern-resident-orca-calf-bc-9.7390117",
+      "headline": "Mother orca who carried her dead calf for 17 days in 2018 has given birth again",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.11,
+      "severity": 0.378,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "cbc|general|2026-10-21|mother-orca-who-carried-her-dead-calf-for-17-days-in-2018-has-given-birth-again"
+    },
+    {
+      "id": "haaretz-2026-10-21-behind-netanyahu-s-failed-bid-for-a-pre-election-iran-war",
+      "published_at": "2026-10-21T18:06:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/elections/2026-10-21/ty-article/.premium/behind-netanyahus-failed-bid-for-a-pre-election-iran-war/000001a1-5f7c-d64b-a1ff-7f7eef9f0000",
+      "headline": "Behind Netanyahu's Failed Bid for a Pre-Election Iran War",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.278,
+      "severity": 0.419,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "haaretz|general|2026-10-21|behind-netanyahu-s-failed-bid-for-a-pre-election-iran-war"
+    },
+    {
+      "id": "arab-news-2026-10-21-arab-news-el-salvador-says-haiti-gangs-holding-4-force-membe",
+      "published_at": "2026-10-21T20:20:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/el-salvador-says-haiti-gangs-holding-4-force-members-hostage-announces-new-rescue-mission-3007610",
+      "headline": "Arab News | El Salvador says Haiti gangs holding 4 force members hostage, announces new rescue mission",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.248,
+      "severity": 0.412,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "arab-news|general|2026-10-21|arab-news-el-salvador-says-haiti-gangs-holding-4-force-members-hostage-announces"
+    },
+    {
+      "id": "time-2026-10-21-ahead-of-midterms-elena-kagan-says-the-supreme-court-is-unde",
+      "published_at": "2026-10-21T20:59:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/10/21/ahead-of-the-midterms-elena-kagan-says-the-supreme-court-is-undermining-voting-rights/",
+      "headline": "Ahead of Midterms, Elena Kagan Says the Supreme Court Is Undermining Voting Rights",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:56Z",
+      "dedup_key": "time|general|2026-10-21|ahead-of-midterms-elena-kagan-says-the-supreme-court-is-undermining-voting-right"
+    }
+  ]
+}

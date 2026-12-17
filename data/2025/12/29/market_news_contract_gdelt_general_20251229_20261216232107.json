@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:21:07Z",
+    "collection_window_start": "2025-12-29T00:00:00Z",
+    "collection_window_end": "2025-12-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 254 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnn-2025-12-29-pipe-bomb-suspect-told-fbi-he-targeted-us-political-parties-",
+      "published_at": "2025-12-29T02:26:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2025/12/28/politics/pipe-bomb-suspect-political-parties",
+      "headline": "Pipe bomb suspect told FBI he targeted US political parties because they were 'in charge,' memo says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.255,
+      "severity": 0.414,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "cnn|general|2025-12-29|pipe-bomb-suspect-told-fbi-he-targeted-us-political-parties-because-they-were-in"
+    },
+    {
+      "id": "abc-australia-2025-12-29-university-of-melbourne-vice-chancellor-emma-johnston-dies-f",
+      "published_at": "2025-12-29T02:55:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2025-12-29/melbourne-university-vice-chancellor-science-death-emma-johnston/106184576",
+      "headline": "University of Melbourne vice-chancellor Emma Johnston dies from cancer complications, aged 52",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.036,
+      "severity": 0.359,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "abc-australia|general|2025-12-29|university-of-melbourne-vice-chancellor-emma-johnston-dies-from-cancer-complicat"
+    },
+    {
+      "id": "haaretz-2025-12-29-four-killed-in-clashes-in-syria-between-al-sharaa-forces-and",
+      "published_at": "2025-12-29T03:17:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/syria/2025-12-29/ty-article/.premium/four-killed-in-clashes-in-syria-between-al-sharaa-forces-and-alawites/0000019b-66a9-d347-abbf-f7fb0b520000",
+      "headline": "Four Killed in Clashes in Syria Between al-Sharaa Forces and Alawites",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "haaretz|general|2025-12-29|four-killed-in-clashes-in-syria-between-al-sharaa-forces-and-alawites"
+    },
+    {
+      "id": "haaretz-2025-12-29-houthi-leader-any-israeli-presence-in-somaliland-will-be-a-m",
+      "published_at": "2025-12-29T03:46:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2025-12-29/ty-article-live/houthi-leader-any-israeli-presence-in-somaliland-will-be-a-military-target/0000019b-6824-d1d0-a9bf-eee5cb2c0000",
+      "headline": "Houthi Leader: Any Israeli Presence in Somaliland Will Be a Military Target",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.286,
+      "severity": 0.471,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "haaretz|general|2025-12-29|houthi-leader-any-israeli-presence-in-somaliland-will-be-a-military-target"
+    },
+    {
+      "id": "nbc-news-2025-12-29-trump-netanyahu-to-meet-in-florida-for-crucial-talks-on-iran",
+      "published_at": "2025-12-29T10:57:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/middle-east/trump-netanyahu-meet-florida-talks-iran-gaza-ceasefire-hamas-rcna251314",
+      "headline": "Trump, Netanyahu to meet in Florida for crucial talks on Iran and Gaza",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.194,
+      "severity": 0.448,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "nbc-news|general|2025-12-29|trump-netanyahu-to-meet-in-florida-for-crucial-talks-on-iran-and-gaza"
+    },
+    {
+      "id": "bbc-2025-12-29-two-children-and-mother-killed-in-boxing-day-house-fire-in-s",
+      "published_at": "2025-12-29T11:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c0mpmw42jx4o",
+      "headline": "Two children and mother killed in Boxing Day house fire in Stroud",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.138,
+      "severity": 0.434,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "bbc|general|2025-12-29|two-children-and-mother-killed-in-boxing-day-house-fire-in-stroud"
+    },
+    {
+      "id": "globe-and-mail-2025-12-29-washington-offers-ukraine-15-year-security-guarantee-as-part",
+      "published_at": "2025-12-29T11:16:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-ukraine-us-15-year-security-guarantee-zelensky/",
+      "headline": "Washington offers Ukraine 15-year security guarantee as part of peace plan, Zelensky says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.013,
+      "severity": 0.403,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "globe-and-mail|general|2025-12-29|washington-offers-ukraine-15-year-security-guarantee-as-part-of-peace-plan-zelen"
+    },
+    {
+      "id": "cnn-2025-12-29-three-turkish-police-officers-killed-by-isis-militants-as-au",
+      "published_at": "2025-12-29T12:02:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2025/12/29/middleeast/turkish-police-killed-isis-militants-raid-intl",
+      "headline": "Three Turkish police officers killed by ISIS militants as authorities step up raids over winter holidays",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.32,
+      "severity": 0.43,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "cnn|general|2025-12-29|three-turkish-police-officers-killed-by-isis-militants-as-authorities-step-up-ra"
+    },
+    {
+      "id": "bbc-2025-12-29-boxer-anthony-joshua-injured-in-fatal-nigeria-car-crash",
+      "published_at": "2025-12-29T15:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8989e1wnj2o",
+      "headline": "Boxer Anthony Joshua injured in fatal Nigeria car crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.508,
+      "severity": 0.477,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "bbc|general|2025-12-29|boxer-anthony-joshua-injured-in-fatal-nigeria-car-crash"
+    },
+    {
+      "id": "the-conversation-2025-12-29-west-coast-levee-failures-show-growing-risks-from-america-s-",
+      "published_at": "2025-12-29T16:08:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/west-coast-levee-failures-show-growing-risks-from-americas-aging-flood-defenses-272556",
+      "headline": "West Coast levee failures show growing risks from America's aging flood defenses",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.296,
+      "severity": 0.424,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "the-conversation|general|2025-12-29|west-coast-levee-failures-show-growing-risks-from-america-s-aging-flood-defenses"
+    },
+    {
+      "id": "abc-australia-2025-12-29-russia-claims-ukraine-tried-to-attack-putin-residence-in-nov",
+      "published_at": "2025-12-29T17:01:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2025-12-30/russia-claims-ukraine-tried-to-attack-putin-residence/106185906",
+      "headline": "Russia claims Ukraine tried to attack Putin residence in Novgorod with long-range drones",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.18,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "abc-australia|general|2025-12-29|russia-claims-ukraine-tried-to-attack-putin-residence-in-novgorod-with-long-rang"
+    },
+    {
+      "id": "nbc-news-2025-12-29-judge-orders-release-of-transcript-and-audio-from-closed-doo",
+      "published_at": "2025-12-29T19:07:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/transcript-audio-closed-door-hearing-alleged-charlie-kirk-shooter-case-rcna251368",
+      "headline": "Judge orders release of transcript and audio from closed-door hearing in case of Charlie Kirk shooting suspect",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.305,
+      "severity": 0.426,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "nbc-news|general|2025-12-29|judge-orders-release-of-transcript-and-audio-from-closed-door-hearing-in-case-of"
+    },
+    {
+      "id": "globe-and-mail-2025-12-29-families-of-bondi-beach-victims-demand-answers-on-security-f",
+      "published_at": "2025-12-29T19:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-bondi-beach-families-victims-security-failures-antisemitism-albanese/",
+      "headline": "Families of Bondi Beach victims demand answers on security failures and rising antisemitism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.191,
+      "severity": 0.448,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "globe-and-mail|general|2025-12-29|families-of-bondi-beach-victims-demand-answers-on-security-failures-and-rising-a"
+    },
+    {
+      "id": "the-hindu-2025-12-29-delhi-hc-grants-bail-to-influencer-sandeepa-virk-in-money-la",
+      "published_at": "2025-12-29T19:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-grants-bail-to-influencer-sandeepa-virk-in-money-laundering-case/article70449916.ece",
+      "headline": "Delhi HC grants bail to influencer Sandeepa Virk in money laundering case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.456,
+      "severity": 0.514,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "the-hindu|general|2025-12-29|delhi-hc-grants-bail-to-influencer-sandeepa-virk-in-money-laundering-case"
+    },
+    {
+      "id": "the-hindu-2025-12-29-hamas-says-its-longtime-spokesman-was-killed-following-an-is",
+      "published_at": "2025-12-29T21:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/hamas-says-its-longtime-spokesman-was-killed-following-an-israeli-strike-in-august/article70450856.ece",
+      "headline": "Hamas says its longtime spokesman was killed following an Israeli strike in August",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.414,
+      "severity": 0.503,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:07Z",
+      "dedup_key": "the-hindu|general|2025-12-29|hamas-says-its-longtime-spokesman-was-killed-following-an-israeli-strike-in-augu"
+    }
+  ]
+}

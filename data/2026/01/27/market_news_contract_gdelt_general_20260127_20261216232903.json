@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:29:03Z",
+    "collection_window_start": "2026-01-27T00:00:00Z",
+    "collection_window_end": "2026-01-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "stat": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 435 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "japan-times-2026-01-27-trump-says-hiking-tariffs-on-south-korean-goods-to-25",
+      "published_at": "2026-01-27T01:18:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/01/27/economy/trump-korea-tariffs-again/",
+      "headline": "Trump says hiking tariffs on South Korean goods to 25%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.5,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "japan-times|general|2026-01-27|trump-says-hiking-tariffs-on-south-korean-goods-to-25"
+    },
+    {
+      "id": "the-hindu-2026-01-27-u-s-deploys-aircraft-carrier-as-iran-warns-against-attack",
+      "published_at": "2026-01-27T01:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/us-deploys-aircraft-carrier-as-iran-warns-against-attack/article70555007.ece",
+      "headline": "U.S. deploys aircraft carrier as Iran warns against attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.337,
+      "severity": 0.434,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "the-hindu|general|2026-01-27|u-s-deploys-aircraft-carrier-as-iran-warns-against-attack"
+    },
+    {
+      "id": "bbc-2026-01-27-travelling-with-a-man-i-d-known-for-two-days-changed-my-life",
+      "published_at": "2026-01-27T02:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cg4enzg27xdo",
+      "headline": "Travelling with a man I'd known for two days changed my life forever",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.028,
+      "severity": 0.407,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "bbc|general|2026-01-27|travelling-with-a-man-i-d-known-for-two-days-changed-my-life-forever"
+    },
+    {
+      "id": "bbc-2026-01-27-jacob-collier-singing-can-overcome-teenage-isolation-says-gr",
+      "published_at": "2026-01-27T02:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cpwnjpvyyvxo",
+      "headline": "Jacob Collier: Singing can overcome teenage isolation, says Grammy-winner",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.062,
+      "severity": 0.415,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "bbc|general|2026-01-27|jacob-collier-singing-can-overcome-teenage-isolation-says-grammy-winner"
+    },
+    {
+      "id": "nz-herald-2026-01-27-state-of-emergency-remains-for-whang-rei-s-flood-hit-coastal",
+      "published_at": "2026-01-27T03:08:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/northern-advocate/news/state-of-emergency-remains-for-whangareis-flood-hit-coastal-community/DFATG636KFBCXO45TW4L5XIZNA/",
+      "headline": "State of Emergency remains for Whangārei's flood-hit coastal community",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.06,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "nz-herald|general|2026-01-27|state-of-emergency-remains-for-whang-rei-s-flood-hit-coastal-community"
+    },
+    {
+      "id": "bbc-2026-01-27-manchester-synagogue-rabbi-still-struggling-after-attack",
+      "published_at": "2026-01-27T06:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cdxjd7x8y5wo",
+      "headline": "Manchester synagogue rabbi 'still struggling' after attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.299,
+      "severity": 0.425,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "bbc|general|2026-01-27|manchester-synagogue-rabbi-still-struggling-after-attack"
+    },
+    {
+      "id": "abc-australia-2026-01-27-young-driver-worked-more-than-18-hours-for-yole-harness-raci",
+      "published_at": "2026-01-27T06:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-27/ben-yole-workplace-safety-case-harness-racing-injury/106272772",
+      "headline": "Young driver worked more than 18 hours for Yole harness racing stables before 2023 crash, court hears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "abc-australia|general|2026-01-27|young-driver-worked-more-than-18-hours-for-yole-harness-racing-stables-before-20"
+    },
+    {
+      "id": "nikkei-2026-01-27-india-and-eu-finalize-landmark-trade-deal-amid-trump-tariffs",
+      "published_at": "2026-01-27T08:37:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/politics/international-relations/india-and-eu-finalize-landmark-trade-deal-amid-trump-tariffs",
+      "headline": "India and EU finalize landmark trade deal amid Trump tariffs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.25,
+      "severity": 0.462,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "nikkei|general|2026-01-27|india-and-eu-finalize-landmark-trade-deal-amid-trump-tariffs"
+    },
+    {
+      "id": "abc-australia-2026-01-27-could-the-tragic-new-zealand-landslide-have-been-prevented",
+      "published_at": "2026-01-27T09:11:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-27/could-the-tragic-new-zealand-landslide-have-been-prevented-/106275750",
+      "headline": "Could the tragic New Zealand landslide have been prevented?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.333,
+      "severity": 0.433,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "abc-australia|general|2026-01-27|could-the-tragic-new-zealand-landslide-have-been-prevented"
+    },
+    {
+      "id": "nbc-news-2026-01-27-first-wrongful-death-lawsuit-filed-against-trump-administrat",
+      "published_at": "2026-01-27T15:13:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/white-house/first-wrongful-death-lawsuit-filed-trump-administration-drug-boat-stri-rcna256022",
+      "headline": "First wrongful death lawsuit filed against Trump administration over drug boat strikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.254,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "nbc-news|general|2026-01-27|first-wrongful-death-lawsuit-filed-against-trump-administration-over-drug-boat-s"
+    },
+    {
+      "id": "bbc-2026-01-27-sir-idris-elba-fined-for-speeding-on-scooter-in-london",
+      "published_at": "2026-01-27T16:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5y5rpq5ed4o",
+      "headline": "Sir Idris Elba fined for speeding on scooter in London",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.024,
+      "severity": 0.406,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "bbc|general|2026-01-27|sir-idris-elba-fined-for-speeding-on-scooter-in-london"
+    },
+    {
+      "id": "globe-and-mail-2026-01-27-u-s-braces-for-more-freezing-temperatures-as-massive-winter-",
+      "published_at": "2026-01-27T17:11:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-us-winter-storm-weather-travel-power-outage/",
+      "headline": "U.S. braces for more freezing temperatures as massive winter storm leaves at least 35 dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "globe-and-mail|general|2026-01-27|u-s-braces-for-more-freezing-temperatures-as-massive-winter-storm-leaves-at-leas"
+    },
+    {
+      "id": "the-hindu-2026-01-27-man-arrested-for-issuing-bomb-threat-to-cm-s-residence-and-p",
+      "published_at": "2026-01-27T19:21:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/man-arrested-for-issuing-bomb-threat-to-cms-residence-and-police-stations/article70557007.ece",
+      "headline": "Man arrested for issuing bomb threat to CM's residence and police stations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "the-hindu|general|2026-01-27|man-arrested-for-issuing-bomb-threat-to-cm-s-residence-and-police-stations"
+    },
+    {
+      "id": "daily-mail-2026-01-27-soldiers-tears-for-the-final-israeli-hostage-to-come-home-id",
+      "published_at": "2026-01-27T19:24:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15502813/Soldiers-tears-final-Israeli-hostage-come-home-IDF-troops-weep-remains-comrade-identified-Gaza.html",
+      "headline": "Soldiers' tears for the final Israeli hostage to come home: IDF troops weep as the remains of their comrade are identified in Gaza",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.16,
+      "severity": 0.39,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "daily-mail|general|2026-01-27|soldiers-tears-for-the-final-israeli-hostage-to-come-home-idf-troops-weep-as-the"
+    },
+    {
+      "id": "stat-2026-01-27-south-carolina-measles-outbreak-surpasses-texas-2025-total",
+      "published_at": "2026-01-27T21:05:00Z",
+      "source": "STAT",
+      "url": "https://www.statnews.com/2026/01/27/south-carolina-measles-outbreak-surpasses-texas-2025-total/",
+      "headline": "South Carolina measles outbreak surpasses Texas' 2025 total",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.237,
+      "severity": 0.409,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:29:03Z",
+      "dedup_key": "stat|general|2026-01-27|south-carolina-measles-outbreak-surpasses-texas-2025-total"
+    }
+  ]
+}

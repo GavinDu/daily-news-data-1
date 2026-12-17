@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:30:44Z",
+    "collection_window_start": "2026-02-02T00:00:00Z",
+    "collection_window_end": "2026-02-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 441 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "haaretz-2026-02-02-hostage-coordinator-s-reprimand-of-hostage-families-proves-h",
+      "published_at": "2026-02-02T04:00:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-02-02/ty-article/.premium/hostage-coordinators-reprimand-of-hostage-families-shows-he-serves-only-netanyahu/0000019c-1c19-dd2c-a39d-de39c8c50000",
+      "headline": "Hostage Coordinator's Reprimand of Hostage Families Proves He Serves Only One Person – Netanyahu",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.19,
+      "severity": 0.397,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "haaretz|general|2026-02-02|hostage-coordinator-s-reprimand-of-hostage-families-proves-he-serves-only-one-pe"
+    },
+    {
+      "id": "indian-express-2026-02-02-he-killed-his-mother-over-rs-30-why-gauhati-high-court-refus",
+      "published_at": "2026-02-02T05:10:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/he-killed-his-mother-over-rs-30-why-gauhati-high-court-refused-to-reduce-alcoholic-sons-life-sentence-10508520/",
+      "headline": "He killed his mother over Rs 30: Why Gauhati High Court refused to reduce alcoholic son's life sentence",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.076,
+      "severity": 0.369,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "indian-express|general|2026-02-02|he-killed-his-mother-over-rs-30-why-gauhati-high-court-refused-to-reduce-alcohol"
+    },
+    {
+      "id": "bbc-2026-02-02-lord-mandelson-resigns-from-labour-to-save-party-further-emb",
+      "published_at": "2026-02-02T06:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/live/clynp40ekrdt",
+      "headline": "Lord Mandelson resigns from Labour to save party 'further embarrassment' over Epstein links",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.126,
+      "severity": 0.431,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "bbc|general|2026-02-02|lord-mandelson-resigns-from-labour-to-save-party-further-embarrassment-over-epst"
+    },
+    {
+      "id": "the-hindu-2026-02-02-supreme-court-grants-bail-to-three-accused-in-2024-pune-luxu",
+      "published_at": "2026-02-02T07:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/supreme-court-grants-bail-to-three-accused-in-2024-pune-luxury-car-crash-case/article70582033.ece",
+      "headline": "Supreme Court grants bail to three accused in 2024 Pune luxury car crash case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.623,
+      "severity": 0.506,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "the-hindu|general|2026-02-02|supreme-court-grants-bail-to-three-accused-in-2024-pune-luxury-car-crash-case"
+    },
+    {
+      "id": "nbc-news-2026-02-02-mother-of-today-co-anchor-savannah-guthrie-reported-missing-",
+      "published_at": "2026-02-02T08:19:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/mother-of-savannah-guthrie-today-reported-missing-arizona-rcna257008",
+      "headline": "Mother of 'TODAY' co-anchor Savannah Guthrie reported missing in Arizona",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.026,
+      "severity": 0.406,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "nbc-news|general|2026-02-02|mother-of-today-co-anchor-savannah-guthrie-reported-missing-in-arizona"
+    },
+    {
+      "id": "japan-times-2026-02-02-japan-s-duty-free-sales-fall-further-as-china-tensions-linge",
+      "published_at": "2026-02-02T09:28:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/business/2026/02/02/duty-free-sales-china-tensions/",
+      "headline": "Japan's duty-free sales fall further as China tensions linger",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.571,
+      "severity": 0.543,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "japan-times|general|2026-02-02|japan-s-duty-free-sales-fall-further-as-china-tensions-linger"
+    },
+    {
+      "id": "indian-express-2026-02-02-up-power-dept-staffer-dies-by-suicide-after-complaint-over-f",
+      "published_at": "2026-02-02T09:40:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/lucknow/up-power-dept-staffer-dies-by-suicide-over-fake-sc-certificate-10509139/",
+      "headline": "UP power dept staffer dies by suicide after complaint over fake SC certificate; family alleges blackmail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.425,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "indian-express|general|2026-02-02|up-power-dept-staffer-dies-by-suicide-after-complaint-over-fake-sc-certificate-f"
+    },
+    {
+      "id": "nbc-news-2026-02-02-china-criticizes-decision-to-award-a-grammy-to-the-dalai-lam",
+      "published_at": "2026-02-02T11:26:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/asia/china-criticizes-decision-award-grammy-dalai-lama-rcna257017",
+      "headline": "China criticizes decision to award a Grammy to the Dalai Lama",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.091,
+      "severity": 0.473,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "nbc-news|general|2026-02-02|china-criticizes-decision-to-award-a-grammy-to-the-dalai-lama"
+    },
+    {
+      "id": "bbc-2026-02-02-trump-threatens-to-sue-trevor-noah-over-epstein-joke-at-gram",
+      "published_at": "2026-02-02T12:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c98p02yg4jro",
+      "headline": "Trump threatens to sue Trevor Noah over Epstein joke at Grammys",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.342,
+      "severity": 0.635,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "bbc|general|2026-02-02|trump-threatens-to-sue-trevor-noah-over-epstein-joke-at-grammys"
+    },
+    {
+      "id": "bbc-2026-02-02-north-sea-ship-captain-guilty-of-us-tanker-crash-death",
+      "published_at": "2026-02-02T14:40:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9dv240w0w3o",
+      "headline": "North Sea ship captain guilty of US tanker crash death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.671,
+      "severity": 0.518,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "bbc|general|2026-02-02|north-sea-ship-captain-guilty-of-us-tanker-crash-death"
+    },
+    {
+      "id": "nikkei-2026-02-02-trump-administration-to-create-strategic-reserve-for-rare-ea",
+      "published_at": "2026-02-02T15:11:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/commodities/trump-administration-to-create-strategic-reserve-for-rare-earths",
+      "headline": "Trump administration to create strategic reserve for rare earths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.058,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "nikkei|general|2026-02-02|trump-administration-to-create-strategic-reserve-for-rare-earths"
+    },
+    {
+      "id": "the-hindu-2026-02-02-congress-launches-statewide-yatra-to-defend-mnrega-from-cent",
+      "published_at": "2026-02-02T15:16:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/congress-launches-statewide-yatra-to-defend-mnrega-from-centres-dilution/article70583914.ece",
+      "headline": "Congress launches statewide yatra to defend MNREGA from Centre's 'dilution'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "the-hindu|general|2026-02-02|congress-launches-statewide-yatra-to-defend-mnrega-from-centre-s-dilution"
+    },
+    {
+      "id": "bbc-2026-02-02-ukraine-war-elon-musk-praised-after-restricting-russian-star",
+      "published_at": "2026-02-02T15:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cly94qe3yr0o",
+      "headline": "Ukraine war: Elon Musk praised after restricting Russian Starlink use",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.208,
+      "severity": 0.452,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "bbc|general|2026-02-02|ukraine-war-elon-musk-praised-after-restricting-russian-starlink-use"
+    },
+    {
+      "id": "cnbc-2026-02-02-china-gloom-are-you-dead-app-and-crying-horse-plushie-are-a-",
+      "published_at": "2026-02-02T17:34:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/02/china-gloom-are-you-dead-crying-horse.html",
+      "headline": "China gloom: 'Are you dead?' app and 'crying horse' plushie are a hit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.242,
+      "severity": 0.41,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "cnbc|general|2026-02-02|china-gloom-are-you-dead-app-and-crying-horse-plushie-are-a-hit"
+    },
+    {
+      "id": "haaretz-2026-02-02-when-will-a-u-s-attack-on-iran-happen-amos-harel-on-israel-s",
+      "published_at": "2026-02-02T18:52:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/podcasts/2026-02-02/ty-article-podcast/when-will-a-u-s-attack-on-iran-happen-amos-harel-on-israels-war-jitters/0000019c-1eb4-d5b6-a1fd-9ebde5e50000",
+      "headline": "When Will a U.S. Attack on Iran Happen? Amos Harel on Israel's War Jitters",
+      "summary": "then there a difference between what was on the table about a month ago",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.318,
+      "severity": 0.429,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:30:44Z",
+      "dedup_key": "haaretz|general|2026-02-02|when-will-a-u-s-attack-on-iran-happen-amos-harel-on-israel-s-war-jitters"
+    }
+  ]
+}

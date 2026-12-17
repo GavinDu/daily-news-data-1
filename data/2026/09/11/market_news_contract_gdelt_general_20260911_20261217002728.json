@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:27:28Z",
+    "collection_window_start": "2026-09-11T00:00:00Z",
+    "collection_window_end": "2026-09-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nyt": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-nation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 228 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-09-11-abhijeet-dipke-cjp-the-student-behind-cockroach-protests-tha",
+      "published_at": "2026-09-11T00:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cly749x4k2vo",
+      "headline": "Abhijeet Dipke, CJP: The student behind 'cockroach' protests that forced an Indian minister to quit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.037,
+      "severity": 0.359,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "bbc|general|2026-09-11|abhijeet-dipke-cjp-the-student-behind-cockroach-protests-that-forced-an-indian-m"
+    },
+    {
+      "id": "the-hindu-2026-09-11-tribespeople-from-a-hamlet-in-keralam-s-malappuram-live-in-m",
+      "published_at": "2026-09-11T01:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/tribespeople-from-a-hamlet-in-keralams-malappuram-live-in-makeshift-sheds-seven-years-after-flood/article71450093.ece",
+      "headline": "Tribespeople from a hamlet in Keralam's Malappuram live in makeshift sheds seven years after flood",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.188,
+      "severity": 0.397,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "the-hindu|general|2026-09-11|tribespeople-from-a-hamlet-in-keralam-s-malappuram-live-in-makeshift-sheds-seven"
+    },
+    {
+      "id": "nyt-2026-09-11-elena-rybakina-stops-coco-gauff-s-u-s-open-surge-to-face-ary",
+      "published_at": "2026-09-11T03:09:00Z",
+      "source": "NYT",
+      "url": "https://www.nytimes.com/athletic/7582161/2026/09/10/us-open-coco-gauff-elena-rybakina-semifinal-result-analysis/",
+      "headline": "Elena Rybakina stops Coco Gauff's U.S. Open surge to face Aryna Sabalenka in the final",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.216,
+      "severity": 0.454,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "nyt|general|2026-09-11|elena-rybakina-stops-coco-gauff-s-u-s-open-surge-to-face-aryna-sabalenka-in-the"
+    },
+    {
+      "id": "abc-australia-2026-09-11-jd-vance-makes-plea-to-war-weary-republicans-in-keynote-addr",
+      "published_at": "2026-09-11T03:28:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-11/vance-makes-plea-to-war-weary-republicans-in-keynote-address/107141366",
+      "headline": "JD Vance makes plea to war-weary Republicans in keynote address at party convention",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.153,
+      "severity": 0.388,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "abc-australia|general|2026-09-11|jd-vance-makes-plea-to-war-weary-republicans-in-keynote-address-at-party-convent"
+    },
+    {
+      "id": "abc-australia-2026-09-11-bandidos-member-arrested-in-police-sting-over-melton-tobacco",
+      "published_at": "2026-09-11T03:44:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-11/victoria-melton-arson-attack-ballarat-omcg-bandidos/107143230",
+      "headline": "Bandidos member arrested in police sting over Melton tobacco store fire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.41,
+      "severity": 0.452,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "abc-australia|general|2026-09-11|bandidos-member-arrested-in-police-sting-over-melton-tobacco-store-fire"
+    },
+    {
+      "id": "globe-and-mail-2026-09-11-even-in-a-trade-war-a-conference-in-california-is-drawing-ca",
+      "published_at": "2026-09-11T05:30:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/globe-advisor/advisor-news/article-even-in-a-trade-war-a-conference-in-california-is-drawing-canadian/",
+      "headline": "Even in a trade war, a conference in California is drawing Canadian advisors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.006,
+      "severity": 0.351,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "globe-and-mail|general|2026-09-11|even-in-a-trade-war-a-conference-in-california-is-drawing-canadian-advisors"
+    },
+    {
+      "id": "nz-herald-2026-09-11-trailblazing-political-scientist-and-notable-wellingtonian-d",
+      "published_at": "2026-09-11T05:37:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/wellington/trailblazing-political-scientist-and-notable-wellingtonian-dame-margaret-clark-dies/VESKLVEVHNAEVAFJ72OMWUXTSE/",
+      "headline": "Trailblazing political scientist and notable Wellingtonian Dame Margaret Clark dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.284,
+      "severity": 0.421,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "nz-herald|general|2026-09-11|trailblazing-political-scientist-and-notable-wellingtonian-dame-margaret-clark-d"
+    },
+    {
+      "id": "the-nation-2026-09-11-how-the-nation-covered-9-11",
+      "published_at": "2026-09-11T09:30:00Z",
+      "source": "The Nation",
+      "url": "https://www.thenation.com/article/politics/how-the-nation-covered-9-11/",
+      "headline": "How The Nation Covered 9/11",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.238,
+      "severity": 0.609,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "the-nation|general|2026-09-11|how-the-nation-covered-9-11"
+    },
+    {
+      "id": "cnbc-2026-09-11-iea-cuts-oil-supply-forecast-as-iran-war-delays-middle-east-",
+      "published_at": "2026-09-11T10:56:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/11/iran-war-oil-diesel-iea-hormuz.html",
+      "headline": "IEA cuts oil supply forecast as Iran war delays Middle East recovery",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.033,
+      "severity": 0.358,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "cnbc|general|2026-09-11|iea-cuts-oil-supply-forecast-as-iran-war-delays-middle-east-recovery"
+    },
+    {
+      "id": "the-hindu-2026-09-11-belagavi-residents-to-get-birth-and-death-certificates-at-th",
+      "published_at": "2026-09-11T13:40:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/belagavi-residents-to-get-birth-and-death-certificates-at-their-doorsteps/article71456153.ece",
+      "headline": "Belagavi residents to get birth and death certificates at their doorsteps",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "the-hindu|general|2026-09-11|belagavi-residents-to-get-birth-and-death-certificates-at-their-doorsteps"
+    },
+    {
+      "id": "cbc-2026-09-11-in-photos-remembering-9-11-25-years-later",
+      "published_at": "2026-09-11T15:54:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/25th-anniversary-sept-11-attacks-photo-scroller-9.7338701",
+      "headline": "IN PHOTOS | Remembering 9/11 25 years later",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.046,
+      "severity": 0.561,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "cbc|general|2026-09-11|in-photos-remembering-9-11-25-years-later"
+    },
+    {
+      "id": "cnn-2026-09-11-saudi-oil-pipeline-shut-down-after-attack-triggers-fires",
+      "published_at": "2026-09-11T16:28:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/09/11/politics/saudi-arabian-oil-pipeline-hit-by-projectiles-triggering-fires",
+      "headline": "Saudi oil pipeline shut down after attack triggers fires",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.206,
+      "severity": 0.401,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "cnn|general|2026-09-11|saudi-oil-pipeline-shut-down-after-attack-triggers-fires"
+    },
+    {
+      "id": "cnn-2026-09-11-cia-declassifies-intel-warnings-to-white-house-prior-to-9-11",
+      "published_at": "2026-09-11T19:16:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/09/11/politics/cia-declassifies-intel-warnings-white-house-prior-9-11-attack",
+      "headline": "CIA declassifies intel warnings to White House prior to 9/11 attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "INTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.221,
+      "severity": 0.505,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "cnn|general|2026-09-11|cia-declassifies-intel-warnings-to-white-house-prior-to-9-11-attack"
+    },
+    {
+      "id": "the-conversation-2026-09-11-how-anti-bribery-laws-apply-to-trump-s-promise-of-5-000-paym",
+      "published_at": "2026-09-11T19:27:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/how-anti-bribery-laws-apply-to-trumps-promise-of-5-000-payments-if-republicans-keep-control-of-congress-291722",
+      "headline": "How anti-bribery laws apply to Trump's promise of $5,000 payments if Republicans keep control of Congress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "the-conversation|general|2026-09-11|how-anti-bribery-laws-apply-to-trump-s-promise-of-5-000-payments-if-republicans"
+    },
+    {
+      "id": "globe-and-mail-2026-09-11-sovereignty-referendum-becomes-the-latest-focus-of-quebec-el",
+      "published_at": "2026-09-11T21:21:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-quebec-election-sovereignty-referendum-parti-quebecois/",
+      "headline": "Sovereignty referendum becomes the latest focus of Quebec election campaign",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.039,
+      "severity": 0.36,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:27:28Z",
+      "dedup_key": "globe-and-mail|general|2026-09-11|sovereignty-referendum-becomes-the-latest-focus-of-quebec-election-campaign"
+    }
+  ]
+}

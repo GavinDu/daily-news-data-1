@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:44:44Z",
+    "collection_window_start": "2026-03-26T00:00:00Z",
+    "collection_window_end": "2026-03-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 309 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-03-26-is-trump-any-closer-to-an-iran-exit-strategy",
+      "published_at": "2026-03-26T00:44:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c15d980nyw1o",
+      "headline": "Is Trump any closer to an Iran exit strategy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.159,
+      "severity": 0.44,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "bbc|general|2026-03-26|is-trump-any-closer-to-an-iran-exit-strategy"
+    },
+    {
+      "id": "the-hindu-2026-03-26-pulitzer-winning-author-tracy-kidder-who-turned-unlikely-sub",
+      "published_at": "2026-03-26T01:00:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/books/books-authors/pulitzer-winning-author-tracy-kidder-who-turned-unlikely-subjects-into-bestsellers-dies-at-80/article70786493.ece",
+      "headline": "Pulitzer-winning author Tracy Kidder, who turned unlikely subjects into bestsellers, dies at 80",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.066,
+      "severity": 0.366,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "the-hindu|general|2026-03-26|pulitzer-winning-author-tracy-kidder-who-turned-unlikely-subjects-into-bestselle"
+    },
+    {
+      "id": "bbc-2026-03-26-chris-mason-how-will-the-uk-respond-to-us-court-verdict-on-s",
+      "published_at": "2026-03-26T03:40:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c0q90kekw08o",
+      "headline": "Chris Mason: How will the UK respond to US court verdict on social media?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.126,
+      "severity": 0.431,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "bbc|general|2026-03-26|chris-mason-how-will-the-uk-respond-to-us-court-verdict-on-social-media"
+    },
+    {
+      "id": "the-independent-2026-03-26-two-men-arrested-over-golders-green-ambulance-attack-release",
+      "published_at": "2026-03-26T08:17:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/golders-green-ambulance-arson-attack-arrest-bail-b2945928.html",
+      "headline": "Two men arrested over Golders Green ambulance attack released on bail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.232,
+      "severity": 0.458,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "the-independent|general|2026-03-26|two-men-arrested-over-golders-green-ambulance-attack-released-on-bail"
+    },
+    {
+      "id": "the-independent-2026-03-26-iran-us-war-latest-two-killed-in-abu-dhabi-missile-attack-as",
+      "published_at": "2026-03-26T09:28:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-talks-israel-oil-strait-of-hormuz-b2945904.html",
+      "headline": "Iran-US war latest: Two killed in Abu Dhabi missile attack as Trump says Tehran 'afraid' to admit to peace talks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "the-independent|general|2026-03-26|iran-us-war-latest-two-killed-in-abu-dhabi-missile-attack-as-trump-says-tehran-a"
+    },
+    {
+      "id": "haaretz-2026-03-26-one-killed-25-wounded-in-daylong-hezbollah-iranian-missile-s",
+      "published_at": "2026-03-26T12:31:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-03-26/ty-article/.premium/wave-of-iranian-hezbollah-missile-attacks-target-israel-at-least-10-wounded/0000019d-2944-d8a3-abff-39646e870000",
+      "headline": "One Killed, 25 Wounded in Daylong Hezbollah, Iranian Missile Strikes on Israel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.333,
+      "severity": 0.433,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "haaretz|general|2026-03-26|one-killed-25-wounded-in-daylong-hezbollah-iranian-missile-strikes-on-israel"
+    },
+    {
+      "id": "haaretz-2026-03-26-two-killed-in-uae-after-iranian-attack-tehran-accused-of-cha",
+      "published_at": "2026-03-26T13:29:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/2026-03-26/ty-article/.premium/two-killed-in-uae-after-iranian-attack-tehran-accused-of-hormuz-transit-fees/0000019d-2a33-d77a-a7ff-fff324020000",
+      "headline": "Two Killed in UAE After Iranian Attack; Tehran Accused of Charging Strait Hormuz Transit Fees",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.377,
+      "severity": 0.444,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "haaretz|general|2026-03-26|two-killed-in-uae-after-iranian-attack-tehran-accused-of-charging-strait-hormuz"
+    },
+    {
+      "id": "cbc-2026-03-26-2-people-experiencing-homelessness-died-in-past-24-hours-say",
+      "published_at": "2026-03-26T14:03:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/montreal-homelessness-deaths-mayor-soraya-martinez-ferrada-9.7142811",
+      "headline": "2 people experiencing homelessness died in past 24 hours, says Montreal mayor",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.241,
+      "severity": 0.41,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "cbc|general|2026-03-26|2-people-experiencing-homelessness-died-in-past-24-hours-says-montreal-mayor"
+    },
+    {
+      "id": "bbc-2026-03-26-pilots-warned-of-water-in-fuel-danger-after-fatal-plane-cras",
+      "published_at": "2026-03-26T14:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cdj7dgnd8mpo",
+      "headline": "Pilots warned of water-in-fuel danger after fatal plane crash in Fife",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "bbc|general|2026-03-26|pilots-warned-of-water-in-fuel-danger-after-fatal-plane-crash-in-fife"
+    },
+    {
+      "id": "bbc-2026-03-26-paul-mccartney-announces-nostalgic-new-album-the-boys-of-dun",
+      "published_at": "2026-03-26T15:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c0krvre01m0o",
+      "headline": "Paul McCartney announces nostalgic new album, The Boys of Dungeon Lane",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.139,
+      "severity": 0.435,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "bbc|general|2026-03-26|paul-mccartney-announces-nostalgic-new-album-the-boys-of-dungeon-lane"
+    },
+    {
+      "id": "bbc-2026-03-26-calmac-apology-after-seven-of-its-main-ferries-out-of-action",
+      "published_at": "2026-03-26T15:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx2355xdpzyo",
+      "headline": "CalMac apology after seven of its main ferries out of action",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.165,
+      "severity": 0.441,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "bbc|general|2026-03-26|calmac-apology-after-seven-of-its-main-ferries-out-of-action"
+    },
+    {
+      "id": "bbc-2026-03-26-kelcie-reed-charged-over-fatal-bristol-xl-bully-attack",
+      "published_at": "2026-03-26T16:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c3w381869p5o",
+      "headline": "Kelcie Reed charged over fatal Bristol XL bully attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.244,
+      "severity": 0.411,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "bbc|general|2026-03-26|kelcie-reed-charged-over-fatal-bristol-xl-bully-attack"
+    },
+    {
+      "id": "daily-mail-2026-03-26-warning-after-mom-46-becomes-second-californian-killed-by-ra",
+      "published_at": "2026-03-26T18:20:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15681163/california-woman-rattlesnake-bite-death-thousand-oaks-hiking.html",
+      "headline": "Warning after mom, 46, becomes second Californian killed by rattlesnake this month as attacks surge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "daily-mail|general|2026-03-26|warning-after-mom-46-becomes-second-californian-killed-by-rattlesnake-this-month"
+    },
+    {
+      "id": "daily-mail-2026-03-26-donald-trump-launches-another-attack-on-australia-not-great",
+      "published_at": "2026-03-26T19:27:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15682653/Donald-Trump-launches-attack-Australia-Not-great.html",
+      "headline": "Donald Trump launches another attack on Australia: 'Not great'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.013,
+      "severity": 0.353,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "daily-mail|general|2026-03-26|donald-trump-launches-another-attack-on-australia-not-great"
+    },
+    {
+      "id": "cbc-2026-03-26-bodies-of-pilots-who-died-in-collision-at-laguardia-airport-",
+      "published_at": "2026-03-26T21:13:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/pilots-dead-laguardia-airport-new-york-crash-air-canada-9.7143707",
+      "headline": "Bodies of pilots who died in collision at LaGuardia Airport being repatriated to Canada",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.276,
+      "severity": 0.419,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:44:44Z",
+      "dedup_key": "cbc|general|2026-03-26|bodies-of-pilots-who-died-in-collision-at-laguardia-airport-being-repatriated-to"
+    }
+  ]
+}

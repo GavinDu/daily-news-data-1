@@ -1,0 +1,312 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:29:27Z",
+    "collection_window_start": "2026-01-28T00:00:00Z",
+    "collection_window_end": "2026-01-28T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-verge": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "ars-technica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 449 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-01-28-ajit-pawar-deputy-chief-minister-of-maharashtra-state-dies-i",
+      "published_at": "2026-01-28T05:29:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c98prmd0jl0o",
+      "headline": "Ajit Pawar: Deputy chief minister of Maharashtra state dies in plane crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.188,
+      "severity": 0.397,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "bbc|general|2026-01-28|ajit-pawar-deputy-chief-minister-of-maharashtra-state-dies-in-plane-crash"
+    },
+    {
+      "id": "indian-express-2026-01-28-south-korea-s-former-first-lady-sentenced-to-20-months-in-pr",
+      "published_at": "2026-01-28T07:22:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/south-korea-former-first-lady-sentenced-to-prison-for-corruption-10498861/",
+      "headline": "South Korea's former first lady sentenced to 20 months in prison for corruption | World News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "indian-express|general|2026-01-28|south-korea-s-former-first-lady-sentenced-to-20-months-in-prison-for-corruption"
+    },
+    {
+      "id": "bloomberg-2026-01-28-starmer-attack-on-reform-s-pick-shows-his-future-on-the-line",
+      "published_at": "2026-01-28T08:03:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-01-28/starmer-attack-on-reform-candidate-shows-his-future-on-ballot",
+      "headline": "Starmer Attack on Reform's Pick Shows His Future on the Line",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "bloomberg|general|2026-01-28|starmer-attack-on-reform-s-pick-shows-his-future-on-the-line"
+    },
+    {
+      "id": "haaretz-2026-01-28-ex-biden-officials-slam-netanyahu-s-insinuation-that-idf-tro",
+      "published_at": "2026-01-28T09:30:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/us-news/2026-01-28/ty-article/.premium/ex-biden-officials-slam-netanyahus-insinuation-that-idf-troops-killed-due-to-u-s-embargo/0000019c-0386-dee6-a1ff-2fdf0e070000",
+      "headline": "Ex-Biden Officials Slam Netanyahu's Insinuation That IDF Troops Were Killed Due to U.S. Arms Embargo",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.244,
+      "severity": 0.411,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "haaretz|general|2026-01-28|ex-biden-officials-slam-netanyahu-s-insinuation-that-idf-troops-were-killed-due"
+    },
+    {
+      "id": "daily-mail-2026-01-28-gb-news-host-launches-blistering-attack-on-multi-millionaire",
+      "published_at": "2026-01-28T09:43:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tv/article-15504739/gb-news-attack-brooklyn-beckham.html",
+      "headline": "GB News host launches blistering attack on 'multi-millionaire spoilt brat' Brooklyn Beckham - branding him an 'ungrateful little toad' for complaining about 'first-world problems'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "daily-mail|general|2026-01-28|gb-news-host-launches-blistering-attack-on-multi-millionaire-spoilt-brat-brookly"
+    },
+    {
+      "id": "the-hindu-2026-01-28-ajit-pawar-1959-2026-the-hindu",
+      "published_at": "2026-01-28T10:49:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/ajit-pawar-1959-2026/article70560321.ece",
+      "headline": "Ajit Pawar (1959-2026) - The Hindu",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.146,
+      "severity": 0.436,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "the-hindu|general|2026-01-28|ajit-pawar-1959-2026-the-hindu"
+    },
+    {
+      "id": "bbc-2026-01-28-lorry-driver-dies-in-new-forest-river-crash-after-storm-chan",
+      "published_at": "2026-01-28T12:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5y294pdqexo",
+      "headline": "Lorry driver dies in New Forest river crash after Storm Chandra",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "bbc|general|2026-01-28|lorry-driver-dies-in-new-forest-river-crash-after-storm-chandra"
+    },
+    {
+      "id": "indian-express-2026-01-28-next-attack-will-be-far-worse-trump-threatens-iran-with-mili",
+      "published_at": "2026-01-28T13:45:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/trump-threatens-iran-military-action-demands-for-nuclear-deal-10499872/",
+      "headline": "'Next attack will be far worse': Trump threatens Iran with military action, demands for nuclear deal | World News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.187,
+      "severity": 0.397,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "indian-express|general|2026-01-28|next-attack-will-be-far-worse-trump-threatens-iran-with-military-action-demands"
+    },
+    {
+      "id": "the-verge-2026-01-28-ted-lasso-season-4-hits-apple-tv-in-the-summer",
+      "published_at": "2026-01-28T13:55:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/streaming/869239/ted-lasso-season-4-apple-tv-date",
+      "headline": "Ted Lasso season 4 hits Apple TV in the summer",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.156,
+      "severity": 0.539,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "the-verge|general|2026-01-28|ted-lasso-season-4-hits-apple-tv-in-the-summer"
+    },
+    {
+      "id": "the-conversation-2026-01-28-scabies-outbreak-in-uk-and-europe-what-you-need-to-know",
+      "published_at": "2026-01-28T13:59:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/scabies-outbreak-in-uk-and-europe-what-you-need-to-know-273951",
+      "headline": "Scabies outbreak in UK and Europe – what you need to know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.215,
+      "severity": 0.504,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "the-conversation|general|2026-01-28|scabies-outbreak-in-uk-and-europe-what-you-need-to-know"
+    },
+    {
+      "id": "cbc-2026-01-28-2-dead-in-northeast-calgary-after-reports-of-disturbance",
+      "published_at": "2026-01-28T14:31:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/2-dead-in-northeast-calgary-after-reports-of-disturbance-9.7064429",
+      "headline": "2 dead in northeast Calgary after reports of disturbance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.476,
+      "severity": 0.469,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "cbc|general|2026-01-28|2-dead-in-northeast-calgary-after-reports-of-disturbance"
+    },
+    {
+      "id": "cnbc-2026-01-28-oil-prices-rise-after-trump-says-a-massive-armada-is-heading",
+      "published_at": "2026-01-28T15:34:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/28/oil-prices-today-trump-iran.html",
+      "headline": "Oil prices rise after Trump says a 'massive Armada is heading to Iran'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.015,
+      "severity": 0.504,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "cnbc|general|2026-01-28|oil-prices-rise-after-trump-says-a-massive-armada-is-heading-to-iran"
+    },
+    {
+      "id": "bbc-2026-01-28-man-who-blamed-dog-for-knaresborough-van-crash-given-driving",
+      "published_at": "2026-01-28T16:17:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2y17lpx70o",
+      "headline": "Man who blamed dog for Knaresborough van crash given driving ban",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.826,
+      "severity": 0.556,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "bbc|general|2026-01-28|man-who-blamed-dog-for-knaresborough-van-crash-given-driving-ban"
+    },
+    {
+      "id": "ars-technica-2026-01-28-south-carolina-tops-texas-measles-outbreak-record-with-no-en",
+      "published_at": "2026-01-28T17:02:00Z",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/01/sc-measles-23-schools-hit-over-550-quarantined-as-outbreak-hits-record/",
+      "headline": "South Carolina tops Texas measles outbreak record—with no end in sight",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.4,
+      "severity": 0.45,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "ars-technica|general|2026-01-28|south-carolina-tops-texas-measles-outbreak-record-with-no-end-in-sight"
+    },
+    {
+      "id": "sydney-morning-herald-2026-01-28-this-england-kenneth-branagh-shines-as-boris-johnson-in-tv-s",
+      "published_at": "2026-01-28T18:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/culture/tv-and-radio/this-england-kenneth-bragh-boris-johnson-politicians-20260125-p5nwu5.html",
+      "headline": "This England: Kenneth Branagh shines as Boris Johnson in TV series covering pandemic",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:29:27Z",
+      "dedup_key": "sydney-morning-herald|general|2026-01-28|this-england-kenneth-branagh-shines-as-boris-johnson-in-tv-series-covering-pande"
+    }
+  ]
+}

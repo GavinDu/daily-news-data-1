@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:17:14Z",
+    "collection_window_start": "2025-12-12T00:00:00Z",
+    "collection_window_end": "2025-12-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "global-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 269 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnn-2025-12-12-videos-show-6-israeli-hostages-celebrating-hanukkah-in-gaza-",
+      "published_at": "2025-12-12T00:05:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2025/12/11/middleeast/hanukkah-israeli-hostages-gaza-tunnel-latam-intl",
+      "headline": "Videos show 6 Israeli hostages celebrating Hanukkah in Gaza tunnel months before they were killed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.059,
+      "severity": 0.365,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "cnn|general|2025-12-12|videos-show-6-israeli-hostages-celebrating-hanukkah-in-gaza-tunnel-months-before"
+    },
+    {
+      "id": "bbc-2025-12-12-eurovision-2024-winner-nemo-to-return-trophy-in-protest-of-i",
+      "published_at": "2025-12-12T05:31:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c0q5504vv0ko",
+      "headline": "Eurovision 2024 winner Nemo to return trophy in protest of Israel",
+      "summary": "inclusion and dignity#3434|71||an appreciated gesture of solidarity",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.048,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "bbc|general|2025-12-12|eurovision-2024-winner-nemo-to-return-trophy-in-protest-of-israel"
+    },
+    {
+      "id": "bbc-2025-12-12-australia-croc-wrangler-matt-wright-jailed-for-evidence-tamp",
+      "published_at": "2025-12-12T07:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5yjjmxvj8no",
+      "headline": "Australia: Croc wrangler Matt Wright  jailed for evidence tampering in fatal crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.706,
+      "severity": 0.526,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "bbc|general|2025-12-12|australia-croc-wrangler-matt-wright-jailed-for-evidence-tampering-in-fatal-crash"
+    },
+    {
+      "id": "the-hindu-2025-12-12-zubeen-garg-death-case-sit-submits-charge-sheet-in-at-cjm-co",
+      "published_at": "2025-12-12T07:29:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/assam/zubeen-garg-death-case-sit-submits-charge-sheet-in-at-cjm-court-in-guwahati/article70387790.ece",
+      "headline": "Zubeen Garg death case: SIT submits charge sheet in at CJM court in Guwahati",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.204,
+      "severity": 0.401,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "the-hindu|general|2025-12-12|zubeen-garg-death-case-sit-submits-charge-sheet-in-at-cjm-court-in-guwahati"
+    },
+    {
+      "id": "bbc-2025-12-12-geminid-meteor-shower-set-to-light-up-sky-during-weekend-pea",
+      "published_at": "2025-12-12T07:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwyvkkxxj42o",
+      "headline": "Geminid meteor shower set to light up sky during weekend peak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.057,
+      "severity": 0.414,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "bbc|general|2025-12-12|geminid-meteor-shower-set-to-light-up-sky-during-weekend-peak"
+    },
+    {
+      "id": "nbc-news-2025-12-12-gas-explosion-in-san-francisco-bay-area-damages-homes-6-take",
+      "published_at": "2025-12-12T08:40:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/gas-explosion-san-francisco-bay-area-damages-homes-6-taken-hospitals-rcna248802",
+      "headline": "Gas explosion in San Francisco Bay Area damages homes, 6 taken to hospitals",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.176,
+      "severity": 0.394,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "nbc-news|general|2025-12-12|gas-explosion-in-san-francisco-bay-area-damages-homes-6-taken-to-hospitals"
+    },
+    {
+      "id": "cbc-2025-12-12-wawa-ont-woman-says-it-s-the-little-things-that-truly-count-",
+      "published_at": "2025-12-12T11:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/sudbury/wawa-shooting-gunman-amputation-gunman-recovery-9.7010965",
+      "headline": "Wawa, Ont., woman says it's the little things that truly count a year after workplace shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.033,
+      "severity": 0.358,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "cbc|general|2025-12-12|wawa-ont-woman-says-it-s-the-little-things-that-truly-count-a-year-after-workpla"
+    },
+    {
+      "id": "cnbc-2025-12-12-flooding-evacuations-in-pacific-northwest",
+      "published_at": "2025-12-12T12:51:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/12/flooding-evacuations-in-pacific-northwest.html",
+      "headline": "Flooding, evacuations in Pacific Northwest",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.345,
+      "severity": 0.486,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "cnbc|general|2025-12-12|flooding-evacuations-in-pacific-northwest"
+    },
+    {
+      "id": "fortune-2025-12-12-doge-isn-t-dead-it-s-been-absorbed-into-the-bloodstream-of-t",
+      "published_at": "2025-12-12T13:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2025/12/12/doge-is-still-alive-federal-employees-irs-nih-elon-musk/",
+      "headline": "DOGE isn't dead—it's been absorbed into the bloodstream of the government, federal employees say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "fortune|general|2025-12-12|doge-isn-t-dead-it-s-been-absorbed-into-the-bloodstream-of-the-government-federa"
+    },
+    {
+      "id": "global-news-2025-12-12-ontario-man-dead-after-police-involved-shooting-following-re",
+      "published_at": "2025-12-12T13:38:00Z",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/11575051/mississauga-siu-investigation/",
+      "headline": "Ontario man dead after police-involved shooting following report of stabbing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.202,
+      "severity": 0.4,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "global-news|general|2025-12-12|ontario-man-dead-after-police-involved-shooting-following-report-of-stabbing"
+    },
+    {
+      "id": "straits-times-2025-12-12-st-engineering-s-us-unit-in-ups-plane-crash-lawsuit",
+      "published_at": "2025-12-12T15:20:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/business/st-engineerings-us-unit-among-defendants-in-ups-plane-crash-lawsuit",
+      "headline": "ST Engineering's US unit in UPS plane crash lawsuit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.52,
+      "severity": 0.48,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "straits-times|general|2025-12-12|st-engineering-s-us-unit-in-ups-plane-crash-lawsuit"
+    },
+    {
+      "id": "straits-times-2025-12-12-vessel-on-fire-after-russian-attack-on-ukraine-s-odesa-regio",
+      "published_at": "2025-12-12T15:43:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/vessel-on-fire-after-russian-attack-on-ukraines-odesa-region-sources-say",
+      "headline": "Vessel on fire after Russian attack on Ukraine's Odesa region, sources say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.294,
+      "severity": 0.423,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "straits-times|general|2025-12-12|vessel-on-fire-after-russian-attack-on-ukraine-s-odesa-region-sources-say"
+    },
+    {
+      "id": "bbc-2025-12-12-nobel-laureate-narges-mohammadi-arrested-in-iran-supporters-",
+      "published_at": "2025-12-12T17:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cly559exm87o",
+      "headline": "Nobel laureate Narges Mohammadi arrested in Iran, supporters say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.302,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "bbc|general|2025-12-12|nobel-laureate-narges-mohammadi-arrested-in-iran-supporters-say"
+    },
+    {
+      "id": "bbc-2025-12-12-no-plans-to-force-drivers-to-report-collisions-with-cats-gov",
+      "published_at": "2025-12-12T19:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8988qz9p99o",
+      "headline": "No plans to force drivers to report collisions with cats, government says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.192,
+      "severity": 0.448,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "bbc|general|2025-12-12|no-plans-to-force-drivers-to-report-collisions-with-cats-government-says"
+    },
+    {
+      "id": "cbc-2025-12-12-cocaine-lawyer-linked-to-fugitive-ryan-wedding-could-be-kill",
+      "published_at": "2025-12-12T21:17:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/paradkar-bail-hearing-day-3-9.7014004",
+      "headline": "'Cocaine lawyer' linked to fugitive Ryan Wedding could be killed if granted bail, court told",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.312,
+      "severity": 0.428,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:17:14Z",
+      "dedup_key": "cbc|general|2025-12-12|cocaine-lawyer-linked-to-fugitive-ryan-wedding-could-be-killed-if-granted-bail-c"
+    }
+  ]
+}

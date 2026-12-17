@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:06:39Z",
+    "collection_window_start": "2026-06-22T00:00:00Z",
+    "collection_window_end": "2026-06-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-verge": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "reason": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 339 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nbc-news-2026-06-22-explosion-at-qatar-natural-gas-export-terminal-injures-54-le",
+      "published_at": "2026-06-22T03:05:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/quatar/explosion-qatar-gas-export-terminal-rcna351103",
+      "headline": "Explosion at Qatar natural gas export terminal injures 54, leaves 18 missing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.157,
+      "severity": 0.389,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "nbc-news|general|2026-06-22|explosion-at-qatar-natural-gas-export-terminal-injures-54-leaves-18-missing"
+    },
+    {
+      "id": "the-hindu-2026-06-22-meta-lobbies-congress-for-protection-from-child-harm-lawsuit",
+      "published_at": "2026-06-22T04:57:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/meta-lobbies-congress-for-protection-from-child-harm-lawsuits/article71131615.ece",
+      "headline": "Meta lobbies Congress for protection from child-harm lawsuits",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "META"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.059,
+      "severity": 0.515,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "the-hindu|general|2026-06-22|meta-lobbies-congress-for-protection-from-child-harm-lawsuits"
+    },
+    {
+      "id": "indian-express-2026-06-22-three-students-killed-five-hurt-in-philippines-high-school-s",
+      "published_at": "2026-06-22T05:27:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/philippines-school-shooting-tacloban-students-killed-injured-10751268/",
+      "headline": "Three students killed, five hurt in Philippines high school shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.039,
+      "severity": 0.41,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "indian-express|general|2026-06-22|three-students-killed-five-hurt-in-philippines-high-school-shooting"
+    },
+    {
+      "id": "abc-australia-2026-06-22-how-are-egg-farmers-preparing-for-a-potential-bird-flu-outbr",
+      "published_at": "2026-06-22T05:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/how-are-egg-farmers-preparing-for-a-bird-flu-outbreak/106828344",
+      "headline": "How are egg farmers preparing for a potential bird flu outbreak?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "abc-australia|general|2026-06-22|how-are-egg-farmers-preparing-for-a-potential-bird-flu-outbreak"
+    },
+    {
+      "id": "cnbc-2026-06-22-keir-starmer-expected-to-outline-plan-to-resign-as-uk-prime-",
+      "published_at": "2026-06-22T05:54:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/22/keir-starmer-resign-uk-prime-minister-trump-andy-burnham.html",
+      "headline": "Keir Starmer expected to outline plan to resign as UK prime minister",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.035,
+      "severity": 0.509,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "cnbc|general|2026-06-22|keir-starmer-expected-to-outline-plan-to-resign-as-uk-prime-minister"
+    },
+    {
+      "id": "the-hindu-2026-06-22-four-killed-seven-injured-as-truck-collides-with-van-in-madh",
+      "published_at": "2026-06-22T06:58:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/truck-collides-with-van-in-madhya-pradeshs-chhindwara/article71132133.ece",
+      "headline": "Four killed, seven injured as truck collides with van in Madhya Pradesh's Chhindwara",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.398,
+      "severity": 0.45,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "the-hindu|general|2026-06-22|four-killed-seven-injured-as-truck-collides-with-van-in-madhya-pradesh-s-chhindw"
+    },
+    {
+      "id": "cbc-2026-06-22-no-plan-no-services-no-support-how-an-innu-teen-died-after-a",
+      "published_at": "2026-06-22T08:30:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/thunderheart-tshakapesh-innu-inquiry-9.7242064",
+      "headline": "'No plan, no services, no support': How an Innu teen died after aging out of system",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.07,
+      "severity": 0.367,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "cbc|general|2026-06-22|no-plan-no-services-no-support-how-an-innu-teen-died-after-aging-out-of-system"
+    },
+    {
+      "id": "abc-australia-2026-06-22-afl-legend-tony-modra-s-family-extremely-grateful-for-suppor",
+      "published_at": "2026-06-22T09:24:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-22/tony-modra-family-release-statement-thanking-community/106829240",
+      "headline": "AFL legend Tony Modra's family 'extremely grateful' for support after crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "abc-australia|general|2026-06-22|afl-legend-tony-modra-s-family-extremely-grateful-for-support-after-crash"
+    },
+    {
+      "id": "indian-express-2026-06-22-man-denied-insurance-sum-after-son-s-brain-cancer-death-wins",
+      "published_at": "2026-06-22T09:30:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/man-denied-insurance-son-brain-cancer-death-rs-60-lakh-payout-10751597/",
+      "headline": "Man denied insurance sum after son's brain cancer death wins Rs 60 lakh payout | Legal News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.356,
+      "severity": 0.439,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "indian-express|general|2026-06-22|man-denied-insurance-sum-after-son-s-brain-cancer-death-wins-rs-60-lakh-payout-l"
+    },
+    {
+      "id": "the-verge-2026-06-22-samsung-is-no-longer-south-korea-s-most-valuable-company",
+      "published_at": "2026-06-22T09:57:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/953384/samsung-is-no-longer-south-koreas-most-valuable-company",
+      "headline": "Samsung is no longer South Korea's most valuable company.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.116,
+      "severity": 0.429,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "the-verge|general|2026-06-22|samsung-is-no-longer-south-korea-s-most-valuable-company"
+    },
+    {
+      "id": "globe-and-mail-2026-06-22-some-evacuations-lifted-as-lytton-b-c-wildfire-tackled",
+      "published_at": "2026-06-22T11:23:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-lytton-wildfire-bc-evacuations-lifted-under-control/",
+      "headline": "Some evacuations lifted as Lytton, B.C. wildfire tackled",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.129,
+      "severity": 0.382,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "globe-and-mail|general|2026-06-22|some-evacuations-lifted-as-lytton-b-c-wildfire-tackled"
+    },
+    {
+      "id": "reason-2026-06-22-vance-claims-progress-in-u-s-and-iran-talks-to-end-war",
+      "published_at": "2026-06-22T13:30:00Z",
+      "source": "Reason",
+      "url": "https://reason.com/2026/06/22/nuclear-inspectors/",
+      "headline": "Vance claims progress in U.S. and Iran talks to end war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.053,
+      "severity": 0.413,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "reason|general|2026-06-22|vance-claims-progress-in-u-s-and-iran-talks-to-end-war"
+    },
+    {
+      "id": "al-jazeera-2026-06-22-canadian-police-officer-suspect-among-3-dead-in-montreal-sho",
+      "published_at": "2026-06-22T19:20:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/6/22/canadian-police-officer-suspect-among-3-dead-in-montreal-shooting",
+      "headline": "Canadian police officer, suspect among 3 dead in Montreal shooting | Police News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "al-jazeera|general|2026-06-22|canadian-police-officer-suspect-among-3-dead-in-montreal-shooting-police-news"
+    },
+    {
+      "id": "the-independent-2026-06-22-us-military-strike-on-alleged-drug-boat-in-caribbean-leaves-",
+      "published_at": "2026-06-22T19:32:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-military-strike-eastern-pacific-b3000757.html",
+      "headline": "US military strike on alleged drug boat in Caribbean leaves 2 dead and 6 survivors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.38,
+      "severity": 0.495,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "the-independent|general|2026-06-22|us-military-strike-on-alleged-drug-boat-in-caribbean-leaves-2-dead-and-6-survivo"
+    },
+    {
+      "id": "cnbc-2026-06-22-tesla-faces-federal-probe-after-model-3-crash-that-killed-76",
+      "published_at": "2026-06-22T21:20:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/22/tesla-nhtsa-model-3-crash-autopilot-katy-texas.html",
+      "headline": "Tesla faces federal probe after Model 3 crash that killed 76-year-old",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.669,
+      "severity": 0.617,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:06:39Z",
+      "dedup_key": "cnbc|general|2026-06-22|tesla-faces-federal-probe-after-model-3-crash-that-killed-76-year-old"
+    }
+  ]
+}

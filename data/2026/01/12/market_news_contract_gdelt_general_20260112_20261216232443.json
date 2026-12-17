@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:24:43Z",
+    "collection_window_start": "2026-01-12T00:00:00Z",
+    "collection_window_end": "2026-01-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 384 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-01-12-us-national-portrait-gallery-removes-january-6-and-impeachme",
+      "published_at": "2026-01-12T00:31:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/us-national-portrait-gallery-removes-january-6-and-impeachment-text-from-trump-display-10468229/",
+      "headline": "US National Portrait Gallery removes January 6 and impeachment text from Trump display",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.164,
+      "severity": 0.441,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "indian-express|general|2026-01-12|us-national-portrait-gallery-removes-january-6-and-impeachment-text-from-trump-d"
+    },
+    {
+      "id": "bbc-2026-01-12-us-fed-chair-jerome-powell-under-criminal-investigation",
+      "published_at": "2026-01-12T01:21:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c801k7rkkd7o",
+      "headline": "US Fed Chair Jerome Powell under criminal investigation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.082,
+      "severity": 0.621,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "bbc|general|2026-01-12|us-fed-chair-jerome-powell-under-criminal-investigation"
+    },
+    {
+      "id": "globe-and-mail-2026-01-12-powell-says-u-s-department-of-justice-served-fed-with-subpoe",
+      "published_at": "2026-01-12T01:32:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-fed-powell-trump-administration-threatened-criminal-indictment/",
+      "headline": "Powell says U.S. Department of Justice served Fed with subpoenas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.201,
+      "severity": 0.7,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "globe-and-mail|general|2026-01-12|powell-says-u-s-department-of-justice-served-fed-with-subpoenas"
+    },
+    {
+      "id": "japan-times-2026-01-12-deaths-from-iran-protests-reach-more-than-500-rights-group-s",
+      "published_at": "2026-01-12T01:36:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/01/12/world/politics/500-deaths-iran-protests/",
+      "headline": "Deaths from Iran protests reach more than 500, rights group says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "japan-times|general|2026-01-12|deaths-from-iran-protests-reach-more-than-500-rights-group-says"
+    },
+    {
+      "id": "abc-australia-2026-01-12-hundreds-killed-in-iranian-protests",
+      "published_at": "2026-01-12T03:03:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/hundreds-killed-in-iranian-protests-/106220524",
+      "headline": "Hundreds killed in Iranian protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "abc-australia|general|2026-01-12|hundreds-killed-in-iranian-protests"
+    },
+    {
+      "id": "cbc-2026-01-12-surrey-home-targeted-again-in-extortion-linked-shooting-poli",
+      "published_at": "2026-01-12T03:13:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/surrey-home-second-shooting-extortion-9.7041681",
+      "headline": "Surrey home targeted again in extortion-linked shooting, police say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.316,
+      "severity": 0.429,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "cbc|general|2026-01-12|surrey-home-targeted-again-in-extortion-linked-shooting-police-say"
+    },
+    {
+      "id": "the-hindu-2026-01-12-severed-human-heads-found-hanging-on-a-beach-in-southwestern",
+      "published_at": "2026-01-12T05:05:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/severed-human-heads-found-hanging-on-a-beach-in-southwestern-ecuador/article70500156.ece",
+      "headline": "Severed human heads found hanging on a beach in southwestern Ecuador",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.429,
+      "severity": 0.557,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "the-hindu|general|2026-01-12|severed-human-heads-found-hanging-on-a-beach-in-southwestern-ecuador"
+    },
+    {
+      "id": "abc-australia-2026-01-12-rose-byrne-wins-at-golden-globes",
+      "published_at": "2026-01-12T05:15:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-12/naus_goldenglobesnc_1201/106221452",
+      "headline": "Rose Byrne wins at Golden Globes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.75,
+      "severity": 0.587,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "abc-australia|general|2026-01-12|rose-byrne-wins-at-golden-globes"
+    },
+    {
+      "id": "nz-herald-2026-01-12-poripori-water-hole-tragedy-is-second-death-at-site-in-as-ma",
+      "published_at": "2026-01-12T05:28:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/poripori-water-hole-tragedy-is-second-death-at-site-in-as-many-summers/IR35YC6IJZG7VJVKW4BQR56XFE/",
+      "headline": "Poripori water hole tragedy is second death at site in as many summers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.144,
+      "severity": 0.386,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "nz-herald|general|2026-01-12|poripori-water-hole-tragedy-is-second-death-at-site-in-as-many-summers"
+    },
+    {
+      "id": "the-hindu-2026-01-12-trump-inclined-to-keep-exxonmobil-out-of-venezuela-after-ceo",
+      "published_at": "2026-01-12T05:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/trump-inclined-to-keep-exxonmobil-out-of-venezuela-after-ceo-calls-it-uninvestable/article70500214.ece",
+      "headline": "Trump 'inclined' to keep ExxonMobil out of Venezuela after CEO calls it 'uninvestable'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.013,
+      "severity": 0.453,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "the-hindu|general|2026-01-12|trump-inclined-to-keep-exxonmobil-out-of-venezuela-after-ceo-calls-it-uninvestab"
+    },
+    {
+      "id": "indian-express-2026-01-12-30-days-of-shooting-in-pain-archana-puran-singh-s-son-reveal",
+      "published_at": "2026-01-12T06:29:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/shorts/lifestyle/health/archana-puran-singh-emotional-son-ayushmaan-sethi-tribute-rare-condition-hand-crps-expert-10468647/",
+      "headline": "30 Days of Shooting in Pain: Archana Puran Singh's Son Reveals Her Secret Struggle with CRPS",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "indian-express|general|2026-01-12|30-days-of-shooting-in-pain-archana-puran-singh-s-son-reveals-her-secret-struggl"
+    },
+    {
+      "id": "bbc-2026-01-12-crumlin-woman-dies-following-two-car-collision",
+      "published_at": "2026-01-12T13:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckgyqkqy9k2o",
+      "headline": "Crumlin: Woman dies following two-car collision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "bbc|general|2026-01-12|crumlin-woman-dies-following-two-car-collision"
+    },
+    {
+      "id": "daily-mail-2026-01-12-horrified-ski-resort-workers-find-dead-tourist-in-a-gondola-",
+      "published_at": "2026-01-12T15:23:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15456317/Horrified-ski-resort-workers-dead-tourist-gondola-arrives-mountain-summit-France.html",
+      "headline": "Horrified ski resort workers find dead tourist in a gondola when it arrives at mountain summit in France",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.323,
+      "severity": 0.431,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "daily-mail|general|2026-01-12|horrified-ski-resort-workers-find-dead-tourist-in-a-gondola-when-it-arrives-at-m"
+    },
+    {
+      "id": "bbc-2026-01-12-driver-haunted-by-raf-man-s-aberdeenshire-death-gets-unpaid-",
+      "published_at": "2026-01-12T16:49:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9d9wxlx2x6o",
+      "headline": "Driver 'haunted' by RAF man's Aberdeenshire death gets unpaid work",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.228,
+      "severity": 0.407,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "bbc|general|2026-01-12|driver-haunted-by-raf-man-s-aberdeenshire-death-gets-unpaid-work"
+    },
+    {
+      "id": "washington-examiner-2026-01-12-venezuelan-illegal-immigrant-charged-for-attack-on-border-pa",
+      "published_at": "2026-01-12T17:05:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/crime/4414285/doj-charge-tren-de-aragua-member-ramming-border-patrol-vehicle/",
+      "headline": "Venezuelan illegal immigrant charged for attack on Border Patrol",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.229,
+      "severity": 0.407,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:24:43Z",
+      "dedup_key": "washington-examiner|general|2026-01-12|venezuelan-illegal-immigrant-charged-for-attack-on-border-patrol"
+    }
+  ]
+}

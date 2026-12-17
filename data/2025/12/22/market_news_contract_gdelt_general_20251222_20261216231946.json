@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:19:46Z",
+    "collection_window_start": "2025-12-22T00:00:00Z",
+    "collection_window_end": "2025-12-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "ars-technica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 244 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2025-12-22-bondi-shooting-indian-neighbourhood-fears-being-blamed-for-a",
+      "published_at": "2025-12-22T00:45:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/asia/a-neighbourhood-in-india-fears-being-blamed-for-a-distant-atrocity-20251221-p5npd5.html",
+      "headline": "Bondi shooting: Indian neighbourhood fears being blamed for a distant atrocity",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.022,
+      "severity": 0.355,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-22|bondi-shooting-indian-neighbourhood-fears-being-blamed-for-a-distant-atrocity"
+    },
+    {
+      "id": "cnn-2025-12-22-james-ranson-death-it-chapter-two-and-the-wire-actor-dies-at",
+      "published_at": "2025-12-22T00:46:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2025/12/21/entertainment/james-ransone-death",
+      "headline": "James Ranson death: 'It: Chapter Two' and 'The Wire' actor dies at age 46",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "cnn|general|2025-12-22|james-ranson-death-it-chapter-two-and-the-wire-actor-dies-at-age-46"
+    },
+    {
+      "id": "abc-australia-2025-12-22-50-000-blood-donations-since-bondi-attack",
+      "published_at": "2025-12-22T02:24:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/50-000-blood-donations-since-bondi-attack/106170624",
+      "headline": "50,000 blood donations since Bondi attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.098,
+      "severity": 0.374,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "abc-australia|general|2025-12-22|50-000-blood-donations-since-bondi-attack"
+    },
+    {
+      "id": "abc-australia-2025-12-22-nsw-to-fast-track-gun-laws-in-wake-of-bondi-attack",
+      "published_at": "2025-12-22T02:46:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/aca-on-demand/naus_bondircupdjaod_2212/106170788",
+      "headline": "NSW to fast track gun laws in wake of Bondi attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.288,
+      "severity": 0.422,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "abc-australia|general|2025-12-22|nsw-to-fast-track-gun-laws-in-wake-of-bondi-attack"
+    },
+    {
+      "id": "the-hindu-2025-12-22-bondi-beach-shooting-new-south-wales-pushes-tough-gun-laws-t",
+      "published_at": "2025-12-22T03:24:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/bondi-beach-shooting-new-south-wales-pushes-tough-gun-laws-terror-symbols-ban/article70424687.ece",
+      "headline": "Bondi Beach shooting: New South Wales pushes tough gun laws, 'terror symbols' ban",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.571,
+      "severity": 0.493,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "the-hindu|general|2025-12-22|bondi-beach-shooting-new-south-wales-pushes-tough-gun-laws-terror-symbols-ban"
+    },
+    {
+      "id": "sydney-morning-herald-2025-12-22-victoria-antisemitism-laws-premier-jacinta-allan-announces-p",
+      "published_at": "2025-12-22T03:41:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/victoria/allan-s-antisemitism-plan-promises-to-crack-down-on-social-media-and-boost-protest-laws-20251222-p5npif.html",
+      "headline": "Victoria antisemitism laws: Premier Jacinta Allan announces protest bans and social media crackdown after Bondi attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.116,
+      "severity": 0.379,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-22|victoria-antisemitism-laws-premier-jacinta-allan-announces-protest-bans-and-soci"
+    },
+    {
+      "id": "bbc-2025-12-22-bondi-gunmen-threw-explosives-at-start-of-attack-and-practis",
+      "published_at": "2025-12-22T05:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ce86l95gx5po",
+      "headline": "Bondi gunmen threw explosives at start of attack and practised shooting weeks before, police allege",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.362,
+      "severity": 0.441,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "bbc|general|2025-12-22|bondi-gunmen-threw-explosives-at-start-of-attack-and-practised-shooting-weeks-be"
+    },
+    {
+      "id": "bbc-2025-12-22-uk-doctors-return-to-work-after-five-day-walkout",
+      "published_at": "2025-12-22T05:31:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c36zdpng7gro",
+      "headline": "UK doctors return to work after five-day walkout",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.132,
+      "severity": 0.433,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "bbc|general|2025-12-22|uk-doctors-return-to-work-after-five-day-walkout"
+    },
+    {
+      "id": "the-hindu-2025-12-22-russian-general-killed-in-car-bomb-in-moscow-investigators-s",
+      "published_at": "2025-12-22T07:21:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/moscow-car-bomb-attack-russian-general-killed/article70425149.ece",
+      "headline": "Russian general killed in car bomb in Moscow, investigators say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.142,
+      "severity": 0.535,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "the-hindu|general|2025-12-22|russian-general-killed-in-car-bomb-in-moscow-investigators-say"
+    },
+    {
+      "id": "nbc-news-2025-12-22-passenger-bus-crash-in-indonesia-kills-at-least-16-people-of",
+      "published_at": "2025-12-22T09:03:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/asia/passenger-bus-crash-indonesia-kills-least-16-people-official-says-rcna250437",
+      "headline": "Passenger bus crash in Indonesia kills at least 16 people, official says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.566,
+      "severity": 0.541,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "nbc-news|general|2025-12-22|passenger-bus-crash-in-indonesia-kills-at-least-16-people-official-says"
+    },
+    {
+      "id": "cnn-2025-12-22-how-a-fatal-bow-and-arrow-attack-led-to-an-hourslong-standof",
+      "published_at": "2025-12-22T09:22:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2025/12/22/us/fatal-bow-and-arrow-attack-kearny-new-jersey-hnk",
+      "headline": "How a fatal bow and arrow attack led to an hourslong standoff with police and a house erupting in flames",
+      "summary": "'I can't come out!' or 'I can't do that!' and then they were like 'Come out. We're here to help you",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.425,
+      "severity": 0.456,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "cnn|general|2025-12-22|how-a-fatal-bow-and-arrow-attack-led-to-an-hourslong-standoff-with-police-and-a"
+    },
+    {
+      "id": "daily-mail-2025-12-22-pip-edwards-makes-shock-return-to-social-media-one-week-afte",
+      "published_at": "2025-12-22T09:28:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tvshowbiz/article-15405331/Pip-Edwards-returns-social-media-Bondi-attack.html",
+      "headline": "Pip Edwards makes shock return to social media one week after announcing a break following her horror experience in Bondi terror attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.266,
+      "severity": 0.416,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "daily-mail|general|2025-12-22|pip-edwards-makes-shock-return-to-social-media-one-week-after-announcing-a-break"
+    },
+    {
+      "id": "bbc-2025-12-22-chris-rea-driving-home-for-christmas-and-road-to-hell-singer",
+      "published_at": "2025-12-22T15:07:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8r3ne23e4go",
+      "headline": "Chris Rea, Driving Home for Christmas and Road to Hell singer, dies at 74",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.043,
+      "severity": 0.361,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "bbc|general|2025-12-22|chris-rea-driving-home-for-christmas-and-road-to-hell-singer-dies-at-74"
+    },
+    {
+      "id": "daily-mail-2025-12-22-chris-rea-revealed-he-was-banned-from-the-road-when-he-wrote",
+      "published_at": "2025-12-22T17:26:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tvshowbiz/article-15406445/Chris-Rea-revealed-BANNED-road-wrote-iconic-hit-Driving-Home-Christmas-final-interview-death-aged-74.html",
+      "headline": "Chris Rea revealed he was BANNED from the road when he wrote iconic hit Driving Home for Christmas in final interview before his death aged 74",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.003,
+      "severity": 0.351,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "daily-mail|general|2025-12-22|chris-rea-revealed-he-was-banned-from-the-road-when-he-wrote-iconic-hit-driving"
+    },
+    {
+      "id": "ars-technica-2025-12-22-vince-zampella-developer-of-call-of-duty-and-battlefield-gam",
+      "published_at": "2025-12-22T21:35:00Z",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gaming/2025/12/vince-zampella-developer-of-call-of-duty-and-battlefield-games-dies-at-55/",
+      "headline": "Vince Zampella, developer of Call of Duty and Battlefield games, dies at 55",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:46Z",
+      "dedup_key": "ars-technica|general|2025-12-22|vince-zampella-developer-of-call-of-duty-and-battlefield-games-dies-at-55"
+    }
+  ]
+}

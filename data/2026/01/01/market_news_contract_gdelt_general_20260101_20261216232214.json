@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:22:14Z",
+    "collection_window_start": "2026-01-01T00:00:00Z",
+    "collection_window_end": "2026-01-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 140 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-01-01-three-dead-in-us-strikes-on-alleged-drug-boats-us-military",
+      "published_at": "2026-01-01T00:48:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/three-dead-in-us-strikes-on-alleged-drug-boats-us-military/HLIZA2PZ3BE5NMKQ3QVSKWFMTI/",
+      "headline": "Three dead in US strikes on alleged drug boats: US military",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.45,
+      "severity": 0.462,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "nz-herald|general|2026-01-01|three-dead-in-us-strikes-on-alleged-drug-boats-us-military"
+    },
+    {
+      "id": "cbc-2026-01-01-zelenskyy-s-year-end-message-ukraine-won-t-sign-weak-deal-th",
+      "published_at": "2026-01-01T00:58:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/ukraine-zelenskyy-new-years-address-9.7031733",
+      "headline": "Zelenskyy's year-end message: Ukraine won't sign 'weak' deal that only prolongs war with Russia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.074,
+      "severity": 0.368,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "cbc|general|2026-01-01|zelenskyy-s-year-end-message-ukraine-won-t-sign-weak-deal-that-only-prolongs-war"
+    },
+    {
+      "id": "the-hindu-2026-01-01-128-journalists-killed-worldwide-in-2025-press-group",
+      "published_at": "2026-01-01T01:25:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/128-journalists-killed-worldwide-in-2025-press-group/article70459302.ece",
+      "headline": "128 journalists killed worldwide in 2025: press group",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.37,
+      "severity": 0.443,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "the-hindu|general|2026-01-01|128-journalists-killed-worldwide-in-2025-press-group"
+    },
+    {
+      "id": "indian-express-2026-01-01-the-grave-lapse-that-killed-7-in-madhya-pradesh-toilet-over-",
+      "published_at": "2026-01-01T01:38:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/the-grave-lapse-that-killed-7-in-madhya-pradesh-toilet-over-drinking-water-line-missing-safety-tank-10449214/",
+      "headline": "The grave lapse that killed 7 in Madhya Pradesh: Toilet over drinking water line, missing safety tank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.389,
+      "severity": 0.447,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "indian-express|general|2026-01-01|the-grave-lapse-that-killed-7-in-madhya-pradesh-toilet-over-drinking-water-line"
+    },
+    {
+      "id": "cnn-2026-01-01-a-very-mar-a-lago-new-year-s-eve",
+      "published_at": "2026-01-01T03:58:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2025/12/31/politics/mar-a-lago-new-years-eve-party-trump",
+      "headline": "A very Mar-a-Lago New Year's Eve",
+      "summary": "'Do you think you'd be able to stay and interrupt the music for a couple of minutes and show them something special? Draw something really special. I don't know what it is",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.151,
+      "severity": 0.438,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "cnn|general|2026-01-01|a-very-mar-a-lago-new-year-s-eve"
+    },
+    {
+      "id": "nbc-news-2026-01-01-taiwan-s-president-pledges-to-defend-island-s-sovereignty-af",
+      "published_at": "2026-01-01T05:37:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/asia/taiwan-president-pledges-defend-sovereignty-china-military-drills-rcna251780",
+      "headline": "Taiwan's president pledges to defend island's sovereignty after China's military drills",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.015,
+      "severity": 0.454,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "nbc-news|general|2026-01-01|taiwan-s-president-pledges-to-defend-island-s-sovereignty-after-china-s-military"
+    },
+    {
+      "id": "cnn-2026-01-01-several-killed-in-fire-at-new-year-s-party-in-swiss-ski-reso",
+      "published_at": "2026-01-01T06:42:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/01/01/europe/switzerland-new-year-disaster-intl-hnk",
+      "headline": "Several killed in fire at new year's party in Swiss ski resort, police say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.085,
+      "severity": 0.471,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "cnn|general|2026-01-01|several-killed-in-fire-at-new-year-s-party-in-swiss-ski-resort-police-say"
+    },
+    {
+      "id": "the-independent-2026-01-01-crans-montana-latest-explosion-at-swiss-ski-resort-town-bar-",
+      "published_at": "2026-01-01T07:45:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/switzerland-explosion-live-crans-montana-ski-resort-bar-new-years-b2893021.html",
+      "headline": "Crans-Montana latest: Explosion at Swiss ski resort town bar leaves 'several' dead during New Year's celebrations:",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.249,
+      "severity": 0.462,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "the-independent|general|2026-01-01|crans-montana-latest-explosion-at-swiss-ski-resort-town-bar-leaves-several-dead"
+    },
+    {
+      "id": "abc-australia-2026-01-01-russia-says-20-killed-in-ukrainian-strike-in-occupied-kherso",
+      "published_at": "2026-01-01T13:26:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-02/russia-says-ukrainian-strike-kills-20-in-occupied-region/106193226",
+      "headline": "Russia says 20 killed in Ukrainian strike in occupied Kherson region",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.292,
+      "severity": 0.423,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "abc-australia|general|2026-01-01|russia-says-20-killed-in-ukrainian-strike-in-occupied-kherson-region"
+    },
+    {
+      "id": "daily-mail-2026-01-01-iconic-bluebird-k7-to-be-allowed-back-onto-coniston-water-ne",
+      "published_at": "2026-01-01T13:36:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15426747/bluebird-k7-coniston-water-world-record-crash.html",
+      "headline": "Iconic Bluebird K7 to be allowed back onto Coniston Water nearly 60 years after infamous fatal crash during world record attempt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.273,
+      "severity": 0.418,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "daily-mail|general|2026-01-01|iconic-bluebird-k7-to-be-allowed-back-onto-coniston-water-nearly-60-years-after"
+    },
+    {
+      "id": "indian-express-2026-01-01-2-arrested-for-murder-of-2012-pune-bomb-blast-accused-cops-p",
+      "published_at": "2026-01-01T16:54:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/pune/2012-pune-bomb-blast-accused-murder-10450516/",
+      "headline": "2 arrested for murder of 2012 Pune bomb blast accused; cops probe political angle",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.727,
+      "severity": 0.532,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "indian-express|general|2026-01-01|2-arrested-for-murder-of-2012-pune-bomb-blast-accused-cops-probe-political-angle"
+    },
+    {
+      "id": "daily-mail-2026-01-01-swiss-inferno-deathtrap-had-a-6-5-out-of-ten-for-safety-dead",
+      "published_at": "2026-01-01T17:10:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15427131/Swiss-inferno-nightclub-one-escape-route-wooden-furnishings-foam-ceilings-allowed-deadly-flashover-explosion-waitresss-sparkler-started-blaze-47-confirmed-dead.html",
+      "headline": "Swiss inferno deathtrap had a 6.5 out of ten for safety: Deadly factors that allowed a 'flashover' that killed at least 47 and injured 115",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.174,
+      "severity": 0.393,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "daily-mail|general|2026-01-01|swiss-inferno-deathtrap-had-a-6-5-out-of-ten-for-safety-deadly-factors-that-allo"
+    },
+    {
+      "id": "daily-mail-2026-01-01-ted-lasso-star-anthony-head-s-partner-dies-aged-61",
+      "published_at": "2026-01-01T17:40:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tvshowbiz/article-15427355/Ted-Lasso-star-Anthony-Heads-partner-dies-sarah-fisher.html",
+      "headline": "Ted Lasso star Anthony Head's partner dies aged 61",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.16,
+      "severity": 0.39,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "daily-mail|general|2026-01-01|ted-lasso-star-anthony-head-s-partner-dies-aged-61"
+    },
+    {
+      "id": "nz-herald-2026-01-01-tributes-paid-to-australian-actor-candy-raymond-who-has-died",
+      "published_at": "2026-01-01T19:36:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/tributes-paid-to-australian-actor-candy-raymond-who-has-died-aged-75/QSP3YPMYVZDGXMOSAZKACDE33I/",
+      "headline": "Tributes paid to Australian actor Candy Raymond who has died aged 75",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "nz-herald|general|2026-01-01|tributes-paid-to-australian-actor-candy-raymond-who-has-died-aged-75"
+    },
+    {
+      "id": "abc-australia-2026-01-01-mamdani-sworn-in-as-new-york-city-s-mayor",
+      "published_at": "2026-01-01T19:46:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-02/naus_mamdanimayorrnb_0226/106193778",
+      "headline": "Mamdani sworn in as New York City's mayor",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.294,
+      "severity": 0.673,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:22:14Z",
+      "dedup_key": "abc-australia|general|2026-01-01|mamdani-sworn-in-as-new-york-city-s-mayor"
+    }
+  ]
+}

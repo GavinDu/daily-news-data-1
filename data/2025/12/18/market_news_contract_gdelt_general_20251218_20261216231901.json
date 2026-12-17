@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:19:01Z",
+    "collection_window_start": "2025-12-18T00:00:00Z",
+    "collection_window_end": "2025-12-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 510 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2025-12-18-optus-slapped-with-21-recommendations-following-triple-zero-",
+      "published_at": "2025-12-18T04:12:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2025-12-18/optus-releases-triple-zero-report-david-taylor-analysis/106158108",
+      "headline": "Optus slapped with 21 recommendations following Triple Zero outage linked to two deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.228,
+      "severity": 0.407,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "abc-australia|general|2025-12-18|optus-slapped-with-21-recommendations-following-triple-zero-outage-linked-to-two"
+    },
+    {
+      "id": "abc-australia-2025-12-18-10yo-bondi-terror-attack-victim-matilda-farewelled-at-sydney",
+      "published_at": "2025-12-18T05:06:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2025-12-18/matilda-and-holocaust-survivor-bondi-victims-sydney-funerals/106156492",
+      "headline": "10yo Bondi terror attack victim Matilda farewelled at Sydney funeral",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.077,
+      "severity": 0.369,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "abc-australia|general|2025-12-18|10yo-bondi-terror-attack-victim-matilda-farewelled-at-sydney-funeral"
+    },
+    {
+      "id": "sydney-morning-herald-2025-12-18-bondi-terror-attack-anthony-albanese-finally-steps-up-to-the",
+      "published_at": "2025-12-18T05:41:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/albanese-at-crucial-moment-for-his-leadership-steps-up-to-the-plate-on-antisemitism-20251218-p5nonw.html",
+      "headline": "Bondi terror attack: Anthony Albanese finally steps up to the plate with plan to combat antisemitism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.231,
+      "severity": 0.408,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-18|bondi-terror-attack-anthony-albanese-finally-steps-up-to-the-plate-with-plan-to"
+    },
+    {
+      "id": "the-hindu-2025-12-18-sculptor-ram-sutar-death-maharashtra-cm-devendra-fadnavis-de",
+      "published_at": "2025-12-18T06:40:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/sculptor-ram-sutar-death-maharashtra-cm-devendra-fadnavis-deputy-cms-pay-tributes/article70410370.ece",
+      "headline": "Sculptor Ram Sutar death: Maharashtra CM Devendra Fadnavis, Deputy CMs pay tributes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.069,
+      "severity": 0.367,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "the-hindu|general|2025-12-18|sculptor-ram-sutar-death-maharashtra-cm-devendra-fadnavis-deputy-cms-pay-tribute"
+    },
+    {
+      "id": "cnn-2025-12-18-australia-bondi-shooting-suspects-had-no-visitors-and-barely",
+      "published_at": "2025-12-18T07:28:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2025/12/18/asia/australia-bondi-attack-philippines-intl-hnk",
+      "headline": "Australia Bondi shooting suspects had no visitors and barely left hotel during month-long Philippines stay, employee says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.211,
+      "severity": 0.403,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "cnn|general|2025-12-18|australia-bondi-shooting-suspects-had-no-visitors-and-barely-left-hotel-during-m"
+    },
+    {
+      "id": "dw-2025-12-18-gaza-flood-deaths-utterly-preventable-amnesty-says-dw-12-18-",
+      "published_at": "2025-12-18T07:38:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/gaza-flood-deaths-utterly-preventable-amnesty-says/a-75211383",
+      "headline": "Gaza flood deaths 'utterly preventable,' Amnesty says – DW – 12/18/2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.345,
+      "severity": 0.436,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "dw|general|2025-12-18|gaza-flood-deaths-utterly-preventable-amnesty-says-dw-12-18-2025"
+    },
+    {
+      "id": "cnn-2025-12-18-border-patrol-trains-record-number-of-recruits-with-new-less",
+      "published_at": "2025-12-18T11:00:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2025/12/18/us/border-patrol-academy",
+      "headline": "Border Patrol trains record number of recruits, with new lessons on car chases and shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.017,
+      "severity": 0.354,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "cnn|general|2025-12-18|border-patrol-trains-record-number-of-recruits-with-new-lessons-on-car-chases-an"
+    },
+    {
+      "id": "dw-2025-12-18-pioneering-gay-rights-director-rosa-von-praunheim-dies-at-83",
+      "published_at": "2025-12-18T11:35:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/pioneering-gay-rights-filmmaker-rosa-von-praunheim-dies-at-83/a-75215474",
+      "headline": "Pioneering gay rights director Rosa von Praunheim dies at 83 – DW – 12/18/2025",
+      "summary": "But the Society in Which He Lives#4077|159||Many people aren't very progressive and want everything to stay the same. Change drives them crazy",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.096,
+      "severity": 0.374,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "dw|general|2025-12-18|pioneering-gay-rights-director-rosa-von-praunheim-dies-at-83-dw-12-18-2025"
+    },
+    {
+      "id": "bbc-2025-12-18-william-rush-waterloo-road-actor-and-son-of-coronation-stree",
+      "published_at": "2025-12-18T14:52:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvg10gx4qe7o",
+      "headline": "William Rush: Waterloo Road actor and son of Coronation Street's Debbie Rush dies aged 31",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "bbc|general|2025-12-18|william-rush-waterloo-road-actor-and-son-of-coronation-street-s-debbie-rush-dies"
+    },
+    {
+      "id": "bbc-2025-12-18-murder-probe-after-man-shot-in-attack-at-motherwell-tower-bl",
+      "published_at": "2025-12-18T17:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cg7vp8nmm7mo",
+      "headline": "Murder probe after man shot in attack at Motherwell tower block",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.331,
+      "severity": 0.433,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "bbc|general|2025-12-18|murder-probe-after-man-shot-in-attack-at-motherwell-tower-block"
+    },
+    {
+      "id": "bbc-2025-12-18-two-more-men-charged-in-connection-with-man-s-death-in-field",
+      "published_at": "2025-12-18T17:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr5zp4z8e77o",
+      "headline": "Two more men charged in connection with man's death in field",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.285,
+      "severity": 0.421,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "bbc|general|2025-12-18|two-more-men-charged-in-connection-with-man-s-death-in-field"
+    },
+    {
+      "id": "nbc-news-2025-12-18-authorities-investigating-north-carolina-plane-crash",
+      "published_at": "2025-12-18T17:50:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/authorities-investigating-north-carolina-plane-crash-rcna249927",
+      "headline": "Authorities investigating North Carolina plane crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.369,
+      "severity": 0.442,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "nbc-news|general|2025-12-18|authorities-investigating-north-carolina-plane-crash"
+    },
+    {
+      "id": "nbc-news-2025-12-18-the-best-kneeling-chairs-according-to-experts",
+      "published_at": "2025-12-18T18:16:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/select/shopping/best-kneeling-chair-rcna249910",
+      "headline": "The Best Kneeling Chairs, According to Experts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.076,
+      "severity": 0.419,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "nbc-news|general|2025-12-18|the-best-kneeling-chairs-according-to-experts"
+    },
+    {
+      "id": "al-jazeera-2025-12-18-leader-of-2024-bangladesh-student-protests-dies-in-a-singapo",
+      "published_at": "2025-12-18T20:06:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2025/12/18/leader-of-2024-bangladesh-student-protests-dies-in-singapore-hospital",
+      "headline": "Leader of 2024 Bangladesh student protests dies in a Singapore hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.26,
+      "severity": 0.415,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "al-jazeera|general|2025-12-18|leader-of-2024-bangladesh-student-protests-dies-in-a-singapore-hospital"
+    },
+    {
+      "id": "globe-and-mail-2025-12-18-police-investigate-potential-link-between-brown-university-s",
+      "published_at": "2025-12-18T20:44:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-brown-university-shooting-mit-professor-loureiro/",
+      "headline": "Police investigate potential link between Brown University shooting and murder of MIT professor, sources say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.177,
+      "severity": 0.394,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:01Z",
+      "dedup_key": "globe-and-mail|general|2025-12-18|police-investigate-potential-link-between-brown-university-shooting-and-murder-o"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:22:26Z",
+    "collection_window_start": "2026-01-02T00:00:00Z",
+    "collection_window_end": "2026-01-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 283 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-01-02-iran-protests-at-least-7-reported-killed-during-widening-pro",
+      "published_at": "2026-01-02T01:21:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/iran-protests-several-reported-killed-during-widening-protests-in-iran-sparked-by-ailing-economy-10450716/",
+      "headline": "Iran protests| At least 7 reported killed during widening protests in Iran sparked by ailing economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "indian-express|general|2026-01-02|iran-protests-at-least-7-reported-killed-during-widening-protests-in-iran-sparke"
+    },
+    {
+      "id": "bbc-2026-01-02-maduro-says-venezuela-open-to-us-talks-on-drug-trafficking",
+      "published_at": "2026-01-02T02:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/clyg23lj057o",
+      "headline": "Maduro says Venezuela open to US talks on drug trafficking",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.472,
+      "severity": 0.568,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "bbc|general|2026-01-02|maduro-says-venezuela-open-to-us-talks-on-drug-trafficking"
+    },
+    {
+      "id": "the-hindu-2026-01-02-north-korea-leader-kim-jong-un-s-daughter-makes-public-visit",
+      "published_at": "2026-01-02T04:42:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/north-korea-leader-kim-jong-uns-daughter-makes-public-visit-to-state-mausoleum/article70462741.ece",
+      "headline": "North Korea leader Kim Jong Un's daughter makes public visit to state mausoleum",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.083,
+      "severity": 0.421,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "the-hindu|general|2026-01-02|north-korea-leader-kim-jong-un-s-daughter-makes-public-visit-to-state-mausoleum"
+    },
+    {
+      "id": "the-independent-2026-01-02-one-of-switzerland-s-worst-tragedies-left-about-40-people-de",
+      "published_at": "2026-01-02T05:50:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/switzerland-one-cransmontana-paris-bfmtv-b2893352.html",
+      "headline": "One of Switzerland's worst tragedies left about 40 people dead after a fire in an Alpine resort bar",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.201,
+      "severity": 0.4,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "the-independent|general|2026-01-02|one-of-switzerland-s-worst-tragedies-left-about-40-people-dead-after-a-fire-in-a"
+    },
+    {
+      "id": "dw-2026-01-02-swiss-bar-fire-officials-begin-task-of-identifying-victims-d",
+      "published_at": "2026-01-02T07:13:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/swiss-bar-fire-officials-begin-task-of-identifying-victims/live-75363055",
+      "headline": "Swiss bar fire: Officials begin task of identifying victims – DW – 01/02/2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.146,
+      "severity": 0.436,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "dw|general|2026-01-02|swiss-bar-fire-officials-begin-task-of-identifying-victims-dw-01-02-2026"
+    },
+    {
+      "id": "indian-express-2026-01-02-if-something-happens-to-amitabh-bachchan-your-wife-will-face",
+      "published_at": "2026-01-02T07:35:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/if-something-happens-to-amitabh-bachchan-your-wife-will-face-consequences-khuda-gawah-producer-10451233/",
+      "headline": "'If something happens to Amitabh Bachchan, your wife will face consequences': Khuda Gawah producer recalls shooting amid war in Afghanistan  | Bollywood News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.015,
+      "severity": 0.354,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "indian-express|general|2026-01-02|if-something-happens-to-amitabh-bachchan-your-wife-will-face-consequences-khuda"
+    },
+    {
+      "id": "straits-times-2026-01-02-trump-threatens-iran-over-protest-deaths-as-unrest-flares",
+      "published_at": "2026-01-02T08:25:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/middle-east/trump-says-us-will-intervene-if-iran-violently-suppresses-peaceful-protests",
+      "headline": "Trump threatens Iran over protest deaths as unrest flares",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.364,
+      "severity": 0.441,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "straits-times|general|2026-01-02|trump-threatens-iran-over-protest-deaths-as-unrest-flares"
+    },
+    {
+      "id": "bbc-2026-01-02-two-charged-after-elderly-man-killed-in-gillingham-hit-and-r",
+      "published_at": "2026-01-02T09:05:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c87rgyyx53ro",
+      "headline": "Two charged after elderly man killed in Gillingham hit-and-run",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.294,
+      "severity": 0.423,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "bbc|general|2026-01-02|two-charged-after-elderly-man-killed-in-gillingham-hit-and-run"
+    },
+    {
+      "id": "bbc-2026-01-02-trump-warns-us-will-intervene-if-iran-kills-protesters",
+      "published_at": "2026-01-02T11:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c0q4z33pnnyo",
+      "headline": "Trump warns US will intervene if Iran kills protesters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.362,
+      "severity": 0.491,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "bbc|general|2026-01-02|trump-warns-us-will-intervene-if-iran-kills-protesters"
+    },
+    {
+      "id": "daily-mail-2026-01-02-byd-overtakes-tesla-as-world-s-biggest-electric-car-seller-l",
+      "published_at": "2026-01-02T11:39:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/money/electriccars/article-15428631/BYD-overtakes-Tesla-worlds-biggest-electric-car-seller-year.html",
+      "headline": "BYD overtakes Tesla as world's biggest electric car seller last year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.068,
+      "severity": 0.517,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "daily-mail|general|2026-01-02|byd-overtakes-tesla-as-world-s-biggest-electric-car-seller-last-year"
+    },
+    {
+      "id": "cnn-2026-01-02-ohio-dentist-spencer-tepe-and-wife-monique-found-shot-dead-i",
+      "published_at": "2026-01-02T14:01:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/01/02/us/ohio-murder-spencer-monique-tepe",
+      "headline": "Ohio dentist Spencer Tepe and wife Monique found shot dead inside their Columbus home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.194,
+      "severity": 0.398,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "cnn|general|2026-01-02|ohio-dentist-spencer-tepe-and-wife-monique-found-shot-dead-inside-their-columbus"
+    },
+    {
+      "id": "cbc-2026-01-02-man-found-unresponsive-in-east-windsor-parking-lot-dies-in-h",
+      "published_at": "2026-01-02T15:22:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/windsor/unresponsive-man-windsor-dies-9.7032211",
+      "headline": "Man found unresponsive in east Windsor parking lot dies in hospital: Police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.292,
+      "severity": 0.423,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "cbc|general|2026-01-02|man-found-unresponsive-in-east-windsor-parking-lot-dies-in-hospital-police"
+    },
+    {
+      "id": "daily-mail-2026-01-02-eamonn-holmes-launches-blistering-attack-on-ridiculous-chann",
+      "published_at": "2026-01-02T17:11:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tv/article-15429387/Eamonn-Holmes-attack-ridiculous-Channel-4-GB-News.html",
+      "headline": "Eamonn Holmes launches blistering attack on 'ridiculous' Channel 4 show live on GB News - branding it 'porn by another name'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.187,
+      "severity": 0.397,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "daily-mail|general|2026-01-02|eamonn-holmes-launches-blistering-attack-on-ridiculous-channel-4-show-live-on-gb"
+    },
+    {
+      "id": "the-hindu-2026-01-02-man-arrested-in-pocso-dies-due-to-heart-attack",
+      "published_at": "2026-01-02T19:10:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/man-arrested-in-pocso-dies-due-to-heart-attack/article70464182.ece",
+      "headline": "Man arrested in POCSO dies due to heart-attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "the-hindu|general|2026-01-02|man-arrested-in-pocso-dies-due-to-heart-attack"
+    },
+    {
+      "id": "cbc-2026-01-02-rnc-investigates-new-year-s-day-shooting-in-st-john-s",
+      "published_at": "2026-01-02T19:20:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/new-years-shooting-9.7032335",
+      "headline": "RNC investigates New Year's Day shooting in St. John's",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.396,
+      "severity": 0.449,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:22:26Z",
+      "dedup_key": "cbc|general|2026-01-02|rnc-investigates-new-year-s-day-shooting-in-st-john-s"
+    }
+  ]
+}

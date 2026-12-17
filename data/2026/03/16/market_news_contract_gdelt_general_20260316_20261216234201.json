@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:42:01Z",
+    "collection_window_start": "2026-03-16T00:00:00Z",
+    "collection_window_end": "2026-03-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "ars-technica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 258 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-03-16-with-the-iran-war-entering-its-third-week-what-is-trump-s-ex",
+      "published_at": "2026-03-16T00:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/with-the-iran-war-entering-its-third-week-what-is-trump-s-exit-strategy-20260316-p5oar1.html",
+      "headline": "With the Iran war entering its third week, what is Trump's exit strategy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.184,
+      "severity": 0.496,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "sydney-morning-herald|general|2026-03-16|with-the-iran-war-entering-its-third-week-what-is-trump-s-exit-strategy"
+    },
+    {
+      "id": "abc-australia-2026-03-16-nt-chief-minister-visits-canberra-to-discuss-flood-recovery-",
+      "published_at": "2026-03-16T01:13:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-16/nt-flooding-chief-minister-canberra-recovery-funding-plea-/106459032",
+      "headline": "NT chief minister visits Canberra to discuss flood recovery as Alice Springs residents told to prepare for potential flooding",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.149,
+      "severity": 0.387,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "abc-australia|general|2026-03-16|nt-chief-minister-visits-canberra-to-discuss-flood-recovery-as-alice-springs-res"
+    },
+    {
+      "id": "the-hindu-2026-03-16-fire-in-cuttack-s-scb-hospital-icu-leaves-at-least-10-dead",
+      "published_at": "2026-03-16T01:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/odisha/scb-hospital-cuttack-fire-deaths-march-16-2026/article70748499.ece",
+      "headline": "Fire in Cuttack's SCB hospital ICU leaves at least 10 dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "the-hindu|general|2026-03-16|fire-in-cuttack-s-scb-hospital-icu-leaves-at-least-10-dead"
+    },
+    {
+      "id": "nz-herald-2026-03-16-lindis-pass-fatal-crash-one-dead-as-witnesses-swerve-before-",
+      "published_at": "2026-03-16T07:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/christchurch/lindis-pass-fatal-crash-one-dead-as-passersby-swerve-before-racing-to-help/Z6CDZRP7INBQPLZZGRVK5SWUDQ/",
+      "headline": "Lindis Pass fatal crash: One dead as witnesses swerve before racing to help",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.359,
+      "severity": 0.44,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "nz-herald|general|2026-03-16|lindis-pass-fatal-crash-one-dead-as-witnesses-swerve-before-racing-to-help"
+    },
+    {
+      "id": "abc-australia-2026-03-16-banned-platform-sees-gamblers-make-millions-from-iran-war",
+      "published_at": "2026-03-16T07:12:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-16/naus_ncgamblingonwar_1603/106459738",
+      "headline": "Banned platform sees gamblers make millions from Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "abc-australia|general|2026-03-16|banned-platform-sees-gamblers-make-millions-from-iran-war"
+    },
+    {
+      "id": "cnn-2026-03-16-more-airport-disruptions-expected-as-tsa-agents-quit-amid-pa",
+      "published_at": "2026-03-16T08:00:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/03/16/us/airport-wait-tsa-delay-agents-quit",
+      "headline": "More airport disruptions expected as TSA agents quit amid partial government shutdown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.092,
+      "severity": 0.423,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "cnn|general|2026-03-16|more-airport-disruptions-expected-as-tsa-agents-quit-amid-partial-government-shu"
+    },
+    {
+      "id": "daily-mail-2026-03-16-dubai-arrests-foreign-survivors-of-iranian-drone-strike-afte",
+      "published_at": "2026-03-16T09:29:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15649801/Dubai-arrests-foreign-survivors-Iranian-drone-strike-sent-images-explosion-aftermath-loved-ones-prove-safe.html",
+      "headline": "Dubai 'arrests foreign survivors of Iranian drone strike after they sent images of explosion aftermath to loved ones to prove they were safe'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.403,
+      "severity": 0.451,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "daily-mail|general|2026-03-16|dubai-arrests-foreign-survivors-of-iranian-drone-strike-after-they-sent-images-o"
+    },
+    {
+      "id": "nbc-news-2026-03-16-afghan-asylum-seeker-dies-after-less-than-24-hours-in-ice-cu",
+      "published_at": "2026-03-16T10:31:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/rcna263626",
+      "headline": "Afghan asylum-seeker dies after less than 24 hours in ICE custody",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.113,
+      "severity": 0.378,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "nbc-news|general|2026-03-16|afghan-asylum-seeker-dies-after-less-than-24-hours-in-ice-custody"
+    },
+    {
+      "id": "cnbc-2026-03-16-meta-signs-27-billion-deal-with-nebius-for-ai-infrastructure",
+      "published_at": "2026-03-16T11:29:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/16/meta-nebius-ai-infrastructure.html",
+      "headline": "Meta signs $27 billion deal with Nebius for AI infrastructure",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "META"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.355,
+      "severity": 0.589,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "cnbc|general|2026-03-16|meta-signs-27-billion-deal-with-nebius-for-ai-infrastructure"
+    },
+    {
+      "id": "bbc-2026-03-16-nursery-worker-who-raped-children-jailed-for-30-years",
+      "published_at": "2026-03-16T13:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckgldr4mm8eo",
+      "headline": "Nursery worker who raped children jailed for 30 years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.172,
+      "severity": 0.443,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "bbc|general|2026-03-16|nursery-worker-who-raped-children-jailed-for-30-years"
+    },
+    {
+      "id": "nbc-news-2026-03-16-white-house-chief-of-staff-susie-wiles-diagnosed-with-breast",
+      "published_at": "2026-03-16T16:10:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/white-house/white-house-chief-staff-susie-wiles-diagnosed-breast-cancer-trump-says-rcna263717",
+      "headline": "White House chief of staff Susie Wiles diagnosed with breast cancer",
+      "summary": "and her prognosis is excellent!#1039|139||During the treatment period",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.057,
+      "severity": 0.464,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "nbc-news|general|2026-03-16|white-house-chief-of-staff-susie-wiles-diagnosed-with-breast-cancer"
+    },
+    {
+      "id": "business-insider-2026-03-16-jeffrey-epstein-victims-and-bank-of-america-reach-settlement",
+      "published_at": "2026-03-16T16:42:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/jeffrey-epstein-victim-lawsuit-bank-of-america-settlement-2026-3",
+      "headline": "Jeffrey Epstein Victims and Bank of America Reach Settlement",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.196,
+      "severity": 0.549,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "business-insider|general|2026-03-16|jeffrey-epstein-victims-and-bank-of-america-reach-settlement"
+    },
+    {
+      "id": "ars-technica-2026-03-16-apple-s-airpods-max-2-bring-h2-chip-boosted-anc-in-april-for",
+      "published_at": "2026-03-16T16:51:00Z",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/03/apples-airpods-max-2-release-with-h2-chip-boosted-anc-in-april-for-549/",
+      "headline": "Apple's AirPods Max 2 bring H2 chip, boosted ANC in April for $549",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.087,
+      "severity": 0.522,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "ars-technica|general|2026-03-16|apple-s-airpods-max-2-bring-h2-chip-boosted-anc-in-april-for-549"
+    },
+    {
+      "id": "the-hindu-2026-03-16-delhi-hc-grants-kejriwal-time-to-reply-to-cbi-s-plea-in-exci",
+      "published_at": "2026-03-16T19:15:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-hc-grants-kejriwal-time-to-reply-to-cbis-plea-in-excise-policy-case/article70749862.ece",
+      "headline": "Delhi HC grants Kejriwal time to reply to CBI's plea in excise policy case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.174,
+      "severity": 0.443,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "the-hindu|general|2026-03-16|delhi-hc-grants-kejriwal-time-to-reply-to-cbi-s-plea-in-excise-policy-case"
+    },
+    {
+      "id": "cnbc-2026-03-16-trump-u-s-asked-china-to-delay-xi-meeting-a-month-or-so-due-",
+      "published_at": "2026-03-16T21:01:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/16/trump-china-iran-xi-war-trade.html",
+      "headline": "Trump: U.S. asked China to delay Xi meeting 'a month or so' due to Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.139,
+      "severity": 0.435,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:42:01Z",
+      "dedup_key": "cnbc|general|2026-03-16|trump-u-s-asked-china-to-delay-xi-meeting-a-month-or-so-due-to-iran-war"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:35:43Z",
+    "collection_window_start": "2026-10-16T00:00:00Z",
+    "collection_window_end": "2026-10-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nature": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 170 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nature-2026-10-16-the-pianist-who-never-played",
+      "published_at": "2026-10-16T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03112-0",
+      "headline": "The pianist who never played",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "nature|general|2026-10-16|the-pianist-who-never-played"
+    },
+    {
+      "id": "nature-2026-10-16-memory-stays-strong-in-old-age-when-this-brain-enzyme-is-act",
+      "published_at": "2026-10-16T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03303-9",
+      "headline": "Memory stays strong in old age when this brain enzyme is active",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.324,
+      "severity": 0.431,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "nature|general|2026-10-16|memory-stays-strong-in-old-age-when-this-brain-enzyme-is-active"
+    },
+    {
+      "id": "nature-2026-10-16-icecube-just-won-a-nobel-prize-protect-astroparticle-physics",
+      "published_at": "2026-10-16T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03308-4",
+      "headline": "IceCube just won a Nobel prize. Protect astroparticle physics projects with the same potential",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "nature|general|2026-10-16|icecube-just-won-a-nobel-prize-protect-astroparticle-physics-projects-with-the-s"
+    },
+    {
+      "id": "bbc-2026-10-16-same-day-test-helps-doctors-detect-hidden-infections-in-crit",
+      "published_at": "2026-10-16T00:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cw5yn83m8gypo",
+      "headline": "Same-day test helps doctors detect hidden infections in critically ill children",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "bbc|general|2026-10-16|same-day-test-helps-doctors-detect-hidden-infections-in-critically-ill-children"
+    },
+    {
+      "id": "cnbc-2026-10-16-strait-of-hormuz-singapore-ships-attacked",
+      "published_at": "2026-10-16T04:29:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/16/strait-hormuz-singapore-ships-attacked.html",
+      "headline": "Strait of Hormuz: Singapore ships attacked",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.124,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "cnbc|general|2026-10-16|strait-of-hormuz-singapore-ships-attacked"
+    },
+    {
+      "id": "bbc-2026-10-16-they-fled-russia-but-the-west-sent-them-back",
+      "published_at": "2026-10-16T04:57:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6x23qpzjklwo",
+      "headline": "They fled Russia, but the West sent them back",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.467,
+      "severity": 0.467,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "bbc|general|2026-10-16|they-fled-russia-but-the-west-sent-them-back"
+    },
+    {
+      "id": "bbc-2026-10-16-ship-attack-reports-near-hormuz-reach-record-high-as-oil-exp",
+      "published_at": "2026-10-16T05:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmde8dpg8g0no",
+      "headline": "Ship attack reports near Hormuz reach record high as oil exports slow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "bbc|general|2026-10-16|ship-attack-reports-near-hormuz-reach-record-high-as-oil-exports-slow"
+    },
+    {
+      "id": "bbc-2026-10-16-met-needs-to-move-away-from-criminalising-sex-workers-office",
+      "published_at": "2026-10-16T05:05:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c2l8jpzwv9jo",
+      "headline": "Met needs to move away from criminalising sex workers, officers say after Levy failings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.318,
+      "severity": 0.429,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "bbc|general|2026-10-16|met-needs-to-move-away-from-criminalising-sex-workers-officers-say-after-levy-fa"
+    },
+    {
+      "id": "the-hindu-2026-10-16-earthquake-of-6-9-magnitude-hits-near-ozernovskiy-in-russia",
+      "published_at": "2026-10-16T05:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/earthquake-near-ozernovskiy-russia/article71591222.ece",
+      "headline": "Earthquake of 6.9 magnitude hits near Ozernovskiy in Russia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "the-hindu|general|2026-10-16|earthquake-of-6-9-magnitude-hits-near-ozernovskiy-in-russia"
+    },
+    {
+      "id": "cbc-2026-10-16-new-warning-signs-posted-at-niagara-sites-where-migrant-farm",
+      "published_at": "2026-10-16T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/hamilton/migrant-workers-killed-roadside-ceremony-safety-signs-9.7382133",
+      "headline": "New warning signs posted at Niagara sites where migrant farm workers killed, injured on roads",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.383,
+      "severity": 0.446,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "cbc|general|2026-10-16|new-warning-signs-posted-at-niagara-sites-where-migrant-farm-workers-killed-inju"
+    },
+    {
+      "id": "nbc-news-2026-10-16-alaska-senate-candidates-clash-over-the-iran-war-high-prices",
+      "published_at": "2026-10-16T11:16:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/2026-election/alaska-senate-candidates-clash-iran-war-high-prices-trump-rcna603839",
+      "headline": "Alaska Senate candidates clash over the Iran war, high prices and their times in office",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.204,
+      "severity": 0.401,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "nbc-news|general|2026-10-16|alaska-senate-candidates-clash-over-the-iran-war-high-prices-and-their-times-in"
+    },
+    {
+      "id": "arab-news-2026-10-16-arab-news-bangladeshi-survivors-of-houthi-attack-recover-wit",
+      "published_at": "2026-10-16T11:26:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/bangladeshi-survivors-of-houthi-attack-recover-with-care-from-saudi-doctors-3006694",
+      "headline": "Arab News | Bangladeshi survivors of Houthi attack recover with care from Saudi doctors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "arab-news|general|2026-10-16|arab-news-bangladeshi-survivors-of-houthi-attack-recover-with-care-from-saudi-do"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-16-anantara-siam-bangkok-review-a-70-million-transformation-bre",
+      "published_at": "2026-10-16T13:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/traveller/travel-news/70-million-makeover-returns-landmark-bangkok-hotel-to-pinnacle-of-luxury-20261017-p610if.html",
+      "headline": "Anantara Siam Bangkok review: A $70 million transformation breathes new life into a historic Thai luxury landmark",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.207,
+      "severity": 0.402,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-16|anantara-siam-bangkok-review-a-70-million-transformation-breathes-new-life-into"
+    },
+    {
+      "id": "cbc-2026-10-16-rcmp-conclude-investigation-into-crash-that-killed-sask-roug",
+      "published_at": "2026-10-16T15:20:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/investigation-deadly-crash-roughrider-jayden-dalke-bhishma-rajyaguru-complete-9.7383235",
+      "headline": "RCMP conclude investigation into crash that killed Sask. Roughrider and Regina man",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.523,
+      "severity": 0.481,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "cbc|general|2026-10-16|rcmp-conclude-investigation-into-crash-that-killed-sask-roughrider-and-regina-ma"
+    },
+    {
+      "id": "the-hindu-2026-10-16-man-found-dead-with-gunshot-wound-licensed-firearm-recovered",
+      "published_at": "2026-10-16T17:33:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/man-found-dead-with-gunshot-wound-licensed-firearm-recovered/article71593955.ece",
+      "headline": "Man found dead with gunshot wound,  licensed firearm recovered",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.391,
+      "severity": 0.448,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "the-hindu|general|2026-10-16|man-found-dead-with-gunshot-wound-licensed-firearm-recovered"
+    }
+  ]
+}

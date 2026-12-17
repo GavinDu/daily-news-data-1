@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:39:36Z",
+    "collection_window_start": "2026-03-05T00:00:00Z",
+    "collection_window_end": "2026-03-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 300 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nikkei-2026-03-05-nepal-votes-in-historic-elections-triggered-by-gen-z-protest",
+      "published_at": "2026-03-05T01:18:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/politics/nepal-votes-in-historic-elections-triggered-by-gen-z-protests",
+      "headline": "Nepal votes in 'historic' elections triggered by Gen Z protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "nikkei|general|2026-03-05|nepal-votes-in-historic-elections-triggered-by-gen-z-protests"
+    },
+    {
+      "id": "cnn-2026-03-05-china-sets-lowest-economic-growth-target-in-decades-ahead-of",
+      "published_at": "2026-03-05T01:28:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/03/04/business/china-npc-gdp-economy-intl-hnk",
+      "headline": "China sets lowest economic growth target in decades, ahead of Trump summit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.013,
+      "severity": 0.453,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "cnn|general|2026-03-05|china-sets-lowest-economic-growth-target-in-decades-ahead-of-trump-summit"
+    },
+    {
+      "id": "cbc-2026-03-05-prosecution-defence-far-apart-as-driver-faces-sentencing-in-",
+      "published_at": "2026-03-05T01:34:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/hants-county-impaired-driving-fatal-crash-sentencing-9.7115272",
+      "headline": "Prosecution, defence far apart as driver faces sentencing in fatal Hants County crash",
+      "summary": "'there were a whole lot of mistakes that could have been avoided. I shouldn't have picked anyone up",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.625,
+      "severity": 0.506,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "cbc|general|2026-03-05|prosecution-defence-far-apart-as-driver-faces-sentencing-in-fatal-hants-county-c"
+    },
+    {
+      "id": "abc-australia-2026-03-05-shark-attack-off-lady-elliot-island-leaves-man-wounded",
+      "published_at": "2026-03-05T03:22:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-05/man-injured-in-shark-attack-snorkelling-lady-elliot-island/106419650",
+      "headline": "Shark attack off Lady Elliot Island leaves man wounded",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.069,
+      "severity": 0.417,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "abc-australia|general|2026-03-05|shark-attack-off-lady-elliot-island-leaves-man-wounded"
+    },
+    {
+      "id": "abc-australia-2026-03-05-woman-arrested-and-charged-with-criminal-neglect-after-baby-",
+      "published_at": "2026-03-05T03:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-05/sa-woman-arrested-and-charged-with-criminal-neglect/106419896",
+      "headline": "Woman arrested and charged with criminal neglect after baby boy's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.308,
+      "severity": 0.427,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "abc-australia|general|2026-03-05|woman-arrested-and-charged-with-criminal-neglect-after-baby-boy-s-death"
+    },
+    {
+      "id": "cnn-2026-03-05-he-s-77-and-had-a-heart-attack-now-he-s-trying-to-ride-a-mot",
+      "published_at": "2026-03-05T10:42:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/travel/oldest-man-travel-world-motorcycle-record-attempt",
+      "headline": "He's 77 and had a heart attack. Now he's trying to ride a motorcycle around the world",
+      "summary": "'This is so cool being out here. This is the greatest thing in the world ' And other days you say",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.052,
+      "severity": 0.363,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "cnn|general|2026-03-05|he-s-77-and-had-a-heart-attack-now-he-s-trying-to-ride-a-motorcycle-around-the-w"
+    },
+    {
+      "id": "daily-mail-2026-03-05-canadian-prime-minister-mark-carney-pitches-coalition-of-mid",
+      "published_at": "2026-03-05T13:28:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15616801/Canadian-Prime-Minister-Mark-Carney-Anthony-Albanese-Australia-Canberra.html",
+      "headline": "Canadian Prime Minister Mark Carney pitches coalition of 'middle powers' to Anthony Albanese in Canberra visit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.122,
+      "severity": 0.48,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "daily-mail|general|2026-03-05|canadian-prime-minister-mark-carney-pitches-coalition-of-middle-powers-to-anthon"
+    },
+    {
+      "id": "the-hindu-2026-03-05-top-news-of-the-day-india-condoles-khamenei-s-death-bihar-cm",
+      "published_at": "2026-03-05T13:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/top-news-of-the-day-on-march-5-2026/article70707542.ece",
+      "headline": "Top news of the day: India condoles Khamenei's death; Bihar CM Nitish Kumar files nomination for Rajya Sabha, and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.112,
+      "severity": 0.378,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "the-hindu|general|2026-03-05|top-news-of-the-day-india-condoles-khamenei-s-death-bihar-cm-nitish-kumar-files"
+    },
+    {
+      "id": "bbc-2026-03-05-natalie-mcnally-murder-accused-was-inconsolable-the-night-sh",
+      "published_at": "2026-03-05T14:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c1w55rjq720o",
+      "headline": "Natalie McNally: Murder accused was 'inconsolable' the night she was killed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.027,
+      "severity": 0.357,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "bbc|general|2026-03-05|natalie-mcnally-murder-accused-was-inconsolable-the-night-she-was-killed"
+    },
+    {
+      "id": "nbc-news-2026-03-05-savannah-guthrie-visits-today-studio-as-she-plans-her-return",
+      "published_at": "2026-03-05T15:07:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/savannah-guthrie-visits-today-studio-plans-return-rcna261907",
+      "headline": "Savannah Guthrie visits 'TODAY' studio as she plans her return",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.074,
+      "severity": 0.418,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "nbc-news|general|2026-03-05|savannah-guthrie-visits-today-studio-as-she-plans-her-return"
+    },
+    {
+      "id": "bbc-2026-03-05-barnsley-rabies-death-could-change-disease-notification-rule",
+      "published_at": "2026-03-05T15:17:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvgjj2ljkp7o",
+      "headline": "Barnsley rabies death could change disease notification rules",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "bbc|general|2026-03-05|barnsley-rabies-death-could-change-disease-notification-rules"
+    },
+    {
+      "id": "bbc-2026-03-05-gwent-police-sell-crime-fighting-tuk-tuks-after-two-years-at",
+      "published_at": "2026-03-05T16:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c7vjj4nv5elo",
+      "headline": "Gwent police sell crime-fighting tuk-tuks after two years at £28,000 loss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.192,
+      "severity": 0.448,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "bbc|general|2026-03-05|gwent-police-sell-crime-fighting-tuk-tuks-after-two-years-at-28-000-loss"
+    },
+    {
+      "id": "bbc-2026-03-05-covid-inquiry-chair-defends-cost-and-length-of-process-on-fi",
+      "published_at": "2026-03-05T17:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c98qq8y6235o",
+      "headline": "Covid inquiry chair defends cost and length of process on final day",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.09,
+      "severity": 0.422,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "bbc|general|2026-03-05|covid-inquiry-chair-defends-cost-and-length-of-process-on-final-day"
+    },
+    {
+      "id": "globe-and-mail-2026-03-05-liquor-in-ontario-corner-stores-hasn-t-led-to-an-explosion-i",
+      "published_at": "2026-03-05T19:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-liquor-alcohol-ontario-corner-convenience-stores/",
+      "headline": "Liquor in Ontario corner stores hasn't led to an explosion in alcohol sales, as some feared",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.101,
+      "severity": 0.375,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "globe-and-mail|general|2026-03-05|liquor-in-ontario-corner-stores-hasn-t-led-to-an-explosion-in-alcohol-sales-as-s"
+    },
+    {
+      "id": "foreign-policy-2026-03-05-the-domino-effect-of-trump-s-war-on-iran",
+      "published_at": "2026-03-05T20:43:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/03/05/operation-epic-fury-iran-united-states-war-donald-trump/",
+      "headline": "The Domino Effect of Trump's War on Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.116,
+      "severity": 0.429,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:36Z",
+      "dedup_key": "foreign-policy|general|2026-03-05|the-domino-effect-of-trump-s-war-on-iran"
+    }
+  ]
+}

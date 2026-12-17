@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:28:17Z",
+    "collection_window_start": "2026-09-16T00:00:00Z",
+    "collection_window_end": "2026-09-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 214 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "dw-2026-09-16-kosovo-ex-president-thaci-convicted-of-war-crimes",
+      "published_at": "2026-09-16T07:28:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/kosovo-ex-president-thaci-sentenced-to-25-years-for-war-crimes/a-79286344",
+      "headline": "Kosovo ex-president Thaci convicted of war crimes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.467,
+      "severity": 0.567,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "dw|general|2026-09-16|kosovo-ex-president-thaci-convicted-of-war-crimes"
+    },
+    {
+      "id": "cnn-2026-09-16-fiji-declares-hiv-emergency-one-in-60-people-now-have-the-vi",
+      "published_at": "2026-09-16T08:29:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/09/16/asia/fiji-hiv-emergency-methamphetamine-intl-hnk",
+      "headline": "Fiji declares HIV emergency. One in 60 people now have the virus as drug crisis fuels outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.521,
+      "severity": 0.48,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "cnn|general|2026-09-16|fiji-declares-hiv-emergency-one-in-60-people-now-have-the-virus-as-drug-crisis-f"
+    },
+    {
+      "id": "dw-2026-09-16-blindspot-berlin-revisits-2016-christmas-market-attack",
+      "published_at": "2026-09-16T09:29:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/german-drama-blindspot-berlin-revisits-2016-christmas-market-attack/a-79281162",
+      "headline": "'Blindspot Berlin' revisits 2016 Christmas market attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.397,
+      "severity": 0.449,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "dw|general|2026-09-16|blindspot-berlin-revisits-2016-christmas-market-attack"
+    },
+    {
+      "id": "bbc-2026-09-16-eu-chief-opens-door-for-canada-to-become-associate-member",
+      "published_at": "2026-09-16T09:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjwyzrr9d3dko",
+      "headline": "EU chief opens door for Canada to become 'associate member'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.132,
+      "severity": 0.433,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "bbc|general|2026-09-16|eu-chief-opens-door-for-canada-to-become-associate-member"
+    },
+    {
+      "id": "the-hindu-2026-09-16-english-village-votes-to-secede-from-u-k-over-asylum-centre-",
+      "published_at": "2026-09-16T09:40:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/english-village-votes-to-secede-from-uk-over-asylum-centre-plan/article71471712.ece",
+      "headline": "English village votes to 'secede' from U.K. over asylum centre plan",
+      "summary": "250 males?#1857|38||trying to rush this whole plan through#2206|68||will be a lightning rod to the far right",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.151,
+      "severity": 0.438,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "the-hindu|general|2026-09-16|english-village-votes-to-secede-from-u-k-over-asylum-centre-plan"
+    },
+    {
+      "id": "globe-and-mail-2026-09-16-saudi-arabia-accuses-iran-backed-houthis-of-attempted-mecca-",
+      "published_at": "2026-09-16T09:42:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-saudi-arabia-accuses-iran-backed-houthis-of-attempted-mecca-attack/",
+      "headline": "Saudi Arabia accuses Iran-backed Houthis of attempted Mecca attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.182,
+      "severity": 0.395,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "globe-and-mail|general|2026-09-16|saudi-arabia-accuses-iran-backed-houthis-of-attempted-mecca-attack"
+    },
+    {
+      "id": "nbc-news-2026-09-16-a-paris-court-awards-kim-kardashian-1-euro-after-her-2016-ro",
+      "published_at": "2026-09-16T10:38:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/paris-court-awards-kim-kardashian-1-euro-2016-robbery-compensation-rcna598085",
+      "headline": "A Paris court awards Kim Kardashian 1 euro after her 2016 robbery",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.051,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "nbc-news|general|2026-09-16|a-paris-court-awards-kim-kardashian-1-euro-after-her-2016-robbery"
+    },
+    {
+      "id": "bbc-2026-09-16-parents-of-southport-attack-victim-devastated-by-data-breach",
+      "published_at": "2026-09-16T11:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6n4523y5490o",
+      "headline": "Parents of Southport attack victim 'devastated' by data breach",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.275,
+      "severity": 0.419,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "bbc|general|2026-09-16|parents-of-southport-attack-victim-devastated-by-data-breach"
+    },
+    {
+      "id": "globe-and-mail-2026-09-16-thousands-still-missing-and-most-recovered-bodies-unidentifi",
+      "published_at": "2026-09-16T12:08:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-thousands-still-missing-and-most-recovered-bodies-unidentified-weeks/",
+      "headline": "Thousands still missing and most recovered bodies unidentified weeks after Nepal flood",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.243,
+      "severity": 0.411,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "globe-and-mail|general|2026-09-16|thousands-still-missing-and-most-recovered-bodies-unidentified-weeks-after-nepal"
+    },
+    {
+      "id": "nbc-news-2026-09-16-charlie-kirk-s-family-says-security-failures-by-utah-officia",
+      "published_at": "2026-09-16T13:13:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/charlie-kirks-family-says-security-failures-utah-officials-led-assassi-rcna598101",
+      "headline": "Charlie Kirk's family says security failures by Utah officials led to his assassination",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.279,
+      "severity": 0.47,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "nbc-news|general|2026-09-16|charlie-kirk-s-family-says-security-failures-by-utah-officials-led-to-his-assass"
+    },
+    {
+      "id": "bbc-2026-09-16-sunny-barack-obama-s-fiery-and-gorgeous-dog-dies",
+      "published_at": "2026-09-16T15:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6ge4zpxlq4wo",
+      "headline": "Sunny, Barack Obama's 'fiery and gorgeous' dog, dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.254,
+      "severity": 0.413,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "bbc|general|2026-09-16|sunny-barack-obama-s-fiery-and-gorgeous-dog-dies"
+    },
+    {
+      "id": "cbc-2026-09-16-manitoba-police-watchdog-investigates-after-man-found-dead-f",
+      "published_at": "2026-09-16T17:10:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/canupawakpa-dakota-911-call-iiu-9.7346399",
+      "headline": "Manitoba police watchdog investigates after man found dead following 911 call in 2024",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.242,
+      "severity": 0.41,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "cbc|general|2026-09-16|manitoba-police-watchdog-investigates-after-man-found-dead-following-911-call-in"
+    },
+    {
+      "id": "nbc-news-2026-09-16-house-votes-to-hold-epstein-associate-leon-black-in-contempt",
+      "published_at": "2026-09-16T18:41:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/congress/house-leon-black-contempt-of-congress-jeffrey-epstein-probe-rcna598186",
+      "headline": "House votes to hold Epstein associate Leon Black in contempt of Congress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.39,
+      "severity": 0.498,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "nbc-news|general|2026-09-16|house-votes-to-hold-epstein-associate-leon-black-in-contempt-of-congress"
+    },
+    {
+      "id": "cbc-2026-09-16-diver-injured-in-great-white-shark-attack-off-quebec-s-gasp-",
+      "published_at": "2026-09-16T19:16:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/great-white-shark-attack-9.7346718",
+      "headline": "Diver injured in great white shark attack off Quebec's Gaspé coast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.021,
+      "severity": 0.355,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "cbc|general|2026-09-16|diver-injured-in-great-white-shark-attack-off-quebec-s-gasp-coast"
+    },
+    {
+      "id": "cnbc-2026-09-16-white-house-chief-of-staff-susie-wiles-says-she-s-cancer-fre",
+      "published_at": "2026-09-16T19:31:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/16/susie-wiles-trump-cancer.html",
+      "headline": "White House chief of staff Susie Wiles says she's cancer free",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.261,
+      "severity": 0.465,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "cnbc|general|2026-09-16|white-house-chief-of-staff-susie-wiles-says-she-s-cancer-free"
+    }
+  ]
+}

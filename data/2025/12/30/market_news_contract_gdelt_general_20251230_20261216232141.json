@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:21:41Z",
+    "collection_window_start": "2025-12-30T00:00:00Z",
+    "collection_window_end": "2025-12-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "global-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 332 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "japan-times-2025-12-30-north-korea-s-kim-touts-new-rocket-launchers-that-could-targ",
+      "published_at": "2025-12-30T01:33:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2025/12/30/asia-pacific/north-korea-rocket-launchers/",
+      "headline": "North Korea's Kim touts new rocket launchers that could target South",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.303,
+      "severity": 0.476,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "japan-times|general|2025-12-30|north-korea-s-kim-touts-new-rocket-launchers-that-could-target-south"
+    },
+    {
+      "id": "japan-times-2025-12-30-police-say-bondi-beach-mass-shooting-suspects-acted-alone",
+      "published_at": "2025-12-30T02:02:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2025/12/30/asia-pacific/crime-legal/bondi-beach-shooting-act-alone/",
+      "headline": "Police say Bondi Beach mass shooting suspects 'acted alone'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "japan-times|general|2025-12-30|police-say-bondi-beach-mass-shooting-suspects-acted-alone"
+    },
+    {
+      "id": "japan-times-2025-12-30-khaleda-zia-bangladesh-s-first-female-prime-minister-dies-at",
+      "published_at": "2025-12-30T02:42:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2025/12/30/asia-pacific/khaleda-zia-bangladesh-obituary/",
+      "headline": "Khaleda Zia, Bangladesh's first female prime minister, dies at 80",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.337,
+      "severity": 0.534,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "japan-times|general|2025-12-30|khaleda-zia-bangladesh-s-first-female-prime-minister-dies-at-80"
+    },
+    {
+      "id": "the-independent-2025-12-30-australian-police-find-no-evidence-of-broader-terrorist-cell",
+      "published_at": "2025-12-30T03:33:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/sydney-bondi-beach-philippines-police-jewish-b2891908.html",
+      "headline": "Australian police find no evidence of 'broader terrorist cell' in Bondi Beach antisemitic shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.222,
+      "severity": 0.405,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "the-independent|general|2025-12-30|australian-police-find-no-evidence-of-broader-terrorist-cell-in-bondi-beach-anti"
+    },
+    {
+      "id": "dw-2025-12-30-ukraine-updates-putin-house-attack-claim-threatens-talks-dw-",
+      "published_at": "2025-12-30T03:56:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ukraine-updates-putin-house-attack-claim-threatens-talks/live-75337215",
+      "headline": "Ukraine updates: Putin house attack claim threatens talks – DW – 12/30/2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.106,
+      "severity": 0.377,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "dw|general|2025-12-30|ukraine-updates-putin-house-attack-claim-threatens-talks-dw-12-30-2025"
+    },
+    {
+      "id": "indian-express-2025-12-30-bruce-willis-wife-emma-heming-misses-the-husband-who-loved-t",
+      "published_at": "2025-12-30T07:10:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/entertainment/hollywood/bruce-willis-health-update-wife-emma-heming-misses-husband-christmas-dementia-demi-moore-10446108/",
+      "headline": "Bruce Willis' wife Emma Heming misses the husband who 'loved this time of the year' amid his dementia battle: 'Grief doesn't only belong to death' | Hollywood News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "indian-express|general|2025-12-30|bruce-willis-wife-emma-heming-misses-the-husband-who-loved-this-time-of-the-year"
+    },
+    {
+      "id": "dw-2025-12-30-china-fires-rockets-on-second-day-of-drills-around-taiwan-dw",
+      "published_at": "2025-12-30T07:38:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/china-fires-rockets-on-second-day-of-drills-around-taiwan/a-75338221",
+      "headline": "China fires rockets on second day of drills around Taiwan – DW – 12/30/2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.228,
+      "severity": 0.507,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "dw|general|2025-12-30|china-fires-rockets-on-second-day-of-drills-around-taiwan-dw-12-30-2025"
+    },
+    {
+      "id": "haaretz-2025-12-30-two-palestinians-hospitalized-after-masked-settlers-attack-w",
+      "published_at": "2025-12-30T09:48:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/west-bank/2025-12-30/ty-article/.highlight/two-palestinians-hospitalized-after-masked-settlers-attack-west-bank-bedouin-village/0000019b-6e45-de3e-adbf-ef4787c90000",
+      "headline": "Two Palestinians Hospitalized After Masked Settlers Attack West Bank Bedouin Village",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "haaretz|general|2025-12-30|two-palestinians-hospitalized-after-masked-settlers-attack-west-bank-bedouin-vil"
+    },
+    {
+      "id": "haaretz-2025-12-30-body-of-young-israeli-man-found-after-being-swept-away-by-fl",
+      "published_at": "2025-12-30T10:01:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2025-12-30/ty-article/.premium/body-of-israeli-man-found-after-being-swept-away-by-flash-flood-caused-by-heavy-rains/0000019b-6e64-db5f-adfb-eef59deb0000",
+      "headline": "Body of Young Israeli Man Found After Being Swept Away by Flash Flood Caused by Heavy Rains",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "haaretz|general|2025-12-30|body-of-young-israeli-man-found-after-being-swept-away-by-flash-flood-caused-by"
+    },
+    {
+      "id": "indian-express-2025-12-30-kbc-17-kumar-mangalam-birla-recalls-how-ratan-tata-helped-af",
+      "published_at": "2025-12-30T13:33:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/entertainment/television/kbc-17-kumar-mangalam-birla-ratan-tata-helped-dad-aditya-birla-death-hanuman-chalisa-10446666/",
+      "headline": "KBC 17: Kumar Mangalam Birla recalls how Ratan Tata helped after dad Aditya Birla's untimely death, would 'read Hanuman Chalisa 4 times a day' | Television News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.009,
+      "severity": 0.352,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "indian-express|general|2025-12-30|kbc-17-kumar-mangalam-birla-recalls-how-ratan-tata-helped-after-dad-aditya-birla"
+    },
+    {
+      "id": "cnn-2025-12-30-roughly-two-dozen-isis-operatives-killed-or-captured-since-u",
+      "published_at": "2025-12-30T16:33:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2025/12/30/politics/isis-operatives-killed-captured-syria",
+      "headline": "Roughly two dozen ISIS operatives killed or captured since US retaliatory strikes this month",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.294,
+      "severity": 0.423,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "cnn|general|2025-12-30|roughly-two-dozen-isis-operatives-killed-or-captured-since-us-retaliatory-strike"
+    },
+    {
+      "id": "global-news-2025-12-30-more-artists-cancel-kennedy-center-shows-after-addition-of-t",
+      "published_at": "2025-12-30T17:29:00Z",
+      "source": "Global News",
+      "url": "https://globalnews.ca/news/11594128/artists-cancel-kennedy-center-concerts-donald-trump/",
+      "headline": "More artists cancel Kennedy Center shows after addition of Trump's name - National",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.022,
+      "severity": 0.455,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "global-news|general|2025-12-30|more-artists-cancel-kennedy-center-shows-after-addition-of-trump-s-name-national"
+    },
+    {
+      "id": "cbc-2025-12-30-man-faces-multiple-firearm-and-assault-charges-after-shootin",
+      "published_at": "2025-12-30T17:55:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/man-faces-multiple-firearm-and-assault-charges-after-shooting-in-corner-brook-9.7030233",
+      "headline": "Man faces multiple firearm and assault charges after shooting in Corner Brook",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "cbc|general|2025-12-30|man-faces-multiple-firearm-and-assault-charges-after-shooting-in-corner-brook"
+    },
+    {
+      "id": "the-hindu-2025-12-30-police-say-north-indian-identity-was-not-behind-the-attack-o",
+      "published_at": "2025-12-30T19:03:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/police-say-north-indian-identity-was-not-behindthe-attack-on-odisha-youth-in-tiruttani/article70453850.ece",
+      "headline": "Police say north Indian identity was not behind the attack on Odisha youth in Tiruttani",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.329,
+      "severity": 0.432,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "the-hindu|general|2025-12-30|police-say-north-indian-identity-was-not-behind-the-attack-on-odisha-youth-in-ti"
+    },
+    {
+      "id": "globe-and-mail-2025-12-30-family-of-quebec-couple-found-dead-in-dominican-republic-sea",
+      "published_at": "2025-12-30T19:05:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-quebec-couple-dominican-republic-christine-sauve-alain-noel/",
+      "headline": "Family of Quebec couple found dead in Dominican Republic search for answers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.122,
+      "severity": 0.43,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:41Z",
+      "dedup_key": "globe-and-mail|general|2025-12-30|family-of-quebec-couple-found-dead-in-dominican-republic-search-for-answers"
+    }
+  ]
+}

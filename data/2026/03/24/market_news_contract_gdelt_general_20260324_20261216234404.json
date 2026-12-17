@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:44:04Z",
+    "collection_window_start": "2026-03-24T00:00:00Z",
+    "collection_window_end": "2026-03-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "propublica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "vox": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 291 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "washington-examiner-2026-03-24-duffy-hochul-and-mamdani-hold-presser-on-laguardia-plane-cra",
+      "published_at": "2026-03-24T00:11:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/politics/4500946/duffy-hochul-mamdani-together-laguardia-plane-crash/",
+      "headline": "Duffy, Hochul, and Mamdani hold presser on Laguardia plane crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.439,
+      "severity": 0.46,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "washington-examiner|general|2026-03-24|duffy-hochul-and-mamdani-hold-presser-on-laguardia-plane-crash"
+    },
+    {
+      "id": "business-insider-2026-03-24-ntsb-updates-on-air-canada-crash-says-tsa-line-delayed-inves",
+      "published_at": "2026-03-24T00:30:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/ntsb-updates-air-canada-crash-says-tsa-lines-delayed-investigator-2026-3",
+      "headline": "NTSB Updates on Air Canada Crash, Says TSA Line Delayed Investigator",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.518,
+      "severity": 0.479,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "business-insider|general|2026-03-24|ntsb-updates-on-air-canada-crash-says-tsa-line-delayed-investigator"
+    },
+    {
+      "id": "dw-2026-03-24-australia-and-eu-strike-free-trade-deal",
+      "published_at": "2026-03-24T01:28:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/australia-and-eu-strike-free-trade-deal/a-76496671",
+      "headline": "Australia and EU strike free trade deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.377,
+      "severity": 0.544,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "dw|general|2026-03-24|australia-and-eu-strike-free-trade-deal"
+    },
+    {
+      "id": "daily-mail-2026-03-24-at-least-66-killed-after-colombian-military-plane-crashes-in",
+      "published_at": "2026-03-24T05:12:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15673541/military-plane-crash-Colombia-Puerto-Leguizamo.html",
+      "headline": "At least 66 killed after Colombian military plane crashes in western Amazon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMZN"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.304,
+      "severity": 0.526,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "daily-mail|general|2026-03-24|at-least-66-killed-after-colombian-military-plane-crashes-in-western-amazon"
+    },
+    {
+      "id": "daily-mail-2026-03-24-iran-launches-missile-strikes-on-tel-aviv-day-after-trump-de",
+      "published_at": "2026-03-24T06:45:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15673625/Iran-launches-missile-strikes-Israel-day-Trump-declared-good-constructive-peace-talks.html",
+      "headline": "Iran launches missile strikes on Tel Aviv day after Trump declared 'good and constructive' peace talks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.215,
+      "severity": 0.404,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "daily-mail|general|2026-03-24|iran-launches-missile-strikes-on-tel-aviv-day-after-trump-declared-good-and-cons"
+    },
+    {
+      "id": "abc-australia-2026-03-24-14-year-old-liarna-peters-speaks-out-after-violent-attack-at",
+      "published_at": "2026-03-24T06:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-24/teenage-girl-attack-kiama/106492232",
+      "headline": "14-year-old Liarna Peters speaks out after violent attack at Kiama beachside party",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.307,
+      "severity": 0.427,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "abc-australia|general|2026-03-24|14-year-old-liarna-peters-speaks-out-after-violent-attack-at-kiama-beachside-par"
+    },
+    {
+      "id": "bbc-2026-03-24-police-investigating-possible-iran-link-to-jewish-charity-am",
+      "published_at": "2026-03-24T07:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckg9l87e4wyo",
+      "headline": "Police investigating possible Iran link to Jewish charity ambulances attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.106,
+      "severity": 0.377,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "bbc|general|2026-03-24|police-investigating-possible-iran-link-to-jewish-charity-ambulances-attack"
+    },
+    {
+      "id": "the-hindu-2026-03-24-two-rss-workers-arrested-for-hurling-bomb-at-policeman-s-hou",
+      "published_at": "2026-03-24T07:27:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/two-rss-workers-arrested-for-hurling-bomb-at-policemans-house-in-keralas-kannur/article70778704.ece",
+      "headline": "Two RSS workers arrested for hurling bomb at policeman's house in Kerala's Kannur",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.283,
+      "severity": 0.421,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "the-hindu|general|2026-03-24|two-rss-workers-arrested-for-hurling-bomb-at-policeman-s-house-in-kerala-s-kannu"
+    },
+    {
+      "id": "propublica-2026-03-24-hugo-holland-death-row-prosecutor-who-withheld-evidence-runs",
+      "published_at": "2026-03-24T09:30:00Z",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/hugo-holland-louisiana-judge-race-controversies",
+      "headline": "Hugo Holland, Death Row Prosecutor Who Withheld Evidence, Runs for Louisiana Judge — ProPublica",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.282,
+      "severity": 0.42,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "propublica|general|2026-03-24|hugo-holland-death-row-prosecutor-who-withheld-evidence-runs-for-louisiana-judge"
+    },
+    {
+      "id": "vox-2026-03-24-the-19th-century-white-supremacist-behind-trump-s-attack-on-",
+      "published_at": "2026-03-24T10:00:00Z",
+      "source": "Vox",
+      "url": "https://www.vox.com/politics/483610/supreme-court-birthright-citizenship-trump-barbara-white-supremacist",
+      "headline": "The 19th-century white supremacist behind Trump's attack on citizenship in the Supreme Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.113,
+      "severity": 0.378,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "vox|general|2026-03-24|the-19th-century-white-supremacist-behind-trump-s-attack-on-citizenship-in-the-s"
+    },
+    {
+      "id": "the-hindu-2026-03-24-donald-trump-on-decision-making-over-iran-attack-pete-said-l",
+      "published_at": "2026-03-24T11:07:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/pete-said-lets-do-it-trump-on-decision-making-over-iran-attack/article70779303.ece",
+      "headline": "Donald Trump on decision-making over Iran attack: Pete said, 'Let's do it'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.07,
+      "severity": 0.367,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "the-hindu|general|2026-03-24|donald-trump-on-decision-making-over-iran-attack-pete-said-let-s-do-it"
+    },
+    {
+      "id": "bbc-2026-03-24-married-at-first-sight-star-mel-schilling-dies-of-cancer-at-",
+      "published_at": "2026-03-24T11:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8ejk0z430jo",
+      "headline": "Married at First Sight star Mel Schilling dies of cancer at 54",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "bbc|general|2026-03-24|married-at-first-sight-star-mel-schilling-dies-of-cancer-at-54"
+    },
+    {
+      "id": "bbc-2026-03-24-son-learned-of-nottingham-attacks-victim-s-death-through-ins",
+      "published_at": "2026-03-24T14:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cgld4w7dlkdo",
+      "headline": "Son learned of Nottingham attacks victim's death through Instagram",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "bbc|general|2026-03-24|son-learned-of-nottingham-attacks-victim-s-death-through-instagram"
+    },
+    {
+      "id": "business-insider-2026-03-24-mapped-how-the-laguardia-air-canada-crash-caused-chaos-for-t",
+      "published_at": "2026-03-24T14:12:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/mapped-laguardia-air-canada-plane-crash-caused-chaos-for-travelers-2026-3",
+      "headline": "MAPPED: How the LaGuardia Air Canada Crash Caused Chaos for Travelers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.355,
+      "severity": 0.439,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "business-insider|general|2026-03-24|mapped-how-the-laguardia-air-canada-crash-caused-chaos-for-travelers"
+    },
+    {
+      "id": "cnn-2026-03-24-trump-says-us-talking-with-respected-figure-in-iran-it-may-b",
+      "published_at": "2026-03-24T16:01:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/03/24/world/iran-trump-talks-us-mohammad-bagher-ghalibaf-intl",
+      "headline": "Trump says US talking with 'respected' figure in Iran. It may be a war veteran with a record of suppressing dissent",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.234,
+      "severity": 0.408,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:44:04Z",
+      "dedup_key": "cnn|general|2026-03-24|trump-says-us-talking-with-respected-figure-in-iran-it-may-be-a-war-veteran-with"
+    }
+  ]
+}

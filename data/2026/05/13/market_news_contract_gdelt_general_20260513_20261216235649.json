@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:56:49Z",
+    "collection_window_start": "2026-05-13T00:00:00Z",
+    "collection_window_end": "2026-05-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 294 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nbc-news-2026-05-13-trade-taiwan-and-iran-cast-shadows-on-trump-s-china-summit-w",
+      "published_at": "2026-05-13T05:00:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/donald-trump/trade-taiwan-iran-cast-shadows-trumps-china-summit-xi-rcna344049",
+      "headline": "Trade, Taiwan and Iran cast shadows on Trump's China summit with Xi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.016,
+      "severity": 0.404,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "nbc-news|general|2026-05-13|trade-taiwan-and-iran-cast-shadows-on-trump-s-china-summit-with-xi"
+    },
+    {
+      "id": "indian-express-2026-05-13-sangli-temple-wall-collapse-kills-6-devotees-13-injured-in-m",
+      "published_at": "2026-05-13T05:41:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/pune/6-devotees-killed-as-temple-wall-collapses-during-storm-in-maharashtras-sangli-10686844/",
+      "headline": "Sangli temple wall collapse kills 6 devotees, 13 Injured in Maharashtra",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.177,
+      "severity": 0.394,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "indian-express|general|2026-05-13|sangli-temple-wall-collapse-kills-6-devotees-13-injured-in-maharashtra"
+    },
+    {
+      "id": "the-hindu-2026-05-13-sub-registrars-suspended-after-dead-man-signs-two-land-deals",
+      "published_at": "2026-05-13T09:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/sub-registrars-suspended-after-dead-man-signs-not-one-but-two-land-deals-in-belagavi-district/article70973483.ece",
+      "headline": "Sub-registrars suspended after dead man signs two land deals in Belagavi district",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.163,
+      "severity": 0.391,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "the-hindu|general|2026-05-13|sub-registrars-suspended-after-dead-man-signs-two-land-deals-in-belagavi-distric"
+    },
+    {
+      "id": "bbc-2026-05-13-bangor-man-sustains-severe-injuries-in-shooting",
+      "published_at": "2026-05-13T09:40:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5y9krw2gdeo",
+      "headline": "Bangor: Man sustains 'severe injuries' in shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "bbc|general|2026-05-13|bangor-man-sustains-severe-injuries-in-shooting"
+    },
+    {
+      "id": "the-independent-2026-05-13-major-earthquake-fears-as-iran-s-capital-tehran-rocked-by-se",
+      "published_at": "2026-05-13T09:52:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/iran-tehran-tremors-earthquake-war-b2975623.html",
+      "headline": "Major earthquake fears as Iran's capital Tehran rocked by several tremors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.364,
+      "severity": 0.441,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "the-independent|general|2026-05-13|major-earthquake-fears-as-iran-s-capital-tehran-rocked-by-several-tremors"
+    },
+    {
+      "id": "cbc-2026-05-13-a-disabled-man-living-in-a-group-home-died-malnourished-in-h",
+      "published_at": "2026-05-13T10:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/death-group-home-disability-malnutrition-9.7193377",
+      "headline": "A disabled man living in a group home died malnourished in hospital. His family wants answers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.155,
+      "severity": 0.389,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "cbc|general|2026-05-13|a-disabled-man-living-in-a-group-home-died-malnourished-in-hospital-his-family-w"
+    },
+    {
+      "id": "the-independent-2026-05-13-suspected-leopard-attack-kills-four-cubs-in-blow-to-india-s-",
+      "published_at": "2026-05-13T12:49:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/india/cheetah-cubs-killed-kuno-leopard-attack-b2975686.html",
+      "headline": "Suspected leopard attack kills four cubs in blow to India's cheetah reintroduction project",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.269,
+      "severity": 0.417,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "the-independent|general|2026-05-13|suspected-leopard-attack-kills-four-cubs-in-blow-to-india-s-cheetah-reintroducti"
+    },
+    {
+      "id": "the-independent-2026-05-13-israel-s-government-votes-93-0-to-back-death-penalty-law-for",
+      "published_at": "2026-05-13T14:51:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/israel-gaza-death-penalty-knesset-october-7-b2975250.html",
+      "headline": "Israel's government votes 93-0 to back death penalty law for alleged Gaza terrorists",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.252,
+      "severity": 0.413,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "the-independent|general|2026-05-13|israel-s-government-votes-93-0-to-back-death-penalty-law-for-alleged-gaza-terror"
+    },
+    {
+      "id": "forbes-2026-05-13-alex-murdaugh-convictions-overturned-by-state-supreme-court",
+      "published_at": "2026-05-13T16:33:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/rickellis/2026/05/13/alex-murdaugh-convictions-overturned-by-state-supreme-court/",
+      "headline": "Alex Murdaugh Convictions Overturned By State Supreme Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.491,
+      "severity": 0.523,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "forbes|general|2026-05-13|alex-murdaugh-convictions-overturned-by-state-supreme-court"
+    },
+    {
+      "id": "bbc-2026-05-13-eurovision-israel-s-noam-bettan-shocked-by-semi-final-protes",
+      "published_at": "2026-05-13T17:05:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckgpjx4503zo",
+      "headline": "Eurovision: Israel's Noam Bettan 'shocked' by semi-final protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "bbc|general|2026-05-13|eurovision-israel-s-noam-bettan-shocked-by-semi-final-protests"
+    },
+    {
+      "id": "the-hindu-2026-05-13-bjp-congress-attack-sp-over-party-spokesperson-s-remark-on-b",
+      "published_at": "2026-05-13T19:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/bjp-congress-attack-sp-over-party-spokespersons-remark-on-brahmins-fir-registered/article70975047.ece",
+      "headline": "BJP, Congress attack SP over party spokesperson's remark on Brahmins; FIR registered",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.365,
+      "severity": 0.441,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "the-hindu|general|2026-05-13|bjp-congress-attack-sp-over-party-spokesperson-s-remark-on-brahmins-fir-register"
+    },
+    {
+      "id": "forbes-2026-05-13-yankees-former-pitcher-lied-about-drinking-after-fatal-car-c",
+      "published_at": "2026-05-13T20:06:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/peterchawaga/2026/05/13/yankees-former-pitcher-lied-about-drinking-after-fatal-car-crash-i-knew-it-was-wrong/",
+      "headline": "Yankees' Former Pitcher Lied About Drinking After Fatal Car Crash: 'I Knew It Was Wrong'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.452,
+      "severity": 0.463,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "forbes|general|2026-05-13|yankees-former-pitcher-lied-about-drinking-after-fatal-car-crash-i-knew-it-was-w"
+    },
+    {
+      "id": "cnn-2026-05-13-livestreamer-chud-the-builder-known-for-posting-controversia",
+      "published_at": "2026-05-13T20:44:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/05/13/us/chud-the-builder-tennessee-shooting",
+      "headline": "Livestreamer Chud the Builder known for posting controversial videos with racial slurs is in custody after shooting incident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.395,
+      "severity": 0.449,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "cnn|general|2026-05-13|livestreamer-chud-the-builder-known-for-posting-controversial-videos-with-racial"
+    },
+    {
+      "id": "forbes-2026-05-13-can-we-stop-a-heart-attack-how-longevity-care-may-rewrite-pr",
+      "published_at": "2026-05-13T20:46:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/hansabhargava/2026/05/13/can-we-stop-a-heart-attack-how-longevity-care-may-rewrite-prevention/",
+      "headline": "Can We Stop A Heart Attack? How Longevity Care May Rewrite Prevention",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.003,
+      "severity": 0.351,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "forbes|general|2026-05-13|can-we-stop-a-heart-attack-how-longevity-care-may-rewrite-prevention"
+    },
+    {
+      "id": "cbc-2026-05-13-day-parole-cancelled-for-axe-murderer-who-killed-winnipeg-ma",
+      "published_at": "2026-05-13T21:34:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/axe-murderer-day-parole-cancelled-9.7198428",
+      "headline": "Day parole cancelled for axe murderer who killed Winnipeg man",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.213,
+      "severity": 0.403,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:56:49Z",
+      "dedup_key": "cbc|general|2026-05-13|day-parole-cancelled-for-axe-murderer-who-killed-winnipeg-man"
+    }
+  ]
+}

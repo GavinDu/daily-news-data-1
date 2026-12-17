@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:52:57Z",
+    "collection_window_start": "2026-04-27T00:00:00Z",
+    "collection_window_end": "2026-04-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "reason": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 218 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-04-27-shooting-highlights-rise-in-political-violence-in-the-us",
+      "published_at": "2026-04-27T05:11:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-27/naus_dcshootingbarronnc_2704/106612382",
+      "headline": "Shooting highlights rise in political violence in the US",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.083,
+      "severity": 0.371,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "abc-australia|general|2026-04-27|shooting-highlights-rise-in-political-violence-in-the-us"
+    },
+    {
+      "id": "abc-australia-2026-04-27-inside-the-white-house-press-dinner-shooting",
+      "published_at": "2026-04-27T05:52:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-daily/inside-the-white-house-press-dinner-shooting/106610984",
+      "headline": "Inside the White House press dinner shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.275,
+      "severity": 0.419,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "abc-australia|general|2026-04-27|inside-the-white-house-press-dinner-shooting"
+    },
+    {
+      "id": "straits-times-2026-04-27-70-year-old-man-who-went-missing-on-april-24-found-dead-two-",
+      "published_at": "2026-04-27T06:42:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/singapore/70-year-old-man-who-went-missing-on-april-24-found-dead-two-days-later-in-marina-east",
+      "headline": "70-year-old man who went missing on April 24 found dead two days later in Marina East",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "straits-times|general|2026-04-27|70-year-old-man-who-went-missing-on-april-24-found-dead-two-days-later-in-marina"
+    },
+    {
+      "id": "straits-times-2026-04-27-king-charles-jets-to-us-for-trip-overshadowed-by-iran-quarre",
+      "published_at": "2026-04-27T07:32:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/king-charles-jets-to-us-for-trip-overshadowed-by-iran-quarrel-and-shooting",
+      "headline": "King Charles jets to US for trip overshadowed by Iran quarrel and shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.104,
+      "severity": 0.376,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "straits-times|general|2026-04-27|king-charles-jets-to-us-for-trip-overshadowed-by-iran-quarrel-and-shooting"
+    },
+    {
+      "id": "bbc-2026-04-27-chad-water-well-dispute-escalates-leaving-at-least-42-dead",
+      "published_at": "2026-04-27T09:20:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr717plvxvgo",
+      "headline": "Chad water well dispute escalates leaving at least 42 dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "bbc|general|2026-04-27|chad-water-well-dispute-escalates-leaving-at-least-42-dead"
+    },
+    {
+      "id": "nbc-news-2026-04-27-tornadoes-in-northern-texas-leave-at-least-2-dead-and-destro",
+      "published_at": "2026-04-27T11:36:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/weather/tornadoes/tornadoes-northern-texas-leave-least-2-dead-destroy-multiple-homes-rcna342259",
+      "headline": "Tornadoes in northern Texas leave at least 2 dead and destroy multiple homes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.269,
+      "severity": 0.417,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "nbc-news|general|2026-04-27|tornadoes-in-northern-texas-leave-at-least-2-dead-and-destroy-multiple-homes"
+    },
+    {
+      "id": "nbc-news-2026-04-27-scores-of-lebanon-s-paramedics-killed-in-israeli-attacks",
+      "published_at": "2026-04-27T11:58:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/middle-east/lebanon-paramedics-israel-killed-health-workers-rcna332138",
+      "headline": "Scores of Lebanon's paramedics killed in Israeli attacks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.191,
+      "severity": 0.398,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "nbc-news|general|2026-04-27|scores-of-lebanon-s-paramedics-killed-in-israeli-attacks"
+    },
+    {
+      "id": "indian-express-2026-04-27-metro-mayhem-plank-crashes-onto-car-at-same-mulund-spot-week",
+      "published_at": "2026-04-27T13:17:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/mumbai/mumbai-metro-plank-crash-car-mulund-accident-10658690/",
+      "headline": "Metro mayhem: Plank crashes onto car at same Mulund spot weeks after deadly collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "indian-express|general|2026-04-27|metro-mayhem-plank-crashes-onto-car-at-same-mulund-spot-weeks-after-deadly-colla"
+    },
+    {
+      "id": "nbc-news-2026-04-27-virginia-supreme-court-weighs-legality-of-democratic-redistr",
+      "published_at": "2026-04-27T15:32:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/2026-election/virginia-supreme-court-weighs-legality-democratic-redistricting-plan-rcna342226",
+      "headline": "Virginia Supreme Court weighs legality of Democratic redistricting plan after voters approved it",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.012,
+      "severity": 0.353,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "nbc-news|general|2026-04-27|virginia-supreme-court-weighs-legality-of-democratic-redistricting-plan-after-vo"
+    },
+    {
+      "id": "bbc-2026-04-27-suspects-in-scot-s-murder-in-kenya-charged-over-attack-on-an",
+      "published_at": "2026-04-27T15:52:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cj373406gz5o",
+      "headline": "Suspects in Scot's murder in Kenya charged over attack on another man",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.392,
+      "severity": 0.448,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "bbc|general|2026-04-27|suspects-in-scot-s-murder-in-kenya-charged-over-attack-on-another-man"
+    },
+    {
+      "id": "cbc-2026-04-27-neebing-declares-state-of-emergency-amid-flood-watch-with-mo",
+      "published_at": "2026-04-27T17:30:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/thunder-bay/neebing-state-of-emergency-9.7178498",
+      "headline": "Neebing declares state of emergency amid flood watch, with more rainfall expected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.095,
+      "severity": 0.374,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "cbc|general|2026-04-27|neebing-declares-state-of-emergency-amid-flood-watch-with-more-rainfall-expected"
+    },
+    {
+      "id": "reason-2026-04-27-the-correspondents-dinner-shooting-is-no-excuse-for-more-sec",
+      "published_at": "2026-04-27T18:35:00Z",
+      "source": "Reason",
+      "url": "https://reason.com/2026/04/27/the-correspondents-dinner-shooting-is-no-excuse-for-more-security-theater/",
+      "headline": "The Correspondents' Dinner shooting is no excuse for more security theater",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.217,
+      "severity": 0.404,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "reason|general|2026-04-27|the-correspondents-dinner-shooting-is-no-excuse-for-more-security-theater"
+    },
+    {
+      "id": "bbc-2026-04-27-indonesia-train-crash-kills-at-least-four-people-and-injures",
+      "published_at": "2026-04-27T19:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckgegg8r0v1o",
+      "headline": "Indonesia train crash kills at least four people and injures dozens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "bbc|general|2026-04-27|indonesia-train-crash-kills-at-least-four-people-and-injures-dozens"
+    },
+    {
+      "id": "the-hindu-2026-04-27-woman-found-dead-in-decomposed-state",
+      "published_at": "2026-04-27T19:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/woman-found-dead-in-decomposed-state/article70913731.ece",
+      "headline": "Woman found dead in decomposed state",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.446,
+      "severity": 0.461,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "the-hindu|general|2026-04-27|woman-found-dead-in-decomposed-state"
+    },
+    {
+      "id": "the-independent-2026-04-27-lapd-bomb-squad-that-miscalculated-explosion-and-damaged-doz",
+      "published_at": "2026-04-27T21:07:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/lapd-bomb-squad-explosion-punishments-b2965882.html",
+      "headline": "LAPD bomb squad that miscalculated explosion and damaged dozens of homes received light punishments, report says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.451,
+      "severity": 0.463,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:52:57Z",
+      "dedup_key": "the-independent|general|2026-04-27|lapd-bomb-squad-that-miscalculated-explosion-and-damaged-dozens-of-homes-receive"
+    }
+  ]
+}

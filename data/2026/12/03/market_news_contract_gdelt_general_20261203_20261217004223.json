@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:42:23Z",
+    "collection_window_start": "2026-12-03T00:00:00Z",
+    "collection_window_end": "2026-12-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "moscow-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 240 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-12-03-50-crore-allocated-from-cmdrf-for-debt-relief-of-landslide-a",
+      "published_at": "2026-12-03T01:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/50-crore-allocated-from-cmdrf-for-debt-relief-of-landslide-affected-people-in-wayanad/article71769440.ece",
+      "headline": "₹50 crore allocated from CMDRF for debt relief of landslide-affected people in Wayanad",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.015,
+      "severity": 0.354,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "the-hindu|general|2026-12-03|50-crore-allocated-from-cmdrf-for-debt-relief-of-landslide-affected-people-in-wa"
+    },
+    {
+      "id": "the-hindu-2026-12-03-despite-pumping-in-funds-keralam-fails-to-stem-infant-deaths",
+      "published_at": "2026-12-03T01:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/despite-pumping-in-funds-keralam-fails-to-stem-infant-deaths-in-attappady/article71769838.ece",
+      "headline": "Despite pumping in funds, Keralam fails to stem infant deaths in Attappady",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.159,
+      "severity": 0.39,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "the-hindu|general|2026-12-03|despite-pumping-in-funds-keralam-fails-to-stem-infant-deaths-in-attappady"
+    },
+    {
+      "id": "nbc-news-2026-12-03-after-cancer-diagnosis-ex-radio-host-diane-rehm-plans-medica",
+      "published_at": "2026-12-03T01:43:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/cancer-diagnosis-ex-radio-host-diane-rehm-plans-medically-assisted-dea-rcna612531",
+      "headline": "After cancer diagnosis, ex-radio host Diane Rehm plans medically assisted death",
+      "summary": "but who knows?#606|170||I think much of it will depend on how much pain I am experiencing",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "nbc-news|general|2026-12-03|after-cancer-diagnosis-ex-radio-host-diane-rehm-plans-medically-assisted-death"
+    },
+    {
+      "id": "bbc-2026-12-03-matt-handbury-murdoch-nephew-resigns-from-board-roles-after-",
+      "published_at": "2026-12-03T04:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr15e0g0gwggo",
+      "headline": "Matt Handbury: Murdoch nephew resigns from board roles after Grace Tame rape comments",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.188,
+      "severity": 0.397,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "bbc|general|2026-12-03|matt-handbury-murdoch-nephew-resigns-from-board-roles-after-grace-tame-rape-comm"
+    },
+    {
+      "id": "arab-news-2026-12-03-arab-news-nepal-death-toll-jumps-to-3-915-from-august-flood-",
+      "published_at": "2026-12-03T05:30:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/nepal-death-toll-jumps-to-3915-from-august-flood-disaster-authority-3015012",
+      "headline": "Arab News | Nepal death toll jumps to 3,915 from August flood: disaster authority",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "arab-news|general|2026-12-03|arab-news-nepal-death-toll-jumps-to-3-915-from-august-flood-disaster-authority"
+    },
+    {
+      "id": "bbc-2026-12-03-nepal-confirms-thousands-more-deaths-from-august-floods",
+      "published_at": "2026-12-03T06:21:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/crvg2xldnkk8o",
+      "headline": "Nepal confirms thousands more deaths from August floods",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "bbc|general|2026-12-03|nepal-confirms-thousands-more-deaths-from-august-floods"
+    },
+    {
+      "id": "sydney-morning-herald-2026-12-03-nepal-floods-thousands-missing-declared-dead-clearing-way-fo",
+      "published_at": "2026-12-03T07:16:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/asia/nepal-declares-thousands-missing-in-august-floods-dead-clearing-way-for-closure-20261203-p61jow.html",
+      "headline": "Nepal floods: Thousands missing declared dead, clearing way for closure",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.394,
+      "severity": 0.449,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "sydney-morning-herald|general|2026-12-03|nepal-floods-thousands-missing-declared-dead-clearing-way-for-closure"
+    },
+    {
+      "id": "abc-australia-2026-12-03-bondi-s-jewish-community-prepares-to-welcome-back-the-light-",
+      "published_at": "2026-12-03T07:37:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/the-radio-national-hour/the-radio-national-hour/107367864",
+      "headline": "Bondi's Jewish community prepares to welcome back the light on first anniversary of attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.168,
+      "severity": 0.392,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "abc-australia|general|2026-12-03|bondi-s-jewish-community-prepares-to-welcome-back-the-light-on-first-anniversary"
+    },
+    {
+      "id": "nikkei-2026-12-03-chinese-robots-miss-humanoids-summit-jensen-grilled",
+      "published_at": "2026-12-03T09:20:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/techasia/chinese-robots-miss-humanoids-summit-jensen-grilled",
+      "headline": "Chinese robots miss Humanoids Summit, Jensen grilled",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.268,
+      "severity": 0.417,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "nikkei|general|2026-12-03|chinese-robots-miss-humanoids-summit-jensen-grilled"
+    },
+    {
+      "id": "moscow-times-2026-12-03-russia-launches-new-satellites-for-starlink-rival-after-u-k-",
+      "published_at": "2026-12-03T09:57:00Z",
+      "source": "Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/03/russia-launches-new-satellites-for-starlink-rival-after-u-k-sanctions-a812439",
+      "headline": "Russia Launches New Satellites for Starlink Rival After U.K. Sanctions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "moscow-times|general|2026-12-03|russia-launches-new-satellites-for-starlink-rival-after-u-k-sanctions"
+    },
+    {
+      "id": "bbc-2026-12-03-delimitation-rajya-sabha-passes-modi-government-s-bills-to-e",
+      "published_at": "2026-12-03T10:41:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6d91e88kv40o",
+      "headline": "Delimitation: Rajya Sabha passes Modi government's bills to expand parliament",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.105,
+      "severity": 0.426,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "bbc|general|2026-12-03|delimitation-rajya-sabha-passes-modi-government-s-bills-to-expand-parliament"
+    },
+    {
+      "id": "dw-2026-12-03-israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies",
+      "published_at": "2026-12-03T13:15:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies-at-82/a-80127944",
+      "headline": "Israeli historian and Netanyahu critic Moshe Zimmermann dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.133,
+      "severity": 0.383,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "dw|general|2026-12-03|israeli-historian-and-netanyahu-critic-moshe-zimmermann-dies"
+    },
+    {
+      "id": "bbc-2026-12-03-girl-s-death-at-bedale-hunt-ruled-an-accident-by-coroner",
+      "published_at": "2026-12-03T15:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr742wn9g783o",
+      "headline": "Girl's death at Bedale hunt ruled an accident by coroner",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.15,
+      "severity": 0.387,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "bbc|general|2026-12-03|girl-s-death-at-bedale-hunt-ruled-an-accident-by-coroner"
+    },
+    {
+      "id": "cbc-2026-12-03-she-won-then-lost-then-won-again-court-rules-vachon-riding-g",
+      "published_at": "2026-12-03T15:16:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/affine-lwalalika-wins-vachon-9.7446287",
+      "headline": "She won, then lost, then won again. Court rules Vachon riding goes to PLQ's Affine Lwalalika",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.03,
+      "severity": 0.357,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "cbc|general|2026-12-03|she-won-then-lost-then-won-again-court-rules-vachon-riding-goes-to-plq-s-affine"
+    },
+    {
+      "id": "nz-herald-2026-12-03-person-in-hospital-after-crash-that-closed-west-auckland-int",
+      "published_at": "2026-12-03T18:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/person-in-hospital-after-crash-that-closed-west-auckland-intersection/YIIRGRMMGBHAXKMSS7VADFZNPE/",
+      "headline": "Person in hospital after crash that closed West Auckland intersection",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.742,
+      "severity": 0.535,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:23Z",
+      "dedup_key": "nz-herald|general|2026-12-03|person-in-hospital-after-crash-that-closed-west-auckland-intersection"
+    }
+  ]
+}

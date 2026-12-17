@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:18:47Z",
+    "collection_window_start": "2026-08-06T00:00:00Z",
+    "collection_window_end": "2026-08-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "military-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 390 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-08-06-collapse-of-rules-based-order-calls-for-total-ban-on-nuclear",
+      "published_at": "2026-08-06T03:00:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/opinion/collapse-of-rules-based-order-calls-for-total-ban-on-nuclear-weapons/article71310373.ece",
+      "headline": "Collapse of rules-based order calls for total ban on nuclear weapons",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.495,
+      "severity": 0.474,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "the-hindu|general|2026-08-06|collapse-of-rules-based-order-calls-for-total-ban-on-nuclear-weapons"
+    },
+    {
+      "id": "abc-australia-2026-08-06-woman-who-shielded-teenage-girl-from-bow-and-arrow-attack-re",
+      "published_at": "2026-08-06T04:47:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-06/ipswich-woman-wins-queenslands-highest-civilian-bravery-award/106995300",
+      "headline": "Woman who shielded teenage girl from bow and arrow attack receives Queensland's highest civilian bravery award",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.049,
+      "severity": 0.362,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "abc-australia|general|2026-08-06|woman-who-shielded-teenage-girl-from-bow-and-arrow-attack-receives-queensland-s"
+    },
+    {
+      "id": "bbc-2026-08-06-preston-families-heartbroken-after-men-found-dead-10-days-af",
+      "published_at": "2026-08-06T05:07:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvgj1qnzvdro",
+      "headline": "Preston families heartbroken after men found dead 10 days after crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.431,
+      "severity": 0.458,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "bbc|general|2026-08-06|preston-families-heartbroken-after-men-found-dead-10-days-after-crash"
+    },
+    {
+      "id": "abc-australia-2026-08-06-the-spacex-moon-crash-she-can-t-leave-but-she-can-t-stay-yas",
+      "published_at": "2026-08-06T08:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/triplej/programs/hack/hack/106984856",
+      "headline": "The SpaceX moon crash + she can't leave, but she can't stay - Yasmin's life in limbo",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.519,
+      "severity": 0.48,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "abc-australia|general|2026-08-06|the-spacex-moon-crash-she-can-t-leave-but-she-can-t-stay-yasmin-s-life-in-limbo"
+    },
+    {
+      "id": "cnbc-2026-08-06-ukraine-hits-one-of-russia-s-biggest-oil-refineries-in-drone",
+      "published_at": "2026-08-06T09:07:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/06/ukraine-war-russia-zelenskyy-oil-refinery.html",
+      "headline": "Ukraine hits one of Russia's biggest oil refineries in drone attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.259,
+      "severity": 0.415,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "cnbc|general|2026-08-06|ukraine-hits-one-of-russia-s-biggest-oil-refineries-in-drone-attack"
+    },
+    {
+      "id": "bbc-2026-08-06-calls-for-army-college-inquiry-after-reports-of-rape-and-abu",
+      "published_at": "2026-08-06T12:51:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm2g8pe13x5o",
+      "headline": "Calls for Army college inquiry after reports of rape and abuse",
+      "summary": "and subsequent data and complaints suggest the problems continued without adequate action#821|142||the best way to establish the facts",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.069,
+      "severity": 0.417,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "bbc|general|2026-08-06|calls-for-army-college-inquiry-after-reports-of-rape-and-abuse"
+    },
+    {
+      "id": "al-jazeera-2026-08-06-dr-congo-ebola-health-workers-protest-unpaid-wages-as-deaths",
+      "published_at": "2026-08-06T13:07:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/8/6/dr-congo-ebola-health-workers-protest-unpaid-wages-as-deaths-surpass-1800",
+      "headline": "DR Congo Ebola health workers protest unpaid wages as deaths surpass 1,800",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.322,
+      "severity": 0.43,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "al-jazeera|general|2026-08-06|dr-congo-ebola-health-workers-protest-unpaid-wages-as-deaths-surpass-1-800"
+    },
+    {
+      "id": "bbc-2026-08-06-us-senate-committee-votes-to-hold-fauci-in-contempt",
+      "published_at": "2026-08-06T13:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c1m18158my9o",
+      "headline": "US Senate committee votes to hold Fauci in contempt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.272,
+      "severity": 0.468,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "bbc|general|2026-08-06|us-senate-committee-votes-to-hold-fauci-in-contempt"
+    },
+    {
+      "id": "military-times-2026-08-06-iran-issues-warning-to-gulf-states-us-must-desist-or-you-ll-",
+      "published_at": "2026-08-06T15:27:00Z",
+      "source": "Military Times",
+      "url": "https://www.militarytimes.com/global/mideast-africa/2026/08/06/iran-issues-warning-to-gulf-states-us-must-desist-or-youll-be-hit-hard/",
+      "headline": "Iran issues warning to Gulf states: US must desist or you'll be hit hard",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.492,
+      "severity": 0.523,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "military-times|general|2026-08-06|iran-issues-warning-to-gulf-states-us-must-desist-or-you-ll-be-hit-hard"
+    },
+    {
+      "id": "the-hindu-2026-08-06-ysrcp-launches-three-day-state-wide-protest-seeking-cbi-prob",
+      "published_at": "2026-08-06T15:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-launches-three-day-state-wide-protest-seeking-cbi-probe-into-dsc-irregularities/article71314259.ece",
+      "headline": "YSRCP launches three-day State-wide protest seeking CBI probe into 'DSC irregularities'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "the-hindu|general|2026-08-06|ysrcp-launches-three-day-state-wide-protest-seeking-cbi-probe-into-dsc-irregular"
+    },
+    {
+      "id": "bbc-2026-08-06-south-korea-space-agency-shares-moon-images-after-spacex-roc",
+      "published_at": "2026-08-06T17:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqjxgx5y51lo",
+      "headline": "South Korea space agency shares Moon images after SpaceX rocket debris crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.382,
+      "severity": 0.446,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "bbc|general|2026-08-06|south-korea-space-agency-shares-moon-images-after-spacex-rocket-debris-crash"
+    },
+    {
+      "id": "bbc-2026-08-06-tiktok-star-sydney-towle-who-shared-her-cancer-journey-onlin",
+      "published_at": "2026-08-06T17:57:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cn4n1eyze05o",
+      "headline": "TikTok star Sydney Towle, who shared her cancer journey online, dies aged 26",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "bbc|general|2026-08-06|tiktok-star-sydney-towle-who-shared-her-cancer-journey-online-dies-aged-26"
+    },
+    {
+      "id": "the-conversation-2026-08-06-first-mrna-flu-shot-approved-by-fda-bodes-well-for-improving",
+      "published_at": "2026-08-06T18:16:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/first-mrna-flu-shot-approved-by-fda-bodes-well-for-improving-drugs-of-the-future-though-a-few-hurdles-remain-before-mrna-can-move-beyond-vaccines-289277",
+      "headline": "First mRNA flu shot approved by FDA bodes well for improving drugs of the future – though a few hurdles remain before mRNA can move beyond vaccines",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.039,
+      "severity": 0.41,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "the-conversation|general|2026-08-06|first-mrna-flu-shot-approved-by-fda-bodes-well-for-improving-drugs-of-the-future"
+    },
+    {
+      "id": "al-jazeera-2026-08-06-ceuta-s-leader-says-100-died-in-border-rush-as-up-to-5-000-s",
+      "published_at": "2026-08-06T18:42:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/8/6/ceutas-leader-says-100-died-in-border-rush-as-up-to-5000-still-in-enclave",
+      "headline": "Ceuta's leader says 100 died in border rush as up to 5,000 still in enclave | European Union News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.323,
+      "severity": 0.531,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "al-jazeera|general|2026-08-06|ceuta-s-leader-says-100-died-in-border-rush-as-up-to-5-000-still-in-enclave-euro"
+    },
+    {
+      "id": "the-independent-2026-08-06-fast-spreading-ebola-outbreak-outpaces-recovery-efforts-as-c",
+      "published_at": "2026-08-06T18:55:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/africa/drc-congo-ebola-outbreak-workers-strike-b3028910.html",
+      "headline": "Fast-spreading Ebola outbreak outpaces recovery efforts as Congo aid workers strike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.037,
+      "severity": 0.359,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:18:47Z",
+      "dedup_key": "the-independent|general|2026-08-06|fast-spreading-ebola-outbreak-outpaces-recovery-efforts-as-congo-aid-workers-str"
+    }
+  ]
+}

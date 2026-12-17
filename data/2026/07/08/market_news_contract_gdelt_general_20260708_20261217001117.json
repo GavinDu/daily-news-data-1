@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:11:17Z",
+    "collection_window_start": "2026-07-08T00:00:00Z",
+    "collection_window_end": "2026-07-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 361 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-07-08-china-s-rare-missile-test-will-push-wary-asia-pacific-countr",
+      "published_at": "2026-07-08T01:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/08/china-nuclear-missile-launch-test-pacific-weapons-military-defense-alliance-australia-.html",
+      "headline": "China's rare missile test will push wary Asia-pacific countries to close ranks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.033,
+      "severity": 0.408,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "cnbc|general|2026-07-08|china-s-rare-missile-test-will-push-wary-asia-pacific-countries-to-close-ranks"
+    },
+    {
+      "id": "the-hindu-2026-07-08-at-least-two-dead-eight-injured-in-navi-mumbai-car-accident",
+      "published_at": "2026-07-08T03:08:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/maharashtra/at-least-two-dead-eight-injured-in-navi-mumbai-car-accident/article71192871.ece",
+      "headline": "At least two dead, eight injured in Navi Mumbai car accident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.32,
+      "severity": 0.43,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "the-hindu|general|2026-07-08|at-least-two-dead-eight-injured-in-navi-mumbai-car-accident"
+    },
+    {
+      "id": "cbc-2026-07-08-flood-weary-ch-teauguay-que-residents-demand-answers-action-",
+      "published_at": "2026-07-08T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/chateauguay-flood-residents-council-emotional-9.7261267",
+      "headline": "Flood-weary Châteauguay, Que., residents demand answers, action from officials",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.15,
+      "severity": 0.387,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "cbc|general|2026-07-08|flood-weary-ch-teauguay-que-residents-demand-answers-action-from-officials"
+    },
+    {
+      "id": "abc-australia-2026-07-08-bhp-staff-confirm-historic-strike-action-at-port-hedland",
+      "published_at": "2026-07-08T08:08:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/australia-wide/bhp-strike/106894568",
+      "headline": "BHP staff confirm historic strike action at Port Hedland",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "abc-australia|general|2026-07-08|bhp-staff-confirm-historic-strike-action-at-port-hedland"
+    },
+    {
+      "id": "bbc-2026-07-08-drink-driver-who-killed-young-woman-while-speeding-at-119mph",
+      "published_at": "2026-07-08T09:55:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c932527gxexo",
+      "headline": "Drink driver who killed young woman while speeding at 119mph jailed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "bbc|general|2026-07-08|drink-driver-who-killed-young-woman-while-speeding-at-119mph-jailed"
+    },
+    {
+      "id": "bbc-2026-07-08-pen-y-fan-man-68-dies-in-sas-endurance-fan-dance-event",
+      "published_at": "2026-07-08T10:46:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c4gyxxw17ego",
+      "headline": "Pen y Fan: Man, 68, dies in SAS endurance Fan Dance event",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "bbc|general|2026-07-08|pen-y-fan-man-68-dies-in-sas-endurance-fan-dance-event"
+    },
+    {
+      "id": "dw-2026-07-08-germany-reports-shock-rise-in-drug-deaths-among-under-30s",
+      "published_at": "2026-07-08T13:30:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-reports-shock-rise-in-drug-deaths-among-under-30s/a-77877173",
+      "headline": "Germany reports 'shock' rise in drug deaths among under-30s",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.003,
+      "severity": 0.351,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "dw|general|2026-07-08|germany-reports-shock-rise-in-drug-deaths-among-under-30s"
+    },
+    {
+      "id": "bbc-2026-07-08-eight-killed-after-landslide-hits-girls-school-in-bangladesh",
+      "published_at": "2026-07-08T14:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2wkzww20ro",
+      "headline": "Eight killed after landslide hits girls' school in Bangladesh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.405,
+      "severity": 0.451,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "bbc|general|2026-07-08|eight-killed-after-landslide-hits-girls-school-in-bangladesh"
+    },
+    {
+      "id": "bbc-2026-07-08-care-failures-contributed-to-shildon-teen-s-death-says-exper",
+      "published_at": "2026-07-08T15:45:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cpq38ppj0z8o",
+      "headline": "Care failures contributed to Shildon teen's death, says expert",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.32,
+      "severity": 0.43,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "bbc|general|2026-07-08|care-failures-contributed-to-shildon-teen-s-death-says-expert"
+    },
+    {
+      "id": "time-2026-07-08-trump-s-attacks-on-the-smithsonian-are-an-attack-on-american",
+      "published_at": "2026-07-08T17:44:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/07/08/trump-s-attacks-on-the-smithsonian-are-an-attack-on-american-history/",
+      "headline": "Trump's Attacks on the Smithsonian Are an Attack on American History",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.159,
+      "severity": 0.39,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "time|general|2026-07-08|trump-s-attacks-on-the-smithsonian-are-an-attack-on-american-history"
+    },
+    {
+      "id": "sydney-morning-herald-2026-07-08-the-right-wing-media-is-carrying-the-liberal-party-to-its-de",
+      "published_at": "2026-07-08T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/the-right-wing-media-is-carrying-the-liberal-party-to-its-death-20260708-p60dje.html",
+      "headline": "The right-wing media is carrying the Liberal Party to its death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "sydney-morning-herald|general|2026-07-08|the-right-wing-media-is-carrying-the-liberal-party-to-its-death"
+    },
+    {
+      "id": "the-hindu-2026-07-08-one-killed-in-rohini-building-collapse-more-feared-trapped",
+      "published_at": "2026-07-08T19:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/one-killed-in-rohini-building-collapse-more-feared-trapped/article71199837.ece",
+      "headline": "One killed in Rohini building collapse; more feared trapped",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.257,
+      "severity": 0.414,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "the-hindu|general|2026-07-08|one-killed-in-rohini-building-collapse-more-feared-trapped"
+    },
+    {
+      "id": "forbes-2026-07-08-judge-greenlights-e-jean-carroll-to-collect-5-8-million-from",
+      "published_at": "2026-07-08T19:40:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/zacharyfolk/2026/07/08/judge-approves-58-million-judgement-against-trump-for-e-jean-carroll/",
+      "headline": "Judge Greenlights E. Jean Carroll To Collect $5.8 Million From Trump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.179,
+      "severity": 0.445,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "forbes|general|2026-07-08|judge-greenlights-e-jean-carroll-to-collect-5-8-million-from-trump"
+    },
+    {
+      "id": "the-independent-2026-07-08-trump-s-name-must-stay-off-kennedy-center-during-appeal-judg",
+      "published_at": "2026-07-08T19:44:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-kennedy-center-signage-dispute-tarp-judge-ruling-b3011492.html",
+      "headline": "Trump's name must stay off Kennedy Center during appeal, judges rule",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.171,
+      "severity": 0.443,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "the-independent|general|2026-07-08|trump-s-name-must-stay-off-kennedy-center-during-appeal-judges-rule"
+    },
+    {
+      "id": "forbes-2026-07-08-trump-says-iran-ceasefire-is-over-does-that-mean-a-return-to",
+      "published_at": "2026-07-08T20:29:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/forbestv/2026/07/08/trump-says-iran-ceasefire-is-over--does-that-mean-a-return-to-all-out-war-expert-weighs-in/",
+      "headline": "Trump Says Iran Ceasefire Is Over—Does That Mean A 'Return To All-Out' War? Expert Weighs In",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.029,
+      "severity": 0.557,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:11:17Z",
+      "dedup_key": "forbes|general|2026-07-08|trump-says-iran-ceasefire-is-over-does-that-mean-a-return-to-all-out-war-expert"
+    }
+  ]
+}

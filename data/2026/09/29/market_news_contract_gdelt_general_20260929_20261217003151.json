@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:31:51Z",
+    "collection_window_start": "2026-09-29T00:00:00Z",
+    "collection_window_end": "2026-09-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "science-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 219 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-09-29-morning-digest-u-s-iran-separately-talk-with-mediators-in-la",
+      "published_at": "2026-09-29T01:08:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/morning-digest-september-29-2026/article71521584.ece",
+      "headline": "Morning Digest: U.S., Iran separately talk with mediators in latest bid to end war; Sahil Wakode's parents stage hunger strike at Azad Maidan, demand professor's arrest; and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.185,
+      "severity": 0.396,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "the-hindu|general|2026-09-29|morning-digest-u-s-iran-separately-talk-with-mediators-in-latest-bid-to-end-war"
+    },
+    {
+      "id": "bbc-2026-09-29-openai-scraps-rollout-of-new-model-over-safety-concerns",
+      "published_at": "2026-09-29T01:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm5y5nynl75ko",
+      "headline": "OpenAI scraps rollout of new model over safety concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "bbc|general|2026-09-29|openai-scraps-rollout-of-new-model-over-safety-concerns"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-29-one-injured-in-south-west-sydney-shooting",
+      "published_at": "2026-09-29T03:39:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/one-injured-in-south-west-sydney-shooting-20260929-p611ez.html",
+      "headline": "One injured in south-west Sydney shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.326,
+      "severity": 0.431,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-29|one-injured-in-south-west-sydney-shooting"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-29-2009-aspley-bike-crash-man-whose-eye-was-impaled-after-falli",
+      "published_at": "2026-09-29T05:09:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/council-ordered-to-pay-675k-to-cyclist-whose-eye-was-impaled-on-metal-stake-20260929-p611e1.html",
+      "headline": "2009 Aspley bike crash: Man whose eye was impaled after falling on metal stake to receive $675,000 payout after court ruling",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.384,
+      "severity": 0.446,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-29|2009-aspley-bike-crash-man-whose-eye-was-impaled-after-falling-on-metal-stake-to"
+    },
+    {
+      "id": "the-hindu-2026-09-29-man-dies-trapped-in-burning-car-on-sangadigunta-ponnur-road-",
+      "published_at": "2026-09-29T07:25:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/man-dies-trapped-in-burning-car-on-sangadigunta-ponnur-road-in-guntur-son-rescued/article71522723.ece",
+      "headline": "Man dies trapped in burning car on Sangadigunta-Ponnur Road in Guntur; son rescued",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.208,
+      "severity": 0.402,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "the-hindu|general|2026-09-29|man-dies-trapped-in-burning-car-on-sangadigunta-ponnur-road-in-guntur-son-rescue"
+    },
+    {
+      "id": "abc-australia-2026-09-29-phoenix-crossland-cops-four-game-ban-at-nrl-judiciary-for-na",
+      "published_at": "2026-09-29T09:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-29/phoenix-crossland-nrl-judiciary-grand-final-nathan-cleary/107208384",
+      "headline": "Phoenix Crossland cops four-game ban at NRL judiciary for Nathan Cleary tackle",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.745,
+      "severity": 0.536,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "abc-australia|general|2026-09-29|phoenix-crossland-cops-four-game-ban-at-nrl-judiciary-for-nathan-cleary-tackle"
+    },
+    {
+      "id": "bbc-2026-09-29-fat-dogs-of-delhi-the-unusual-election-gripping-the-indian-c",
+      "published_at": "2026-09-29T11:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cry4z98ew89wo",
+      "headline": "Fat dogs of Delhi: The unusual election gripping the Indian capital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.094,
+      "severity": 0.373,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "bbc|general|2026-09-29|fat-dogs-of-delhi-the-unusual-election-gripping-the-indian-capital"
+    },
+    {
+      "id": "bbc-2026-09-29-israeli-settlers-attack-west-bank-village-and-block-palestin",
+      "published_at": "2026-09-29T12:39:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvlylj41egxgo",
+      "headline": "Israeli settlers attack West Bank village and block Palestinian family's return home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "bbc|general|2026-09-29|israeli-settlers-attack-west-bank-village-and-block-palestinian-family-s-return"
+    },
+    {
+      "id": "washington-examiner-2026-09-29-the-senate-seat-most-likely-to-flip",
+      "published_at": "2026-09-29T12:43:00Z",
+      "source": "Washington Examiner",
+      "url": "http://www.washingtonexaminer.com/daily-memo/4746463/senate-seat-most-likely-flip-2026-elections/",
+      "headline": "The Senate seat most likely to flip",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.011,
+      "severity": 0.353,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "washington-examiner|general|2026-09-29|the-senate-seat-most-likely-to-flip"
+    },
+    {
+      "id": "science-news-2026-09-29-in-the-wake-of-the-flood-could-nepal-avert-the-next-disaster",
+      "published_at": "2026-09-29T13:00:00Z",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/flood-nepal-prepare-disaster-climate",
+      "headline": "In the wake of the flood, could Nepal avert the next disaster?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.247,
+      "severity": 0.412,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "science-news|general|2026-09-29|in-the-wake-of-the-flood-could-nepal-avert-the-next-disaster"
+    },
+    {
+      "id": "bbc-2026-09-29-man-released-on-bail-after-41-years-on-death-row-in-utah",
+      "published_at": "2026-09-29T13:39:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwdr71xpj4gpo",
+      "headline": "Man released on bail after 41 years on death row in Utah",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "bbc|general|2026-09-29|man-released-on-bail-after-41-years-on-death-row-in-utah"
+    },
+    {
+      "id": "globe-and-mail-2026-09-29-b-c-supreme-court-judge-rules-in-favour-of-operators-of-illi",
+      "published_at": "2026-09-29T16:54:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-bc-supreme-court-judge-drug-user-liberation-front-compassion-club/",
+      "headline": "B.C. Supreme Court judge rules in favour of operators of illicit-drug compassion club",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "globe-and-mail|general|2026-09-29|b-c-supreme-court-judge-rules-in-favour-of-operators-of-illicit-drug-compassion"
+    },
+    {
+      "id": "nbc-news-2026-09-29-supreme-court-allows-trump-s-third-country-deportation-polic",
+      "published_at": "2026-09-29T19:08:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-allows-trumps-third-country-deportation-policy-rcna599724",
+      "headline": "Supreme Court allows Trump's 'third country' deportation policy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.273,
+      "severity": 0.418,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "nbc-news|general|2026-09-29|supreme-court-allows-trump-s-third-country-deportation-policy"
+    },
+    {
+      "id": "abc-australia-2026-09-29-potholes-and-parking-on-the-minds-of-glen-waverley-voters-as",
+      "published_at": "2026-09-29T21:19:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-30/glen-waverley-electorate-victorian-state-election/107196480",
+      "headline": "Potholes and parking on the minds of Glen Waverley voters as Victorian election nears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "abc-australia|general|2026-09-29|potholes-and-parking-on-the-minds-of-glen-waverley-voters-as-victorian-election"
+    },
+    {
+      "id": "bbc-2026-09-29-more-than-400-detained-as-france-student-protests-escalate",
+      "published_at": "2026-09-29T21:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c862epne7glyo",
+      "headline": "More than 400 detained as France student protests escalate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.367,
+      "severity": 0.442,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:31:51Z",
+      "dedup_key": "bbc|general|2026-09-29|more-than-400-detained-as-france-student-protests-escalate"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:34:57Z",
+    "collection_window_start": "2026-10-13T00:00:00Z",
+    "collection_window_end": "2026-10-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 186 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-10-13-singapore-offers-a-refuge-from-war-and-geopolitical-turmoil-",
+      "published_at": "2026-10-13T01:26:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/13/singapore-war-geopolitics-dbs-bank-ceo.html",
+      "headline": "Singapore offers a refuge from war and geopolitical turmoil: DBS CEO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.13,
+      "severity": 0.382,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "cnbc|general|2026-10-13|singapore-offers-a-refuge-from-war-and-geopolitical-turmoil-dbs-ceo"
+    },
+    {
+      "id": "abc-australia-2026-10-13-glenorchy-council-alderman-up-for-re-election-suspended-afte",
+      "published_at": "2026-10-13T02:55:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-13/glenorchy-council-peter-ridler-code-of-conduct-breaches/107258924",
+      "headline": "Glenorchy council alderman up for re-election suspended after panel finds he touched female staff, made inappropriate comments",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.159,
+      "severity": 0.39,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "abc-australia|general|2026-10-13|glenorchy-council-alderman-up-for-re-election-suspended-after-panel-finds-he-tou"
+    },
+    {
+      "id": "bbc-2026-10-13-ship-sinks-in-new-drone-attack-off-bulgaria-pm-summons-russi",
+      "published_at": "2026-10-13T08:52:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn06w5x9g25o",
+      "headline": "Ship sinks in new drone attack off Bulgaria, PM summons Russian ambassador",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.212,
+      "severity": 0.403,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "bbc|general|2026-10-13|ship-sinks-in-new-drone-attack-off-bulgaria-pm-summons-russian-ambassador"
+    },
+    {
+      "id": "bbc-2026-10-13-phase-eight-owner-hit-by-cyber-attack-as-h-m-probes-separate",
+      "published_at": "2026-10-13T09:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwly38gjkejko",
+      "headline": "Phase Eight owner hit by cyber-attack as H&M probes separate hack claim",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.132,
+      "severity": 0.383,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "bbc|general|2026-10-13|phase-eight-owner-hit-by-cyber-attack-as-h-m-probes-separate-hack-claim"
+    },
+    {
+      "id": "wired-2026-10-13-apple-reboots-its-smart-home-strategy-with-new-hardware-and-",
+      "published_at": "2026-10-13T13:00:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/apple-overhauls-its-smart-home-play-with-new-hardware-and-a-home-collection/",
+      "headline": "Apple Reboots Its Smart-Home Strategy With New Hardware and a 'Home Collection'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.208,
+      "severity": 0.552,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "wired|general|2026-10-13|apple-reboots-its-smart-home-strategy-with-new-hardware-and-a-home-collection"
+    },
+    {
+      "id": "arab-news-2026-10-13-arab-news-400-medical-personnel-mobilized-to-treat-riyadh-ai",
+      "published_at": "2026-10-13T13:15:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/saudi-arabia/400-medical-personnel-mobilized-to-treat-riyadh-airport-attack-victims-3006088",
+      "headline": "Arab News | 400 medical personnel mobilized to treat Riyadh airport attack victims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.335,
+      "severity": 0.434,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "arab-news|general|2026-10-13|arab-news-400-medical-personnel-mobilized-to-treat-riyadh-airport-attack-victims"
+    },
+    {
+      "id": "cnbc-2026-10-13-kimberly-guilfoyle-resigns-as-u-s-ambassador-to-greece",
+      "published_at": "2026-10-13T13:58:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/13/kimberly-guilfoyle-resign-trump-ambassador.html",
+      "headline": "Kimberly Guilfoyle resigns as U.S. ambassador to Greece",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.024,
+      "severity": 0.406,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "cnbc|general|2026-10-13|kimberly-guilfoyle-resigns-as-u-s-ambassador-to-greece"
+    },
+    {
+      "id": "bbc-2026-10-13-trafford-head-teacher-dragged-to-his-death-under-car-murder-",
+      "published_at": "2026-10-13T15:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgjx66d1x7o",
+      "headline": "Trafford head teacher dragged to his death under car, murder trial told",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.438,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "bbc|general|2026-10-13|trafford-head-teacher-dragged-to-his-death-under-car-murder-trial-told"
+    },
+    {
+      "id": "fortune-2026-10-13-monoculture-is-dead-and-legacy-media-was-able-to-make-backro",
+      "published_at": "2026-10-13T16:38:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/13/backrooms-blockbuster-monoculture-dead-social-media/",
+      "headline": "Monoculture is dead, and legacy media was able to make 'Backrooms' and 'The Handmaid' as a result",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.204,
+      "severity": 0.401,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "fortune|general|2026-10-13|monoculture-is-dead-and-legacy-media-was-able-to-make-backrooms-and-the-handmaid"
+    },
+    {
+      "id": "nbc-news-2026-10-13-iran-is-increasingly-targeting-british-military-sites-mi5-bo",
+      "published_at": "2026-10-13T17:23:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/united-kingdom/iran-increasingly-targeting-british-military-sites-mi5-boss-says-rcna603182",
+      "headline": "Iran is increasingly targeting British military sites, MI5 boss says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.269,
+      "severity": 0.467,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "nbc-news|general|2026-10-13|iran-is-increasingly-targeting-british-military-sites-mi5-boss-says"
+    },
+    {
+      "id": "nbc-news-2026-10-13-tupac-shakur-murder-trial-duane-keffe-d-davis-sentenced-to-4",
+      "published_at": "2026-10-13T19:04:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/tupac-shakur-murder-duane-davis-sentenced-40-years-trial-rcna603179",
+      "headline": "Tupac Shakur murder trial: Duane 'Keffe D' Davis sentenced to 40 years in prison",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.292,
+      "severity": 0.473,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "nbc-news|general|2026-10-13|tupac-shakur-murder-trial-duane-keffe-d-davis-sentenced-to-40-years-in-prison"
+    },
+    {
+      "id": "nz-herald-2026-10-13-death-literacy-how-death-cafes-help-people-prepare-for-dying",
+      "published_at": "2026-10-13T19:36:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/lifestyle/death-literacy-how-death-cafes-help-people-prepare-for-dying-and-bereavement/premium/RXXNKAGAYFGUNKAGMUH5WQS22I/",
+      "headline": "Death literacy: How Death Cafes help people prepare for dying and bereavement",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.195,
+      "severity": 0.399,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "nz-herald|general|2026-10-13|death-literacy-how-death-cafes-help-people-prepare-for-dying-and-bereavement"
+    },
+    {
+      "id": "nbc-news-2026-10-13-decorated-san-francisco-police-officer-and-her-daughter-kill",
+      "published_at": "2026-10-13T19:41:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/decorated-san-francisco-police-officer-daughter-killed-husband-suspect-rcna603180",
+      "headline": "Decorated San Francisco police officer and her daughter killed by her husband in suspected murder-suicide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.159,
+      "severity": 0.39,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "nbc-news|general|2026-10-13|decorated-san-francisco-police-officer-and-her-daughter-killed-by-her-husband-in"
+    },
+    {
+      "id": "cbc-2026-10-13-in-photos-france-student-protests-spread-across-europe",
+      "published_at": "2026-10-13T20:50:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/france-student-protests-spread-scroller-9.7379099",
+      "headline": "IN PHOTOS | France student protests spread across Europe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "cbc|general|2026-10-13|in-photos-france-student-protests-spread-across-europe"
+    },
+    {
+      "id": "cbc-2026-10-13-openai-engineer-arrested-accused-of-planting-listening-devic",
+      "published_at": "2026-10-13T21:05:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/open-ai-listening-device-fbi-9.7379357",
+      "headline": "OpenAI engineer arrested, accused of planting listening device inside company's office",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.088,
+      "severity": 0.372,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "cbc|general|2026-10-13|openai-engineer-arrested-accused-of-planting-listening-device-inside-company-s-o"
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:36:01Z",
+    "collection_window_start": "2026-02-20T00:00:00Z",
+    "collection_window_end": "2026-02-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 312 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "straits-times-2026-02-20-crew-member-dies-after-fire-on-cruise-ship-en-route-to-singa",
+      "published_at": "2026-02-20T00:51:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/singapore/1-crew-member-dies-after-fire-on-world-legacy-cruise-en-route-to-singapore-185-sporeans-on-board",
+      "headline": "Crew member dies after fire on cruise ship en route to Singapore; all 224 passengers safe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.025,
+      "severity": 0.356,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "straits-times|general|2026-02-20|crew-member-dies-after-fire-on-cruise-ship-en-route-to-singapore-all-224-passeng"
+    },
+    {
+      "id": "nz-herald-2026-02-20-northland-farmer-has-hundreds-of-sheep-killed-by-roaming-dog",
+      "published_at": "2026-02-20T01:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/the-country/news/northland-farmer-has-hundreds-of-sheep-killed-by-roaming-dogs/PPBMR5J4UJBMTJ7WUA2J5JNNE4/",
+      "headline": "Northland farmer has hundreds of sheep killed by roaming dogs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "nz-herald|general|2026-02-20|northland-farmer-has-hundreds-of-sheep-killed-by-roaming-dogs"
+    },
+    {
+      "id": "cnn-2026-02-20-trump-says-he-will-direct-government-agencies-to-release-fil",
+      "published_at": "2026-02-20T02:16:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/02/19/politics/aliens-ufos-trump",
+      "headline": "Trump says he will direct government agencies to release files related to extraterrestrial life",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.078,
+      "severity": 0.419,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "cnn|general|2026-02-20|trump-says-he-will-direct-government-agencies-to-release-files-related-to-extrat"
+    },
+    {
+      "id": "the-independent-2026-02-20-growing-calls-for-independent-probe-into-air-india-crash",
+      "published_at": "2026-02-20T04:40:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/india/air-india-crash-ahmedabad-pilots-probe-sabharwal-kunder-b2912842.html",
+      "headline": "Growing calls for independent probe into Air India crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.721,
+      "severity": 0.53,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "the-independent|general|2026-02-20|growing-calls-for-independent-probe-into-air-india-crash"
+    },
+    {
+      "id": "the-independent-2026-02-20-climber-convicted-over-girlfriend-s-death-near-austria-s-hig",
+      "published_at": "2026-02-20T05:39:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/austria-climber-thomas-p-convicted-manslaughter-b2924106.html",
+      "headline": "Climber convicted over girlfriend's death near Austria's highest peak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.365,
+      "severity": 0.441,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "the-independent|general|2026-02-20|climber-convicted-over-girlfriend-s-death-near-austria-s-highest-peak"
+    },
+    {
+      "id": "bbc-2026-02-20-can-natural-flood-defences-in-clitheroe-help-protect-homes",
+      "published_at": "2026-02-20T06:09:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cev7d7n8xvlo",
+      "headline": "Can 'natural' flood defences in Clitheroe help protect homes?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.429,
+      "severity": 0.457,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "bbc|general|2026-02-20|can-natural-flood-defences-in-clitheroe-help-protect-homes"
+    },
+    {
+      "id": "bbc-2026-02-20-parents-devastated-and-angry-after-baby-s-sussex-hospital-de",
+      "published_at": "2026-02-20T06:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ceq1v8qdx0po",
+      "headline": "Parents 'devastated and angry' after baby's Sussex hospital death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "bbc|general|2026-02-20|parents-devastated-and-angry-after-baby-s-sussex-hospital-death"
+    },
+    {
+      "id": "cbc-2026-02-20-family-of-first-nation-man-killed-in-police-shooting-learned",
+      "published_at": "2026-02-20T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/thunder-bay/nishnawbe-aski-nation-siu-cases-9.7097986",
+      "headline": "Family of First Nation man killed in police shooting learned of SIU ruling online",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "cbc|general|2026-02-20|family-of-first-nation-man-killed-in-police-shooting-learned-of-siu-ruling-onlin"
+    },
+    {
+      "id": "indian-express-2026-02-20-delhi-hc-grants-bail-in-chanakyapuri-thar-crash-drug-case",
+      "published_at": "2026-02-20T11:00:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/delhi-high-court-bail-aashish-bachchas-chanakyapuri-thar-accident-drugs-10542567/",
+      "headline": "Delhi HC Grants Bail in Chanakyapuri Thar Crash-Drug Case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.056,
+      "severity": 0.364,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "indian-express|general|2026-02-20|delhi-hc-grants-bail-in-chanakyapuri-thar-crash-drug-case"
+    },
+    {
+      "id": "bbc-2026-02-20-skier-dies-in-hospital-after-nevis-range-fall-rescue",
+      "published_at": "2026-02-20T12:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cy4wkvzqq4jo",
+      "headline": "Skier dies in hospital after Nevis range fall rescue",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.038,
+      "severity": 0.359,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "bbc|general|2026-02-20|skier-dies-in-hospital-after-nevis-range-fall-rescue"
+    },
+    {
+      "id": "time-2026-02-20-supreme-court-rules-most-of-trump-s-tariffs-are-illegal",
+      "published_at": "2026-02-20T15:11:00Z",
+      "source": "TIME",
+      "url": "https://time.com/7380033/supreme-court-tarriffs-ruling-trump/",
+      "headline": "Supreme Court Rules Most of Trump's Tariffs Are Illegal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.222,
+      "severity": 0.655,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "time|general|2026-02-20|supreme-court-rules-most-of-trump-s-tariffs-are-illegal"
+    },
+    {
+      "id": "nbc-news-2026-02-20-tributes-pour-in-for-actor-eric-dane-following-his-death",
+      "published_at": "2026-02-20T16:37:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/tributes-pour-actor-eric-dane-death-rcna259904",
+      "headline": "Tributes pour in for actor Eric Dane following his death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.156,
+      "severity": 0.389,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "nbc-news|general|2026-02-20|tributes-pour-in-for-actor-eric-dane-following-his-death"
+    },
+    {
+      "id": "bloomberg-2026-02-20-eu-lawmakers-to-reassess-us-trade-deal-after-supreme-court-t",
+      "published_at": "2026-02-20T17:06:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-02-20/eu-lawmakers-call-meeting-on-us-trade-deal-after-tariff-ruling",
+      "headline": "EU Lawmakers to Reassess US Trade Deal After Supreme Court Tariff Ruling",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.182,
+      "severity": 0.445,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "bloomberg|general|2026-02-20|eu-lawmakers-to-reassess-us-trade-deal-after-supreme-court-tariff-ruling"
+    },
+    {
+      "id": "nbc-news-2026-02-20-what-trump-s-first-board-of-peace-summit-signals-about-gaza-",
+      "published_at": "2026-02-20T17:10:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/gaza/board-of-peace-gaza-trump-reconstruction-israel-rcna259860",
+      "headline": "What Trump's first Board of Peace summit signals about Gaza's future",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.047,
+      "severity": 0.412,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "nbc-news|general|2026-02-20|what-trump-s-first-board-of-peace-summit-signals-about-gaza-s-future"
+    },
+    {
+      "id": "the-hindu-2026-02-20-leopard-found-dead-in-anantapur",
+      "published_at": "2026-02-20T19:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/leopard-found-dead-in-anantapur/article70657069.ece",
+      "headline": "Leopard found dead in Anantapur",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.455,
+      "severity": 0.464,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:01Z",
+      "dedup_key": "the-hindu|general|2026-02-20|leopard-found-dead-in-anantapur"
+    }
+  ]
+}

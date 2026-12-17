@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:30:59Z",
+    "collection_window_start": "2026-09-25T00:00:00Z",
+    "collection_window_end": "2026-09-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 208 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-09-25-advice-my-partner-died-by-suicide-what-should-i-tell-people",
+      "published_at": "2026-09-25T00:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/lifestyle/advice-my-partner-died-by-suicide-what-should-i-tell-people/premium/6WVA5DF2PZEKJDYJK5VTIOSR4A/",
+      "headline": "Advice: My partner died by suicide. What should I tell people?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.299,
+      "severity": 0.425,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "nz-herald|general|2026-09-25|advice-my-partner-died-by-suicide-what-should-i-tell-people"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-25-how-forensic-scientists-solved-the-22-year-mystery-of-alcove",
+      "published_at": "2026-09-25T01:40:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/victoria/everyone-deserves-a-name-how-forensic-scientists-solved-the-22-year-mystery-of-alcove-man-20260925-p60zq9.html",
+      "headline": "How forensic scientists solved the 22-year mystery of Alcove Man, who died in Carlton North in 2004",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.107,
+      "severity": 0.377,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-25|how-forensic-scientists-solved-the-22-year-mystery-of-alcove-man-who-died-in-car"
+    },
+    {
+      "id": "nz-herald-2026-09-25-taup-road-icy-after-crash-causes-delays-as-school-holidays-s",
+      "published_at": "2026-09-25T05:11:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/taupo-road-icy-after-crash-causes-delays-as-school-holidays-start/2UWZ3G62HBCCPHH5VP6EYBKKHE/",
+      "headline": "Taupō road icy after crash, causes delays as school holidays start",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.275,
+      "severity": 0.419,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "nz-herald|general|2026-09-25|taup-road-icy-after-crash-causes-delays-as-school-holidays-start"
+    },
+    {
+      "id": "abc-australia-2026-09-25-mining-maintenance-company-pleads-guilty-over-worker-s-2023-",
+      "published_at": "2026-09-25T06:47:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-25/worksafe-prosecutes-goldfields-business-over-ty-drummond-death/106135678",
+      "headline": "Mining maintenance company pleads guilty over worker's 2023 death in South Boulder workshop",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.326,
+      "severity": 0.431,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "abc-australia|general|2026-09-25|mining-maintenance-company-pleads-guilty-over-worker-s-2023-death-in-south-bould"
+    },
+    {
+      "id": "abc-australia-2026-09-25-foster-carers-of-baby-girl-who-died-say-the-system-designed-",
+      "published_at": "2026-09-25T07:19:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-25/foster-carers-call-for-overhaul-of-child-protection-system/107195180",
+      "headline": "Foster carers of baby girl who died say the system designed to protect her failed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.034,
+      "severity": 0.358,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "abc-australia|general|2026-09-25|foster-carers-of-baby-girl-who-died-say-the-system-designed-to-protect-her-faile"
+    },
+    {
+      "id": "the-hindu-2026-09-25-boulders-crash-onto-indrakeeladri-ghat-road-in-vijayawada-af",
+      "published_at": "2026-09-25T09:21:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Vijayawada/boulders-crash-onto-indrakeeladri-ghat-road-in-vijayawada-after-two-days-of-rain/article71507841.ece",
+      "headline": "Boulders crash onto Indrakeeladri Ghat Road in Vijayawada after two days of rain",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.277,
+      "severity": 0.419,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "the-hindu|general|2026-09-25|boulders-crash-onto-indrakeeladri-ghat-road-in-vijayawada-after-two-days-of-rain"
+    },
+    {
+      "id": "cnbc-2026-09-25-pope-leo-warns-in-france-that-ai-is-creating-paradise-of-mac",
+      "published_at": "2026-09-25T11:07:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/25/pope-leo-warns-in-france-that-ai-is-creating-paradise-of-machines.html",
+      "headline": "Pope Leo warns in France that AI is creating 'paradise of machines'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.079,
+      "severity": 0.42,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "cnbc|general|2026-09-25|pope-leo-warns-in-france-that-ai-is-creating-paradise-of-machines"
+    },
+    {
+      "id": "bbc-2026-09-25-hackney-turk-targeted-in-restaurant-shooting-jailed-for-gun-",
+      "published_at": "2026-09-25T11:42:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwr509gn2p66o",
+      "headline": "Hackney Turk targeted in restaurant shooting jailed for gun attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.337,
+      "severity": 0.434,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "bbc|general|2026-09-25|hackney-turk-targeted-in-restaurant-shooting-jailed-for-gun-attack"
+    },
+    {
+      "id": "bbc-2026-09-25-man-rammed-tractor-into-middlesbrough-house-in-grave-attack-",
+      "published_at": "2026-09-25T11:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv62k9yren0ko",
+      "headline": "Man rammed tractor into Middlesbrough house in grave attack feud",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.445,
+      "severity": 0.461,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "bbc|general|2026-09-25|man-rammed-tractor-into-middlesbrough-house-in-grave-attack-feud"
+    },
+    {
+      "id": "bbc-2026-09-25-met-should-probe-handling-of-putney-pusher-suspect-death-say",
+      "published_at": "2026-09-25T13:21:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwp93ed9px83o",
+      "headline": "Met should probe handling of 'Putney Pusher' suspect death, says IOPC",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.392,
+      "severity": 0.448,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "bbc|general|2026-09-25|met-should-probe-handling-of-putney-pusher-suspect-death-says-iopc"
+    },
+    {
+      "id": "wired-2026-09-25-war-bros-didn-t-always-rule-silicon-valley",
+      "published_at": "2026-09-25T15:00:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/war-bros-didnt-always-rule-silicon-valley/",
+      "headline": "War Bros Didn't Always Rule Silicon Valley",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.048,
+      "severity": 0.362,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "wired|general|2026-09-25|war-bros-didn-t-always-rule-silicon-valley"
+    },
+    {
+      "id": "cbc-2026-09-25-rcmp-watchdog-postpones-report-on-b-c-resource-standoff-poli",
+      "published_at": "2026-09-25T16:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/indigenous/crcc-cirg-investigation-report-delay-9.7354107",
+      "headline": "RCMP watchdog postpones report on B.C. resource standoff policing due to snap election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.189,
+      "severity": 0.397,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "cbc|general|2026-09-25|rcmp-watchdog-postpones-report-on-b-c-resource-standoff-policing-due-to-snap-ele"
+    },
+    {
+      "id": "cbc-2026-09-25-in-win-for-trump-u-s-supreme-court-lets-states-use-revamped-",
+      "published_at": "2026-09-25T17:16:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/supreme-court-trump-federal-voter-database-save-noncitizens-9.7358440",
+      "headline": "In win for Trump, U.S. Supreme Court lets states use revamped voter verification system",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.14,
+      "severity": 0.385,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "cbc|general|2026-09-25|in-win-for-trump-u-s-supreme-court-lets-states-use-revamped-voter-verification-s"
+    },
+    {
+      "id": "globe-and-mail-2026-09-25-pentagon-can-label-anthropic-a-supply-chain-risk-u-s-court-r",
+      "published_at": "2026-09-25T17:31:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-us-federal-court-pentagon-anthropic-supply-chain-risk/",
+      "headline": "Pentagon can label Anthropic a supply-chain risk, U.S. court rules",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.464,
+      "severity": 0.516,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "globe-and-mail|general|2026-09-25|pentagon-can-label-anthropic-a-supply-chain-risk-u-s-court-rules"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-25-german-spy-museum-why-this-berlin-attraction-is-a-must-visit",
+      "published_at": "2026-09-25T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/traveller/inspiration/poison-umbrellas-exploding-telephones-inside-the-epicentre-of-cold-war-spying-20260926-p60yky.html",
+      "headline": "German Spy Museum: Why this Berlin attraction is a must-visit for Cold War history and espionage fans",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-25|german-spy-museum-why-this-berlin-attraction-is-a-must-visit-for-cold-war-histor"
+    }
+  ]
+}

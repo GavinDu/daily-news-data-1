@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:26:08Z",
+    "collection_window_start": "2026-09-07T00:00:00Z",
+    "collection_window_end": "2026-09-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 200 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-09-07-man-who-raised-thousands-claiming-to-be-dying-of-cancer-wasn",
+      "published_at": "2026-09-07T03:29:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/man-who-raised-thousands-claiming-to-be-dying-of-cancer-wasnt-ill-death-ruled-suicide-coroner/4DOYKQCRE5H5VKHTDL6NKUTWWI/",
+      "headline": "Man who raised thousands claiming to be dying of cancer wasn't ill, death ruled suicide - coroner",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.272,
+      "severity": 0.418,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "nz-herald|general|2026-09-07|man-who-raised-thousands-claiming-to-be-dying-of-cancer-wasn-t-ill-death-ruled-s"
+    },
+    {
+      "id": "abc-australia-2026-09-07-indonesia-s-mount-anak-krakatau-volcanic-eruption-impacts-ja",
+      "published_at": "2026-09-07T04:49:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-07/mount-anak-krakatau-volcano-indonesia-flights-jakarta/107122890",
+      "headline": "Indonesia's Mount Anak Krakatau volcanic eruption impacts Jakarta flights",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.129,
+      "severity": 0.382,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "abc-australia|general|2026-09-07|indonesia-s-mount-anak-krakatau-volcanic-eruption-impacts-jakarta-flights"
+    },
+    {
+      "id": "bbc-2026-09-07-government-condemns-thuggish-behaviour-in-portsmouth-after-s",
+      "published_at": "2026-09-07T05:56:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/cm5y7rw74n09t",
+      "headline": "Government condemns 'thuggish' behaviour in Portsmouth after second small boats protest of weekend",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.355,
+      "severity": 0.439,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "bbc|general|2026-09-07|government-condemns-thuggish-behaviour-in-portsmouth-after-second-small-boats-pr"
+    },
+    {
+      "id": "nz-herald-2026-09-07-laura-boustead-sentenced-to-three-years-prison-for-meth-fuel",
+      "published_at": "2026-09-07T07:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/northern-advocate/news/laura-boustead-sentenced-to-three-years-for-meth-fuelled-crash-that-injured-northland-police-officers/2B5CMCYOANCN7AJ5SG6F3WM3NM/",
+      "headline": "Laura Boustead sentenced to three years' prison for meth-fuelled crash that injured Northland police officers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.499,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "nz-herald|general|2026-09-07|laura-boustead-sentenced-to-three-years-prison-for-meth-fuelled-crash-that-injur"
+    },
+    {
+      "id": "time-2026-09-07-german-far-right-party-set-to-finish-ahead-in-state-election",
+      "published_at": "2026-09-07T07:15:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/09/07/germany-saxony-anhalt-election-afd-party-far-right-ulrich-siegmund/",
+      "headline": "German Far-Right Party Set to Finish Ahead in State Election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.301,
+      "severity": 0.425,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "time|general|2026-09-07|german-far-right-party-set-to-finish-ahead-in-state-election"
+    },
+    {
+      "id": "dw-2026-09-07-india-news-several-dead-in-delhi-building-collapse",
+      "published_at": "2026-09-07T07:33:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/india-news-rescue-efforts-underway-in-deadly-delhi-building-collapse/live-79123607",
+      "headline": "India news: Several dead in Delhi building collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.255,
+      "severity": 0.414,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "dw|general|2026-09-07|india-news-several-dead-in-delhi-building-collapse"
+    },
+    {
+      "id": "bbc-2026-09-07-blackburn-murder-arrest-after-two-people-found-dead-at-house",
+      "published_at": "2026-09-07T12:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cpd019n2pejo",
+      "headline": "Blackburn murder arrest after two people found dead at house",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.348,
+      "severity": 0.437,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "bbc|general|2026-09-07|blackburn-murder-arrest-after-two-people-found-dead-at-house"
+    },
+    {
+      "id": "nbc-news-2026-09-07-amber-alert-issued-for-teen-girl-father-wanted-in-connection",
+      "published_at": "2026-09-07T14:58:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/amber-alert-issued-teen-girl-father-wanted-connection-infant-death-rcna596462",
+      "headline": "Amber Alert issued for teen girl, father wanted in connection with infant death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.292,
+      "severity": 0.423,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "nbc-news|general|2026-09-07|amber-alert-issued-for-teen-girl-father-wanted-in-connection-with-infant-death"
+    },
+    {
+      "id": "dw-2026-09-07-war-criminal-mladic-buried-with-military-honors-in-belgrade",
+      "published_at": "2026-09-07T15:03:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/serbia-war-criminal-ratko-mladic-buried-with-military-honors-in-belgrade/a-79148678",
+      "headline": "War criminal Mladic buried with military honors in Belgrade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.325,
+      "severity": 0.431,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "dw|general|2026-09-07|war-criminal-mladic-buried-with-military-honors-in-belgrade"
+    },
+    {
+      "id": "arab-news-2026-09-07-arab-news-palestinian-man-shot-dead-2-hurt-in-attack-by-isra",
+      "published_at": "2026-09-07T15:08:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/palestinian-man-shot-dead-2-hurt-in-attack-by-israeli-settlers-in-west-bank-3000819",
+      "headline": "Arab News | Palestinian man shot dead, 2 hurt in attack by Israeli settlers in West Bank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "arab-news|general|2026-09-07|arab-news-palestinian-man-shot-dead-2-hurt-in-attack-by-israeli-settlers-in-west"
+    },
+    {
+      "id": "bbc-2026-09-07-grindr-to-pay-26m-to-settle-claims-it-allegedly-shared-users",
+      "published_at": "2026-09-07T15:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cn8e63qdqwzo",
+      "headline": "Grindr to pay £26m to settle claims it allegedly shared users' HIV status",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.184,
+      "severity": 0.446,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "bbc|general|2026-09-07|grindr-to-pay-26m-to-settle-claims-it-allegedly-shared-users-hiv-status"
+    },
+    {
+      "id": "the-hindu-2026-09-07-minor-girl-found-dead-at-her-residence-in-hyderabad-suicide-",
+      "published_at": "2026-09-07T15:42:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/minor-girl-found-dead-at-her-residence-in-hyderabad-suicide-note-cites-mothers-scolding/article71439076.ece",
+      "headline": "Minor girl found dead at her residence in Hyderabad, suicide note cites mother's scolding",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.26,
+      "severity": 0.415,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "the-hindu|general|2026-09-07|minor-girl-found-dead-at-her-residence-in-hyderabad-suicide-note-cites-mother-s"
+    },
+    {
+      "id": "bbc-2026-09-07-pilot-killed-in-small-plane-crash-near-regional-airport-in-f",
+      "published_at": "2026-09-07T16:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c33k5m1zdemo",
+      "headline": "Pilot killed in small plane crash near regional airport in Florida",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.118,
+      "severity": 0.379,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "bbc|general|2026-09-07|pilot-killed-in-small-plane-crash-near-regional-airport-in-florida"
+    },
+    {
+      "id": "the-hindu-2026-09-07-israel-threatens-war-with-palestinian-authority-in-case-of-o",
+      "published_at": "2026-09-07T17:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/israel-threatens-war-with-palestinian-authority-in-case-of-october-7-style-attack/article71440137.ece",
+      "headline": "Israel threatens war with Palestinian Authority in case of October 7-style attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.412,
+      "severity": 0.453,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "the-hindu|general|2026-09-07|israel-threatens-war-with-palestinian-authority-in-case-of-october-7-style-attac"
+    },
+    {
+      "id": "arab-news-2026-09-07-arab-news-israeli-attacks-on-civilians-in-lebanon-leave-27-d",
+      "published_at": "2026-09-07T19:20:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/israeli-attacks-on-civilians-in-lebanon-leave-27-dead-69-wounded-3000821",
+      "headline": "Arab News | Israeli attacks on civilians in Lebanon leave 27 dead, 69 wounded",
+      "summary": "it makes them all the more urgent#4319|332||Those who have held the decision over war and security in their hands for years",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.23,
+      "severity": 0.407,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:26:08Z",
+      "dedup_key": "arab-news|general|2026-09-07|arab-news-israeli-attacks-on-civilians-in-lebanon-leave-27-dead-69-wounded"
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:08:09Z",
+    "collection_window_start": "2026-06-25T00:00:00Z",
+    "collection_window_end": "2026-06-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "carbon-brief": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 339 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-06-25-emergency-is-the-greatest-assault-on-indian-democracy-says-b",
+      "published_at": "2026-06-25T01:27:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bihar/emergency-is-the-greatest-assault-on-indian-democracy-says-bihar-bjp-president-sanjay-saraogi/article71142830.ece",
+      "headline": "Emergency is the greatest assault on Indian democracy, says Bihar BJP president Sanjay Saraogi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "the-hindu|general|2026-06-25|emergency-is-the-greatest-assault-on-indian-democracy-says-bihar-bjp-president-s"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-25-malcolm-vivian-identified-as-pilot-killed-in-wa-plane-crash",
+      "published_at": "2026-06-25T03:11:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/western-australia/pilot-killed-in-wa-plane-crash-identified-20260625-p60a2a.html",
+      "headline": "Malcolm Vivian identified as pilot killed in WA plane crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.362,
+      "severity": 0.441,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-25|malcolm-vivian-identified-as-pilot-killed-in-wa-plane-crash"
+    },
+    {
+      "id": "the-hindu-2026-06-25-five-killed-as-warehouse-collapses-in-kolkata",
+      "published_at": "2026-06-25T05:17:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/newsletter/five-killed-as-warehouse-collapses-in-kolkata/article71143278.ece",
+      "headline": "Five killed as warehouse collapses in Kolkata",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.36,
+      "severity": 0.44,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "the-hindu|general|2026-06-25|five-killed-as-warehouse-collapses-in-kolkata"
+    },
+    {
+      "id": "abc-australia-2026-06-25-at-least-32-killed-and-700-injured-in-venezuelan-earthquakes",
+      "published_at": "2026-06-25T06:11:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/venezuela-earthquake-fortescue-greens-teal/106842328",
+      "headline": "At least 32 killed and 700 injured in Venezuelan earthquakes | ABC News Top Stories",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "abc-australia|general|2026-06-25|at-least-32-killed-and-700-injured-in-venezuelan-earthquakes-abc-news-top-storie"
+    },
+    {
+      "id": "indian-express-2026-06-25-suvendu-adhikari-flags-tmc-era-sins-as-kolkata-warehouse-col",
+      "published_at": "2026-06-25T07:33:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/shorts/cities/kolkata/suvendu-adhikari-flags-tmc-era-sins-as-kolkata-warehouse-collapse-kills-9-10756546/",
+      "headline": "Suvendu Adhikari flags TMC-era 'sins' as Kolkata warehouse collapse kills 9",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.5,
+      "severity": 0.475,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "indian-express|general|2026-06-25|suvendu-adhikari-flags-tmc-era-sins-as-kolkata-warehouse-collapse-kills-9"
+    },
+    {
+      "id": "al-jazeera-2026-06-25-we-hugged-each-other-and-ran-venezuelans-recount-earthquake-",
+      "published_at": "2026-06-25T07:46:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/6/25/we-hugged-each-other-and-ran-venezuelans-recount-earthquake-horror",
+      "headline": "'We hugged each other and ran': Venezuelans recount earthquake horror | Earthquakes News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.316,
+      "severity": 0.429,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "al-jazeera|general|2026-06-25|we-hugged-each-other-and-ran-venezuelans-recount-earthquake-horror-earthquakes-n"
+    },
+    {
+      "id": "globe-and-mail-2026-06-25-the-valley-of-death-for-canadian-businesses-the-globe-and-ma",
+      "published_at": "2026-06-25T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/podcasts/the-decibel/article-the-valley-of-death-for-canadian-businesses/",
+      "headline": "The 'valley of death' for Canadian businesses - The Globe and Mail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.036,
+      "severity": 0.359,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "globe-and-mail|general|2026-06-25|the-valley-of-death-for-canadian-businesses-the-globe-and-mail"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-25-university-hospital-geelong-death-88-year-old-man-dies-after",
+      "published_at": "2026-06-25T09:29:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/victoria/elderly-man-dies-after-spending-eight-hours-on-a-trolley-at-geelong-hospital-20260625-p60a17.html",
+      "headline": "University Hospital Geelong death: 88-year-old man dies after lengthy wait on ambulance trolley",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.142,
+      "severity": 0.385,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-25|university-hospital-geelong-death-88-year-old-man-dies-after-lengthy-wait-on-amb"
+    },
+    {
+      "id": "bbc-2026-06-25-kenzo-kies-french-footballer-dies-aged-21-after-drowning-dur",
+      "published_at": "2026-06-25T09:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c8x21j42n5yo",
+      "headline": "Kenzo Kies: French footballer dies, aged 21, after drowning during heatwave",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.108,
+      "severity": 0.377,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "bbc|general|2026-06-25|kenzo-kies-french-footballer-dies-aged-21-after-drowning-during-heatwave"
+    },
+    {
+      "id": "the-independent-2026-06-25-i-was-stuck-on-the-train-motorists-fuming-over-parking-ticke",
+      "published_at": "2026-06-25T11:41:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/bedford-railway-crash-parking-tickets-council-b3002822.html",
+      "headline": "'I was stuck on the train': Motorists fuming over parking ticket after Bedford railway crash",
+      "summary": "I was stuck on the train behind the collision for three hours",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.503,
+      "severity": 0.476,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "the-independent|general|2026-06-25|i-was-stuck-on-the-train-motorists-fuming-over-parking-ticket-after-bedford-rail"
+    },
+    {
+      "id": "cnbc-2026-06-25-apple-raises-prices-on-macbook-and-ipad-hints-at-more-to-com",
+      "published_at": "2026-06-25T12:42:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/25/apple-macbook-ipad-price-hike-memory.html",
+      "headline": "Apple raises prices on MacBook and iPad, hints at more to come",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.05,
+      "severity": 0.512,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "cnbc|general|2026-06-25|apple-raises-prices-on-macbook-and-ipad-hints-at-more-to-come"
+    },
+    {
+      "id": "globe-and-mail-2026-06-25-ghislaine-maxwell-says-new-epstein-files-undermines-convicti",
+      "published_at": "2026-06-25T13:01:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-ghislaine-maxwell-says-new-epstein-files-undermines-conviction/",
+      "headline": "Ghislaine Maxwell says new Epstein files undermines conviction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "globe-and-mail|general|2026-06-25|ghislaine-maxwell-says-new-epstein-files-undermines-conviction"
+    },
+    {
+      "id": "carbon-brief-2026-06-25-livestock-heat-deaths-in-transit-doubled-in-uk-record-hot-su",
+      "published_at": "2026-06-25T13:30:00Z",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/livestock-heat-deaths-in-transit-doubled-in-uk-record-hot-summer-of-2025/",
+      "headline": "Livestock heat deaths in transit doubled in UK record-hot summer of 2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.325,
+      "severity": 0.431,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "carbon-brief|general|2026-06-25|livestock-heat-deaths-in-transit-doubled-in-uk-record-hot-summer-of-2025"
+    },
+    {
+      "id": "forbes-2026-06-25-it-ll-cost-1-4-billion-to-contain-ebola-outbreak-officials-s",
+      "published_at": "2026-06-25T14:32:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/maryroeloffs/2026/06/25/african-officials-say-cost-to-fight-ebola-outbreak-has-tripled/",
+      "headline": "It'll Cost $1.4 Billion To Contain Ebola Outbreak, Officials Say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.318,
+      "severity": 0.429,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "forbes|general|2026-06-25|it-ll-cost-1-4-billion-to-contain-ebola-outbreak-officials-say"
+    },
+    {
+      "id": "cbc-2026-06-25-cause-of-death-of-couple-found-in-barrie-ont-home-deemed-int",
+      "published_at": "2026-06-25T15:49:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/barrie-man-woman-dead-intimate-partner-violence-9.7248698",
+      "headline": "Cause of death of couple found in Barrie, Ont., home deemed intimate partner violence, police say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.197,
+      "severity": 0.399,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:08:09Z",
+      "dedup_key": "cbc|general|2026-06-25|cause-of-death-of-couple-found-in-barrie-ont-home-deemed-intimate-partner-violen"
+    }
+  ]
+}

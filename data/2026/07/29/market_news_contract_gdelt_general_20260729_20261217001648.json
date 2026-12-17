@@ -1,0 +1,312 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:16:48Z",
+    "collection_window_start": "2026-07-29T00:00:00Z",
+    "collection_window_end": "2026-07-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 376 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nikkei-2026-07-29-us-bans-new-chinese-humanoid-robots-to-protect-ai-buildout",
+      "published_at": "2026-07-29T00:16:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/trump-administration/us-bans-new-chinese-humanoid-robots-to-protect-ai-buildout",
+      "headline": "US bans new Chinese humanoid robots to protect AI buildout",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.143,
+      "severity": 0.436,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "nikkei|general|2026-07-29|us-bans-new-chinese-humanoid-robots-to-protect-ai-buildout"
+    },
+    {
+      "id": "nbc-news-2026-07-29-michigan-woman-killed-in-murder-suicide-with-6-kids-detailed",
+      "published_at": "2026-07-29T00:37:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/michigan-woman-killed-murder-suicide-6-kids-detailed-marriage-strife-s-rcna589591",
+      "headline": "Michigan woman killed in murder-suicide with 6 kids detailed marriage strife on social media",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.091,
+      "severity": 0.373,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "nbc-news|general|2026-07-29|michigan-woman-killed-in-murder-suicide-with-6-kids-detailed-marriage-strife-on"
+    },
+    {
+      "id": "indian-express-2026-07-29-chembur-tree-collapse-nearly-2-weeks-after-mayor-rejected-re",
+      "published_at": "2026-07-29T01:30:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/mumbai/chembur-tree-collapse-nearly-2-weeks-after-mayor-rejected-report-fresh-probe-yet-to-start-10808091/",
+      "headline": "Chembur tree collapse: Nearly 2 weeks after Mayor rejected report, fresh probe yet to start",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.408,
+      "severity": 0.452,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "indian-express|general|2026-07-29|chembur-tree-collapse-nearly-2-weeks-after-mayor-rejected-report-fresh-probe-yet"
+    },
+    {
+      "id": "bbc-2026-07-29-london-southend-airport-plane-crash-investigation-continues",
+      "published_at": "2026-07-29T05:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwyq70j38weo",
+      "headline": "London Southend Airport plane crash investigation continues",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.648,
+      "severity": 0.512,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "bbc|general|2026-07-29|london-southend-airport-plane-crash-investigation-continues"
+    },
+    {
+      "id": "cnbc-2026-07-29-cnbc-daily-open-banking-beats-sk-hynix-sinks-surprise-attack",
+      "published_at": "2026-07-29T06:36:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/29/daily-open-bank-earnings-ubs-sk-hynix.html",
+      "headline": "CNBC Daily Open: Banking beats, SK Hynix sinks, surprise attack rattles oil",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.113,
+      "severity": 0.378,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "cnbc|general|2026-07-29|cnbc-daily-open-banking-beats-sk-hynix-sinks-surprise-attack-rattles-oil"
+    },
+    {
+      "id": "cbc-2026-07-29-japan-pm-says-rescuers-in-race-against-time-for-missing-afte",
+      "published_at": "2026-07-29T08:50:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/japan-earthquake-missing-9.7288522",
+      "headline": "Japan PM says rescuers in 'race against time' for missing after powerful earthquake",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.318,
+      "severity": 0.429,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "cbc|general|2026-07-29|japan-pm-says-rescuers-in-race-against-time-for-missing-after-powerful-earthquak"
+    },
+    {
+      "id": "abc-australia-2026-07-29-gold-coast-man-faces-possible-death-penalty-in-syria-over-al",
+      "published_at": "2026-07-29T08:54:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-29/australian-patrick-stevenson-charged-with-murder-in-syria/106959686",
+      "headline": "Gold Coast man faces possible death penalty in Syria over alleged murder of fellow Australian",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.264,
+      "severity": 0.516,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "abc-australia|general|2026-07-29|gold-coast-man-faces-possible-death-penalty-in-syria-over-alleged-murder-of-fell"
+    },
+    {
+      "id": "dw-2026-07-29-japan-hospitals-struggle-after-deadly-earthquake",
+      "published_at": "2026-07-29T11:16:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/japan-hospitals-struggle-after-deadly-kumamoto-earthquake/live-78155782",
+      "headline": "Japan: Hospitals struggle after deadly earthquake",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.252,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "dw|general|2026-07-29|japan-hospitals-struggle-after-deadly-earthquake"
+    },
+    {
+      "id": "dw-2026-07-29-france-dj-kavinsky-found-dead-at-paris-home",
+      "published_at": "2026-07-29T11:27:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/dj-kavinsky-known-for-hit-single-nightcall-found-dead-at-paris-home/a-78159118",
+      "headline": "France: DJ Kavinsky found dead at Paris home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.057,
+      "severity": 0.364,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "dw|general|2026-07-29|france-dj-kavinsky-found-dead-at-paris-home"
+    },
+    {
+      "id": "globe-and-mail-2026-07-29-glen-hansard-oscar-winning-irish-musician-dies-in-motorcycle",
+      "published_at": "2026-07-29T12:27:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/culture/music/article-glen-hansard-irish-musician-dies-motorcycle-crash/",
+      "headline": "Glen Hansard, Oscar-winning Irish musician, dies in motorcycle crash at 56",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.264,
+      "severity": 0.416,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "globe-and-mail|general|2026-07-29|glen-hansard-oscar-winning-irish-musician-dies-in-motorcycle-crash-at-56"
+    },
+    {
+      "id": "cbc-2026-07-29-sant-qu-bec-requests-independent-investigation-following-dea",
+      "published_at": "2026-07-29T13:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/sante-quebec-requests-independent-investigation-following-deaths-at-batshaw-youth-and-family-centres-9.7288623",
+      "headline": "Santé Québec requests independent investigation following deaths at Batshaw Youth and Family Centres",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.139,
+      "severity": 0.385,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "cbc|general|2026-07-29|sant-qu-bec-requests-independent-investigation-following-deaths-at-batshaw-youth"
+    },
+    {
+      "id": "the-hindu-2026-07-29-organs-of-brain-dead-accident-victim-donated-at-jipmer",
+      "published_at": "2026-07-29T13:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/puducherry/organs-of-brain-dead-accident-victim-donated-at-jipmer/article71281212.ece",
+      "headline": "Organs of brain dead accident victim donated at Jipmer",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.073,
+      "severity": 0.368,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "the-hindu|general|2026-07-29|organs-of-brain-dead-accident-victim-donated-at-jipmer"
+    },
+    {
+      "id": "the-independent-2026-07-29-us-military-mulls-new-cellphone-ban-for-troops-after-fury-ov",
+      "published_at": "2026-07-29T15:26:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/us-military-cell-phone-ban-iran-war-meta-glasses-b3023899.html",
+      "headline": "US military mulls new cellphone ban for troops after fury over Meta Glasses video",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "META"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.535,
+      "severity": 0.584,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "the-independent|general|2026-07-29|us-military-mulls-new-cellphone-ban-for-troops-after-fury-over-meta-glasses-vide"
+    },
+    {
+      "id": "dw-2026-07-29-german-muslims-are-alarmed-by-berlin-islamist-terror-attack",
+      "published_at": "2026-07-29T15:40:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/german-muslims-are-alarmed-by-the-islamist-terror-attack-in-berlin/a-78157854",
+      "headline": "German Muslims are alarmed by Berlin Islamist terror attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.416,
+      "severity": 0.454,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "dw|general|2026-07-29|german-muslims-are-alarmed-by-berlin-islamist-terror-attack"
+    },
+    {
+      "id": "sydney-morning-herald-2026-07-29-japan-earthquake-shopping-mall-explosion-death-toll-rises-to",
+      "published_at": "2026-07-29T17:35:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/asia/there-are-people-still-waiting-to-be-rescued-foreigner-among-victims-as-japan-quake-toll-rises-20260730-p60jth.html",
+      "headline": "Japan earthquake, shopping mall explosion: Death toll rises to 18, foreigner among victims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.277,
+      "severity": 0.419,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:16:48Z",
+      "dedup_key": "sydney-morning-herald|general|2026-07-29|japan-earthquake-shopping-mall-explosion-death-toll-rises-to-18-foreigner-among"
+    }
+  ]
+}

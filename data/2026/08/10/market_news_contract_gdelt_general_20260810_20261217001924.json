@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:19:24Z",
+    "collection_window_start": "2026-08-10T00:00:00Z",
+    "collection_window_end": "2026-08-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 217 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "al-jazeera-2026-08-10-israel-confirms-death-of-palestinian-detainee-nearly-two-yea",
+      "published_at": "2026-08-10T02:59:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/8/10/israel-confirms-death-of-palestinian-detainee-nearly-two-years-late",
+      "headline": "Israel confirms death of Palestinian detainee, nearly two years late",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "al-jazeera|general|2026-08-10|israel-confirms-death-of-palestinian-detainee-nearly-two-years-late"
+    },
+    {
+      "id": "bbc-2026-08-10-second-thailand-shooting-in-days-as-former-mp-opens-fire-at-",
+      "published_at": "2026-08-10T06:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/cqvg08287pz4t",
+      "headline": "Second Thailand shooting in days as former MP opens fire at government building",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.182,
+      "severity": 0.395,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "bbc|general|2026-08-10|second-thailand-shooting-in-days-as-former-mp-opens-fire-at-government-building"
+    },
+    {
+      "id": "the-independent-2026-08-10-indonesia-ramps-up-firefighting-efforts-as-bromo-wildfire-sp",
+      "published_at": "2026-08-10T07:22:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/southeast-asia/indonesia-mount-bromo-wildfire-sumatra-el-nino-b3030170.html",
+      "headline": "Indonesia ramps up firefighting efforts as Bromo wildfire sparks new hotspots",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.296,
+      "severity": 0.424,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "the-independent|general|2026-08-10|indonesia-ramps-up-firefighting-efforts-as-bromo-wildfire-sparks-new-hotspots"
+    },
+    {
+      "id": "forbes-2026-08-10-tedde-moore-ralphie-s-teacher-in-a-christmas-story-dies-at-7",
+      "published_at": "2026-08-10T07:35:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/timlammers/2026/08/10/tedde-moore-ralphies-teacher-in-a-christmas-story-dies-at-79/",
+      "headline": "Tedde Moore, Ralphie's Teacher In 'A Christmas Story,' Dies At 79",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.237,
+      "severity": 0.409,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "forbes|general|2026-08-10|tedde-moore-ralphie-s-teacher-in-a-christmas-story-dies-at-79"
+    },
+    {
+      "id": "the-independent-2026-08-10-thailand-shooting-latest-ex-mp-kills-official-before-calling",
+      "published_at": "2026-08-10T09:06:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/southeast-asia/thailand-mp-shooting-youtube-livestream-chalong-reawraeng-b3030194.html",
+      "headline": "Thailand shooting latest: Ex-MP kills official before calling YouTuber to admit opening fire on 'good friend'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.232,
+      "severity": 0.408,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "the-independent|general|2026-08-10|thailand-shooting-latest-ex-mp-kills-official-before-calling-youtuber-to-admit-o"
+    },
+    {
+      "id": "al-jazeera-2026-08-10-at-least-13-killed-in-ukrainian-drone-attack-on-russia-s-niz",
+      "published_at": "2026-08-10T10:55:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/8/10/at-least-13-killed-in-ukrainian-drone-attack-on-russias-nizhnekamsk",
+      "headline": "At least 13 killed in Ukrainian drone attack on Russia's Nizhnekamsk | Russia-Ukraine war News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.4,
+      "severity": 0.5,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "al-jazeera|general|2026-08-10|at-least-13-killed-in-ukrainian-drone-attack-on-russia-s-nizhnekamsk-russia-ukra"
+    },
+    {
+      "id": "bbc-2026-08-10-police-probe-continues-into-woman-s-unexplained-death",
+      "published_at": "2026-08-10T13:39:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ceqewxev0w8o",
+      "headline": "Police probe continues into woman's unexplained death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.532,
+      "severity": 0.483,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "bbc|general|2026-08-10|police-probe-continues-into-woman-s-unexplained-death"
+    },
+    {
+      "id": "dw-2026-08-10-colombia-dozens-killed-after-large-earthquake-rocks-region",
+      "published_at": "2026-08-10T13:42:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/colombia-dozens-killed-after-large-earthquake-rocks-region/a-78307841",
+      "headline": "Colombia: Dozens killed after large earthquake rocks region",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "dw|general|2026-08-10|colombia-dozens-killed-after-large-earthquake-rocks-region"
+    },
+    {
+      "id": "bbc-2026-08-10-more-than-70-killed-in-colombia-earthquake-as-national-disas",
+      "published_at": "2026-08-10T13:54:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c20e360lx0vo",
+      "headline": "More than 70 killed in Colombia earthquake as national disaster declared",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.205,
+      "severity": 0.401,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "bbc|general|2026-08-10|more-than-70-killed-in-colombia-earthquake-as-national-disaster-declared"
+    },
+    {
+      "id": "the-hindu-2026-08-10-emotional-farewell-to-medico-killed-in-a-p-road-rage-inciden",
+      "published_at": "2026-08-10T15:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/emotional-farewell-to-medico-killed-in-ap-road-rage-incident/article71329142.ece",
+      "headline": "Emotional farewell to medico killed in A.P. road rage incident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.211,
+      "severity": 0.403,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "the-hindu|general|2026-08-10|emotional-farewell-to-medico-killed-in-a-p-road-rage-incident"
+    },
+    {
+      "id": "the-independent-2026-08-10-teenage-boy-arrested-over-alleged-emergency-worker-assault-d",
+      "published_at": "2026-08-10T15:43:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/thetford-protests-teenage-boy-arrested-assault-b3030594.html",
+      "headline": "Teenage boy arrested over alleged emergency worker assault during Thetford protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.334,
+      "severity": 0.433,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "the-independent|general|2026-08-10|teenage-boy-arrested-over-alleged-emergency-worker-assault-during-thetford-prote"
+    },
+    {
+      "id": "globe-and-mail-2026-08-10-at-least-73-killed-after-powerful-earthquake-hits-colombia-l",
+      "published_at": "2026-08-10T17:31:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-colombia-ecuador-earthquake/",
+      "headline": "At least 73 killed after powerful earthquake hits Colombia, leaving widespread destruction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.241,
+      "severity": 0.41,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "globe-and-mail|general|2026-08-10|at-least-73-killed-after-powerful-earthquake-hits-colombia-leaving-widespread-de"
+    },
+    {
+      "id": "the-hindu-2026-08-10-man-painting-wall-advertisement-dies-after-drunk-driver-cras",
+      "published_at": "2026-08-10T19:16:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/man-painting-wall-advertisement-dies-after-drunk-driver-crashes-into-parked-car/article71328037.ece",
+      "headline": "Man painting wall advertisement dies after drunk driver crashes into parked car",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.454,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "the-hindu|general|2026-08-10|man-painting-wall-advertisement-dies-after-drunk-driver-crashes-into-parked-car"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-10-toddler-killed-by-car-at-home-north-of-brisbane",
+      "published_at": "2026-08-10T21:07:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/toddler-killed-by-car-at-home-north-of-brisbane-20260811-p60n4w.html",
+      "headline": "Toddler killed by car at home north of Brisbane",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.135,
+      "severity": 0.384,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-10|toddler-killed-by-car-at-home-north-of-brisbane"
+    },
+    {
+      "id": "cbc-2026-08-10-tupac-shakur-murder-trial-gets-underway-30-years-after-hip-h",
+      "published_at": "2026-08-10T21:37:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/entertainment/murder-trial-tupac-shakur-begins-9.7302121",
+      "headline": "Tupac Shakur murder trial gets underway 30 years after hip-hop legend's shooting death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.19,
+      "severity": 0.397,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:19:24Z",
+      "dedup_key": "cbc|general|2026-08-10|tupac-shakur-murder-trial-gets-underway-30-years-after-hip-hop-legend-s-shooting"
+    }
+  ]
+}

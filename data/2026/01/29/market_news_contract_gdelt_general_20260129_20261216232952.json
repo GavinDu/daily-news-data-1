@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:29:52Z",
+    "collection_window_start": "2026-01-29T00:00:00Z",
+    "collection_window_end": "2026-01-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "defense-one": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 390 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-01-29-nvidia-amazon-microsoft-in-talks-to-invest-up-to-60-billion-",
+      "published_at": "2026-01-29T04:49:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/2026012813579/nvidia-amazon-microsoft-in-talks-to-invest-up-to-60-billion-in-openai-information-reports-citing-sources",
+      "headline": "Nvidia, Amazon, Microsoft in Talks to Invest Up to $60 Billion in OpenAI, Information Reports, Citing Sources",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "MSFT",
+        "AMZN"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.5,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "morningstar|general|2026-01-29|nvidia-amazon-microsoft-in-talks-to-invest-up-to-60-billion-in-openai-informatio"
+    },
+    {
+      "id": "the-independent-2026-01-29-ukraine-russia-war-latest-zelensky-warns-putin-is-planning-m",
+      "published_at": "2026-01-29T07:35:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-live-putin-zelensky-peace-talks-war-casualties-b2909884.html",
+      "headline": "Ukraine-Russia war latest: Zelensky warns Putin is planning 'massive' attack ahead of Sunday peace talks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.281,
+      "severity": 0.42,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "the-independent|general|2026-01-29|ukraine-russia-war-latest-zelensky-warns-putin-is-planning-massive-attack-ahead"
+    },
+    {
+      "id": "cnn-2026-01-29-noreaster-forecast-bomb-cyclone-to-bring-major-southeast-win",
+      "published_at": "2026-01-29T08:14:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/01/29/weather/winter-storm-bomb-cyclone-noreaster-climate-hnk",
+      "headline": "Noreaster Forecast: Bomb cyclone to bring major Southeast winter storm. Northeast could see a glancing blow or a lot of snow.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.133,
+      "severity": 0.383,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "cnn|general|2026-01-29|noreaster-forecast-bomb-cyclone-to-bring-major-southeast-winter-storm-northeast"
+    },
+    {
+      "id": "cbc-2026-01-29-9-years-after-mosque-attack-paralyzed-survivor-says-quebec-s",
+      "published_at": "2026-01-29T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/quebec-city-mosque-shooting-survivors-ninth-anniversary-secularism-9.7065665",
+      "headline": "9 years after mosque attack, paralyzed survivor says Quebec secularism laws hinder progress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.139,
+      "severity": 0.385,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "cbc|general|2026-01-29|9-years-after-mosque-attack-paralyzed-survivor-says-quebec-secularism-laws-hinde"
+    },
+    {
+      "id": "haaretz-2026-01-29-idf-accepts-gaza-health-ministry-death-toll-of-over-71-000-p",
+      "published_at": "2026-01-29T10:20:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2026-01-29/ty-article/.premium/idf-accepts-gaza-health-ministry-estimate-of-over-70-000-palestinians-killed-in-the-war/0000019c-0918-dec4-adfd-fd5dde830000",
+      "headline": "IDF Accepts Gaza Health Ministry Death Toll of Over 71,000 Palestinians Killed During the War",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.244,
+      "severity": 0.411,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "haaretz|general|2026-01-29|idf-accepts-gaza-health-ministry-death-toll-of-over-71-000-palestinians-killed-d"
+    },
+    {
+      "id": "bbc-2026-01-29-shoplifter-killed-asda-security-guard-during-struggle",
+      "published_at": "2026-01-29T11:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cd9e5jxdv7go",
+      "headline": "Shoplifter killed Asda security guard during struggle",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.488,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "bbc|general|2026-01-29|shoplifter-killed-asda-security-guard-during-struggle"
+    },
+    {
+      "id": "bbc-2026-01-29-clonoe-community-in-mourning-after-death-of-lovely-man",
+      "published_at": "2026-01-29T12:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cevnlz2d399o",
+      "headline": "Clonoe: Community in mourning after death of 'lovely' man",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "bbc|general|2026-01-29|clonoe-community-in-mourning-after-death-of-lovely-man"
+    },
+    {
+      "id": "bbc-2026-01-29-scabies-strabane-special-school-to-close-after-outbreak",
+      "published_at": "2026-01-29T12:19:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8e52xrne2ko",
+      "headline": "Scabies: Strabane special school to close after outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "bbc|general|2026-01-29|scabies-strabane-special-school-to-close-after-outbreak"
+    },
+    {
+      "id": "cnbc-2026-01-29-irs-owes-some-taxpayers-refunds-for-pandemic-era-penalty-tax",
+      "published_at": "2026-01-29T13:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/29/irs-refund-pandemic-era-penalty-tax-relief.html",
+      "headline": "IRS owes some taxpayers refunds for pandemic-era penalty tax relief",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.391,
+      "severity": 0.448,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "cnbc|general|2026-01-29|irs-owes-some-taxpayers-refunds-for-pandemic-era-penalty-tax-relief"
+    },
+    {
+      "id": "globe-and-mail-2026-01-29-brent-crude-nears-six-month-high-on-iran-attack-concerns",
+      "published_at": "2026-01-29T14:57:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/article-brent-crude-nears-six-month-high-on-iran-attack-concerns/",
+      "headline": "Brent crude nears six-month high on Iran attack concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.206,
+      "severity": 0.401,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "globe-and-mail|general|2026-01-29|brent-crude-nears-six-month-high-on-iran-attack-concerns"
+    },
+    {
+      "id": "defense-one-2026-01-29-the-d-brief-domestic-guard-missions-priced-more-strikes-on-s",
+      "published_at": "2026-01-29T16:18:00Z",
+      "source": "Defense One",
+      "url": "https://www.defenseone.com/threats/2026/01/the-d-brief-january-29-2026/411049/",
+      "headline": "The D Brief: Domestic Guard missions, priced; More strikes on Somalia; New 'non-kinetic' cell aids planning; GAO's missile-warning warning; And a bit more.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.61,
+      "severity": 0.502,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "defense-one|general|2026-01-29|the-d-brief-domestic-guard-missions-priced-more-strikes-on-somalia-new-non-kinet"
+    },
+    {
+      "id": "bloomberg-2026-01-29-southern-africa-floods-that-killed-300-fueled-by-global-warm",
+      "published_at": "2026-01-29T17:37:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-01-29/southern-africa-floods-that-killed-300-fueled-by-global-warming",
+      "headline": "Southern Africa Floods That Killed 300 Fueled by Global Warming",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.339,
+      "severity": 0.435,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "bloomberg|general|2026-01-29|southern-africa-floods-that-killed-300-fueled-by-global-warming"
+    },
+    {
+      "id": "bloomberg-2026-01-29-gun-rights-groups-push-back-after-trump-comments-on-minnesot",
+      "published_at": "2026-01-29T18:31:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-01-29/trump-s-gun-comments-spark-unease-among-some-core-supporters",
+      "headline": "Gun Rights Groups Push Back After Trump Comments on Minnesota Shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.047,
+      "severity": 0.362,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "bloomberg|general|2026-01-29|gun-rights-groups-push-back-after-trump-comments-on-minnesota-shooting"
+    },
+    {
+      "id": "nz-herald-2026-01-29-police-vow-to-block-destiny-church-protest-march-over-auckla",
+      "published_at": "2026-01-29T19:39:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/auckland/police-vow-to-block-destiny-church-protest-march-over-auckland-harbour-bridge-new-ban-for-walkers/Y7S7Y32FF5FPDBTU62RJZSKOLA/",
+      "headline": "Police vow to block Destiny Church protest march over Auckland Harbour Bridge, new ban for walkers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.349,
+      "severity": 0.437,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "nz-herald|general|2026-01-29|police-vow-to-block-destiny-church-protest-march-over-auckland-harbour-bridge-ne"
+    },
+    {
+      "id": "the-independent-2026-01-29-jim-wallace-death-scotland-s-first-ever-deputy-first-ministe",
+      "published_at": "2026-01-29T19:46:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/politics/jim-wallace-death-surgery-deputy-first-minister-b2910473.html",
+      "headline": "Jim Wallace death: Scotland's first-ever deputy first minister dies aged 71",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.01,
+      "severity": 0.352,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:29:52Z",
+      "dedup_key": "the-independent|general|2026-01-29|jim-wallace-death-scotland-s-first-ever-deputy-first-minister-dies-aged-71"
+    }
+  ]
+}

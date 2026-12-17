@@ -1,0 +1,306 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:43:25Z",
+    "collection_window_start": "2026-03-20T00:00:00Z",
+    "collection_window_end": "2026-03-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 299 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nbc-news-2026-03-20-u-s-gold-coin-with-image-of-trump-gets-approved-by-president",
+      "published_at": "2026-03-20T00:13:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/donald-trump/us-gold-coin-image-trump-commission-fine-arts-250th-anniversary-rcna264367",
+      "headline": "U.S. gold coin with image of Trump gets approved by president's hand-picked panel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.236,
+      "severity": 0.509,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "nbc-news|general|2026-03-20|u-s-gold-coin-with-image-of-trump-gets-approved-by-president-s-hand-picked-panel"
+    },
+    {
+      "id": "nbc-news-2026-03-20-hawaii-braces-for-more-rain-as-storms-take-aim-at-wildfire-s",
+      "published_at": "2026-03-20T00:32:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/weather/storms/hawaii-rain-storms-wildfire-scars-flooding-rcna264167",
+      "headline": "Hawaii braces for more rain as storms take aim at wildfire scars",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.36,
+      "severity": 0.44,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "nbc-news|general|2026-03-20|hawaii-braces-for-more-rain-as-storms-take-aim-at-wildfire-scars"
+    },
+    {
+      "id": "daily-mail-2026-03-20-demi-lovato-finally-reveals-why-she-sang-her-hit-heart-attac",
+      "published_at": "2026-03-20T01:14:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tvshowbiz/article-15663087/demi-lovato-addresses-heart-attack-event-backlash.html",
+      "headline": "Demi Lovato finally reveals why she sang her hit Heart Attack at American Heart Association event",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.034,
+      "severity": 0.358,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "daily-mail|general|2026-03-20|demi-lovato-finally-reveals-why-she-sang-her-hit-heart-attack-at-american-heart"
+    },
+    {
+      "id": "the-hindu-2026-03-20-indonesian-billionaire-michael-bambang-hartono-dies-at-86",
+      "published_at": "2026-03-20T03:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/indonesian-billionaire-michael-bambang-hartono-dies-at-86/article70764128.ece",
+      "headline": "Indonesian billionaire Michael Bambang Hartono dies at 86",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.015,
+      "severity": 0.354,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "the-hindu|general|2026-03-20|indonesian-billionaire-michael-bambang-hartono-dies-at-86"
+    },
+    {
+      "id": "bbc-2026-03-20-meningitis-outbreak-family-of-teen-who-died-says-loss-is-imm",
+      "published_at": "2026-03-20T05:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c2d8gjejrgpo",
+      "headline": "Meningitis outbreak: family of teen who died says loss is 'immeasurable'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "bbc|general|2026-03-20|meningitis-outbreak-family-of-teen-who-died-says-loss-is-immeasurable"
+    },
+    {
+      "id": "indian-express-2026-03-20-mlas-can-t-do-anything-high-stakes-clash-in-himachal-assembl",
+      "published_at": "2026-03-20T05:12:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/chandigarh/clash-over-past-fir-against-cong-mlas-in-hp-assembly-10591610/",
+      "headline": "\"MLAs Can't Do Anything\": High-Stakes Clash in Himachal Assembly Over 'Attack' on Governor and Midnight FIRs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.264,
+      "severity": 0.416,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "indian-express|general|2026-03-20|mlas-can-t-do-anything-high-stakes-clash-in-himachal-assembly-over-attack-on-gov"
+    },
+    {
+      "id": "dw-2026-03-20-bts-the-k-pop-comeback-of-the-year",
+      "published_at": "2026-03-20T09:01:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/bts-everything-you-need-to-know-about-the-k-pop-comeback-of-the-year/a-76439504",
+      "headline": "BTS: The K-pop comeback of the year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.104,
+      "severity": 0.426,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "dw|general|2026-03-20|bts-the-k-pop-comeback-of-the-year"
+    },
+    {
+      "id": "indian-express-2026-03-20-british-tourist-dies-girlfriend-in-icu-after-suspected-drink",
+      "published_at": "2026-03-20T09:30:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/lifestyle/health/thailand-british-tourist-death-drink-spiking-symptoms-prevention-tips-10591900/",
+      "headline": "British tourist dies, girlfriend in ICU after suspected drink spiking in Thailand; tips to keep yourself safe at unfamiliar bars",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.296,
+      "severity": 0.424,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "indian-express|general|2026-03-20|british-tourist-dies-girlfriend-in-icu-after-suspected-drink-spiking-in-thailand"
+    },
+    {
+      "id": "globe-and-mail-2026-03-20-fraser-valley-under-evacuation-flood-watch-as-heavy-rain-hit",
+      "published_at": "2026-03-20T10:50:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-bc-fraser-valley-heavy-rain-flood-evacuation-watch/",
+      "headline": "Fraser Valley under evacuation, flood watch as heavy rain hits B.C.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.194,
+      "severity": 0.398,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "globe-and-mail|general|2026-03-20|fraser-valley-under-evacuation-flood-watch-as-heavy-rain-hits-b-c"
+    },
+    {
+      "id": "cbc-2026-03-20-chuck-norris-hollywood-martial-artist-and-actor-dead-at-86-c",
+      "published_at": "2026-03-20T14:37:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/entertainment/chuck-norris-actor-obituary-9.7136043",
+      "headline": "Chuck Norris, Hollywood martial artist and actor, dead at 86 | CBC General Entertainment",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.141,
+      "severity": 0.385,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "cbc|general|2026-03-20|chuck-norris-hollywood-martial-artist-and-actor-dead-at-86-cbc-general-entertain"
+    },
+    {
+      "id": "daily-mail-2026-03-20-so-you-think-you-can-dance-winner-s-cause-of-death-at-age-36",
+      "published_at": "2026-03-20T15:29:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tvshowbiz/article-15664955/SYTYCD-Joshua-Allen-cause-death.html",
+      "headline": "So You Think You Can Dance winner's cause of death at age 36 determined by a medical examiner",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.072,
+      "severity": 0.368,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "daily-mail|general|2026-03-20|so-you-think-you-can-dance-winner-s-cause-of-death-at-age-36-determined-by-a-med"
+    },
+    {
+      "id": "forbes-2026-03-20-chuck-norris-dies-at-86-here-are-5-of-the-action-legend-s-es",
+      "published_at": "2026-03-20T15:39:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/tonifitzgerald/2026/03/20/chuck-norris-dies-at-86-5-essential-roles-of-the-action-legend/",
+      "headline": "Chuck Norris Dies At 86: Here Are 5 Of The Action Legend's Essential Roles",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.098,
+      "severity": 0.374,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "forbes|general|2026-03-20|chuck-norris-dies-at-86-here-are-5-of-the-action-legend-s-essential-roles"
+    },
+    {
+      "id": "daily-mail-2026-03-20-pictured-son-accused-of-storing-his-dead-pensioner-mother-in",
+      "published_at": "2026-03-20T16:46:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15665151/son-accused-storing-dead-pensioner-mother-freezer.html",
+      "headline": "Pictured: Son accused of storing his dead pensioner mother in a freezer while he used her bank account",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.345,
+      "severity": 0.436,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "daily-mail|general|2026-03-20|pictured-son-accused-of-storing-his-dead-pensioner-mother-in-a-freezer-while-he"
+    },
+    {
+      "id": "cnn-2026-03-20-a-meningitis-b-outbreak-is-happening-in-the-uk-what-people-s",
+      "published_at": "2026-03-20T17:01:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/03/20/health/meningitis-outbreak-vaccine-wellness",
+      "headline": "A meningitis B outbreak is happening in the UK. What people should know",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.311,
+      "severity": 0.478,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "cnn|general|2026-03-20|a-meningitis-b-outbreak-is-happening-in-the-uk-what-people-should-know"
+    },
+    {
+      "id": "haaretz-2026-03-20-iran-s-escalation-trap-could-be-its-path-to-the-bomb",
+      "published_at": "2026-03-20T18:47:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/opinion/2026-03-20/ty-article-opinion/.premium/irans-escalation-trap-could-be-its-path-to-the-bomb/0000019d-0b54-da5c-a3bd-0f5674ae0000",
+      "headline": "Iran's Escalation Trap Could Be Its Path to the Bomb",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.111,
+      "severity": 0.378,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:43:25Z",
+      "dedup_key": "haaretz|general|2026-03-20|iran-s-escalation-trap-could-be-its-path-to-the-bomb"
+    }
+  ]
+}

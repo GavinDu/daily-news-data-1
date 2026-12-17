@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:10:26Z",
+    "collection_window_start": "2026-07-06T00:00:00Z",
+    "collection_window_end": "2026-07-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 198 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nikkei-2026-07-06-turkey-takes-center-stage-as-nato-summit-host",
+      "published_at": "2026-07-06T01:54:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/politics/defense/turkey-takes-center-stage-as-nato-summit-host",
+      "headline": "Turkey takes center stage as NATO summit host",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "nikkei|general|2026-07-06|turkey-takes-center-stage-as-nato-summit-host"
+    },
+    {
+      "id": "abc-australia-2026-07-06-prime-minister-anthony-albanese-signs-major-new-ocean-of-pea",
+      "published_at": "2026-07-06T02:33:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-06/albanese-signs-major-new-treaty-fiji/106882252",
+      "headline": "Prime Minister Anthony Albanese signs major new Ocean of Peace treaty with Fiji",
+      "summary": "peace or stability#1548|52||would be dangerous to each other peace and security#1645|80||would act to meet the common danger",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.109,
+      "severity": 0.377,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "abc-australia|general|2026-07-06|prime-minister-anthony-albanese-signs-major-new-ocean-of-peace-treaty-with-fiji"
+    },
+    {
+      "id": "abc-australia-2026-07-06-cannibalism-probe-in-4yo-s-death-in-nsw-abc-news-top-stories",
+      "published_at": "2026-07-06T04:10:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/naus_1400flash_0607/106884902",
+      "headline": "Cannibalism probe in 4yo's death in NSW | ABC News Top Stories",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.527,
+      "severity": 0.482,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "abc-australia|general|2026-07-06|cannibalism-probe-in-4yo-s-death-in-nsw-abc-news-top-stories"
+    },
+    {
+      "id": "dw-2026-07-06-india-news-mumbai-building-collapse-amid-rains-kills-six",
+      "published_at": "2026-07-06T07:16:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/india-news-mumbai-building-collapse-kills-six-as-heavy-rains-batter-city/live-77843416",
+      "headline": "India news: Mumbai building collapse amid rains kills six",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.399,
+      "severity": 0.45,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "dw|general|2026-07-06|india-news-mumbai-building-collapse-amid-rains-kills-six"
+    },
+    {
+      "id": "the-hindu-2026-07-06-man-held-after-wife-found-dead-dowry-death-case-registered",
+      "published_at": "2026-07-06T07:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/man-held-after-wife-found-dead-dowry-death-case-registered/article71188416.ece",
+      "headline": "Man held after wife found dead; dowry death case registered",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.274,
+      "severity": 0.418,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "the-hindu|general|2026-07-06|man-held-after-wife-found-dead-dowry-death-case-registered"
+    },
+    {
+      "id": "al-jazeera-2026-07-06-at-least-19-people-killed-in-sri-lanka-prison-clashes",
+      "published_at": "2026-07-06T08:28:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/7/6/at-least-19-people-killed-in-sri-lanka-prison-clashes",
+      "headline": "At least 19 people killed in Sri Lanka prison clashes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "al-jazeera|general|2026-07-06|at-least-19-people-killed-in-sri-lanka-prison-clashes"
+    },
+    {
+      "id": "the-hindu-2026-07-06-second-death-reported-in-vizhinjam-gold-pawn-fraud-case",
+      "published_at": "2026-07-06T09:15:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/second-death-reported-in-vizhinjam-gold-pawn-fraud-case/article71188621.ece",
+      "headline": "Second death reported in Vizhinjam gold pawn fraud case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.356,
+      "severity": 0.539,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "the-hindu|general|2026-07-06|second-death-reported-in-vizhinjam-gold-pawn-fraud-case"
+    },
+    {
+      "id": "bbc-2026-07-06-man-33-arrested-over-death-at-edinburgh-s-banana-flats",
+      "published_at": "2026-07-06T09:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9d22vn46vpo",
+      "headline": "Man, 33, arrested over death at Edinburgh's Banana flats",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.438,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "bbc|general|2026-07-06|man-33-arrested-over-death-at-edinburgh-s-banana-flats"
+    },
+    {
+      "id": "straits-times-2026-07-06-china-corruption-death-sentence-for-former-official",
+      "published_at": "2026-07-06T12:41:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/east-asia/chinese-court-hands-former-local-official-rare-death-sentence-in-324-million-graft-case",
+      "headline": "China corruption: death sentence for former official",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.486,
+      "severity": 0.471,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "straits-times|general|2026-07-06|china-corruption-death-sentence-for-former-official"
+    },
+    {
+      "id": "globe-and-mail-2026-07-06-israel-tests-ceasefire-after-drone-strike-reportedly-kills-f",
+      "published_at": "2026-07-06T13:08:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-israel-lebanon-ceasefire-drone-strikes-us-iran-war/",
+      "headline": "Israel tests ceasefire after drone strike reportedly kills four in Lebanon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.118,
+      "severity": 0.429,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "globe-and-mail|general|2026-07-06|israel-tests-ceasefire-after-drone-strike-reportedly-kills-four-in-lebanon"
+    },
+    {
+      "id": "bbc-2026-07-06-man-arrested-after-sexual-assault-on-teenage-girl-in-coatbri",
+      "published_at": "2026-07-06T15:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5yzzz7v263o",
+      "headline": "Man arrested after sexual assault on teenage girl in Coatbridge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.119,
+      "severity": 0.38,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "bbc|general|2026-07-06|man-arrested-after-sexual-assault-on-teenage-girl-in-coatbridge"
+    },
+    {
+      "id": "bbc-2026-07-06-teenager-who-died-in-fife-crash-had-bright-future-ahead-of-h",
+      "published_at": "2026-07-06T18:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvgmmjypepmo",
+      "headline": "Teenager who died in Fife crash had 'bright future ahead of him'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.231,
+      "severity": 0.408,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "bbc|general|2026-07-06|teenager-who-died-in-fife-crash-had-bright-future-ahead-of-him"
+    },
+    {
+      "id": "cbc-2026-07-06-one-dead-following-roadside-altercation-with-alberta-rcmp-no",
+      "published_at": "2026-07-06T18:54:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/fatal-shooting-calgary-northeast-9.7260160",
+      "headline": "One dead following roadside altercation with Alberta RCMP northeast of Calgary",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.231,
+      "severity": 0.408,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "cbc|general|2026-07-06|one-dead-following-roadside-altercation-with-alberta-rcmp-northeast-of-calgary"
+    },
+    {
+      "id": "cbc-2026-07-06-venezuelan-earthquake-survivors-make-the-hard-shift-from-res",
+      "published_at": "2026-07-06T19:29:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/venezuela-earthquake-recover-aftermath-dead-9.7260181",
+      "headline": "Venezuelan earthquake survivors make the hard shift from rescue to recovery",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "cbc|general|2026-07-06|venezuelan-earthquake-survivors-make-the-hard-shift-from-rescue-to-recovery"
+    },
+    {
+      "id": "dw-2026-07-06-nato-chief-boasts-european-spending-ahead-of-key-summit",
+      "published_at": "2026-07-06T19:34:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/nato-spending-mark-rutte-speech/a-77857033",
+      "headline": "NATO chief boasts European spending ahead of key summit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.049,
+      "severity": 0.362,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:10:26Z",
+      "dedup_key": "dw|general|2026-07-06|nato-chief-boasts-european-spending-ahead-of-key-summit"
+    }
+  ]
+}

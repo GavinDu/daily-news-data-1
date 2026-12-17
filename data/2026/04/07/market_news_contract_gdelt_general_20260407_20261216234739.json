@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:47:39Z",
+    "collection_window_start": "2026-04-07T00:00:00Z",
+    "collection_window_end": "2026-04-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 320 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "straits-times-2026-04-07-philippines-says-second-national-confirmed-killed-in-middle-",
+      "published_at": "2026-04-07T02:38:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/philippines-says-second-national-confirmed-killed-in-middle-east-war",
+      "headline": "Philippines says second national confirmed killed in Middle East war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.106,
+      "severity": 0.377,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "straits-times|general|2026-04-07|philippines-says-second-national-confirmed-killed-in-middle-east-war"
+    },
+    {
+      "id": "straits-times-2026-04-07-whale-that-swam-32km-up-washington-river-is-found-dead",
+      "published_at": "2026-04-07T03:25:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/whale-that-swam-32km-up-washington-river-is-found-dead",
+      "headline": "Whale that swam 32km up Washington river is found dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.253,
+      "severity": 0.413,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "straits-times|general|2026-04-07|whale-that-swam-32km-up-washington-river-is-found-dead"
+    },
+    {
+      "id": "cnn-2026-04-07-rapper-offset-hospitalized-after-being-shot-in-florida",
+      "published_at": "2026-04-07T04:15:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/04/07/entertainment/offset-shot-florida-hnk",
+      "headline": "Rapper Offset hospitalized after being shot in Florida",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.023,
+      "severity": 0.456,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "cnn|general|2026-04-07|rapper-offset-hospitalized-after-being-shot-in-florida"
+    },
+    {
+      "id": "the-hindu-2026-04-07-expelled-punjab-congress-leader-navjot-kaur-sidhu-launches-n",
+      "published_at": "2026-04-07T05:28:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/punjab/expelled-punjab-congress-leader-navjot-kaur-sidhu-launches-new-political-outfit/article70832998.ece",
+      "headline": "Expelled Punjab Congress leader Navjot Kaur Sidhu launches new political outfit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "the-hindu|general|2026-04-07|expelled-punjab-congress-leader-navjot-kaur-sidhu-launches-new-political-outfit"
+    },
+    {
+      "id": "dw-2026-04-07-taiwan-opposition-leader-heads-to-china-for-peace",
+      "published_at": "2026-04-07T07:10:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/taiwan-opposition-leader-heads-to-china-for-peace/a-76683490",
+      "headline": "Taiwan opposition leader heads to China for 'peace'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.028,
+      "severity": 0.457,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "dw|general|2026-04-07|taiwan-opposition-leader-heads-to-china-for-peace"
+    },
+    {
+      "id": "the-hindu-2026-04-07-king-fahd-causeway-linking-saudi-arabia-to-bahrain-reopens-a",
+      "published_at": "2026-04-07T07:29:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/king-fahd-causeway-linking-saudi-arabia-to-bahrain-reopens-after-attack-threats/article70833217.ece",
+      "headline": "King Fahd Causeway, linking Saudi Arabia to Bahrain reopens after attack threats",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.288,
+      "severity": 0.422,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "the-hindu|general|2026-04-07|king-fahd-causeway-linking-saudi-arabia-to-bahrain-reopens-after-attack-threats"
+    },
+    {
+      "id": "indian-express-2026-04-07-our-batch-is-still-39-heartbreak-as-ayodhya-s-star-athlete-a",
+      "published_at": "2026-04-07T07:33:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/shorts/cities/pune/pune-maritime-cadet-death-he-wanted-to-take-his-parents-on-their-first-flight-10623362/",
+      "headline": "\"Our batch is still 39\": Heartbreak as Ayodhya's star athlete and Merchant Navy recruit dies in freak Pune campus accident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.145,
+      "severity": 0.386,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "indian-express|general|2026-04-07|our-batch-is-still-39-heartbreak-as-ayodhya-s-star-athlete-and-merchant-navy-rec"
+    },
+    {
+      "id": "bbc-2026-04-07-county-louth-man-dies-after-two-vehicle-crash-near-border",
+      "published_at": "2026-04-07T07:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5y8plk1vqvo",
+      "headline": "County Louth: Man dies after two vehicle crash near border",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "bbc|general|2026-04-07|county-louth-man-dies-after-two-vehicle-crash-near-border"
+    },
+    {
+      "id": "dw-2026-04-07-india-news-nuclear-reactor-in-kalpakkam-attains-criticality",
+      "published_at": "2026-04-07T07:50:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/india-news-kalpakkam-nuclear-reactor-tamil-nadu-air-india/live-76682852",
+      "headline": "India news: Nuclear reactor in Kalpakkam attains criticality",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.171,
+      "severity": 0.443,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "dw|general|2026-04-07|india-news-nuclear-reactor-in-kalpakkam-attains-criticality"
+    },
+    {
+      "id": "abc-australia-2026-04-07-ben-roberts-smith-charged-with-war-crimes",
+      "published_at": "2026-04-07T10:24:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/the-radio-national-hour/ben-roberts-smith-charged-with-war-crimes/106539748",
+      "headline": "Ben Roberts-Smith charged with war crimes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.5,
+      "severity": 0.625,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "abc-australia|general|2026-04-07|ben-roberts-smith-charged-with-war-crimes"
+    },
+    {
+      "id": "abc-australia-2026-04-07-south-african-music-legend-dies",
+      "published_at": "2026-04-07T10:24:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/pm/south-african-music-legend-dies/106539790",
+      "headline": "South African music legend dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.242,
+      "severity": 0.41,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "abc-australia|general|2026-04-07|south-african-music-legend-dies"
+    },
+    {
+      "id": "bbc-2026-04-07-dunston-crash-police-officer-jailed-for-woman-s-death",
+      "published_at": "2026-04-07T11:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c20d5g6v4z0o",
+      "headline": "Dunston crash police officer jailed for woman's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "bbc|general|2026-04-07|dunston-crash-police-officer-jailed-for-woman-s-death"
+    },
+    {
+      "id": "the-conversation-2026-04-07-israel-s-death-penalty-law-has-little-to-do-with-criminal-ju",
+      "published_at": "2026-04-07T13:05:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/israels-death-penalty-law-has-little-to-do-with-criminal-justice-and-everything-to-do-with-ethno-nationalism-279969",
+      "headline": "Israel's death penalty law has little to do with criminal justice and everything to do with ethno-nationalism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.31,
+      "severity": 0.427,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "the-conversation|general|2026-04-07|israel-s-death-penalty-law-has-little-to-do-with-criminal-justice-and-everything"
+    },
+    {
+      "id": "bbc-2026-04-07-strictly-come-dancing-man-arrested-on-suspicion-of-rape-will",
+      "published_at": "2026-04-07T16:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvgld1vjdewo",
+      "headline": "Strictly Come Dancing: Man arrested on suspicion of rape will not face criminal charges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.152,
+      "severity": 0.438,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "bbc|general|2026-04-07|strictly-come-dancing-man-arrested-on-suspicion-of-rape-will-not-face-criminal-c"
+    },
+    {
+      "id": "cbc-2026-04-07-cape-breton-police-have-suspect-in-custody-after-suspicious-",
+      "published_at": "2026-04-07T20:53:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/cb-police-suspect-in-custody-suspicious-death-river-ryan-9.7155306",
+      "headline": "Cape Breton police have suspect in custody after suspicious death in River Ryan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.317,
+      "severity": 0.429,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:47:39Z",
+      "dedup_key": "cbc|general|2026-04-07|cape-breton-police-have-suspect-in-custody-after-suspicious-death-in-river-ryan"
+    }
+  ]
+}

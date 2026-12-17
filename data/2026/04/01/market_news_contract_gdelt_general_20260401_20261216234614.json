@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:46:14Z",
+    "collection_window_start": "2026-04-01T00:00:00Z",
+    "collection_window_end": "2026-04-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-verge": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 420 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "haaretz-2026-04-01-by-passing-the-death-penalty-law-israel-s-right-crowned-ben-",
+      "published_at": "2026-04-01T03:01:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-04-01/ty-article/.premium/by-passing-death-penalty-law-israels-right-crowned-ben-gvir-as-its-new-king/0000019d-463f-d068-a19f-4e7fc59d0000",
+      "headline": "By Passing the Death Penalty Law, Israel's Right Crowned Ben-Gvir as Its New King",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.154,
+      "severity": 0.388,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "haaretz|general|2026-04-01|by-passing-the-death-penalty-law-israel-s-right-crowned-ben-gvir-as-its-new-king"
+    },
+    {
+      "id": "straits-times-2026-04-01-accident-on-aye-man-dies-woman-taken-to-hospital",
+      "published_at": "2026-04-01T03:46:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/singapore/man-dies-woman-taken-to-hospital-after-multi-vehicle-accident-on-aye",
+      "headline": "Accident on AYE: Man dies, woman taken to hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.198,
+      "severity": 0.399,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "straits-times|general|2026-04-01|accident-on-aye-man-dies-woman-taken-to-hospital"
+    },
+    {
+      "id": "indian-express-2026-04-01-maharashtra-to-pilot-new-drop-box-system-for-antibiotics-why",
+      "published_at": "2026-04-01T05:28:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/mumbai/throwing-away-medicines-maharashtras-new-plan-says-that-habit-could-be-deadly-10612906/",
+      "headline": "Maharashtra to Pilot New 'Drop-Box' System for Antibiotics: Why Your Expired Pills are Fueling a Silent Pandemic",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.454,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "indian-express|general|2026-04-01|maharashtra-to-pilot-new-drop-box-system-for-antibiotics-why-your-expired-pills"
+    },
+    {
+      "id": "abc-australia-2026-04-01-everything-you-need-to-know-about-the-2026-sydney-royal-east",
+      "published_at": "2026-04-01T05:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-01/sydney-royal-easter-show-2026-what-to-know-explainer/106514932",
+      "headline": "Everything you need to know about the 2026 Sydney Royal Easter Show",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.184,
+      "severity": 0.446,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "abc-australia|general|2026-04-01|everything-you-need-to-know-about-the-2026-sydney-royal-easter-show"
+    },
+    {
+      "id": "cnn-2026-04-01-biscayne-bay-miami-captain-charged-in-boat-crash-that-killed",
+      "published_at": "2026-04-01T06:46:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/04/01/us/biscayne-bay-miami-boat-crash-captain-charged-hnk",
+      "headline": "Biscayne Bay, Miami: Captain charged in boat crash that killed 3 girls from sailing camp",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.558,
+      "severity": 0.489,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "cnn|general|2026-04-01|biscayne-bay-miami-captain-charged-in-boat-crash-that-killed-3-girls-from-sailin"
+    },
+    {
+      "id": "straits-times-2026-04-01-at-least-18-dead-after-migrant-boat-sinks-off-turkey-s-aegea",
+      "published_at": "2026-04-01T07:33:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/at-least-18-dead-after-migrant-boat-sinks-off-turkeys-aegean-coast",
+      "headline": "At least 18 dead after migrant boat sinks off Turkey's Aegean coast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.379,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "straits-times|general|2026-04-01|at-least-18-dead-after-migrant-boat-sinks-off-turkey-s-aegean-coast"
+    },
+    {
+      "id": "cbc-2026-04-01-quebec-coroner-to-lead-public-inquiry-into-deaths-of-homeles",
+      "published_at": "2026-04-01T13:27:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/public-inquiry-death-homeless-montreal-9.7149654",
+      "headline": "Quebec coroner to lead public inquiry into deaths of homeless people in Montreal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.212,
+      "severity": 0.403,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "cbc|general|2026-04-01|quebec-coroner-to-lead-public-inquiry-into-deaths-of-homeless-people-in-montreal"
+    },
+    {
+      "id": "the-hindu-2026-04-01-donald-trump-attends-supreme-court-arguments-on-limiting-bir",
+      "published_at": "2026-04-01T14:21:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/trump-makes-historic-supreme-court-appearance-limiting-birthright-citizenship-cas/article70811925.ece",
+      "headline": "Donald Trump attends Supreme Court arguments on limiting birthright citizenship; first such appearance by incumbent President",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.132,
+      "severity": 0.433,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "the-hindu|general|2026-04-01|donald-trump-attends-supreme-court-arguments-on-limiting-birthright-citizenship"
+    },
+    {
+      "id": "the-hindu-2026-04-01-young-boy-killed-four-injured-as-bus-runs-them-over-in-haver",
+      "published_at": "2026-04-01T15:24:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/young-boy-killed-four-injured-as-bus-runs-them-over-in-haveri/article70812280.ece",
+      "headline": "Young boy killed, four injured as bus runs them over in Haveri",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.278,
+      "severity": 0.419,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "the-hindu|general|2026-04-01|young-boy-killed-four-injured-as-bus-runs-them-over-in-haveri"
+    },
+    {
+      "id": "the-verge-2026-04-01-spacex-reportedly-files-for-ipo-but-it-s-keeping-the-numbers",
+      "published_at": "2026-04-01T15:34:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/science/904991/spacex-announces-ipo-but-its-keeping-the-numbers-secret-for-now",
+      "headline": "SpaceX reportedly files for IPO but it's keeping the numbers secret (for now)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.079,
+      "severity": 0.42,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "the-verge|general|2026-04-01|spacex-reportedly-files-for-ipo-but-it-s-keeping-the-numbers-secret-for-now"
+    },
+    {
+      "id": "abc-australia-2026-04-01-robotaxi-outage-in-china-strands-passengers-and-causes-traff",
+      "published_at": "2026-04-01T17:38:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-02/robo-taxi-malfunction-in-china/106524018",
+      "headline": "Robotaxi outage in China strands passengers and causes traffic chaos",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.233,
+      "severity": 0.458,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "abc-australia|general|2026-04-01|robotaxi-outage-in-china-strands-passengers-and-causes-traffic-chaos"
+    },
+    {
+      "id": "dw-2026-04-01-artemis-ii-nasa-readies-to-launch-astronauts-to-moon",
+      "published_at": "2026-04-01T18:28:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/artemis-ii-nasa-readies-to-launch-astronauts-to-moon/a-76631089",
+      "headline": "Artemis II: NASA readies to launch astronauts to moon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.058,
+      "severity": 0.564,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "dw|general|2026-04-01|artemis-ii-nasa-readies-to-launch-astronauts-to-moon"
+    },
+    {
+      "id": "forbes-2026-04-01-ghislaine-maxwell-has-no-remorse-for-epstein-crimes-housewiv",
+      "published_at": "2026-04-01T18:47:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/alisondurkee/2026/04/01/ghislaine-maxwell-has-no-remorse-for-epstein-crimes-housewives-star-jen-shah-claims/",
+      "headline": "Ghislaine Maxwell Has 'No Remorse' For Epstein Crimes, 'Housewives' Star Jen Shah Says After Sharing Prison",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.317,
+      "severity": 0.479,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "forbes|general|2026-04-01|ghislaine-maxwell-has-no-remorse-for-epstein-crimes-housewives-star-jen-shah-say"
+    },
+    {
+      "id": "cnn-2026-04-01-new-dna-testing-links-1974-death-of-utah-teen-to-ted-bundy-s",
+      "published_at": "2026-04-01T19:56:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/04/01/us/ted-bundy-murder-laura-ann-aime-utah",
+      "headline": "New DNA testing links 1974 death of Utah teen to Ted Bundy, sheriff says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.28,
+      "severity": 0.42,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "cnn|general|2026-04-01|new-dna-testing-links-1974-death-of-utah-teen-to-ted-bundy-sheriff-says"
+    },
+    {
+      "id": "cbc-2026-04-01-megan-thee-stallion-takes-2-broadway-shows-off-citing-exhaus",
+      "published_at": "2026-04-01T20:39:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/entertainment/megan-thee-stallion-moulin-rouge-exhaustion-9.7150411",
+      "headline": "Megan Thee Stallion takes 2 Broadway shows off, citing exhaustion during Moulin Rouge!",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.413,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:46:14Z",
+      "dedup_key": "cbc|general|2026-04-01|megan-thee-stallion-takes-2-broadway-shows-off-citing-exhaustion-during-moulin-r"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:55:33Z",
+    "collection_window_start": "2026-05-07T00:00:00Z",
+    "collection_window_end": "2026-05-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "carbon-brief": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 332 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-independent-2026-05-07-why-us-tenerife-locals-say-docking-of-hantavirus-cruise-ship",
+      "published_at": "2026-05-07T05:03:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/tenerife-hantavirus-cruise-ship-outbreak-canary-island-b2971981.html",
+      "headline": "'Why us'? Tenerife locals say docking of hantavirus cruise ship triggers flashbacks of Covid pandemic",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.189,
+      "severity": 0.397,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "the-independent|general|2026-05-07|why-us-tenerife-locals-say-docking-of-hantavirus-cruise-ship-triggers-flashbacks"
+    },
+    {
+      "id": "dw-2026-05-07-marco-rubio-meets-pope-leo-at-the-vatican",
+      "published_at": "2026-05-07T06:48:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/marco-rubio-meets-pope-leo-at-the-vatican/a-77073372",
+      "headline": "Marco Rubio meets Pope Leo at the Vatican",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.21,
+      "severity": 0.502,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "dw|general|2026-05-07|marco-rubio-meets-pope-leo-at-the-vatican"
+    },
+    {
+      "id": "the-independent-2026-05-07-i-saw-a-red-dot-the-opponents-of-russia-facing-death-threats",
+      "published_at": "2026-05-07T07:04:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/putin-kills-opponents-euope-russia-b2971997.html",
+      "headline": "'I saw a red dot': The opponents of Russia facing death threats across Europe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.304,
+      "severity": 0.426,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "the-independent|general|2026-05-07|i-saw-a-red-dot-the-opponents-of-russia-facing-death-threats-across-europe"
+    },
+    {
+      "id": "the-hindu-2026-05-07-polls-open-in-u-k-local-elections-seen-as-a-verdict-on-keir-",
+      "published_at": "2026-05-07T07:20:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/uk-local-elections-2026-conservative-party-labour-party/article70950109.ece",
+      "headline": "Polls open in U.K. local elections seen as a verdict on Keir Starmer's leadership",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.139,
+      "severity": 0.485,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "the-hindu|general|2026-05-07|polls-open-in-u-k-local-elections-seen-as-a-verdict-on-keir-starmer-s-leadership"
+    },
+    {
+      "id": "the-independent-2026-05-07-ukraine-russia-war-latest-moscow-threatens-foreign-embassies",
+      "published_at": "2026-05-07T07:51:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-ceasefire-drones-b2971956.html",
+      "headline": "Ukraine-Russia war latest: Moscow threatens foreign embassies in Kyiv and tells countries to evacuate staff",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.243,
+      "severity": 0.411,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "the-independent|general|2026-05-07|ukraine-russia-war-latest-moscow-threatens-foreign-embassies-in-kyiv-and-tells-c"
+    },
+    {
+      "id": "carbon-brief-2026-05-07-round-the-clock-renewables-eu-floats-easy-methane-rules-mega",
+      "published_at": "2026-05-07T08:56:00Z",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/daily-brief/round-the-clock-renewables-eu-floats-easy-methane-rules-mega-tsunami-risk/",
+      "headline": "'Round-the-clock' renewables | EU 'floats easy methane rules' | Mega tsunami risk",
+      "summary": "round-the-clock electricity at a lower cost than fossil fuel-dominated energy systems in a growing number of regions#1178|222||in regions with high levels of solar and wind generation",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.374,
+      "severity": 0.444,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "carbon-brief|general|2026-05-07|round-the-clock-renewables-eu-floats-easy-methane-rules-mega-tsunami-risk"
+    },
+    {
+      "id": "the-hindu-2026-05-07-israel-says-it-killed-hezbollah-commander-in-first-strike-on",
+      "published_at": "2026-05-07T09:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/israel-says-it-killed-hezbollah-commander-in-first-strike-on-beirut-since-ceasefire/article70950517.ece",
+      "headline": "Israel says it killed Hezbollah commander in first strike on Beirut since ceasefire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.082,
+      "severity": 0.37,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "the-hindu|general|2026-05-07|israel-says-it-killed-hezbollah-commander-in-first-strike-on-beirut-since-ceasef"
+    },
+    {
+      "id": "bbc-2026-05-07-us-judge-releases-jeffrey-epstein-s-purported-suicide-note",
+      "published_at": "2026-05-07T11:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cd7pd0rqwreo",
+      "headline": "US judge releases Jeffrey Epstein's purported suicide note",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "bbc|general|2026-05-07|us-judge-releases-jeffrey-epstein-s-purported-suicide-note"
+    },
+    {
+      "id": "bbc-2026-05-07-jake-hall-the-only-way-is-essex-star-dies-in-spain-aged-35",
+      "published_at": "2026-05-07T11:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cdrpxe18ke5o",
+      "headline": "Jake Hall: The Only Way Is Essex star dies in Spain aged 35",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "bbc|general|2026-05-07|jake-hall-the-only-way-is-essex-star-dies-in-spain-aged-35"
+    },
+    {
+      "id": "cbc-2026-05-07-inmate-dead-after-altercation-at-millhaven-prison",
+      "published_at": "2026-05-07T14:12:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/ottawa/millhaven-institution-prison-inmate-death-may-2026-9.7190848",
+      "headline": "Inmate dead after altercation at Millhaven prison",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.402,
+      "severity": 0.451,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "cbc|general|2026-05-07|inmate-dead-after-altercation-at-millhaven-prison"
+    },
+    {
+      "id": "cbc-2026-05-07-3-canadians-isolating-in-ontario-quebec-after-hantavirus-shi",
+      "published_at": "2026-05-07T16:29:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/hantavirus-cruise-ontario-passengers-isolating-9.7191211",
+      "headline": "3 Canadians isolating in Ontario, Quebec after hantavirus ship outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "cbc|general|2026-05-07|3-canadians-isolating-in-ontario-quebec-after-hantavirus-ship-outbreak"
+    },
+    {
+      "id": "cnn-2026-05-07-cailen-vela-7-year-old-with-rare-cancer-who-cnn-profiled-las",
+      "published_at": "2026-05-07T18:17:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/05/07/health/cailen-vela-cancer-michigan",
+      "headline": "Cailen Vela, 7-year-old with rare cancer who CNN profiled last year, has died",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.106,
+      "severity": 0.377,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "cnn|general|2026-05-07|cailen-vela-7-year-old-with-rare-cancer-who-cnn-profiled-last-year-has-died"
+    },
+    {
+      "id": "abc-australia-2026-05-07-in-home-childcare-sector-faces-collapse-as-government-fails-",
+      "published_at": "2026-05-07T19:35:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-08/in-home-childcare-collapse-educator-subsidies/106651886",
+      "headline": "In-home childcare sector faces collapse as government fails to extend wage subsidies for educators",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "abc-australia|general|2026-05-07|in-home-childcare-sector-faces-collapse-as-government-fails-to-extend-wage-subsi"
+    },
+    {
+      "id": "abc-australia-2026-05-07-husband-of-rehana-parvin-who-was-allegedly-murdered-overseas",
+      "published_at": "2026-05-07T19:36:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-08/husband-accused-of-forging-death-certificate/106651896",
+      "headline": "Husband of Rehana Parvin, who was allegedly murdered overseas, accused of forging her death certificate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.414,
+      "severity": 0.453,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "abc-australia|general|2026-05-07|husband-of-rehana-parvin-who-was-allegedly-murdered-overseas-accused-of-forging"
+    },
+    {
+      "id": "globe-and-mail-2026-05-07-haunted-by-tragedy-new-condo-at-site-of-deadly-florida-colla",
+      "published_at": "2026-05-07T20:31:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-haunted-by-tragedy-new-condo-at-site-of-deadly-florida-collapse-finds/",
+      "headline": "Haunted by tragedy, new condo at site of deadly Florida collapse finds no buyers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.193,
+      "severity": 0.398,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:55:33Z",
+      "dedup_key": "globe-and-mail|general|2026-05-07|haunted-by-tragedy-new-condo-at-site-of-deadly-florida-collapse-finds-no-buyers"
+    }
+  ]
+}

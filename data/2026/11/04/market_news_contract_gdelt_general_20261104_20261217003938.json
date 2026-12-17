@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:39:38Z",
+    "collection_window_start": "2026-11-04T00:00:00Z",
+    "collection_window_end": "2026-11-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nature": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "military-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 215 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nature-2026-11-04-historic-change-what-the-2026-us-mid-term-election-results-m",
+      "published_at": "2026-11-04T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03579-x",
+      "headline": "'Historic change': what the 2026 US mid-term election results mean for science",
+      "summary": "and it been cut at the knees#1946|33||we will not see overnight changes#4474|57||For sure",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.048,
+      "severity": 0.362,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "nature|general|2026-11-04|historic-change-what-the-2026-us-mid-term-election-results-mean-for-science"
+    },
+    {
+      "id": "nbc-news-2026-11-04-democratic-sen-jon-ossoff-wins-georgia-senate-re-election-bi",
+      "published_at": "2026-11-04T00:31:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/2026-election/jon-ossoff-wins-georgia-senate-election-midterms-mike-collins-rcna603336",
+      "headline": "Democratic Sen. Jon Ossoff wins Georgia Senate re-election bid, fending off Mike Collins",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "nbc-news|general|2026-11-04|democratic-sen-jon-ossoff-wins-georgia-senate-re-election-bid-fending-off-mike-c"
+    },
+    {
+      "id": "nbc-news-2026-11-04-democratic-gov-wes-moore-wins-re-election-in-deep-blue-maryl",
+      "published_at": "2026-11-04T01:00:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/2026-election/wes-moore-maryland-governor-election-win-democrat-rcna603366",
+      "headline": "Democratic Gov. Wes Moore wins re-election in deep-blue Maryland",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.212,
+      "severity": 0.403,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "nbc-news|general|2026-11-04|democratic-gov-wes-moore-wins-re-election-in-deep-blue-maryland"
+    },
+    {
+      "id": "abc-australia-2026-11-04-democrats-pick-up-north-carolina-senate-seat",
+      "published_at": "2026-11-04T03:01:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-11-04/democrats-pick-up-north-carolina-senate-seat/107345798",
+      "headline": "Democrats pick up North Carolina Senate seat",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.075,
+      "severity": 0.419,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "abc-australia|general|2026-11-04|democrats-pick-up-north-carolina-senate-seat"
+    },
+    {
+      "id": "the-conversation-2026-11-04-democrats-in-house-poised-to-investigate-the-trump-administr",
+      "published_at": "2026-11-04T05:01:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/democrats-in-house-poised-to-investigate-the-trump-administration-taking-up-a-long-standing-power-gop-led-congress-ignored-for-the-past-two-years-295367",
+      "headline": "Democrats in House poised to investigate the Trump Administration, taking up a long-standing power GOP-led Congress ignored for the past two years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.278,
+      "severity": 0.419,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "the-conversation|general|2026-11-04|democrats-in-house-poised-to-investigate-the-trump-administration-taking-up-a-lo"
+    },
+    {
+      "id": "abc-australia-2026-11-04-democrats-take-control-of-us-congress-in-historic-win",
+      "published_at": "2026-11-04T05:12:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/democrats-take-control-of-us-congress-in-historic-win/107329356",
+      "headline": "Democrats take control of US Congress in historic win",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "abc-australia|general|2026-11-04|democrats-take-control-of-us-congress-in-historic-win"
+    },
+    {
+      "id": "time-2026-11-04-abdul-el-sayed-wins-michigan-senate-race",
+      "published_at": "2026-11-04T07:30:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/11/03/abdul-el-sayed-michigan-senate-2026-midterm-elections-mike-rogers/",
+      "headline": "Abdul El-Sayed Wins Michigan Senate Race",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "time|general|2026-11-04|abdul-el-sayed-wins-michigan-senate-race"
+    },
+    {
+      "id": "washington-examiner-2026-11-04-gop-grapples-with-electoral-bloodbath-of-2026-blue-tsunami",
+      "published_at": "2026-11-04T08:07:00Z",
+      "source": "Washington Examiner",
+      "url": "http://www.washingtonexaminer.com/news/campaigns/congressional/4791649/gop-electoral-bloodbath-blue-tsunami/",
+      "headline": "GOP grapples with electoral 'bloodbath' of 2026 blue tsunami",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.116,
+      "severity": 0.379,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "washington-examiner|general|2026-11-04|gop-grapples-with-electoral-bloodbath-of-2026-blue-tsunami"
+    },
+    {
+      "id": "dw-2026-11-04-indonesia-deploys-thousands-of-troops-to-jakarta",
+      "published_at": "2026-11-04T12:52:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/indonesia-deploys-troops-to-jakarta-after-wiretapping-allegations/a-79853779",
+      "headline": "Indonesia deploys thousands of troops to Jakarta",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.316,
+      "severity": 0.429,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "dw|general|2026-11-04|indonesia-deploys-thousands-of-troops-to-jakarta"
+    },
+    {
+      "id": "the-hindu-2026-11-04-flood-threat-to-villages-along-pedda-vagu-evacuation-ordered",
+      "published_at": "2026-11-04T15:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/flood-threat-to-villages-along-pedda-vagu-evacuation-ordered/article71666154.ece",
+      "headline": "Flood threat to villages along Pedda Vagu; evacuation ordered",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.297,
+      "severity": 0.424,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "the-hindu|general|2026-11-04|flood-threat-to-villages-along-pedda-vagu-evacuation-ordered"
+    },
+    {
+      "id": "the-hindu-2026-11-04-dmk-functionary-hacked-to-death-in-dindigul",
+      "published_at": "2026-11-04T15:40:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/dmk-functionary-hacked-to-death-in-dindigul/article71666868.ece",
+      "headline": "DMK functionary hacked to death in Dindigul",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.309,
+      "severity": 0.427,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "the-hindu|general|2026-11-04|dmk-functionary-hacked-to-death-in-dindigul"
+    },
+    {
+      "id": "nz-herald-2026-11-04-nz-survivor-of-fatal-nepal-helicopter-crash-near-mt-everest-",
+      "published_at": "2026-11-04T16:45:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/nz-survivor-of-fatal-nepal-helicopter-crash-near-mt-everest-recalls-terrifying-collision/WFQYT2BKQFED3HUJRHPJYTRCYY/",
+      "headline": "NZ survivor of fatal Nepal helicopter crash near Mt Everest recalls terrifying collision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.37,
+      "severity": 0.443,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "nz-herald|general|2026-11-04|nz-survivor-of-fatal-nepal-helicopter-crash-near-mt-everest-recalls-terrifying-c"
+    },
+    {
+      "id": "bbc-2026-11-04-halfords-fined-after-employee-killed-during-roadside-repair",
+      "published_at": "2026-11-04T17:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c63dj7180xmko",
+      "headline": "Halfords fined after employee killed during roadside repair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.192,
+      "severity": 0.398,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "bbc|general|2026-11-04|halfords-fined-after-employee-killed-during-roadside-repair"
+    },
+    {
+      "id": "bbc-2026-11-04-tributes-paid-to-drummer-clem-cattini-who-has-died-aged-89",
+      "published_at": "2026-11-04T17:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c317kjwj18wzo",
+      "headline": "Tributes paid to drummer Clem Cattini who has died aged 89",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "bbc|general|2026-11-04|tributes-paid-to-drummer-clem-cattini-who-has-died-aged-89"
+    },
+    {
+      "id": "military-times-2026-11-04-us-marine-dies-after-training-in-japan",
+      "published_at": "2026-11-04T19:49:00Z",
+      "source": "Military Times",
+      "url": "https://www.militarytimes.com/news/your-military/2026/11/04/us-marine-dies-after-training-in-japan/",
+      "headline": "US Marine dies after training in Japan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.144,
+      "severity": 0.386,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:39:38Z",
+      "dedup_key": "military-times|general|2026-11-04|us-marine-dies-after-training-in-japan"
+    }
+  ]
+}

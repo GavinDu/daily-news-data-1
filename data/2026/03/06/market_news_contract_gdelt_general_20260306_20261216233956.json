@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:39:56Z",
+    "collection_window_start": "2026-03-06T00:00:00Z",
+    "collection_window_end": "2026-03-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 366 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-03-06-piper-james-canadian-teen-died-from-drowning-after-dingo-att",
+      "published_at": "2026-03-06T01:47:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cde4599n8zpo",
+      "headline": "Piper James: Canadian teen died from drowning after dingo attack in Australia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.094,
+      "severity": 0.373,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "bbc|general|2026-03-06|piper-james-canadian-teen-died-from-drowning-after-dingo-attack-in-australia"
+    },
+    {
+      "id": "cnn-2026-03-06-who-is-markwayne-mullin-named-by-trump-to-replace-kristi-noe",
+      "published_at": "2026-03-06T01:50:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/03/05/politics/markwayne-mullin-replace-kristi-noem-homeland-security-secretary",
+      "headline": "Who is Markwayne Mullin, named by Trump to replace Kristi Noem as Homeland Security secretary?",
+      "summary": "why would you want to separate them?#3790|42||look at the facts before he does something#4118|52||However",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.074,
+      "severity": 0.418,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "cnn|general|2026-03-06|who-is-markwayne-mullin-named-by-trump-to-replace-kristi-noem-as-homeland-securi"
+    },
+    {
+      "id": "cbc-2026-03-06-paramedic-describes-extent-of-myles-gray-s-injuries-in-probe",
+      "published_at": "2026-03-06T03:17:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/myles-gray-injuries-death-public-hearing-9.7116930",
+      "headline": "Paramedic describes extent of Myles Gray's injuries in probe of 2015 police beating death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.567,
+      "severity": 0.492,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "cbc|general|2026-03-06|paramedic-describes-extent-of-myles-gray-s-injuries-in-probe-of-2015-police-beat"
+    },
+    {
+      "id": "the-hindu-2026-03-06-hong-kong-ex-media-mogul-jimmy-lai-will-not-appeal-national-",
+      "published_at": "2026-03-06T03:19:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/hong-kong-ex-media-mogul-jimmy-lai-will-not-appeal-national-security-conviction-legal-team-says/article70710050.ece",
+      "headline": "Hong Kong ex-media mogul Jimmy Lai will not appeal national security conviction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.255,
+      "severity": 0.464,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "the-hindu|general|2026-03-06|hong-kong-ex-media-mogul-jimmy-lai-will-not-appeal-national-security-conviction"
+    },
+    {
+      "id": "dw-2026-03-06-us-pentagon-labels-ai-company-anthropic-a-supply-chain-risk",
+      "published_at": "2026-03-06T05:01:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-pentagon-labels-ai-company-anthropic-a-supply-chain-risk/a-76239091",
+      "headline": "US: Pentagon labels AI company Anthropic a supply chain risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.484,
+      "severity": 0.521,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "dw|general|2026-03-06|us-pentagon-labels-ai-company-anthropic-a-supply-chain-risk"
+    },
+    {
+      "id": "abc-australia-2026-03-06-man-in-custody-as-police-investigate-death-of-69-year-old-at",
+      "published_at": "2026-03-06T05:07:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-06/police-investigate-man-found-death-at-burpengary-house/106425566",
+      "headline": "Man in custody as police investigate death of 69-year-old at Burpengary property",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "abc-australia|general|2026-03-06|man-in-custody-as-police-investigate-death-of-69-year-old-at-burpengary-property"
+    },
+    {
+      "id": "the-hindu-2026-03-06-kosovo-president-dissolves-parliament-calls-snap-election-af",
+      "published_at": "2026-03-06T09:18:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/kosovo-president-dissolves-parliament-calls-snap-election-after-failed-presidential-vote/article70711078.ece",
+      "headline": "Kosovo President dissolves Parliament, calls snap election after failed presidential vote",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.253,
+      "severity": 0.463,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "the-hindu|general|2026-03-06|kosovo-president-dissolves-parliament-calls-snap-election-after-failed-president"
+    },
+    {
+      "id": "cbc-2026-03-06-i-went-looking-for-answers-after-my-partner-s-death-what-i-f",
+      "published_at": "2026-03-06T11:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/first-person-grief-addiction-support-meeting-9.7107362",
+      "headline": "I went looking for answers after my partner's death. What I found surprised me",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.245,
+      "severity": 0.411,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "cbc|general|2026-03-06|i-went-looking-for-answers-after-my-partner-s-death-what-i-found-surprised-me"
+    },
+    {
+      "id": "indian-express-2026-03-06-farm-loan-waiver-tops-maharashtra-s-rs-7-69-lakh-crore-budge",
+      "published_at": "2026-03-06T11:22:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/mumbai/maharashtra-budget-2026-farm-loan-waiver-7-69-lakh-crore-10568194/",
+      "headline": "Farm Loan Waiver Tops Maharashtra's Rs 7.69 Lakh Crore Budget",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.072,
+      "severity": 0.418,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "indian-express|general|2026-03-06|farm-loan-waiver-tops-maharashtra-s-rs-7-69-lakh-crore-budget"
+    },
+    {
+      "id": "indian-express-2026-03-06-nitish-kumar-changed-bihar-politics-his-successor-will-have-",
+      "published_at": "2026-03-06T11:41:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/columns/nitish-kumar-changed-bihar-politics-rajya-sabha-successor-jdu-rjd-bjp-10568174/",
+      "headline": "Nitish Kumar changed Bihar politics. His successor will have to carry his legacy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.045,
+      "severity": 0.411,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "indian-express|general|2026-03-06|nitish-kumar-changed-bihar-politics-his-successor-will-have-to-carry-his-legacy"
+    },
+    {
+      "id": "abc-australia-2026-03-06-indonesia-will-ban-social-media-for-children-under-16",
+      "published_at": "2026-03-06T13:23:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-07/indonesia-to-ban-social-media-for-under-16s/106427038",
+      "headline": "Indonesia will ban social media for children under 16",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.55,
+      "severity": 0.587,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "abc-australia|general|2026-03-06|indonesia-will-ban-social-media-for-children-under-16"
+    },
+    {
+      "id": "bbc-2026-03-06-kemi-badenoch-presses-starmer-to-strike-iranian-missile-site",
+      "published_at": "2026-03-06T15:12:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ce3gd22x3xgo",
+      "headline": "Kemi Badenoch presses Starmer to strike Iranian missile sites",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.029,
+      "severity": 0.407,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "bbc|general|2026-03-06|kemi-badenoch-presses-starmer-to-strike-iranian-missile-sites"
+    },
+    {
+      "id": "nikkei-2026-03-06-trump-rules-out-talks-absent-iran-s-unconditional-surrender",
+      "published_at": "2026-03-06T15:38:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/trump-administration/trump-rules-out-talks-absent-iran-s-unconditional-surrender",
+      "headline": "Trump rules out talks absent Iran's 'unconditional surrender'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.225,
+      "severity": 0.456,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "nikkei|general|2026-03-06|trump-rules-out-talks-absent-iran-s-unconditional-surrender"
+    },
+    {
+      "id": "bbc-2026-03-06-powys-school-lockdown-arrest-of-boy-17-after-death-threats",
+      "published_at": "2026-03-06T16:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cly8dgjjz6lo",
+      "headline": "Powys school lockdown arrest of boy, 17, after death threats",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.161,
+      "severity": 0.39,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "bbc|general|2026-03-06|powys-school-lockdown-arrest-of-boy-17-after-death-threats"
+    },
+    {
+      "id": "bbc-2026-03-06-late-queen-s-private-rooms-at-scottish-palace-to-open-to-vis",
+      "published_at": "2026-03-06T16:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8egj1n1pj7o",
+      "headline": "Late Queen's private rooms at Scottish palace to open to visitors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.25,
+      "severity": 0.462,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:56Z",
+      "dedup_key": "bbc|general|2026-03-06|late-queen-s-private-rooms-at-scottish-palace-to-open-to-visitors"
+    }
+  ]
+}

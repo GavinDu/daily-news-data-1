@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:28:18Z",
+    "collection_window_start": "2026-01-23T00:00:00Z",
+    "collection_window_end": "2026-01-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 286 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-01-23-fresh-melioidosis-infections-spark-warnings-for-north-queens",
+      "published_at": "2026-01-23T00:48:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-23/melioidosis-infections-mackay-region-flood-clean-up/106260730",
+      "headline": "Fresh melioidosis infections spark warnings for North Queensland flood clean-up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.164,
+      "severity": 0.391,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "abc-australia|general|2026-01-23|fresh-melioidosis-infections-spark-warnings-for-north-queensland-flood-clean-up"
+    },
+    {
+      "id": "abc-australia-2026-01-23-lanlan-yang-admits-to-breach-of-bail-after-rolls-royce-crash",
+      "published_at": "2026-01-23T01:27:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-23/nsw-lanlan-yang-court-rolls-royce-crash/106261518",
+      "headline": "Lanlan Yang admits to breach of bail after Rolls-Royce crash in Sydney's east",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.485,
+      "severity": 0.471,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "abc-australia|general|2026-01-23|lanlan-yang-admits-to-breach-of-bail-after-rolls-royce-crash-in-sydney-s-east"
+    },
+    {
+      "id": "bbc-2026-01-23-new-zealand-landslides-two-killed-and-teens-among-the-missin",
+      "published_at": "2026-01-23T02:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c14rr5pnd80o",
+      "headline": "New Zealand landslides: Two killed and teens among the missing, police say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.035,
+      "severity": 0.359,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "bbc|general|2026-01-23|new-zealand-landslides-two-killed-and-teens-among-the-missing-police-say"
+    },
+    {
+      "id": "nbc-news-2026-01-23-philadelphia-sues-after-slavery-exhibits-were-taken-down-fro",
+      "published_at": "2026-01-23T05:16:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/philadelphia-sues-slavery-exhibits-taken-presidents-house-site-rcna255535",
+      "headline": "Philadelphia sues after slavery exhibits were taken down from President's House site",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.079,
+      "severity": 0.37,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "nbc-news|general|2026-01-23|philadelphia-sues-after-slavery-exhibits-were-taken-down-from-president-s-house"
+    },
+    {
+      "id": "indian-express-2026-01-23-two-dead-17-rescued-after-boat-capsizes-near-disputed-shoal-",
+      "published_at": "2026-01-23T07:29:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/two-dead-17-rescued-after-boat-capsizes-near-disputed-shoal-chinese-military-10490322/",
+      "headline": "Two dead, 17 rescued after boat capsizes near disputed shoal: Chinese military",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.056,
+      "severity": 0.364,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "indian-express|general|2026-01-23|two-dead-17-rescued-after-boat-capsizes-near-disputed-shoal-chinese-military"
+    },
+    {
+      "id": "the-hindu-2026-01-23-bombay-hc-grants-bail-to-two-activists-in-elgar-parishad-cas",
+      "published_at": "2026-01-23T07:41:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/bombay-hc-grants-bail-to-two-activists-in-elgar-parishad-case/article70541546.ece",
+      "headline": "Bombay HC grants bail to two activists in Elgar Parishad case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.309,
+      "severity": 0.477,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "the-hindu|general|2026-01-23|bombay-hc-grants-bail-to-two-activists-in-elgar-parishad-case"
+    },
+    {
+      "id": "haaretz-2026-01-23-a-major-earthquake-in-israel-is-only-a-matter-of-time-are-it",
+      "published_at": "2026-01-23T08:00:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2026-01-23/ty-article/.premium/a-major-earthquake-in-israel-is-only-a-matter-of-time-are-its-hospitals-ready/0000019b-db2e-d508-a9bb-ffaf7e650000",
+      "headline": "A Major Earthquake in Israel Is Only a Matter of Time. Are Its Hospitals Ready?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.37,
+      "severity": 0.443,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "haaretz|general|2026-01-23|a-major-earthquake-in-israel-is-only-a-matter-of-time-are-its-hospitals-ready"
+    },
+    {
+      "id": "bbc-2026-01-23-drink-and-drug-driving-child-14-among-those-arrested-in-ni",
+      "published_at": "2026-01-23T11:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9311rpvy6go",
+      "headline": "Drink and drug driving: Child, 14 among those arrested in NI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.266,
+      "severity": 0.416,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "bbc|general|2026-01-23|drink-and-drug-driving-child-14-among-those-arrested-in-ni"
+    },
+    {
+      "id": "daily-mail-2026-01-23-my-sister-was-shouting-mum-s-gone-mum-s-gone-it-was-horrific",
+      "published_at": "2026-01-23T11:31:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tv/article-15491225/mums-gone-horrific-VINNIE-JONES-mother-death-younger-girlfriend-rock.html",
+      "headline": "My sister was shouting 'Mum's gone, mum's gone'. It was horrific: VINNIE JONES opens up on his mother's death for the first time - and reveals how his new, younger girlfriend has become his 'rock'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.048,
+      "severity": 0.362,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "daily-mail|general|2026-01-23|my-sister-was-shouting-mum-s-gone-mum-s-gone-it-was-horrific-vinnie-jones-opens"
+    },
+    {
+      "id": "daily-mail-2026-01-23-bridget-jones-actor-donald-douglas-dies-aged-92-after-a-shor",
+      "published_at": "2026-01-23T11:34:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tvshowbiz/article-15491477/Bridget-Jones-actor-Donald-Douglas-dies-aged-92-short-illness.html",
+      "headline": "Bridget Jones actor Donald Douglas dies aged 92 after a short illness",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.208,
+      "severity": 0.402,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "daily-mail|general|2026-01-23|bridget-jones-actor-donald-douglas-dies-aged-92-after-a-short-illness"
+    },
+    {
+      "id": "the-hindu-2026-01-23-congress-seeks-action-against-perpetrators-of-barbaric-attac",
+      "published_at": "2026-01-23T13:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/odisha/congress-seeks-action-against-perpetrators-of-barbaric-attack-on-odisha-pastor/article70542568.ece",
+      "headline": "Congress seeks action against perpetrators of 'barbaric' attack on Odisha pastor",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "the-hindu|general|2026-01-23|congress-seeks-action-against-perpetrators-of-barbaric-attack-on-odisha-pastor"
+    },
+    {
+      "id": "indian-express-2026-01-23-kin-of-meiti-man-killed-in-manipur-s-churachandpur-refuse-to",
+      "published_at": "2026-01-23T13:41:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/kin-meitei-man-killed-manipur-churachandpur-refuse-body-arrests-compensation-10491152/",
+      "headline": "Kin of Meiti man killed in Manipur's Churachandpur refuse to accept body; seek arrests, compensation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.199,
+      "severity": 0.4,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "indian-express|general|2026-01-23|kin-of-meiti-man-killed-in-manipur-s-churachandpur-refuse-to-accept-body-seek-ar"
+    },
+    {
+      "id": "fortune-2026-01-23-taylor-swift-s-secret-text-messages-to-blake-lively-revealed",
+      "published_at": "2026-01-23T14:52:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/01/23/taylor-swifts-secret-text-messages-to-blake-lively-revealed-in-court-relevance-in-dispute/",
+      "headline": "Taylor Swift's secret text messages to Blake Lively revealed in court, relevance in dispute",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.429,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "fortune|general|2026-01-23|taylor-swift-s-secret-text-messages-to-blake-lively-revealed-in-court-relevance"
+    },
+    {
+      "id": "bbc-2026-01-23-philip-young-pleads-guilty-to-drugging-and-raping-now-ex-wif",
+      "published_at": "2026-01-23T15:41:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c4grr3368n3o",
+      "headline": "Philip Young pleads guilty to drugging and raping now ex-wife",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "bbc|general|2026-01-23|philip-young-pleads-guilty-to-drugging-and-raping-now-ex-wife"
+    },
+    {
+      "id": "nz-herald-2026-01-23-weeks-of-work-ahead-to-clear-part-of-sh35-on-the-east-cape-d",
+      "published_at": "2026-01-23T19:33:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/weeks-of-work-ahead-to-clear-part-of-sh35-on-the-east-cape-due-to-massive-landslide/LRGG4HCFKFGGJBZ7S3FAPYLKKQ/",
+      "headline": "Weeks of work ahead to clear part of SH35 on the East Cape due to 'massive' landslide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.102,
+      "severity": 0.376,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:28:18Z",
+      "dedup_key": "nz-herald|general|2026-01-23|weeks-of-work-ahead-to-clear-part-of-sh35-on-the-east-cape-due-to-massive-landsl"
+    }
+  ]
+}

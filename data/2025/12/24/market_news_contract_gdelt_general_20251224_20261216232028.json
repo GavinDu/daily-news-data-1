@@ -1,0 +1,314 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:20:28Z",
+    "collection_window_start": "2025-12-24T00:00:00Z",
+    "collection_window_end": "2025-12-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 406 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnn-2025-12-24-justice-department-scrambling-to-find-holiday-volunteers-to-",
+      "published_at": "2025-12-24T01:09:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2025/12/23/politics/justice-department-redactions-review-epstein-files",
+      "headline": "Justice Department scrambling to find holiday volunteers to redact the Epstein files, internal DOJ email says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.149,
+      "severity": 0.437,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "cnn|general|2025-12-24|justice-department-scrambling-to-find-holiday-volunteers-to-redact-the-epstein-f"
+    },
+    {
+      "id": "the-hindu-2025-12-24-france-s-parliament-approves-emergency-bill-to-prevent-u-s-s",
+      "published_at": "2025-12-24T01:10:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/frances-parliament-approves-emergency-bill-to-prevent-us-style-government-shutdown/article70432287.ece",
+      "headline": "France's parliament approves Emergency Bill to prevent U.S.-style government shutdown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.153,
+      "severity": 0.388,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "the-hindu|general|2025-12-24|france-s-parliament-approves-emergency-bill-to-prevent-u-s-style-government-shut"
+    },
+    {
+      "id": "indian-express-2025-12-24-using-razor-straw-and-phone-lights-kerala-doctors-attempt-ro",
+      "published_at": "2025-12-24T01:39:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/using-razor-straw-and-phone-lights-kerala-doctors-attempt-roadside-surgery-on-crash-victim-10435716/",
+      "headline": "Using razor, straw and phone lights, Kerala doctors attempt roadside surgery on crash victim",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.336,
+      "severity": 0.434,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "indian-express|general|2025-12-24|using-razor-straw-and-phone-lights-kerala-doctors-attempt-roadside-surgery-on-cr"
+    },
+    {
+      "id": "abc-australia-2025-12-24-police-investigate-alleged-attack-of-norwegian-tourist-on-me",
+      "published_at": "2025-12-24T04:55:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2025-12-24/norwegian-tourist-attacked-st-kilda-pier/106177528",
+      "headline": "Police investigate alleged attack of Norwegian tourist on Melbourne's St Kilda Pier",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.19,
+      "severity": 0.397,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "abc-australia|general|2025-12-24|police-investigate-alleged-attack-of-norwegian-tourist-on-melbourne-s-st-kilda-p"
+    },
+    {
+      "id": "bbc-2025-12-24-monmouth-flood-victims-gearing-up-to-spend-christmas-away-fr",
+      "published_at": "2025-12-24T08:44:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwywv4z9neeo",
+      "headline": "Monmouth flood victims gearing up to spend Christmas away from home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.158,
+      "severity": 0.389,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "bbc|general|2025-12-24|monmouth-flood-victims-gearing-up-to-spend-christmas-away-from-home"
+    },
+    {
+      "id": "the-hindu-2025-12-24-bharti-warburg-pincus-pick-up-49-stake-in-haier-india",
+      "published_at": "2025-12-24T09:51:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/business/Industry/bharti-warburg-pincus-pick-up-49-stake-in-haier-india/article70433176.ece",
+      "headline": "Bharti, Warburg Pincus pick up 49% stake in Haier India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.347,
+      "severity": 0.487,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "the-hindu|general|2025-12-24|bharti-warburg-pincus-pick-up-49-stake-in-haier-india"
+    },
+    {
+      "id": "haaretz-2025-12-24-1953-2025-renowned-palestinian-actor-and-director-mohammad-b",
+      "published_at": "2025-12-24T13:40:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2025-12-24/ty-article/renowned-palestinian-actor-and-director-mohammad-bakri-dies-at-72/0000019b-506c-d866-abff-7a7dfbfb0000",
+      "headline": "1953-2025 | Renowned Palestinian Actor and Director Mohammad Bakri Dies at 72",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.057,
+      "severity": 0.364,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "haaretz|general|2025-12-24|1953-2025-renowned-palestinian-actor-and-director-mohammad-bakri-dies-at-72"
+    },
+    {
+      "id": "fortune-2025-12-24-the-k-shaped-economy-is-carrying-a-ticking-time-bomb-into-20",
+      "published_at": "2025-12-24T15:29:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2025/12/24/k-shaped-economy-2026-stagflation-diane-swonk/",
+      "headline": "The K-shaped economy is carrying a ticking time bomb into 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.109,
+      "severity": 0.377,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "fortune|general|2025-12-24|the-k-shaped-economy-is-carrying-a-ticking-time-bomb-into-2026"
+    },
+    {
+      "id": "haaretz-2025-12-24-mother-of-last-israeli-hostage-ran-gvili-urges-netanyahu-and",
+      "published_at": "2025-12-24T17:00:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2025-12-24/ty-article/.premium/mother-of-last-hostage-urges-pm-trump-to-advance-sons-release-ahead-of-pms-u-s-visit/0000019b-50ee-d7a5-abbb-5aff7e820000",
+      "headline": "Mother of Last Israeli Hostage Ran Gvili Urges Netanyahu and Trump to Advance Son's Release Ahead of PM's U.S. Visit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "haaretz|general|2025-12-24|mother-of-last-israeli-hostage-ran-gvili-urges-netanyahu-and-trump-to-advance-so"
+    },
+    {
+      "id": "straits-times-2025-12-24-trump-says-comedian-stephen-colbert-should-be-put-to-sleep",
+      "published_at": "2025-12-24T17:38:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/trump-says-comedian-stephen-colbert-should-be-put-to-sleep",
+      "headline": "Trump says comedian Stephen Colbert should be 'put to sleep'",
+      "summary": "but left out to dry#1134|27||a purely financial decision#1680|224||If Network NEWSCASTS",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.217,
+      "severity": 0.454,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "straits-times|general|2025-12-24|trump-says-comedian-stephen-colbert-should-be-put-to-sleep"
+    },
+    {
+      "id": "cbc-2025-12-24-randy-jones-pillar-of-quebec-s-lower-north-shore-is-dead-at-",
+      "published_at": "2025-12-24T17:40:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/randy-jones-obituary-9.7027593",
+      "headline": "Randy Jones, pillar of Quebec's Lower North Shore, is dead at 69",
+      "summary": "I went to Quebec City with a bucket of water and protested for two days in front of the National Assembly",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.078,
+      "severity": 0.369,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "cbc|general|2025-12-24|randy-jones-pillar-of-quebec-s-lower-north-shore-is-dead-at-69"
+    },
+    {
+      "id": "cnbc-2025-12-24-here-s-what-would-it-take-for-an-amazon-stock-comeback-in-20",
+      "published_at": "2025-12-24T18:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2025/12/24/heres-what-would-it-take-for-an-amazon-stock-comeback-in-2026.html",
+      "headline": "Here's what would it take for an Amazon stock comeback in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AMZN"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.008,
+      "severity": 0.502,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "cnbc|general|2025-12-24|here-s-what-would-it-take-for-an-amazon-stock-comeback-in-2026"
+    },
+    {
+      "id": "dw-2025-12-24-nigeria-explosion-rocks-borno-mosque-during-evening-prayers-",
+      "published_at": "2025-12-24T19:15:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/nigeria-explosion-rocks-borno-mosque-during-evening-prayers/a-75297926",
+      "headline": "Nigeria: Explosion rocks Borno mosque during evening prayers – DW – 12/24/2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.332,
+      "severity": 0.433,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "dw|general|2025-12-24|nigeria-explosion-rocks-borno-mosque-during-evening-prayers-dw-12-24-2025"
+    },
+    {
+      "id": "nbc-news-2025-12-24-doj-says-it-received-more-than-1-million-additional-epstein-",
+      "published_at": "2025-12-24T19:57:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/justice-department/doj-weeks-process-epstein-files-1-million-additional-documents-fbi-rcna250847",
+      "headline": "DOJ says it received more than 1 million additional Epstein docs from FBI and SDNY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.132,
+      "severity": 0.433,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "nbc-news|general|2025-12-24|doj-says-it-received-more-than-1-million-additional-epstein-docs-from-fbi-and-sd"
+    },
+    {
+      "id": "nz-herald-2025-12-24-australian-state-passes-extraordinary-gun-and-protest-laws-a",
+      "published_at": "2025-12-24T21:29:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/australian-state-passes-extraordinary-gun-and-protest-laws-after-bondi-attack/premium/KQ5HQAYNZBBNLAE7YYYTYJJEYI/",
+      "headline": "Australian state passes 'extraordinary' gun and protest laws after Bondi attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.474,
+      "severity": 0.518,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:20:28Z",
+      "dedup_key": "nz-herald|general|2025-12-24|australian-state-passes-extraordinary-gun-and-protest-laws-after-bondi-attack"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:55:18Z",
+    "collection_window_start": "2026-05-06T00:00:00Z",
+    "collection_window_end": "2026-05-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "scientific-american": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 355 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnn-2026-05-06-tanner-horner-former-fedex-driver-sentenced-to-death-for-kil",
+      "published_at": "2026-05-06T00:37:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/05/05/us/fedex-driver-death-sentence-texas",
+      "headline": "Tanner Horner, former FedEx driver, sentenced to death for killing 7-year-old girl after delivery at her Texas home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.434,
+      "severity": 0.458,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "cnn|general|2026-05-06|tanner-horner-former-fedex-driver-sentenced-to-death-for-killing-7-year-old-girl"
+    },
+    {
+      "id": "the-hindu-2026-05-06-madhya-pradesh-court-orders-registration-of-fir-in-jabalpur-",
+      "published_at": "2026-05-06T01:02:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-court-orders-registration-of-fir-in-jabalpur-boat-tragedy-that-killed-13-people/article70945442.ece",
+      "headline": "Madhya Pradesh court orders registration of FIR in Jabalpur boat tragedy that killed 13 people",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.19,
+      "severity": 0.397,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "the-hindu|general|2026-05-06|madhya-pradesh-court-orders-registration-of-fir-in-jabalpur-boat-tragedy-that-ki"
+    },
+    {
+      "id": "forbes-2026-05-06-rare-hantavirus-outbreak-strands-cruise-passengers-at-sea",
+      "published_at": "2026-05-06T03:47:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/irenelevine/2026/05/05/rare-hantavirus-outbreak-strands-cruise-passengers-at-sea/",
+      "headline": "Rare Hantavirus Outbreak Strands Cruise Passengers At Sea",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.363,
+      "severity": 0.441,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "forbes|general|2026-05-06|rare-hantavirus-outbreak-strands-cruise-passengers-at-sea"
+    },
+    {
+      "id": "time-2026-05-06-trump-pauses-project-freedom-in-hope-of-deal-with-iran",
+      "published_at": "2026-05-06T07:00:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/05/06/trump-pauses-project-freedom-in-hope-of-deal-with-iran/",
+      "headline": "Trump Pauses 'Project Freedom' in Hope of Deal With Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.512,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "time|general|2026-05-06|trump-pauses-project-freedom-in-hope-of-deal-with-iran"
+    },
+    {
+      "id": "abc-australia-2026-05-06-driver-dies-in-single-vehicle-crash-at-canberra-underpass",
+      "published_at": "2026-05-06T07:27:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-06/canberra-fatal-single-vehicle-crash-majura/106649586",
+      "headline": "Driver dies in single-vehicle crash at Canberra underpass",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.464,
+      "severity": 0.466,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "abc-australia|general|2026-05-06|driver-dies-in-single-vehicle-crash-at-canberra-underpass"
+    },
+    {
+      "id": "abc-australia-2026-05-06-prosecutor-tells-court-of-appeal-something-has-gone-wrong-ov",
+      "published_at": "2026-05-06T07:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-06/appeal-joannidis-dangerous-driving-deaths-strathmerton/106648468",
+      "headline": "Prosecutor tells Court of Appeal 'something has gone wrong' over sentence for dangerous driving deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.401,
+      "severity": 0.45,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "abc-australia|general|2026-05-06|prosecutor-tells-court-of-appeal-something-has-gone-wrong-over-sentence-for-dang"
+    },
+    {
+      "id": "the-independent-2026-05-06-keir-starmer-could-cost-us-the-election-welsh-labour-leader-",
+      "published_at": "2026-05-06T09:07:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/politics/local-elections-labour-eluned-morgan-wales-starmer-b2971308.html",
+      "headline": "Keir Starmer could cost us the election, Welsh Labour leader says in stinging attack on prime minister",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "the-independent|general|2026-05-06|keir-starmer-could-cost-us-the-election-welsh-labour-leader-says-in-stinging-att"
+    },
+    {
+      "id": "the-hindu-2026-05-06-man-injured-in-bear-attack-in-thalavadi-hills",
+      "published_at": "2026-05-06T09:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/man-injured-in-bear-attack-in-thalavadi-hills/article70946361.ece",
+      "headline": "Man injured in bear attack in Thalavadi hills",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.084,
+      "severity": 0.371,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "the-hindu|general|2026-05-06|man-injured-in-bear-attack-in-thalavadi-hills"
+    },
+    {
+      "id": "cnn-2026-05-06-ride-a-jet-ski-through-a-re-creation-of-an-alaska-mega-tsuna",
+      "published_at": "2026-05-06T11:00:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/05/06/climate/second-tallest-tsunami-alaska-glacier",
+      "headline": "Ride a jet ski through a re-creation of an Alaska mega-tsunami with the help of science",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.135,
+      "severity": 0.384,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "cnn|general|2026-05-06|ride-a-jet-ski-through-a-re-creation-of-an-alaska-mega-tsunami-with-the-help-of"
+    },
+    {
+      "id": "indian-express-2026-05-06-bengaluru-cops-probe-sms-spoofing-attack-that-led-to-trai-bl",
+      "published_at": "2026-05-06T13:22:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/bangalore/bengaluru-police-fir-udaan-sms-spoofing-scam-chakshu-trai-suspension-10676260/",
+      "headline": "Bengaluru cops probe SMS spoofing attack that led to Trai blacklisting for Udaan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.522,
+      "severity": 0.48,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "indian-express|general|2026-05-06|bengaluru-cops-probe-sms-spoofing-attack-that-led-to-trai-blacklisting-for-udaan"
+    },
+    {
+      "id": "cnn-2026-05-06-ted-turner-cnn-founder-who-pioneered-cable-tv-news-dies-at-8",
+      "published_at": "2026-05-06T14:07:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/05/06/us/ted-turner-death",
+      "headline": "Ted Turner, CNN founder who pioneered cable TV news, dies at 87",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "cnn|general|2026-05-06|ted-turner-cnn-founder-who-pioneered-cable-tv-news-dies-at-87"
+    },
+    {
+      "id": "forbes-2026-05-06-the-boys-star-nathan-mitchell-on-black-noir-s-death-in-seaso",
+      "published_at": "2026-05-06T16:15:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/oliviasingh/2026/05/06/the-boys-star-nathan-mitchell-reacts-to-black-noirs-intense-confrontation-with-the-deep/",
+      "headline": "'The Boys' star Nathan Mitchell On Black Noir's Death In Season 5, Episode 6",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "forbes|general|2026-05-06|the-boys-star-nathan-mitchell-on-black-noir-s-death-in-season-5-episode-6"
+    },
+    {
+      "id": "nbc-news-2026-05-06-storage-wars-star-darrell-sheets-cause-of-death-ruled-a-suic",
+      "published_at": "2026-05-06T17:12:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/storage-wars-star-darrell-sheets-cause-death-ruled-suicide-rcna343868",
+      "headline": "'Storage Wars' star Darrell Sheets' cause of death ruled a suicide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.276,
+      "severity": 0.419,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "nbc-news|general|2026-05-06|storage-wars-star-darrell-sheets-cause-of-death-ruled-a-suicide"
+    },
+    {
+      "id": "cbc-2026-05-06-we-re-definitely-in-for-a-rougher-year-at-ioc-says-union-pre",
+      "published_at": "2026-05-06T19:45:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/were-definitely-in-for-a-rougher-year-at-ioc-says-union-president-9.7189673",
+      "headline": "'We're definitely in for a rougher year' at IOC, says union president",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "cbc|general|2026-05-06|we-re-definitely-in-for-a-rougher-year-at-ioc-says-union-president"
+    },
+    {
+      "id": "scientific-american-2026-05-06-the-hantavirus-cruise-ship-outbreak-is-a-dangerous-experimen",
+      "published_at": "2026-05-06T21:13:00Z",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/the-hantavirus-cruise-ship-outbreak-is-a-dangerous-experiment/",
+      "headline": "The hantavirus cruise ship outbreak is a dangerous experiment",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.215,
+      "severity": 0.404,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:55:18Z",
+      "dedup_key": "scientific-american|general|2026-05-06|the-hantavirus-cruise-ship-outbreak-is-a-dangerous-experiment"
+    }
+  ]
+}

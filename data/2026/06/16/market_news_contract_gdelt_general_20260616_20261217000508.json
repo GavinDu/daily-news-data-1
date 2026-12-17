@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:05:08Z",
+    "collection_window_start": "2026-06-16T00:00:00Z",
+    "collection_window_end": "2026-06-16T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 436 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "dw-2026-06-16-8-people-dead-after-b-52-bomber-crashes-at-us-military-base",
+      "published_at": "2026-06-16T00:45:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/8-people-dead-after-b-52-bomber-crashes-at-us-military-base/a-77568986",
+      "headline": "8 people dead after B-52 bomber crashes at US military base",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.112,
+      "severity": 0.378,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "dw|general|2026-06-16|8-people-dead-after-b-52-bomber-crashes-at-us-military-base"
+    },
+    {
+      "id": "cbc-2026-06-16-calgary-flames-co-owner-alvin-libin-dead-at-95",
+      "published_at": "2026-06-16T01:07:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/calgary-flames-alvin-libin-9.7236647",
+      "headline": "Calgary Flames co-owner Alvin Libin dead at 95",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.137,
+      "severity": 0.384,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "cbc|general|2026-06-16|calgary-flames-co-owner-alvin-libin-dead-at-95"
+    },
+    {
+      "id": "abc-australia-2026-06-16-tasmanian-police-officer-keith-smith-remembered-at-ulverston",
+      "published_at": "2026-06-16T01:39:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-16/tas-constable-keith-smith-memorial/106801036",
+      "headline": "Tasmanian police officer Keith Smith remembered at Ulverstone memorial service one year after he was killed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "abc-australia|general|2026-06-16|tasmanian-police-officer-keith-smith-remembered-at-ulverstone-memorial-service-o"
+    },
+    {
+      "id": "abc-australia-2026-06-16-coffs-harbour-toddler-s-death-a-tragedy-but-not-murder-court",
+      "published_at": "2026-06-16T03:18:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-16/trial-coffs-harbour-toddler-murder/106798450",
+      "headline": "Coffs Harbour toddler's death a 'tragedy' but not murder, court told",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.486,
+      "severity": 0.471,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "abc-australia|general|2026-06-16|coffs-harbour-toddler-s-death-a-tragedy-but-not-murder-court-told"
+    },
+    {
+      "id": "the-hindu-2026-06-16-apsrtc-announces-free-travel-for-neet-ug-candidates-on-june-",
+      "published_at": "2026-06-16T07:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/apsrtc-announces-free-travel-for-neet-ug-candidates-on-june-21-examination-day/article71108154.ece",
+      "headline": "APSRTC announces free travel for NEET-UG candidates on June 21 examination day",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.055,
+      "severity": 0.414,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "the-hindu|general|2026-06-16|apsrtc-announces-free-travel-for-neet-ug-candidates-on-june-21-examination-day"
+    },
+    {
+      "id": "dw-2026-06-16-indonesia-hit-by-6-7-magnitude-earthquake",
+      "published_at": "2026-06-16T07:56:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/indonesia-hit-by-67-magnitude-earthquake/a-77571245",
+      "headline": "Indonesia hit by 6.7 magnitude earthquake",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.312,
+      "severity": 0.428,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "dw|general|2026-06-16|indonesia-hit-by-6-7-magnitude-earthquake"
+    },
+    {
+      "id": "bbc-2026-06-16-hero-abergele-girl-rescues-friend-from-drowning-at-beach",
+      "published_at": "2026-06-16T09:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crkvmvyv82jo",
+      "headline": "'Hero' Abergele girl rescues friend from drowning at beach",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.105,
+      "severity": 0.426,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "bbc|general|2026-06-16|hero-abergele-girl-rescues-friend-from-drowning-at-beach"
+    },
+    {
+      "id": "bbc-2026-06-16-nigerian-army-frees-widow-of-ex-general-who-died-in-captivit",
+      "published_at": "2026-06-16T09:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cly720833z5o",
+      "headline": "Nigerian army frees widow of ex-general who died in captivity",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "bbc|general|2026-06-16|nigerian-army-frees-widow-of-ex-general-who-died-in-captivity"
+    },
+    {
+      "id": "bbc-2026-06-16-neet-india-temporarily-bans-telegram-to-tackle-fraud-in-key-",
+      "published_at": "2026-06-16T09:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cn074j04l3eo",
+      "headline": "NEET: India temporarily bans Telegram to tackle fraud in key medical exam",
+      "summary": "groups and bots whose names and content openly advertised their fraudulent and misleading purpose#2686|70||there is no such paper available outside the secured examination chain#2892|111||who use the Telegram platform for legitimate personal",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.33,
+      "severity": 0.482,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "bbc|general|2026-06-16|neet-india-temporarily-bans-telegram-to-tackle-fraud-in-key-medical-exam"
+    },
+    {
+      "id": "globe-and-mail-2026-06-16-hugh-jackman-was-getting-his-face-buried-in-the-mud-how-the-",
+      "published_at": "2026-06-16T11:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/culture/film-and-tv/film/article-how-the-death-of-robin-hood-let-the-prince-of-thieves-play-dirty/",
+      "headline": "Hugh Jackman 'was getting his face buried in the mud': How The Death of Robin Hood let the Prince of Thieves play dirty",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.047,
+      "severity": 0.362,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "globe-and-mail|general|2026-06-16|hugh-jackman-was-getting-his-face-buried-in-the-mud-how-the-death-of-robin-hood"
+    },
+    {
+      "id": "cnbc-2026-06-16-spacex-to-acquire-the-ai-coding-startup-cursor-for-60-billio",
+      "published_at": "2026-06-16T13:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/16/spacex-spcx-cursor-acquisition-ipo.html",
+      "headline": "SpaceX to acquire the AI coding startup Cursor for $60 billion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.148,
+      "severity": 0.437,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "cnbc|general|2026-06-16|spacex-to-acquire-the-ai-coding-startup-cursor-for-60-billion"
+    },
+    {
+      "id": "globe-and-mail-2026-06-16-multiple-people-arrested-for-plans-to-attack-white-house-ufc",
+      "published_at": "2026-06-16T13:33:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-multiple-arrests-plans-to-attack-white-house-ufc-fbi/",
+      "headline": "Multiple people arrested for plans to attack White House UFC fight, FBI says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.074,
+      "severity": 0.368,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "globe-and-mail|general|2026-06-16|multiple-people-arrested-for-plans-to-attack-white-house-ufc-fight-fbi-says"
+    },
+    {
+      "id": "cbc-2026-06-16-2-men-charged-in-connection-with-man-s-death-in-north-york-t",
+      "published_at": "2026-06-16T17:17:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/2-men-charged-man-dead-in-north-york-9.7237318",
+      "headline": "2 men charged in connection with man's death in North York: Toronto police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.321,
+      "severity": 0.43,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "cbc|general|2026-06-16|2-men-charged-in-connection-with-man-s-death-in-north-york-toronto-police"
+    },
+    {
+      "id": "bbc-2026-06-16-pizza-hut-to-be-sold-by-yum-brands-for-2-7bn",
+      "published_at": "2026-06-16T17:19:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c75yd6dy2vlo",
+      "headline": "Pizza Hut to be sold by Yum! Brands for $2.7bn",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.357,
+      "severity": 0.489,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "bbc|general|2026-06-16|pizza-hut-to-be-sold-by-yum-brands-for-2-7bn"
+    },
+    {
+      "id": "the-independent-2026-06-16-kash-patel-accused-by-lawmaker-of-having-a-personal-slush-fu",
+      "published_at": "2026-06-16T19:14:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/kash-patel-fbi-budget-payment-b2996848.html",
+      "headline": "Kash Patel accused by lawmaker of having a 'personal slush fund' to pay FBI loyalists and agents on his protective detail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.136,
+      "severity": 0.434,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:05:08Z",
+      "dedup_key": "the-independent|general|2026-06-16|kash-patel-accused-by-lawmaker-of-having-a-personal-slush-fund-to-pay-fbi-loyali"
+    }
+  ]
+}

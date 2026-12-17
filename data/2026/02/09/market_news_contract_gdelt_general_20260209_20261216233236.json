@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:32:36Z",
+    "collection_window_start": "2026-02-09T00:00:00Z",
+    "collection_window_end": "2026-02-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 318 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-02-09-vypeen-munambam-road-turns-a-death-trap",
+      "published_at": "2026-02-09T02:17:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/vypeen-munambam-road-turns-a-death-trap/article70608097.ece",
+      "headline": "Vypeen-Munambam road turns a death trap",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.309,
+      "severity": 0.427,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "the-hindu|general|2026-02-09|vypeen-munambam-road-turns-a-death-trap"
+    },
+    {
+      "id": "the-hindu-2026-02-09-jimmy-lai-sentenced-to-20-years-in-hong-kong-national-securi",
+      "published_at": "2026-02-09T02:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/hong-kong-tycoon-jimmy-lai-sentenced-to-20-years-in-national-security-trial/article70609487.ece",
+      "headline": "Jimmy Lai sentenced to 20 years in Hong Kong national security trial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "the-hindu|general|2026-02-09|jimmy-lai-sentenced-to-20-years-in-hong-kong-national-security-trial"
+    },
+    {
+      "id": "abc-australia-2026-02-09-spacex-to-build-self-growing-city-on-moon-elon-musk-says",
+      "published_at": "2026-02-09T05:10:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-09/spacex-building-lunar-self-gowing-city-moon-elon-musk/106322472",
+      "headline": "SpaceX to build 'self-growing city' on Moon, Elon Musk says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.073,
+      "severity": 0.468,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "abc-australia|general|2026-02-09|spacex-to-build-self-growing-city-on-moon-elon-musk-says"
+    },
+    {
+      "id": "nz-herald-2026-02-09-dengue-fever-outbreak-temperature-screening-for-travellers-i",
+      "published_at": "2026-02-09T05:18:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/talanoa/dengue-fever-outbreak-temperature-screening-for-travellers-into-rarotonga-airport-after-first-death-confirmed/W3EUXSN6LFFE7OFETS3O24WLYQ/",
+      "headline": "Dengue fever outbreak: Temperature screening for travellers into Rarotonga airport after first death confirmed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.199,
+      "severity": 0.4,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "nz-herald|general|2026-02-09|dengue-fever-outbreak-temperature-screening-for-travellers-into-rarotonga-airpor"
+    },
+    {
+      "id": "abc-australia-2026-02-09-family-rallies-to-save-pets-left-behind-in-daly-river-flood-",
+      "published_at": "2026-02-09T05:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-09/family-creates-makeshift-animal-shelter-daly-river-flooding-nt/106319036",
+      "headline": "Family rallies to save pets left behind in Daly River flood evacuation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.081,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "abc-australia|general|2026-02-09|family-rallies-to-save-pets-left-behind-in-daly-river-flood-evacuation"
+    },
+    {
+      "id": "bbc-2026-02-09-mackenize-crook-and-michael-palin-star-in-greater-manchester",
+      "published_at": "2026-02-09T06:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c0jvj194dg2o",
+      "headline": "Mackenize Crook and Michael Palin star in Greater Manchester show",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.106,
+      "severity": 0.427,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "bbc|general|2026-02-09|mackenize-crook-and-michael-palin-star-in-greater-manchester-show"
+    },
+    {
+      "id": "dw-2026-02-09-australia-israeli-president-visits-bondi-beach-attack-site",
+      "published_at": "2026-02-09T07:06:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/australia-israeli-president-visits-bondi-beach-attack-site/a-75869114",
+      "headline": "Australia: Israeli president visits Bondi Beach attack site",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.333,
+      "severity": 0.433,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "dw|general|2026-02-09|australia-israeli-president-visits-bondi-beach-attack-site"
+    },
+    {
+      "id": "nikkei-2026-02-09-china-looms-behind-takaichi-s-historic-win-in-japan-election",
+      "published_at": "2026-02-09T07:30:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/politics/japan-election/china-looms-behind-takaichi-s-historic-win-in-japan-election",
+      "headline": "China looms behind Takaichi's historic win in Japan election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.119,
+      "severity": 0.38,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "nikkei|general|2026-02-09|china-looms-behind-takaichi-s-historic-win-in-japan-election"
+    },
+    {
+      "id": "nz-herald-2026-02-09-police-warn-of-dangers-after-kaikohe-dirt-bike-crash-leaves-",
+      "published_at": "2026-02-09T07:34:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/police-warn-of-dangers-after-kaikohe-dirt-bike-crash-leaves-3-year-old-child-seriously-injured/VBPCMDL66FAC5INNP7EENJOLTI/",
+      "headline": "Police warn of dangers after Kaikohe dirt bike crash leaves 3-year-old child seriously injured",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.738,
+      "severity": 0.534,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "nz-herald|general|2026-02-09|police-warn-of-dangers-after-kaikohe-dirt-bike-crash-leaves-3-year-old-child-ser"
+    },
+    {
+      "id": "haaretz-2026-02-09-herzog-out-protests-erupt-across-australia-over-israeli-pres",
+      "published_at": "2026-02-09T07:43:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/world-news/asia-and-australia/2026-02-09/ty-article/.premium/herzog-out-protests-erupt-across-australia-over-israeli-presidents-visit/0000019c-4128-d860-a3bd-e73f48df0000",
+      "headline": "'Herzog Out!': Protests Erupt Across Australia Over Israeli President's Visit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.333,
+      "severity": 0.483,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "haaretz|general|2026-02-09|herzog-out-protests-erupt-across-australia-over-israeli-president-s-visit"
+    },
+    {
+      "id": "indian-express-2026-02-09-this-kind-of-goonda-raj-is-not-acceptable-to-us-supreme-cour",
+      "published_at": "2026-02-09T09:29:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/this-kind-of-goonda-raj-is-not-acceptable-to-us-supreme-court-on-alleged-attack-on-lawyer-clients-at-tis-hazari-10522509/",
+      "headline": "'This kind of goonda raj is not acceptable to us': Supreme Court on alleged attack on lawyer, clients at Tis Hazari | Legal News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.073,
+      "severity": 0.368,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "indian-express|general|2026-02-09|this-kind-of-goonda-raj-is-not-acceptable-to-us-supreme-court-on-alleged-attack"
+    },
+    {
+      "id": "indian-express-2026-02-09-1-woman-dead-another-injured-in-fire-at-vile-parle-high-rise",
+      "published_at": "2026-02-09T09:44:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/mumbai/woman-deda-fire-vile-parle-high-rise-mumbai-10522377/",
+      "headline": "1 woman dead, another injured in fire at Vile Parle high-rise apartment in Mumbai",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "indian-express|general|2026-02-09|1-woman-dead-another-injured-in-fire-at-vile-parle-high-rise-apartment-in-mumbai"
+    },
+    {
+      "id": "bbc-2026-02-09-jimmy-lai-twenty-years-na-death-sentence-pikin-of-british-me",
+      "published_at": "2026-02-09T13:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/pidgin/articles/c875gv24y4ro",
+      "headline": "Jimmy Lai: Twenty years na 'death sentence', pikin of British media tycoon wey China jail tok",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.193,
+      "severity": 0.398,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "bbc|general|2026-02-09|jimmy-lai-twenty-years-na-death-sentence-pikin-of-british-media-tycoon-wey-china"
+    },
+    {
+      "id": "bbc-2026-02-09-probe-after-golden-eagle-found-in-borders-with-shotgun-injur",
+      "published_at": "2026-02-09T14:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cpv8ygnrgpxo",
+      "headline": "Probe after golden eagle found in Borders with shotgun injuries",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.118,
+      "severity": 0.429,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "bbc|general|2026-02-09|probe-after-golden-eagle-found-in-borders-with-shotgun-injuries"
+    },
+    {
+      "id": "al-jazeera-2026-02-09-us-seizes-venezuela-linked-oil-tanker-in-indian-ocean",
+      "published_at": "2026-02-09T18:58:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/2/9/us-seizes-venezuela-linked-oil-tanker-in-indian-ocean",
+      "headline": "US seizes Venezuela-linked oil tanker in Indian Ocean",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.212,
+      "severity": 0.553,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:32:36Z",
+      "dedup_key": "al-jazeera|general|2026-02-09|us-seizes-venezuela-linked-oil-tanker-in-indian-ocean"
+    }
+  ]
+}

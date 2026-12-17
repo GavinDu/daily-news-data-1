@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:43:54Z",
+    "collection_window_start": "2026-03-23T00:00:00Z",
+    "collection_window_end": "2026-03-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 355 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-independent-2026-03-23-the-world-s-first-railway-town-named-britain-s-most-affordab",
+      "published_at": "2026-03-23T00:01:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/zoopla-house-prices-most-affordable-shildon-b2943403.html",
+      "headline": "The world's first railway town named Britain's most affordable place for families to buy a home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.035,
+      "severity": 0.409,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "the-independent|general|2026-03-23|the-world-s-first-railway-town-named-britain-s-most-affordable-place-for-familie"
+    },
+    {
+      "id": "nz-herald-2026-03-23-emergency-services-day-rotorua-live-crash-demo-and-family-ac",
+      "published_at": "2026-03-23T01:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/emergency-services-day-rotorua-live-crash-demo-and-family-activities/2WQY3XBDHFH4VOIJXSF2QFY3MY/",
+      "headline": "Emergency services day Rotorua: Live crash demo and family activities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "nz-herald|general|2026-03-23|emergency-services-day-rotorua-live-crash-demo-and-family-activities"
+    },
+    {
+      "id": "bbc-2026-03-23-apology-for-poor-care-over-wolverhampton-boy-s-bleed-death",
+      "published_at": "2026-03-23T03:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cddnv945g2po",
+      "headline": "Apology for poor care over Wolverhampton boy's bleed death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.312,
+      "severity": 0.428,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "bbc|general|2026-03-23|apology-for-poor-care-over-wolverhampton-boy-s-bleed-death"
+    },
+    {
+      "id": "abc-australia-2026-03-23-man-who-killed-partner-nikkita-azzopardi-found-dead-in-melbo",
+      "published_at": "2026-03-23T04:31:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-23/joel-micallef-killer-nikkita-azzopardi/106486878",
+      "headline": "Man who killed partner Nikkita Azzopardi found dead in Melbourne jail cell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.199,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "abc-australia|general|2026-03-23|man-who-killed-partner-nikkita-azzopardi-found-dead-in-melbourne-jail-cell"
+    },
+    {
+      "id": "abc-australia-2026-03-23-air-canada-jet-collides-with-ground-vehicle-at-new-york-s-la",
+      "published_at": "2026-03-23T06:49:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-23/air-canada-flight-collides-with-vehicle-at-new-york-airport/106487234",
+      "headline": "Air Canada jet collides with ground vehicle at New York's LaGuardia Airport",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.119,
+      "severity": 0.53,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "abc-australia|general|2026-03-23|air-canada-jet-collides-with-ground-vehicle-at-new-york-s-laguardia-airport"
+    },
+    {
+      "id": "haaretz-2026-03-23-horrific-jewish-community-ambulances-torched-in-antisemitic-",
+      "published_at": "2026-03-23T08:33:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/world-news/europe/2026-03-23/ty-article/horrific-jewish-community-ambulances-torched-in-antisemitic-attack-in-london/0000019d-19ad-da49-a79f-ffbf42d90000",
+      "headline": "'Horrific': Jewish Community Ambulances Torched in Antisemitic Attack in London",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.476,
+      "severity": 0.469,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "haaretz|general|2026-03-23|horrific-jewish-community-ambulances-torched-in-antisemitic-attack-in-london"
+    },
+    {
+      "id": "indian-express-2026-03-23-air-canada-express-plane-hits-vehicle-at-laguardia-flights-h",
+      "published_at": "2026-03-23T09:12:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/shorts/world/air-canada-express-plane-hits-ground-vehicle-at-new-yorks-la-guardia-10596064/",
+      "headline": "Air Canada Express Plane Hits Vehicle at LaGuardia, Flights Halted",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.154,
+      "severity": 0.438,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "indian-express|general|2026-03-23|air-canada-express-plane-hits-vehicle-at-laguardia-flights-halted"
+    },
+    {
+      "id": "fortune-2026-03-23-two-people-dead-after-an-air-canada-jet-struck-a-fire-truck-",
+      "published_at": "2026-03-23T13:24:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/23/air-canada-jet-struck-laguardia-airport-firetruck-two-dead/",
+      "headline": "Two people dead after an Air Canada jet struck a fire truck on the LaGuardia Airport runway",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.219,
+      "severity": 0.455,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "fortune|general|2026-03-23|two-people-dead-after-an-air-canada-jet-struck-a-fire-truck-on-the-laguardia-air"
+    },
+    {
+      "id": "time-2026-03-23-trump-postpones-strikes-on-iranian-power-plants-after-iran-t",
+      "published_at": "2026-03-23T13:27:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/03/23/trump-postpones-strikes-iranian-power-plants-iran-threatens-persian-gulf/",
+      "headline": "Trump Postpones Strikes on Iranian Power Plants After Iran Threatens to Mine 'Entire Persian Gulf'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.194,
+      "severity": 0.548,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "time|general|2026-03-23|trump-postpones-strikes-on-iranian-power-plants-after-iran-threatens-to-mine-ent"
+    },
+    {
+      "id": "the-hindu-2026-03-23-sattankulam-jayaraj-benicks-custodial-deaths-case-all-nine-a",
+      "published_at": "2026-03-23T13:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/sathankulam-jayaraj-benicks-custodial-deaths-case-trial-court-convicts-all-nine-accused-policemen/article70775761.ece",
+      "headline": "Sattankulam Jayaraj, Benicks custodial deaths case: All nine accused policemen convicted",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.425,
+      "severity": 0.456,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "the-hindu|general|2026-03-23|sattankulam-jayaraj-benicks-custodial-deaths-case-all-nine-accused-policemen-con"
+    },
+    {
+      "id": "bbc-2026-03-23-blast-that-injured-two-was-terrorist-attack-ukrainian-author",
+      "published_at": "2026-03-23T15:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/crl1n0pn3e9o",
+      "headline": "Blast that injured two was 'terrorist attack', Ukrainian authorities say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.306,
+      "severity": 0.426,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "bbc|general|2026-03-23|blast-that-injured-two-was-terrorist-attack-ukrainian-authorities-say"
+    },
+    {
+      "id": "the-hindu-2026-03-23-u-s-military-pause-on-iran-s-attack-india-closely-monitors-d",
+      "published_at": "2026-03-23T17:04:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/india-closely-monitoring-developments-centre-says-on-trump-pause/article70776684.ece",
+      "headline": "U.S. military pause on Iran's attack: India closely monitors developments",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.041,
+      "severity": 0.36,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "the-hindu|general|2026-03-23|u-s-military-pause-on-iran-s-attack-india-closely-monitors-developments"
+    },
+    {
+      "id": "bbc-2026-03-23-like-the-plane-got-cut-in-half-eyewitnesses-describe-chaos-o",
+      "published_at": "2026-03-23T17:31:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c78rdze8zvjo",
+      "headline": "'Like the plane got cut in half': Eyewitnesses describe chaos of LaGuardia crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.85,
+      "severity": 0.562,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "bbc|general|2026-03-23|like-the-plane-got-cut-in-half-eyewitnesses-describe-chaos-of-laguardia-crash"
+    },
+    {
+      "id": "the-independent-2026-03-23-number-of-children-who-died-from-flu-this-season-hits-115-as",
+      "published_at": "2026-03-23T17:54:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/health/child-flu-deaths-us-influenza-b-b2943819.html",
+      "headline": "Number of children who died from flu this season hits 115 as six states on high alert",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.425,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "the-independent|general|2026-03-23|number-of-children-who-died-from-flu-this-season-hits-115-as-six-states-on-high"
+    },
+    {
+      "id": "sydney-morning-herald-2026-03-23-onlyfans-owner-leonid-radvinsky-dies-at-43",
+      "published_at": "2026-03-23T18:41:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/business/companies/the-reclusive-43-year-old-billionaire-owner-of-onlyfans-dies-after-cancer-battle-20260324-p5tfjq.html",
+      "headline": "OnlyFans owner Leonid Radvinsky dies at 43",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.139,
+      "severity": 0.485,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:43:54Z",
+      "dedup_key": "sydney-morning-herald|general|2026-03-23|onlyfans-owner-leonid-radvinsky-dies-at-43"
+    }
+  ]
+}

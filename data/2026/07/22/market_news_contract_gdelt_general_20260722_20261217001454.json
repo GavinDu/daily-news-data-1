@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:14:54Z",
+    "collection_window_start": "2026-07-22T00:00:00Z",
+    "collection_window_end": "2026-07-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 305 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-07-22-denial-of-legal-assistance-why-supreme-court-set-aside-death",
+      "published_at": "2026-07-22T01:15:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/denial-of-legal-assistance-why-supreme-court-set-aside-death-sentence-in-1996-dausa-blast-case-10797416/",
+      "headline": "Denial of legal assistance: Why Supreme Court set aside death sentence in 1996 Dausa blast case",
+      "summary": "surmises and legally inadmissible material and that the courts below gravely erred#4816|178||unreliable identification evidence",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.346,
+      "severity": 0.436,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "indian-express|general|2026-07-22|denial-of-legal-assistance-why-supreme-court-set-aside-death-sentence-in-1996-da"
+    },
+    {
+      "id": "bbc-2026-07-22-us-renews-strikes-on-iran-as-trump-threatens-to-attack-picka",
+      "published_at": "2026-07-22T03:05:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cdrv0p37k8jo",
+      "headline": "US renews strikes on Iran as Trump threatens to attack Pickaxe Mountain",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "bbc|general|2026-07-22|us-renews-strikes-on-iran-as-trump-threatens-to-attack-pickaxe-mountain"
+    },
+    {
+      "id": "time-2026-07-22-new-york-mayor-mamdani-admits-he-can-t-arrest-war-criminal-n",
+      "published_at": "2026-07-22T07:15:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/07/22/zohran-mamdani-new-york-arrest-benjamin-netanyahu-icc-war-crimes/",
+      "headline": "New York Mayor Mamdani Admits He Can't Arrest 'War Criminal' Netanyahu",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.417,
+      "severity": 0.504,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "time|general|2026-07-22|new-york-mayor-mamdani-admits-he-can-t-arrest-war-criminal-netanyahu"
+    },
+    {
+      "id": "the-hindu-2026-07-22-u-s-secretary-of-defence-pete-hegseth-estimates-cost-of-iran",
+      "published_at": "2026-07-22T07:36:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/us-secretary-of-defence-pete-hegseth-estimates-cost-of-iran-war-at-375-billion/article71252254.ece",
+      "headline": "U.S. Secretary of Defence Pete Hegseth estimates cost of Iran war at $37.5 billion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.124,
+      "severity": 0.431,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "the-hindu|general|2026-07-22|u-s-secretary-of-defence-pete-hegseth-estimates-cost-of-iran-war-at-37-5-billion"
+    },
+    {
+      "id": "the-independent-2026-07-22-trump-is-threatening-to-bomb-pickaxe-mountain-what-you-need-",
+      "published_at": "2026-07-22T08:05:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/trump-bomb-pickaxe-mountain-nuclear-b3019279.html",
+      "headline": "Trump is threatening to bomb Pickaxe Mountain. What you need to know about Iran's secret nuclear site",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "the-independent|general|2026-07-22|trump-is-threatening-to-bomb-pickaxe-mountain-what-you-need-to-know-about-iran-s"
+    },
+    {
+      "id": "cnbc-2026-07-22-kalshi-launches-election-hub-for-prediction-markets-ahead-of",
+      "published_at": "2026-07-22T09:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/22/kalshi-launches-election-hub-for-prediction-markets-ahead-of-midterms.html",
+      "headline": "Kalshi launches election hub for prediction markets ahead of midterms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "cnbc|general|2026-07-22|kalshi-launches-election-hub-for-prediction-markets-ahead-of-midterms"
+    },
+    {
+      "id": "cbc-2026-07-22-trump-approves-nuclear-agreement-that-may-allow-saudi-arabia",
+      "published_at": "2026-07-22T09:27:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/trump-saudi-arabia-nuclear-agreement-9.7278994",
+      "headline": "Trump approves nuclear agreement that may allow Saudi Arabia to enrich uranium, AP sources say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.074,
+      "severity": 0.418,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "cbc|general|2026-07-22|trump-approves-nuclear-agreement-that-may-allow-saudi-arabia-to-enrich-uranium-a"
+    },
+    {
+      "id": "dw-2026-07-22-openai-says-ai-model-went-rogue-hacked-hugging-face",
+      "published_at": "2026-07-22T10:23:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ai-agent-went-rogue-hacked-ai-startup-hugging-face-openai/a-78063624",
+      "headline": "OpenAI says AI model went rogue, hacked Hugging Face",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.45,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "dw|general|2026-07-22|openai-says-ai-model-went-rogue-hacked-hugging-face"
+    },
+    {
+      "id": "the-independent-2026-07-22-trump-s-saudi-nuclear-deal-drops-safeguards-designed-to-stop",
+      "published_at": "2026-07-22T10:41:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/trump-saudi-nuclear-pact-safeguards-b3019440.html",
+      "headline": "Trump's Saudi nuclear deal drops safeguards designed to stop bomb-making",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.37,
+      "severity": 0.443,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "the-independent|general|2026-07-22|trump-s-saudi-nuclear-deal-drops-safeguards-designed-to-stop-bomb-making"
+    },
+    {
+      "id": "forbes-2026-07-22-trump-threatens-to-destroy-one-bridge-or-power-plant-in-iran",
+      "published_at": "2026-07-22T14:29:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/saradorn/2026/07/22/trump-says-us-will-bomb-key-infrastructure-any-time-iran-shoots-at-ships-in-strait-of-hormuz/",
+      "headline": "Trump Threatens To Destroy 'One Bridge Or Power Plant' In Iran If It Shoots At Ships In Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.15,
+      "severity": 0.437,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "forbes|general|2026-07-22|trump-threatens-to-destroy-one-bridge-or-power-plant-in-iran-if-it-shoots-at-shi"
+    },
+    {
+      "id": "al-jazeera-2026-07-22-trump-threatens-to-bomb-iranian-bridges-power-plants-over-sh",
+      "published_at": "2026-07-22T15:24:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/7/22/trump-threatens-to-bomb-iranian-bridges-power-plants-over-ship-attacks",
+      "headline": "Trump threatens to bomb Iranian bridges, power plants over ship attacks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.214,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "al-jazeera|general|2026-07-22|trump-threatens-to-bomb-iranian-bridges-power-plants-over-ship-attacks"
+    },
+    {
+      "id": "nz-herald-2026-07-22-coroner-s-warning-after-auckland-mother-angelina-pierre-and-",
+      "published_at": "2026-07-22T17:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/coroners-warning-after-auckland-mother-angelina-pierre-and-baby-killed-in-motorcycle-crash/RAKJR6DYYZDV3OYHKPKGDAIWLU/",
+      "headline": "Coroner's warning after Auckland mother Angelina Pierre and baby die following motorcycle crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.624,
+      "severity": 0.506,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "nz-herald|general|2026-07-22|coroner-s-warning-after-auckland-mother-angelina-pierre-and-baby-die-following-m"
+    },
+    {
+      "id": "nz-herald-2026-07-22-george-is-a-teenager-palace-celebrates-13th-birthday-of-prin",
+      "published_at": "2026-07-22T18:12:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/george-is-a-teenager-palace-celebrates-13th-birthday-of-prince/HO4RFFFPZFBHLP2RI3MH7RCGOI/",
+      "headline": "George is a teenager! Palace celebrates 13th birthday of prince",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.179,
+      "severity": 0.445,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "nz-herald|general|2026-07-22|george-is-a-teenager-palace-celebrates-13th-birthday-of-prince"
+    },
+    {
+      "id": "dw-2026-07-22-us-and-saudi-arabia-reach-historic-nuclear-energy-deal",
+      "published_at": "2026-07-22T20:51:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-and-saudi-arabia-reach-historic-nuclear-energy-deal/a-78077629",
+      "headline": "US and Saudi Arabia reach historic nuclear energy deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.414,
+      "severity": 0.453,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "dw|general|2026-07-22|us-and-saudi-arabia-reach-historic-nuclear-energy-deal"
+    },
+    {
+      "id": "cbc-2026-07-22-congo-s-ebola-outbreak-has-killed-over-1-000-people",
+      "published_at": "2026-07-22T21:32:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/health/ebola-congo-9.7279955",
+      "headline": "Congo's Ebola outbreak has killed over 1,000 people",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.33,
+      "severity": 0.482,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:54Z",
+      "dedup_key": "cbc|general|2026-07-22|congo-s-ebola-outbreak-has-killed-over-1-000-people"
+    }
+  ]
+}

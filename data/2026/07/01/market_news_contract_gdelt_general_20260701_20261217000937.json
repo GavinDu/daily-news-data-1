@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:09:37Z",
+    "collection_window_start": "2026-07-01T00:00:00Z",
+    "collection_window_end": "2026-07-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "scientific-american": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 279 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-07-01-fable-and-mythos-anthropic-says-us-lifts-export-ban-on-its-a",
+      "published_at": "2026-07-01T01:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cdr42623e1do",
+      "headline": "Fable and Mythos: Anthropic says US lifts export ban on its advanced AI tools",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.392,
+      "severity": 0.548,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "bbc|general|2026-07-01|fable-and-mythos-anthropic-says-us-lifts-export-ban-on-its-advanced-ai-tools"
+    },
+    {
+      "id": "cnbc-2026-07-01-u-s-military-deploys-over-900-personnel-to-venezuela-for-ear",
+      "published_at": "2026-07-01T02:53:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/07/01/us-military-deploys-over-900-personnel-to-venezuela-for-earthquake-response.html",
+      "headline": "U.S military deploys over 900 personnel to Venezuela for earthquake response",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "cnbc|general|2026-07-01|u-s-military-deploys-over-900-personnel-to-venezuela-for-earthquake-response"
+    },
+    {
+      "id": "the-hindu-2026-07-01-4-year-old-child-who-fell-into-borewell-in-haryana-s-ambala-",
+      "published_at": "2026-07-01T03:36:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/haryana/4-year-old-child-who-fell-into-borewell-in-haryanas-ambala-brought-out-dead/article71168586.ece",
+      "headline": "4-year-old child who fell into borewell in Haryana's Ambala dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.22,
+      "severity": 0.405,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "the-hindu|general|2026-07-01|4-year-old-child-who-fell-into-borewell-in-haryana-s-ambala-dies"
+    },
+    {
+      "id": "indian-express-2026-07-01-theatre-doyen-vijata-mehta-dies-in-mumbai-at-91",
+      "published_at": "2026-07-01T05:34:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/theatre-doyen-vijata-mehta-mumbai-10765773/",
+      "headline": "Theatre doyen Vijata Mehta dies in Mumbai at 91",
+      "summary": "Ram Sutar gave Pune a lasting gift#2522|55||The Pune institute where MA Jinnah was once chief guest#2835|89||Satyajit Ray",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.06,
+      "severity": 0.365,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "indian-express|general|2026-07-01|theatre-doyen-vijata-mehta-dies-in-mumbai-at-91"
+    },
+    {
+      "id": "bbc-2026-07-01-heat-failure-why-essential-tech-fails-when-the-temperature-r",
+      "published_at": "2026-07-01T07:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj0gez6d50ro",
+      "headline": "Heat failure: Why essential tech fails when the temperature rises",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.155,
+      "severity": 0.439,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "bbc|general|2026-07-01|heat-failure-why-essential-tech-fails-when-the-temperature-rises"
+    },
+    {
+      "id": "the-hindu-2026-07-01-spain-records-more-than-1-000-heat-related-june-deaths",
+      "published_at": "2026-07-01T07:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/spain-records-more-than-1000-heat-related-june-deaths/article71169205.ece",
+      "headline": "Spain records more than 1,000 heat-related June deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.1,
+      "severity": 0.375,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "the-hindu|general|2026-07-01|spain-records-more-than-1-000-heat-related-june-deaths"
+    },
+    {
+      "id": "indian-express-2026-07-01-as-monsoon-covers-entire-himachal-imd-warns-tourists-to-avoi",
+      "published_at": "2026-07-01T07:43:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/chandigarh/himachal-pradesh-monsoon-heavy-rain-landslide-alert-10766061/",
+      "headline": "As monsoon covers entire Himachal, IMD warns tourists to avoid landslide-prone areas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.016,
+      "severity": 0.354,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "indian-express|general|2026-07-01|as-monsoon-covers-entire-himachal-imd-warns-tourists-to-avoid-landslide-prone-ar"
+    },
+    {
+      "id": "abc-australia-2026-07-01-village-people-founding-member-lead-singer-victor-willis-dea",
+      "published_at": "2026-07-01T09:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-01/victor-willis-village-people-singer-obituary/106867416",
+      "headline": "Village People founding member, lead singer Victor Willis dead at 74",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.5,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "abc-australia|general|2026-07-01|village-people-founding-member-lead-singer-victor-willis-dead-at-74"
+    },
+    {
+      "id": "forbes-2026-07-01-fc-barcelona-receives-alvarez-warning-from-atletico-madrid-p",
+      "published_at": "2026-07-01T11:23:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/tomsanderson/2026/07/01/fc-barcelona-receives-alvarez-warning-from-atletico-madrid-president/",
+      "headline": "FC Barcelona Receives Alvarez Warning From Atletico Madrid President",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.172,
+      "severity": 0.393,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "forbes|general|2026-07-01|fc-barcelona-receives-alvarez-warning-from-atletico-madrid-president"
+    },
+    {
+      "id": "abc-australia-2026-07-01-police-who-handcuffed-uk-student-henry-nowak-before-he-died-",
+      "published_at": "2026-07-01T11:31:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-01/henry-nowak-police-investigated-gross-misconduct/106867474",
+      "headline": "Police who handcuffed UK student Henry Nowak before he died being investigated for gross misconduct",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "abc-australia|general|2026-07-01|police-who-handcuffed-uk-student-henry-nowak-before-he-died-being-investigated-f"
+    },
+    {
+      "id": "cnn-2026-07-01-fire-in-belgian-apartment-block-leaves-at-least-5-people-dea",
+      "published_at": "2026-07-01T13:49:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/07/01/europe/belgium-fire-antwerp-five-dead-intl",
+      "headline": "Fire in Belgian apartment block leaves at least 5 people dead, many injured",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.217,
+      "severity": 0.404,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "cnn|general|2026-07-01|fire-in-belgian-apartment-block-leaves-at-least-5-people-dead-many-injured"
+    },
+    {
+      "id": "cnn-2026-07-01-canadian-boy-11-died-from-rabies-after-waking-up-with-bat-on",
+      "published_at": "2026-07-01T14:44:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/07/01/health/canadian-boy-rabies-bat-mouth-intl-scli",
+      "headline": "Canadian boy, 11, died from rabies after waking up with bat on his mouth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.425,
+      "severity": 0.456,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "cnn|general|2026-07-01|canadian-boy-11-died-from-rabies-after-waking-up-with-bat-on-his-mouth"
+    },
+    {
+      "id": "scientific-american-2026-07-01-this-planet-survived-the-death-of-its-star-and-kept-its-atmo",
+      "published_at": "2026-07-01T15:00:00Z",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/this-planet-survived-the-death-of-its-star-and-kept-its-atmosphere/",
+      "headline": "This planet survived the death of its star—and kept its atmosphere",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.048,
+      "severity": 0.362,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "scientific-american|general|2026-07-01|this-planet-survived-the-death-of-its-star-and-kept-its-atmosphere"
+    },
+    {
+      "id": "straits-times-2026-07-01-body-stitched-organs-missing-family-seeks-probe-into-indian-",
+      "published_at": "2026-07-01T15:30:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/south-asia/body-stitched-organs-missing-family-seeks-probe-into-indian-seafarers-death-in-venezuela",
+      "headline": "Body stitched, organs missing: Family seeks probe into Indian seafarer's death in Venezuela",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.453,
+      "severity": 0.463,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "straits-times|general|2026-07-01|body-stitched-organs-missing-family-seeks-probe-into-indian-seafarer-s-death-in"
+    },
+    {
+      "id": "dw-2026-07-01-how-the-cocoa-price-crash-is-crushing-west-african-farmers",
+      "published_at": "2026-07-01T15:37:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/how-the-cocoa-price-crash-is-crushing-west-african-farmers/a-77784709",
+      "headline": "How the cocoa price crash is crushing West African farmers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.363,
+      "severity": 0.441,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:09:37Z",
+      "dedup_key": "dw|general|2026-07-01|how-the-cocoa-price-crash-is-crushing-west-african-farmers"
+    }
+  ]
+}

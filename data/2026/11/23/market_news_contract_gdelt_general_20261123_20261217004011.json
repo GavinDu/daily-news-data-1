@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:40:11Z",
+    "collection_window_start": "2026-11-23T00:00:00Z",
+    "collection_window_end": "2026-11-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 182 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-11-23-blended-families-holiday-with-your-ex-s-kids-and-their-mum",
+      "published_at": "2026-11-23T01:09:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c617kj1j1x4jo",
+      "headline": "Blended families: Holiday with your ex's kids and their mum?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.034,
+      "severity": 0.408,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "bbc|general|2026-11-23|blended-families-holiday-with-your-ex-s-kids-and-their-mum"
+    },
+    {
+      "id": "nz-herald-2026-11-23-whanganui-hill-climb-crash-police-refer-fatal-incident-to-wo",
+      "published_at": "2026-11-23T02:40:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/whanganui-hill-climb-crash-police-refer-fatal-incident-to-worksafe/RNC43A7TBBFZLA56AP3OAU4TEA/",
+      "headline": "Whanganui hill climb crash: Police refer fatal incident to WorkSafe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "nz-herald|general|2026-11-23|whanganui-hill-climb-crash-police-refer-fatal-incident-to-worksafe"
+    },
+    {
+      "id": "nz-herald-2026-11-23-athenree-crash-one-person-dies-after-single-vehicle-crash-on",
+      "published_at": "2026-11-23T02:50:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/athenree-crash-one-person-dies-after-single-vehicle-crash-on-sh2/EKOYQGU3ZRFO5CHR64AYOX5QMA/",
+      "headline": "Athenree crash: One person dies after single-vehicle crash on SH2",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.661,
+      "severity": 0.515,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "nz-herald|general|2026-11-23|athenree-crash-one-person-dies-after-single-vehicle-crash-on-sh2"
+    },
+    {
+      "id": "sydney-morning-herald-2026-11-23-molly-meldrum-death-beloved-melbourne-local-just-as-much-as-",
+      "published_at": "2026-11-23T04:45:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/culture/music/what-molly-meldrum-revealed-when-i-had-lunch-with-him-20261123-p61gh8.html",
+      "headline": "Molly Meldrum death: Beloved Melbourne local just as much as Australian icon",
+      "summary": "and a couple of times I've said yes to a selfie when I'm watching in the stands",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.111,
+      "severity": 0.378,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "sydney-morning-herald|general|2026-11-23|molly-meldrum-death-beloved-melbourne-local-just-as-much-as-australian-icon"
+    },
+    {
+      "id": "abc-australia-2026-11-23-family-in-utter-disbelief-after-final-charges-dropped-in-col",
+      "published_at": "2026-11-23T05:04:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-11-23/queensland-omega-ruston-perjury-charges-dropped/107416870",
+      "headline": "Family in 'utter disbelief' after final charges dropped in cold case shooting death of Omega Ruston",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.711,
+      "severity": 0.528,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "abc-australia|general|2026-11-23|family-in-utter-disbelief-after-final-charges-dropped-in-cold-case-shooting-deat"
+    },
+    {
+      "id": "abc-australia-2026-11-23-remembering-molly-meldrum-abc-listen",
+      "published_at": "2026-11-23T07:24:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/the-radio-national-hour/remembering-molly-meldrum/107418590",
+      "headline": "Remembering Molly Meldrum - ABC listen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.091,
+      "severity": 0.423,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "abc-australia|general|2026-11-23|remembering-molly-meldrum-abc-listen"
+    },
+    {
+      "id": "bbc-2026-11-23-donegal-pedestrian-in-his-40s-dies-in-road-crash",
+      "published_at": "2026-11-23T08:50:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crgj38le4dz9o",
+      "headline": "Donegal: Pedestrian in his 40s dies in road crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.454,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "bbc|general|2026-11-23|donegal-pedestrian-in-his-40s-dies-in-road-crash"
+    },
+    {
+      "id": "cbc-2026-11-23-n-l-fisheries-minister-stayed-in-scottish-castle-luxury-shoo",
+      "published_at": "2026-11-23T09:30:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/odriscoll-stayed-at-castle-hunting-lodge-mowi-paid-9.7429872",
+      "headline": "N.L. fisheries minister stayed in Scottish castle, 'luxury' shooting lodge on aquaculture giant's dime",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.013,
+      "severity": 0.353,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "cbc|general|2026-11-23|n-l-fisheries-minister-stayed-in-scottish-castle-luxury-shooting-lodge-on-aquacu"
+    },
+    {
+      "id": "cbc-2026-11-23-zelenskyy-confirms-ukraine-was-behind-attack-that-sank-russi",
+      "published_at": "2026-11-23T09:47:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/ukraine-behind-attack-that-sank-russian-warship-off-libya-9.7432215",
+      "headline": "Zelenskyy confirms Ukraine was behind attack that sank Russian warship off Libya",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.189,
+      "severity": 0.497,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "cbc|general|2026-11-23|zelenskyy-confirms-ukraine-was-behind-attack-that-sank-russian-warship-off-libya"
+    },
+    {
+      "id": "nbc-news-2026-11-23-democrats-in-the-south-hope-to-ride-blue-wave-and-bomb-cyclo",
+      "published_at": "2026-11-23T12:04:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/democrats-look-build-gains-south-weather-thanksgiving-morning-rundown-rcna610650",
+      "headline": "Democrats in the South hope to ride blue wave and bomb cyclones could dampen Thanksgiving: Morning Rundown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.109,
+      "severity": 0.377,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "nbc-news|general|2026-11-23|democrats-in-the-south-hope-to-ride-blue-wave-and-bomb-cyclones-could-dampen-tha"
+    },
+    {
+      "id": "washington-examiner-2026-11-23-nvidia-reinstates-jensen-huang-as-president-and-ceo",
+      "published_at": "2026-11-23T14:18:00Z",
+      "source": "Washington Examiner",
+      "url": "http://www.washingtonexaminer.com/policy/technology/4812128/nvidia-reinstates-jensen-huang-president-ceo/",
+      "headline": "Nvidia reinstates Jensen Huang as president and CEO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.126,
+      "severity": 0.581,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "washington-examiner|general|2026-11-23|nvidia-reinstates-jensen-huang-as-president-and-ceo"
+    },
+    {
+      "id": "bbc-2026-11-23-jury-out-in-huntingdon-train-attack-attempted-murder-trial",
+      "published_at": "2026-11-23T15:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqn70z6e5d3jo",
+      "headline": "Jury out in Huntingdon train attack attempted murder trial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.403,
+      "severity": 0.451,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "bbc|general|2026-11-23|jury-out-in-huntingdon-train-attack-attempted-murder-trial"
+    },
+    {
+      "id": "the-hindu-2026-11-23-man-hacked-to-death-in-godavarikhani-four-arrested",
+      "published_at": "2026-11-23T15:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/man-hacked-to-death-in-godavarikhani-four-arrested/article71735618.ece",
+      "headline": "Man hacked to death in Godavarikhani, four arrested",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "the-hindu|general|2026-11-23|man-hacked-to-death-in-godavarikhani-four-arrested"
+    },
+    {
+      "id": "the-hindu-2026-11-23-man-stabs-wife-to-death-over-suspected-affair-in-bengaluru",
+      "published_at": "2026-11-23T15:36:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/man-stabs-wife-to-death-over-suspected-affair-in-bengaluru/article71735171.ece",
+      "headline": "Man stabs wife to death over suspected affair in Bengaluru",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.491,
+      "severity": 0.473,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "the-hindu|general|2026-11-23|man-stabs-wife-to-death-over-suspected-affair-in-bengaluru"
+    },
+    {
+      "id": "sydney-morning-herald-2026-11-23-ian-molly-meldrum-king-charles-pays-tribute-to-australian-mu",
+      "published_at": "2026-11-23T18:36:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/europe/gone-but-not-forgotten-king-charles-remembers-molly-and-that-infamous-interview-20261124-p61gnd.html",
+      "headline": "Ian \"Molly\" Meldrum: King Charles pays tribute to Australian music legend following his death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.166,
+      "severity": 0.391,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:11Z",
+      "dedup_key": "sydney-morning-herald|general|2026-11-23|ian-molly-meldrum-king-charles-pays-tribute-to-australian-music-legend-following"
+    }
+  ]
+}

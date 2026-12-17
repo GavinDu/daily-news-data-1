@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:36:20Z",
+    "collection_window_start": "2026-02-23T00:00:00Z",
+    "collection_window_end": "2026-02-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-new-yorker": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "el-pais": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 473 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-02-23-north-korea-kim-jong-un-re-appointed-as-general-secretary-at",
+      "published_at": "2026-02-23T01:57:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvg18588mdko",
+      "headline": "North Korea: Kim Jong Un re-appointed as general secretary at party congress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.405,
+      "severity": 0.501,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "bbc|general|2026-02-23|north-korea-kim-jong-un-re-appointed-as-general-secretary-at-party-congress"
+    },
+    {
+      "id": "nz-herald-2026-02-23-travel-warning-issued-for-new-zealanders-in-mexico-after-hea",
+      "published_at": "2026-02-23T05:30:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/travel-warning-issued-for-new-zealanders-in-mexico-after-head-of-cartel-killed/M7563IAV4RBCLMDJ3B5H3JIGFU/",
+      "headline": "Travel warning issued for New Zealanders in Mexico after head of cartel killed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.46,
+      "severity": 0.465,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "nz-herald|general|2026-02-23|travel-warning-issued-for-new-zealanders-in-mexico-after-head-of-cartel-killed"
+    },
+    {
+      "id": "bbc-2026-02-23-moy-grief-unimaginable-after-fatal-crash",
+      "published_at": "2026-02-23T08:41:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3wl4gg0jeno",
+      "headline": "Moy: Grief 'unimaginable' after fatal crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.378,
+      "severity": 0.445,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "bbc|general|2026-02-23|moy-grief-unimaginable-after-fatal-crash"
+    },
+    {
+      "id": "cbc-2026-02-23-an-alberta-man-wanted-maid-instead-he-died-in-a-catholic-hos",
+      "published_at": "2026-02-23T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/radio/whitecoat/maid-edmonton-william-hume-9.7093721",
+      "headline": "An Alberta man wanted MAID. Instead, he died in a Catholic hospital, waiting to be transferred",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.046,
+      "severity": 0.361,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "cbc|general|2026-02-23|an-alberta-man-wanted-maid-instead-he-died-in-a-catholic-hospital-waiting-to-be"
+    },
+    {
+      "id": "the-hindu-2026-02-23-tamil-nadu-sir-2026-how-to-check-your-name-in-final-voter-li",
+      "published_at": "2026-02-23T09:19:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/tamil-nadu-final-voters-list-2026-published-how-to-check-your-name/article70665776.ece",
+      "headline": "Tamil Nadu SIR 2026: How to check your name in final voter list",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.024,
+      "severity": 0.406,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "the-hindu|general|2026-02-23|tamil-nadu-sir-2026-how-to-check-your-name-in-final-voter-list"
+    },
+    {
+      "id": "the-new-yorker-2026-02-23-the-tomb-attendant-contemplates-his-own-death-by-matthew-she",
+      "published_at": "2026-02-23T11:00:00Z",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2026/03/02/the-tomb-attendant-contemplates-his-own-death-matthew-shenoda-poem",
+      "headline": "\"The Tomb Attendant Contemplates His Own Death,\" by Matthew Shenoda",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.079,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "the-new-yorker|general|2026-02-23|the-tomb-attendant-contemplates-his-own-death-by-matthew-shenoda"
+    },
+    {
+      "id": "el-pais-2026-02-23-mexico-on-alert-after-the-fall-of-el-mencho",
+      "published_at": "2026-02-23T11:42:00Z",
+      "source": "El Pais",
+      "url": "https://english.elpais.com/international/2026-02-23/mexico-on-alert-after-the-fall-of-el-mencho.html",
+      "headline": "Mexico on alert after the fall of El Mencho",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.499,
+      "severity": 0.575,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "el-pais|general|2026-02-23|mexico-on-alert-after-the-fall-of-el-mencho"
+    },
+    {
+      "id": "bbc-2026-02-23-east-yorkshire-holiday-park-cause-of-death-results-inconclus",
+      "published_at": "2026-02-23T14:42:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c2046mymlpvo",
+      "headline": "East Yorkshire holiday park cause of death results 'inconclusive'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.156,
+      "severity": 0.389,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "bbc|general|2026-02-23|east-yorkshire-holiday-park-cause-of-death-results-inconclusive"
+    },
+    {
+      "id": "bbc-2026-02-23-el-mencho-at-least-25-national-guards-killed-in-violence-aft",
+      "published_at": "2026-02-23T16:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2lp7xwql4o",
+      "headline": "El Mencho: At least 25 National Guards killed in violence after death of Mexican drug lord",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "bbc|general|2026-02-23|el-mencho-at-least-25-national-guards-killed-in-violence-after-death-of-mexican"
+    },
+    {
+      "id": "the-independent-2026-02-23-lip-king-death-two-arrested-after-reality-tv-star-jordan-jam",
+      "published_at": "2026-02-23T16:49:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/lip-king-jordan-james-parke-death-b2925952.html",
+      "headline": "Lip King death: Two arrested after reality TV star Jordan James Parke found dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.243,
+      "severity": 0.411,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "the-independent|general|2026-02-23|lip-king-death-two-arrested-after-reality-tv-star-jordan-james-parke-found-dead"
+    },
+    {
+      "id": "cnbc-2026-02-23-epstein-files-peter-mandelson-arrested-in-london",
+      "published_at": "2026-02-23T17:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/23/epstein-files-peter-mandelson-london-uk.html",
+      "headline": "Epstein files: Peter Mandelson arrested in London",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.252,
+      "severity": 0.663,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "cnbc|general|2026-02-23|epstein-files-peter-mandelson-arrested-in-london"
+    },
+    {
+      "id": "al-jazeera-2026-02-23-british-police-arrest-epstein-linked-ex-ambassador-mandelson",
+      "published_at": "2026-02-23T17:45:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/2/23/british-police-arrest-epstein-linked-ex-ambassador-mandelson",
+      "headline": "British police arrest Epstein-linked ex-ambassador Mandelson",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.192,
+      "severity": 0.448,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "al-jazeera|general|2026-02-23|british-police-arrest-epstein-linked-ex-ambassador-mandelson"
+    },
+    {
+      "id": "haaretz-2026-02-23-anti-zionist-groups-to-protest-kaffiyeh-ban-at-buchenwald-du",
+      "published_at": "2026-02-23T19:04:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/jewish/2026-02-23/ty-article/anti-zionist-groups-to-protest-kaffiyeh-ban-at-buchenwald-concentration-camp/0000019c-8b4f-d8cf-ad9e-ebef24ef0000",
+      "headline": "Anti-Zionist Groups to Protest Kaffiyeh Ban at Buchenwald During Anniversary of Camp's Liberation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.705,
+      "severity": 0.526,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "haaretz|general|2026-02-23|anti-zionist-groups-to-protest-kaffiyeh-ban-at-buchenwald-during-anniversary-of"
+    },
+    {
+      "id": "abc-australia-2026-02-23-national-royal-commission-into-antisemitism-bondi-beach-terr",
+      "published_at": "2026-02-23T19:28:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-24/royal-commission-into-antisemitism-bondi-terror-attack-begins/106363892",
+      "headline": "National royal commission into antisemitism, Bondi Beach terror attack begins",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.232,
+      "severity": 0.408,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "abc-australia|general|2026-02-23|national-royal-commission-into-antisemitism-bondi-beach-terror-attack-begins"
+    },
+    {
+      "id": "the-hindu-2026-02-23-three-dead-in-u-s-strike-on-boat-in-caribbean",
+      "published_at": "2026-02-23T19:42:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/several-killed-as-us-strike-on-boat-in-caribbean/article70668655.ece",
+      "headline": "Three dead in U.S. strike on boat in Caribbean",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:36:20Z",
+      "dedup_key": "the-hindu|general|2026-02-23|three-dead-in-u-s-strike-on-boat-in-caribbean"
+    }
+  ]
+}

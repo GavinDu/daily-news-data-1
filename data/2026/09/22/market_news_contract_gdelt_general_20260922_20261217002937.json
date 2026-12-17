@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:29:37Z",
+    "collection_window_start": "2026-09-22T00:00:00Z",
+    "collection_window_end": "2026-09-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 237 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-09-22-congo-rolls-out-canadian-developed-vaccine-to-fight-ebola-ou",
+      "published_at": "2026-09-22T01:20:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-congo-rolls-out-canadian-developed-vaccine-to-fight-ebola-outbreak/",
+      "headline": "Congo rolls out Canadian-developed vaccine to fight Ebola outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.091,
+      "severity": 0.373,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "globe-and-mail|general|2026-09-22|congo-rolls-out-canadian-developed-vaccine-to-fight-ebola-outbreak"
+    },
+    {
+      "id": "nz-herald-2026-09-22-tauranga-council-plans-18-month-programme-after-mauao-landsl",
+      "published_at": "2026-09-22T05:26:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/tauranga-council-plans-18-month-programme-after-mauao-landslide-review/UTPPHP7XC5FSNB4UATNFMBLCQ4/",
+      "headline": "Tauranga council plans 18-month programme after Mauao landslide review",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.019,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "nz-herald|general|2026-09-22|tauranga-council-plans-18-month-programme-after-mauao-landslide-review"
+    },
+    {
+      "id": "nbc-news-2026-09-22-polo-strengthens-to-a-category-5-hurricane-off-mexico-s-paci",
+      "published_at": "2026-09-22T10:44:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/weather/hurricanes/hurricane-polo-grows-category-4-storm-pacific-mexico-rcna599158",
+      "headline": "Polo strengthens to a Category 5 hurricane off Mexico's Pacific coast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.311,
+      "severity": 0.428,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "nbc-news|general|2026-09-22|polo-strengthens-to-a-category-5-hurricane-off-mexico-s-pacific-coast"
+    },
+    {
+      "id": "globe-and-mail-2026-09-22-new-book-by-princess-diana-s-brother-reopens-royal-family-wo",
+      "published_at": "2026-09-22T10:48:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-princess-diana-brother-new-book/",
+      "headline": "New book by Princess Diana's brother reopens royal family wounds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.207,
+      "severity": 0.502,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "globe-and-mail|general|2026-09-22|new-book-by-princess-diana-s-brother-reopens-royal-family-wounds"
+    },
+    {
+      "id": "bbc-2026-09-22-man-admits-causing-the-death-of-his-son-in-cyprus-hotel-fall",
+      "published_at": "2026-09-22T11:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gvyz2vlkvo",
+      "headline": "Man admits causing the death of his son in Cyprus hotel fall",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.561,
+      "severity": 0.49,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "bbc|general|2026-09-22|man-admits-causing-the-death-of-his-son-in-cyprus-hotel-fall"
+    },
+    {
+      "id": "globe-and-mail-2026-09-22-lindsay-clancy-s-attorney-asks-judge-to-investigate-conduct-",
+      "published_at": "2026-09-22T11:17:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-lindsay-clancy-attorney-asks-judge-to-investigate-juror/",
+      "headline": "Lindsay Clancy's attorney asks judge to investigate conduct of lone juror who wanted to convict her",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.385,
+      "severity": 0.496,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "globe-and-mail|general|2026-09-22|lindsay-clancy-s-attorney-asks-judge-to-investigate-conduct-of-lone-juror-who-wa"
+    },
+    {
+      "id": "fortune-2026-09-22-the-4-day-workweek-died-at-some-point-in-the-2020s-and-now-i",
+      "published_at": "2026-09-22T13:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/09/22/4-day-workweek-remote-coffee-badging/",
+      "headline": "The 4-day workweek died at some point in the 2020s and now it's spread out over 6 days",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.011,
+      "severity": 0.353,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "fortune|general|2026-09-22|the-4-day-workweek-died-at-some-point-in-the-2020s-and-now-it-s-spread-out-over"
+    },
+    {
+      "id": "cnbc-2026-09-22-the-price-of-gold-today-sept-22-2026-and-the-best-places-to-",
+      "published_at": "2026-09-22T13:12:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-sept-22-2026/",
+      "headline": "The Price of Gold Today, Sept. 22, 2026 — And The Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.255,
+      "severity": 0.564,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "cnbc|general|2026-09-22|the-price-of-gold-today-sept-22-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "morningstar-2026-09-22-i-m-in-my-50s-my-mother-died-from-alzheimer-s-do-i-need-long",
+      "published_at": "2026-09-22T13:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/2026092249/im-in-my-50s-my-mother-died-from-alzheimers-do-i-need-long-term-care-insurance",
+      "headline": "I'm in my 50s. My mother died from Alzheimer's. Do I need long-term-care insurance?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.013,
+      "severity": 0.353,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "morningstar|general|2026-09-22|i-m-in-my-50s-my-mother-died-from-alzheimer-s-do-i-need-long-term-care-insurance"
+    },
+    {
+      "id": "bbc-2026-09-22-veteran-bbc-africa-correspondent-mark-doyle-dies",
+      "published_at": "2026-09-22T14:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq986214den3o",
+      "headline": "Veteran BBC Africa correspondent Mark Doyle dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "bbc|general|2026-09-22|veteran-bbc-africa-correspondent-mark-doyle-dies"
+    },
+    {
+      "id": "cbc-2026-09-22-niagara-police-ramp-up-presence-at-places-of-worship-followi",
+      "published_at": "2026-09-22T14:22:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/hamilton/niagara-police-patrol-increase-jewish-holidays-9.7352932",
+      "headline": "Niagara police ramp up presence at places of worship following Belleville, Ont., shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "cbc|general|2026-09-22|niagara-police-ramp-up-presence-at-places-of-worship-following-belleville-ont-sh"
+    },
+    {
+      "id": "cbc-2026-09-22-2-men-are-wanted-on-murder-charges-after-man-died-following-",
+      "published_at": "2026-09-22T14:46:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/hamilton/second-degree-murder-niagara-falls-lundy-s-lane-assault-9.7353461",
+      "headline": "2 men are wanted on murder charges after man died following an assault in Niagara Falls, police say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.362,
+      "severity": 0.441,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "cbc|general|2026-09-22|2-men-are-wanted-on-murder-charges-after-man-died-following-an-assault-in-niagar"
+    },
+    {
+      "id": "bbc-2026-09-22-looksmaxxing-influencer-clavicular-charged-with-rape-in-mass",
+      "published_at": "2026-09-22T15:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c914dyx88233o",
+      "headline": "'Looksmaxxing' influencer 'Clavicular' charged with rape in Massachusetts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.504,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "bbc|general|2026-09-22|looksmaxxing-influencer-clavicular-charged-with-rape-in-massachusetts"
+    },
+    {
+      "id": "bbc-2026-09-22-morocco-election-how-ceuta-football-and-israel-have-shaped-t",
+      "published_at": "2026-09-22T20:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8r4v7n6py97o",
+      "headline": "Morocco election: How Ceuta, football and Israel have shaped the campaign",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.213,
+      "severity": 0.403,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "bbc|general|2026-09-22|morocco-election-how-ceuta-football-and-israel-have-shaped-the-campaign"
+    },
+    {
+      "id": "nz-herald-2026-09-22-totara-north-crash-person-dies-in-two-vehicle-crash-on-sh10",
+      "published_at": "2026-09-22T21:29:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/northern-advocate/news/totara-north-crash-person-dies-in-two-vehicle-crash-on-sh10/7QYI7ADTDVCAJHY5OFCFS7FW6Y/",
+      "headline": "Totara North crash: Person dies in two-vehicle crash on SH10",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.85,
+      "severity": 0.562,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:29:37Z",
+      "dedup_key": "nz-herald|general|2026-09-22|totara-north-crash-person-dies-in-two-vehicle-crash-on-sh10"
+    }
+  ]
+}

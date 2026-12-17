@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:37:32Z",
+    "collection_window_start": "2026-02-26T00:00:00Z",
+    "collection_window_end": "2026-02-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 492 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-02-26-high-levels-of-e-coli-and-dead-fish-found-in-river-torrens-c",
+      "published_at": "2026-02-26T03:13:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-26/e-coli-dead-fish-found-in-river-torrens/106390262",
+      "headline": "High levels of E. coli and dead fish found in River Torrens, causing a stink",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.07,
+      "severity": 0.367,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "abc-australia|general|2026-02-26|high-levels-of-e-coli-and-dead-fish-found-in-river-torrens-causing-a-stink"
+    },
+    {
+      "id": "bbc-2026-02-26-how-ipswich-schoolgirl-lorraine-thorpe-became-a-double-murde",
+      "published_at": "2026-02-26T05:12:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5y4jpjlp41o",
+      "headline": "How Ipswich schoolgirl Lorraine Thorpe became a double murderer",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.466,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "bbc|general|2026-02-26|how-ipswich-schoolgirl-lorraine-thorpe-became-a-double-murderer"
+    },
+    {
+      "id": "bbc-2026-02-26-dvla-apologises-for-registering-great-bookham-woman-dead-in-",
+      "published_at": "2026-02-26T06:08:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c4gjzxevpkpo",
+      "headline": "DVLA apologises for registering Great Bookham woman dead in error",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.455,
+      "severity": 0.464,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "bbc|general|2026-02-26|dvla-apologises-for-registering-great-bookham-woman-dead-in-error"
+    },
+    {
+      "id": "cnbc-2026-02-26-auto-giant-stellantis-posts-first-ever-annual-loss-after-ev-",
+      "published_at": "2026-02-26T07:21:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/26/stellantis-earnings-full-year-2025-autos-evs.html",
+      "headline": "Auto giant Stellantis posts first-ever annual loss after EV writedowns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.221,
+      "severity": 0.455,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "cnbc|general|2026-02-26|auto-giant-stellantis-posts-first-ever-annual-loss-after-ev-writedowns"
+    },
+    {
+      "id": "the-hindu-2026-02-26-vijay-deverakonda-rashmika-mandanna-are-officially-married",
+      "published_at": "2026-02-26T09:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/entertainment/movies/vijay-deverakonda-rashmika-mandanna-are-officially-married/article70679080.ece",
+      "headline": "Vijay Deverakonda, Rashmika Mandanna are officially married",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.218,
+      "severity": 0.454,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "the-hindu|general|2026-02-26|vijay-deverakonda-rashmika-mandanna-are-officially-married"
+    },
+    {
+      "id": "dw-2026-02-26-hong-kong-jimmy-lai-fraud-conviction-overturned",
+      "published_at": "2026-02-26T09:41:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/hong-kong-jimmy-lai-fraud-conviction-overturned/a-76130658",
+      "headline": "Hong Kong: Jimmy Lai fraud conviction overturned",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.456,
+      "severity": 0.514,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "dw|general|2026-02-26|hong-kong-jimmy-lai-fraud-conviction-overturned"
+    },
+    {
+      "id": "fortune-2026-02-26-crypto-trading-platform-raises-30-million-from-cmt-digital-a",
+      "published_at": "2026-02-26T12:10:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/26/sts-digital-fundraise-30-million-cmt-digital-kraken/",
+      "headline": "Crypto trading platform raises $30 million from CMT Digital and Kraken",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.053,
+      "severity": 0.413,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "fortune|general|2026-02-26|crypto-trading-platform-raises-30-million-from-cmt-digital-and-kraken"
+    },
+    {
+      "id": "bbc-2026-02-26-soham-murderer-ian-huntley-seriously-injured-in-prison-attac",
+      "published_at": "2026-02-26T12:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c1mjx1grj3yo",
+      "headline": "Soham murderer Ian Huntley seriously injured in prison attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.454,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "bbc|general|2026-02-26|soham-murderer-ian-huntley-seriously-injured-in-prison-attack"
+    },
+    {
+      "id": "the-hindu-2026-02-26-pm-modi-reiterates-support-for-gaza-peace-plan-supreme-court",
+      "published_at": "2026-02-26T12:49:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/top-news-from-the-hindu-26-02-2026/article70679823.ece",
+      "headline": "PM Modi reiterates support for Gaza Peace Plan; Supreme Court orders blanket ban on NCERT textbook with chapter on 'corruption' in judiciary, and more in The Hindu's top news of February 26, 2026.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.351,
+      "severity": 0.438,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "the-hindu|general|2026-02-26|pm-modi-reiterates-support-for-gaza-peace-plan-supreme-court-orders-blanket-ban"
+    },
+    {
+      "id": "indian-express-2026-02-26-sunetra-pawar-elected-ncp-president-month-after-ajit-pawar-s",
+      "published_at": "2026-02-26T13:08:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/shorts/cities/mumbai/sunetra-pawar-elected-ncp-president-month-ajit-pawar-death-10553818/",
+      "headline": "Sunetra Pawar elected NCP President, month after Ajit Pawar's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.429,
+      "severity": 0.457,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "indian-express|general|2026-02-26|sunetra-pawar-elected-ncp-president-month-after-ajit-pawar-s-death"
+    },
+    {
+      "id": "globe-and-mail-2026-02-26-instagram-to-notify-parents-on-teen-suicide-or-self-harm-sea",
+      "published_at": "2026-02-26T13:19:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-instagram-to-notify-parents-on-teen-suicide-or-self-harm-searches/",
+      "headline": "Instagram to notify parents on teen suicide or self-harm searches",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.21,
+      "severity": 0.452,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "globe-and-mail|general|2026-02-26|instagram-to-notify-parents-on-teen-suicide-or-self-harm-searches"
+    },
+    {
+      "id": "bbc-2026-02-26-hillary-clinton-to-appear-before-us-house-panel-investigatin",
+      "published_at": "2026-02-26T13:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cd6z3e1vdvzo",
+      "headline": "Hillary Clinton to appear before US House panel investigating Epstein",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.135,
+      "severity": 0.484,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "bbc|general|2026-02-26|hillary-clinton-to-appear-before-us-house-panel-investigating-epstein"
+    },
+    {
+      "id": "fortune-2026-02-26-world-economic-forum-head-to-resign-over-epstein-ties",
+      "published_at": "2026-02-26T14:05:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/02/26/world-economic-forum-head-to-resign-over-epstein-ties-borge-brende/",
+      "headline": "World Economic Forum head to resign over Epstein ties",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.061,
+      "severity": 0.465,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "fortune|general|2026-02-26|world-economic-forum-head-to-resign-over-epstein-ties"
+    },
+    {
+      "id": "bbc-2026-02-26-afghanistan-launches-retaliatory-attack-on-pakistan-taliban-",
+      "published_at": "2026-02-26T18:29:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c0j5qx9n887o",
+      "headline": "Afghanistan launches 'retaliatory' attack on Pakistan, Taliban says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.285,
+      "severity": 0.471,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "bbc|general|2026-02-26|afghanistan-launches-retaliatory-attack-on-pakistan-taliban-says"
+    },
+    {
+      "id": "abc-australia-2026-02-26-albanese-celebrates-his-caucus-unity-but-it-comes-at-a-cost",
+      "published_at": "2026-02-26T19:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-27/labor-government-caucus-unity-anthony-albanese-left/106380394",
+      "headline": "Albanese celebrates his caucus unity but it comes at a cost",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.042,
+      "severity": 0.41,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:37:32Z",
+      "dedup_key": "abc-australia|general|2026-02-26|albanese-celebrates-his-caucus-unity-but-it-comes-at-a-cost"
+    }
+  ]
+}

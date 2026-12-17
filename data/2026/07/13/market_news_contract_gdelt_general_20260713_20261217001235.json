@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:12:35Z",
+    "collection_window_start": "2026-07-13T00:00:00Z",
+    "collection_window_end": "2026-07-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 252 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-07-13-british-couple-return-to-village-at-heart-of-deadly-spanish-",
+      "published_at": "2026-07-13T00:29:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx24e09x79no",
+      "headline": "British couple return to village at heart of deadly Spanish wildfire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.116,
+      "severity": 0.379,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "bbc|general|2026-07-13|british-couple-return-to-village-at-heart-of-deadly-spanish-wildfire"
+    },
+    {
+      "id": "the-hindu-2026-07-13-material-filters-tritium-from-nuclear-wastewater-at-record-s",
+      "published_at": "2026-07-13T05:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/new-mesh-filters-tritium-from-nuclear-wastewater-at-record-speed/article71216070.ece",
+      "headline": "Material filters tritium from nuclear wastewater at record speed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.009,
+      "severity": 0.352,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "the-hindu|general|2026-07-13|material-filters-tritium-from-nuclear-wastewater-at-record-speed"
+    },
+    {
+      "id": "cnn-2026-07-13-lorenzo-salgado-araujo-after-his-fatal-shooting-in-houston-i",
+      "published_at": "2026-07-13T07:00:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/07/13/us/salgado-araujo-ice-shooting-investigation",
+      "headline": "Lorenzo Salgado Araujo: After his fatal shooting in Houston, ICE faces a familiar test of credibility",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "cnn|general|2026-07-13|lorenzo-salgado-araujo-after-his-fatal-shooting-in-houston-ice-faces-a-familiar"
+    },
+    {
+      "id": "abc-australia-2026-07-13-actor-sam-neill-star-of-jurassic-park-dies-aged-78",
+      "published_at": "2026-07-13T07:29:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-13/sam-neil-death-latest-news/106910606",
+      "headline": "Actor Sam Neill, star of Jurassic Park, dies aged 78",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.27,
+      "severity": 0.617,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "abc-australia|general|2026-07-13|actor-sam-neill-star-of-jurassic-park-dies-aged-78"
+    },
+    {
+      "id": "indian-express-2026-07-13-telangana-man-accused-of-stalking-killing-minor-found-dead",
+      "published_at": "2026-07-13T11:24:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/hyderabad-pocso-accused-kills-six-found-dead-poison-bottle-10784505/",
+      "headline": "Telangana man accused of stalking, killing minor found dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.015,
+      "severity": 0.354,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "indian-express|general|2026-07-13|telangana-man-accused-of-stalking-killing-minor-found-dead"
+    },
+    {
+      "id": "cbc-2026-07-13-aging-death-row-inmates-set-to-die-in-florida",
+      "published_at": "2026-07-13T11:30:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/aging-death-row-inmates-9.7267791",
+      "headline": "Aging death row inmates set to die in Florida",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.342,
+      "severity": 0.435,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "cbc|general|2026-07-13|aging-death-row-inmates-set-to-die-in-florida"
+    },
+    {
+      "id": "cbc-2026-07-13-europe-recorded-10-000-excess-deaths-during-late-june-heat-w",
+      "published_at": "2026-07-13T11:45:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/science/europe-heat-excess-deaths-9.7267829",
+      "headline": "Europe recorded 10,000 excess deaths during late-June heat wave, data shows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.284,
+      "severity": 0.421,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "cbc|general|2026-07-13|europe-recorded-10-000-excess-deaths-during-late-june-heat-wave-data-shows"
+    },
+    {
+      "id": "forbes-2026-07-13-former-dodgers-mets-backstop-dies-after-historic-career",
+      "published_at": "2026-07-13T13:16:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/peterchawaga/2026/07/13/former-dodgers-mets-backstop-dies-after-historic-career/",
+      "headline": "Former Dodgers, Mets Backstop Dies After Historic Career",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "forbes|general|2026-07-13|former-dodgers-mets-backstop-dies-after-historic-career"
+    },
+    {
+      "id": "cnn-2026-07-13-one-person-killed-in-an-ice-involved-shooting-in-maine-state",
+      "published_at": "2026-07-13T13:19:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/07/13/us/ice-shooting-maine",
+      "headline": "One person killed in an ICE-involved shooting in Maine, state official says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.229,
+      "severity": 0.457,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "cnn|general|2026-07-13|one-person-killed-in-an-ice-involved-shooting-in-maine-state-official-says"
+    },
+    {
+      "id": "the-hindu-2026-07-13-man-arrested-after-mother-in-law-dies-following-axe-attack-o",
+      "published_at": "2026-07-13T13:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/man-arrested-after-mother-in-law-dies-following-axe-attack-over-dowry-demand/article71217058.ece",
+      "headline": "Man arrested after mother-in-law dies following axe attack over dowry demand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.374,
+      "severity": 0.444,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "the-hindu|general|2026-07-13|man-arrested-after-mother-in-law-dies-following-axe-attack-over-dowry-demand"
+    },
+    {
+      "id": "the-independent-2026-07-13-treasure-island-inside-the-hawaii-antique-store-where-very-r",
+      "published_at": "2026-07-13T15:41:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/millionaires-antique-store-maui-hawaii-b3014029.html",
+      "headline": "Treasure Island: Inside the Hawaii antique store where 'very rich dead people's' possessions are up for grabs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.058,
+      "severity": 0.364,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "the-independent|general|2026-07-13|treasure-island-inside-the-hawaii-antique-store-where-very-rich-dead-people-s-po"
+    },
+    {
+      "id": "abc-australia-2026-07-13-uk-counter-terrorism-police-now-leading-ann-widdecombe-murde",
+      "published_at": "2026-07-13T16:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-13/ann-widdecombe-murder-counterterrorism-police/106911368",
+      "headline": "UK counter-terrorism police now leading Ann Widdecombe murder investigation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.279,
+      "severity": 0.47,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "abc-australia|general|2026-07-13|uk-counter-terrorism-police-now-leading-ann-widdecombe-murder-investigation"
+    },
+    {
+      "id": "cnn-2026-07-13-aortic-dissection-the-medical-emergency-linked-to-graham-s-d",
+      "published_at": "2026-07-13T16:46:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/07/13/health/aortic-dissection-explained",
+      "headline": "Aortic dissection: The medical emergency linked to Graham's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.439,
+      "severity": 0.46,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "cnn|general|2026-07-13|aortic-dissection-the-medical-emergency-linked-to-graham-s-death"
+    },
+    {
+      "id": "nbc-news-2026-07-13-trump-recommends-south-carolina-s-governor-appoint-lindsey-g",
+      "published_at": "2026-07-13T16:56:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/2026-election/trump-lindsey-graham-sister-darline-mcmaster-appoint-senate-term-rcna587302",
+      "headline": "Trump recommends South Carolina's governor appoint Lindsey Graham's sister to finish his Senate term",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.033,
+      "severity": 0.408,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "nbc-news|general|2026-07-13|trump-recommends-south-carolina-s-governor-appoint-lindsey-graham-s-sister-to-fi"
+    },
+    {
+      "id": "bbc-2026-07-13-briton-tells-of-surviving-spain-wildfire-in-car-as-wife-and-",
+      "published_at": "2026-07-13T17:31:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cp9ld3p324jo",
+      "headline": "Briton tells of surviving Spain wildfire in car as wife and friends died trying to walk to safety",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:12:35Z",
+      "dedup_key": "bbc|general|2026-07-13|briton-tells-of-surviving-spain-wildfire-in-car-as-wife-and-friends-died-trying"
+    }
+  ]
+}

@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:28:58Z",
+    "collection_window_start": "2026-09-18T00:00:00Z",
+    "collection_window_end": "2026-09-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 279 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-09-18-senate-committee-recommends-review-into-defence-s-taipan-hel",
+      "published_at": "2026-09-18T00:26:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-18/qld-taipan-crash-report-review-recommended/107166048",
+      "headline": "Senate committee recommends review into Defence's Taipan helicopter crash report after corruption claims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.482,
+      "severity": 0.47,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "abc-australia|general|2026-09-18|senate-committee-recommends-review-into-defence-s-taipan-helicopter-crash-report"
+    },
+    {
+      "id": "abc-australia-2026-09-18-la-driver-charged-with-murder-over-bus-collision-before-fata",
+      "published_at": "2026-09-18T00:58:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-18/la-drive-bus-crash-nbc-helicopter-crash/107167494",
+      "headline": "LA driver charged with murder over bus collision before fatal news helicopter crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.658,
+      "severity": 0.514,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "abc-australia|general|2026-09-18|la-driver-charged-with-murder-over-bus-collision-before-fatal-news-helicopter-cr"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-18-sorrento-beach-shark-attack-swimmer-missing-beach-closed-aft",
+      "published_at": "2026-09-18T03:40:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/western-australia/sorrento-beach-closed-swimmer-missing-after-suspected-shark-attack-20260918-p60ylh.html",
+      "headline": "Sorrento Beach shark attack: Swimmer missing, beach closed after suspected shark attack at popular Perth beach",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.248,
+      "severity": 0.412,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-18|sorrento-beach-shark-attack-swimmer-missing-beach-closed-after-suspected-shark-a"
+    },
+    {
+      "id": "bbc-2026-09-18-century-old-bishop-auckland-baby-death-mystery-challenged-de",
+      "published_at": "2026-09-18T05:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvlyl03kdld1o",
+      "headline": "Century-old Bishop Auckland baby death mystery challenged detectives",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-18|century-old-bishop-auckland-baby-death-mystery-challenged-detectives"
+    },
+    {
+      "id": "bbc-2026-09-18-witnesses-recall-colwich-junction-rail-crash-40-years-on",
+      "published_at": "2026-09-18T05:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cew9ngnk4gxo",
+      "headline": "Witnesses recall Colwich Junction rail crash 40 years on",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.489,
+      "severity": 0.472,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-18|witnesses-recall-colwich-junction-rail-crash-40-years-on"
+    },
+    {
+      "id": "the-independent-2026-09-18-iran-us-war-latest-trump-weighs-big-decision-on-war-after-un",
+      "published_at": "2026-09-18T07:30:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/iran-us-war-live-trump-strikes-hormuz-oil-news-b3052246.html",
+      "headline": "Iran-US war latest: Trump weighs 'big decision' on war after UN says school attack may have been war crime",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.118,
+      "severity": 0.379,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "the-independent|general|2026-09-18|iran-us-war-latest-trump-weighs-big-decision-on-war-after-un-says-school-attack"
+    },
+    {
+      "id": "the-independent-2026-09-18-ukraine-russia-war-latest-poland-says-putin-is-planning-to-l",
+      "published_at": "2026-09-18T07:30:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-putin-zelensky-poland-nato-b3052259.html",
+      "headline": "Ukraine-Russia war latest: Poland says Putin is planning to launch drone or missile attack on a Nato country",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.346,
+      "severity": 0.436,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "the-independent|general|2026-09-18|ukraine-russia-war-latest-poland-says-putin-is-planning-to-launch-drone-or-missi"
+    },
+    {
+      "id": "bbc-2026-09-18-kildare-garda-acted-appropriately-when-pursuing-car-in-m9-cr",
+      "published_at": "2026-09-18T11:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cv4g523yynyno",
+      "headline": "Kildare: Gardaí 'acted appropriately' when pursuing car in M9 crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.393,
+      "severity": 0.448,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-18|kildare-garda-acted-appropriately-when-pursuing-car-in-m9-crash"
+    },
+    {
+      "id": "bbc-2026-09-18-resident-evil-movie-zach-cregger-not-prepared-for-fan-respon",
+      "published_at": "2026-09-18T12:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm4g525l8jwwo",
+      "headline": "Resident Evil movie: Zach Cregger 'not prepared' for fan response",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-18|resident-evil-movie-zach-cregger-not-prepared-for-fan-response"
+    },
+    {
+      "id": "bbc-2026-09-18-russian-hybrid-attacks-against-europe-intensifying-says-macr",
+      "published_at": "2026-09-18T13:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm2dw1w9d3yjo",
+      "headline": "Russian hybrid attacks against Europe intensifying, says Macron",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.244,
+      "severity": 0.461,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-18|russian-hybrid-attacks-against-europe-intensifying-says-macron"
+    },
+    {
+      "id": "bbc-2026-09-18-warren-buffett-steps-down-as-berkshire-chairman-after-six-de",
+      "published_at": "2026-09-18T17:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvj64dl1w6yno",
+      "headline": "Warren Buffett steps down as Berkshire chairman after six decades",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BRK.B"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.165,
+      "severity": 0.641,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-18|warren-buffett-steps-down-as-berkshire-chairman-after-six-decades"
+    },
+    {
+      "id": "cbc-2026-09-18-driver-dies-after-vehicle-wedged-between-2-others-in-crash-e",
+      "published_at": "2026-09-18T17:45:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/winkler-fatal-crash-9.7349810",
+      "headline": "Driver dies after vehicle wedged between 2 others in crash east of Winkler, Man.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.506,
+      "severity": 0.476,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "cbc|general|2026-09-18|driver-dies-after-vehicle-wedged-between-2-others-in-crash-east-of-winkler-man"
+    },
+    {
+      "id": "cbc-2026-09-18-man-61-dead-after-car-and-dump-truck-collide-in-caledon-poli",
+      "published_at": "2026-09-18T19:02:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/fatal-collision-caledon-9.7349999",
+      "headline": "Man, 61, dead after car and dump truck collide in Caledon, police say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.391,
+      "severity": 0.448,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "cbc|general|2026-09-18|man-61-dead-after-car-and-dump-truck-collide-in-caledon-police-say"
+    },
+    {
+      "id": "nz-herald-2026-09-18-ryanair-boss-apologises-for-calling-competitors-rapists",
+      "published_at": "2026-09-18T19:09:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/ryanair-boss-apologises-for-calling-competitors-rapists/WAMISZOD5NCZPNESJW5A7VKIWQ/",
+      "headline": "Ryanair boss apologises for calling competitors 'rapists'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "nz-herald|general|2026-09-18|ryanair-boss-apologises-for-calling-competitors-rapists"
+    },
+    {
+      "id": "the-hindu-2026-09-18-trump-bans-media-outlets-cnn-ms-now-politico-from-white-hous",
+      "published_at": "2026-09-18T19:28:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/trump-bans-media-outlets-cnn-ms-now-politico-from-white-house/article71482414.ece",
+      "headline": "Trump bans media outlets CNN, MS NOW, Politico from White House",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.208,
+      "severity": 0.552,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "the-hindu|general|2026-09-18|trump-bans-media-outlets-cnn-ms-now-politico-from-white-house"
+    }
+  ]
+}

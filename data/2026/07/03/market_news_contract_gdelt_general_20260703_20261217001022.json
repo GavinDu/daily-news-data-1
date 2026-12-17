@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:10:22Z",
+    "collection_window_start": "2026-07-03T00:00:00Z",
+    "collection_window_end": "2026-07-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nyt": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 190 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nyt-2026-07-03-trump-s-huge-windfall-has-few-known-global-precedents",
+      "published_at": "2026-07-03T00:00:00Z",
+      "source": "NYT",
+      "url": "https://www.nytimes.com/2026/07/02/world/europe/trump-world-leaders-corruption-wealth.html",
+      "headline": "Trump's Huge Windfall Has Few Known Global Precedents",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.063,
+      "severity": 0.416,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "nyt|general|2026-07-03|trump-s-huge-windfall-has-few-known-global-precedents"
+    },
+    {
+      "id": "nbc-news-2026-07-03-air-force-officer-arrested-after-calling-for-trump-s-impeach",
+      "published_at": "2026-07-03T00:52:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/politics-news/air-force-major-jason-watson-arrested-capitol-trump-impeachment-rcna352827",
+      "headline": "Air Force officer arrested after calling for Trump's impeachment at Capitol",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.323,
+      "severity": 0.431,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "nbc-news|general|2026-07-03|air-force-officer-arrested-after-calling-for-trump-s-impeachment-at-capitol"
+    },
+    {
+      "id": "straits-times-2026-07-03-singapore-twig-artist-uncle-thien-dies-at-83",
+      "published_at": "2026-07-03T03:25:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/singapore/rest-easy-uncle-pek-kio-twig-artist-y-l-thien-dies-at-83",
+      "headline": "Singapore twig artist Uncle Thien dies at 83",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.094,
+      "severity": 0.373,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "straits-times|general|2026-07-03|singapore-twig-artist-uncle-thien-dies-at-83"
+    },
+    {
+      "id": "nbc-news-2026-07-03-tibetan-man-dies-after-setting-himself-on-fire-near-u-n-head",
+      "published_at": "2026-07-03T03:43:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/asia/tibetan-man-dies-setting-fire-un-headquarters-activists-say-rcna352837",
+      "headline": "Tibetan man dies after setting himself on fire near U.N. headquarters, activists say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.242,
+      "severity": 0.41,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "nbc-news|general|2026-07-03|tibetan-man-dies-after-setting-himself-on-fire-near-u-n-headquarters-activists-s"
+    },
+    {
+      "id": "indian-express-2026-07-03-i-am-alive-mba-chaiwala-prafull-billore-calls-out-trolls-ove",
+      "published_at": "2026-07-03T05:27:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/trending/trending-in-india/prafull-billore-death-rumours-fake-news-mba-chaiwala-10769308/",
+      "headline": "'I am alive': MBA Chaiwala Prafull Billore calls out trolls over fake death rumours | Trending News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.333,
+      "severity": 0.433,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "indian-express|general|2026-07-03|i-am-alive-mba-chaiwala-prafull-billore-calls-out-trolls-over-fake-death-rumours"
+    },
+    {
+      "id": "indian-express-2026-07-03-open-manhole-death-contractor-on-the-run-three-workers-detai",
+      "published_at": "2026-07-03T07:21:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/mumbai/open-manhole-death-contractor-run-workers-detained-10769442/",
+      "headline": "Open manhole death: Contractor on the run, three workers detained",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.295,
+      "severity": 0.424,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "indian-express|general|2026-07-03|open-manhole-death-contractor-on-the-run-three-workers-detained"
+    },
+    {
+      "id": "dw-2026-07-03-germany-news-mercedes-benz-workers-protest-cost-cutting",
+      "published_at": "2026-07-03T09:40:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-news-mercedes-benz-workers-protest-cost-cutting/live-77815223",
+      "headline": "Germany news: Mercedes-Benz workers protest cost cutting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "dw|general|2026-07-03|germany-news-mercedes-benz-workers-protest-cost-cutting"
+    },
+    {
+      "id": "forbes-2026-07-03-another-cruise-ship-virus-outbreak-infected-more-than-100-pa",
+      "published_at": "2026-07-03T09:57:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/07/03/125-people-fell-ill-in-another-cruise-ship-virus-outbreak-cdc-says/",
+      "headline": "Another Cruise Ship Virus Outbreak Infected More Than 100 Passengers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.315,
+      "severity": 0.429,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "forbes|general|2026-07-03|another-cruise-ship-virus-outbreak-infected-more-than-100-passengers"
+    },
+    {
+      "id": "the-hindu-2026-07-03-five-held-for-alleged-attack-on-anti-narcotics-squad",
+      "published_at": "2026-07-03T13:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/five-held-for-alleged-attack-on-anti-narcotics-squad/article71178686.ece",
+      "headline": "Five held for alleged attack on anti-narcotics squad",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.498,
+      "severity": 0.474,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "the-hindu|general|2026-07-03|five-held-for-alleged-attack-on-anti-narcotics-squad"
+    },
+    {
+      "id": "al-jazeera-2026-07-03-mourners-bury-victims-of-damascus-cafe-bombing-with-six-lawy",
+      "published_at": "2026-07-03T14:28:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/7/3/mourners-bury-victims-of-damascus-cafe-bombing-with-six-lawyers-among-dead",
+      "headline": "Mourners bury victims of Damascus cafe bombing with six lawyers among dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.313,
+      "severity": 0.428,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "al-jazeera|general|2026-07-03|mourners-bury-victims-of-damascus-cafe-bombing-with-six-lawyers-among-dead"
+    },
+    {
+      "id": "cbc-2026-07-03-tommy-hunter-canada-s-country-gentleman-dead-at-89",
+      "published_at": "2026-07-03T14:49:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/entertainment/tommy-hunter-9.7257339",
+      "headline": "Tommy Hunter, 'Canada's Country Gentleman,' dead at 89",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.188,
+      "severity": 0.397,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "cbc|general|2026-07-03|tommy-hunter-canada-s-country-gentleman-dead-at-89"
+    },
+    {
+      "id": "dw-2026-07-03-nigeria-us-pulls-some-troops-after-anti-is-operation",
+      "published_at": "2026-07-03T15:03:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/nigeria-us-pulls-some-troops-after-anti-is-operation/a-77824484",
+      "headline": "Nigeria: US pulls some troops after anti-IS operation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.272,
+      "severity": 0.418,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "dw|general|2026-07-03|nigeria-us-pulls-some-troops-after-anti-is-operation"
+    },
+    {
+      "id": "al-jazeera-2026-07-03-hottest-june-on-record-in-france-as-heatwave-deaths-rise-to-",
+      "published_at": "2026-07-03T15:54:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/7/3/hottest-june-on-record-in-france-as-heatwave-deaths-rise-to-alarming-levels",
+      "headline": "Hottest June on record in France as heatwave deaths rise to alarming levels",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.005,
+      "severity": 0.351,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "al-jazeera|general|2026-07-03|hottest-june-on-record-in-france-as-heatwave-deaths-rise-to-alarming-levels"
+    },
+    {
+      "id": "nz-herald-2026-07-03-kawerau-river-tragedy-a-local-s-warnings-months-before-bank-",
+      "published_at": "2026-07-03T18:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/kawerau-river-tragedy-a-locals-warnings-months-before-bank-collapse-killed-two-boys/premium/DTPDVHD7ANB7ZOYUQST6WYRZ6Q/",
+      "headline": "Kawerau river tragedy: A local's warnings months before bank collapse killed two boys",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.109,
+      "severity": 0.377,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "nz-herald|general|2026-07-03|kawerau-river-tragedy-a-local-s-warnings-months-before-bank-collapse-killed-two"
+    },
+    {
+      "id": "nz-herald-2026-07-03-waikato-hospital-ed-death-prompts-iwi-call-for-urgent-action",
+      "published_at": "2026-07-03T19:30:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/waikato-news/news/waikato-hospital-ed-death-prompts-iwi-call-for-urgent-action/72QA5MEAQJCU7CVR74U6QSW7YM/",
+      "headline": "Waikato Hospital ED death prompts iwi call for urgent action",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:10:22Z",
+      "dedup_key": "nz-herald|general|2026-07-03|waikato-hospital-ed-death-prompts-iwi-call-for-urgent-action"
+    }
+  ]
+}

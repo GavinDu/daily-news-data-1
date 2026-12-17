@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:54:39Z",
+    "collection_window_start": "2026-05-04T00:00:00Z",
+    "collection_window_end": "2026-05-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "military-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 213 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-05-04-baby-died-on-mum-s-chest-after-midwife-failed-to-monitor-his",
+      "published_at": "2026-05-04T05:20:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/baby-died-on-mums-chest-after-midwife-failed-to-monitor-his-condition-following-birth/UIXNCIPC7BC5XJRLI32N7D3UA4/",
+      "headline": "Baby died on mum's chest after midwife failed to monitor his condition following birth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.055,
+      "severity": 0.364,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "nz-herald|general|2026-05-04|baby-died-on-mum-s-chest-after-midwife-failed-to-monitor-his-condition-following"
+    },
+    {
+      "id": "forbes-2026-05-04-at-least-3-dead-onboard-cruise-ship-after-suspected-rat-born",
+      "published_at": "2026-05-04T07:46:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/05/04/suspected-hantavirus-outbreak-on-cruise-ship-at-least-3-dead-and-3-others-infected/",
+      "headline": "At Least 3 Dead Onboard Cruise Ship After Suspected Rat-Borne Virus Outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.088,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "forbes|general|2026-05-04|at-least-3-dead-onboard-cruise-ship-after-suspected-rat-borne-virus-outbreak"
+    },
+    {
+      "id": "abc-australia-2026-05-04-iran-warns-us-navy-to-stay-clear-of-hormuz-after-trump-says-",
+      "published_at": "2026-05-04T08:58:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-04/iran-warns-us-navy-to-stay-clear-of-hormuz/106640258",
+      "headline": "Iran warns US Navy to stay clear of Hormuz after Trump says US to help stranded ships",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.145,
+      "severity": 0.436,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "abc-australia|general|2026-05-04|iran-warns-us-navy-to-stay-clear-of-hormuz-after-trump-says-us-to-help-stranded"
+    },
+    {
+      "id": "globe-and-mail-2026-05-04-what-is-hantavirus-how-does-it-spread-and-what-are-the-sympt",
+      "published_at": "2026-05-04T12:56:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-what-is-hantavirus-cruise-ship-outbreak-symptoms/",
+      "headline": "What is hantavirus, how does it spread and what are the symptoms?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.406,
+      "severity": 0.502,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "globe-and-mail|general|2026-05-04|what-is-hantavirus-how-does-it-spread-and-what-are-the-symptoms"
+    },
+    {
+      "id": "the-conversation-2026-05-04-the-covid-19-pandemic-exposed-the-load-that-mothers-carry-an",
+      "published_at": "2026-05-04T13:36:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/the-covid-19-pandemic-exposed-the-load-that-mothers-carry-and-its-still-being-ignored-today-275922",
+      "headline": "The COVID-19 pandemic exposed the load that mothers carry — and it's still being ignored today",
+      "summary": "not really doing any of the household stuff. And that just happened to be my husband who was always home. come home worked",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.2,
+      "severity": 0.4,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "the-conversation|general|2026-05-04|the-covid-19-pandemic-exposed-the-load-that-mothers-carry-and-it-s-still-being-i"
+    },
+    {
+      "id": "globe-and-mail-2026-05-04-who-says-hantavirus-risk-to-wider-public-is-low-after-suspec",
+      "published_at": "2026-05-04T13:37:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-hantavirus-outbreak-cruise-ship-evacuations/",
+      "headline": "WHO says hantavirus risk to wider public is low after suspected outbreak on cruise ship",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.469,
+      "severity": 0.467,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "globe-and-mail|general|2026-05-04|who-says-hantavirus-risk-to-wider-public-is-low-after-suspected-outbreak-on-crui"
+    },
+    {
+      "id": "indian-express-2026-05-04-iiit-student-dies-by-suicide-at-nagpur-campus-probe-underway",
+      "published_at": "2026-05-04T13:40:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/mumbai/iiit-nagpur-student-suicide-hostel-incident-10672527/",
+      "headline": "IIIT student dies by suicide at Nagpur campus; probe underway",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.564,
+      "severity": 0.491,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "indian-express|general|2026-05-04|iiit-student-dies-by-suicide-at-nagpur-campus-probe-underway"
+    },
+    {
+      "id": "cnbc-2026-05-04-supreme-court-lifts-mail-ban-on-abortion-pill-mifepristone",
+      "published_at": "2026-05-04T14:57:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/04/supreme-court-abortion-pill-mifepristone.html",
+      "headline": "Supreme Court lifts mail ban on abortion pill mifepristone",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.425,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "cnbc|general|2026-05-04|supreme-court-lifts-mail-ban-on-abortion-pill-mifepristone"
+    },
+    {
+      "id": "bbc-2026-05-04-two-arrested-over-arson-attack-at-golders-green-memorial",
+      "published_at": "2026-05-04T15:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9v3kvjxr4mo",
+      "headline": "Two arrested over arson attack at Golders Green memorial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "bbc|general|2026-05-04|two-arrested-over-arson-attack-at-golders-green-memorial"
+    },
+    {
+      "id": "the-hindu-2026-05-04-two-killed-after-car-hits-bystanders-in-leipzig-driver-arres",
+      "published_at": "2026-05-04T17:25:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/two-killed-after-car-hits-bystanders-in-leipzig-driver-arrested/article70940207.ece",
+      "headline": "Two killed after car hits bystanders in Leipzig driver arrested",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.385,
+      "severity": 0.446,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "the-hindu|general|2026-05-04|two-killed-after-car-hits-bystanders-in-leipzig-driver-arrested"
+    },
+    {
+      "id": "the-hindu-2026-05-04-three-indians-injured-after-fire-breaks-out-in-uae-s-fujaira",
+      "published_at": "2026-05-04T17:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/indians-injured-in-uae-fujairah-iran-drone-attack/article70940253.ece",
+      "headline": "Three Indians injured after fire breaks out in UAE's Fujairah due to drone attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.282,
+      "severity": 0.42,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "the-hindu|general|2026-05-04|three-indians-injured-after-fire-breaks-out-in-uae-s-fujairah-due-to-drone-attac"
+    },
+    {
+      "id": "fortune-2026-05-04-the-dark-side-of-the-american-work-ethic-widespread-sleep-de",
+      "published_at": "2026-05-04T17:50:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/05/04/americans-sleep-deprived-work-hours-economic-drag/",
+      "headline": "The dark side of the American work ethic: widespread sleep deprivation, linked to obesity, depression, even early death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.223,
+      "severity": 0.406,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "fortune|general|2026-05-04|the-dark-side-of-the-american-work-ethic-widespread-sleep-deprivation-linked-to"
+    },
+    {
+      "id": "indian-express-2026-05-04-two-year-old-falls-in-drain-near-house-in-north-delhi-while-",
+      "published_at": "2026-05-04T18:39:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/delhi/two-year-old-falls-in-drain-near-house-in-north-delhi-while-playing-dies-10672827/",
+      "headline": "Two-year-old falls in drain near house in North Delhi while playing, dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.372,
+      "severity": 0.443,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "indian-express|general|2026-05-04|two-year-old-falls-in-drain-near-house-in-north-delhi-while-playing-dies"
+    },
+    {
+      "id": "military-times-2026-05-04-national-guard-officers-earn-medals-for-apprehending-gunman-",
+      "published_at": "2026-05-04T18:55:00Z",
+      "source": "Military Times",
+      "url": "https://www.militarytimes.com/news/your-military/2026/05/04/national-guard-officers-earn-medals-for-apprehending-gunman-in-dc-shooting/",
+      "headline": "National Guard officers earn medals for apprehending gunman in DC shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "military-times|general|2026-05-04|national-guard-officers-earn-medals-for-apprehending-gunman-in-dc-shooting"
+    },
+    {
+      "id": "abc-australia-2026-05-04-three-dead-in-ballina-boating-accident-off-nsw-coast",
+      "published_at": "2026-05-04T19:42:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-05/nsw-three-dead-ballina-boating-accident/106641384",
+      "headline": "Three dead in Ballina boating accident off NSW coast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.182,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:54:39Z",
+      "dedup_key": "abc-australia|general|2026-05-04|three-dead-in-ballina-boating-accident-off-nsw-coast"
+    }
+  ]
+}

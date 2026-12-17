@@ -1,0 +1,291 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:42:46Z",
+    "collection_window_start": "2026-03-18T00:00:00Z",
+    "collection_window_end": "2026-03-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 533 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "daily-mail-2026-03-18-marco-rubio-places-all-us-embassies-on-alert-to-brace-for-ir",
+      "published_at": "2026-03-18T01:36:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15655563/Marco-Rubio-embassies-brace-Iran-war-retaliation.html",
+      "headline": "Marco Rubio places ALL US embassies on alert to brace for Iran war retaliation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.441,
+      "severity": 0.46,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "daily-mail|general|2026-03-18|marco-rubio-places-all-us-embassies-on-alert-to-brace-for-iran-war-retaliation"
+    },
+    {
+      "id": "bbc-2026-03-18-sheppey-mum-calls-for-free-meningitis-b-vaccine-after-two-di",
+      "published_at": "2026-03-18T05:56:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cp8r3zpxey0o",
+      "headline": "Sheppey mum calls for free meningitis B vaccine after two die in outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.278,
+      "severity": 0.419,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "bbc|general|2026-03-18|sheppey-mum-calls-for-free-meningitis-b-vaccine-after-two-die-in-outbreak"
+    },
+    {
+      "id": "bbc-2026-03-18-has-new-investigative-dscc-crime-unit-improved-military-just",
+      "published_at": "2026-03-18T06:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c15xnqdee2xo",
+      "headline": "Has new investigative DSCC crime unit improved military justice?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.213,
+      "severity": 0.453,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "bbc|general|2026-03-18|has-new-investigative-dscc-crime-unit-improved-military-justice"
+    },
+    {
+      "id": "sydney-morning-herald-2026-03-18-us-iran-war-iran-hits-back-after-death-of-security-chief-ali",
+      "published_at": "2026-03-18T07:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/middle-east/iran-hits-back-after-death-of-security-chief-as-trump-takes-aim-at-allies-20260318-p5p0yk.html",
+      "headline": "US-Iran war: Iran hits back after death of security chief Ali Larijani as Donald Trump takes aim at allies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.271,
+      "severity": 0.468,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "sydney-morning-herald|general|2026-03-18|us-iran-war-iran-hits-back-after-death-of-security-chief-ali-larijani-as-donald"
+    },
+    {
+      "id": "nbc-news-2026-03-18-israel-says-it-killed-another-iranian-leader-but-that-doesn-",
+      "published_at": "2026-03-18T09:00:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/iran/israel-killed-larijani-iran-war-leader-winning-trump-hormuz-rcna263860",
+      "headline": "Israel says it killed another Iranian leader, but that doesn't mean it's winning the war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.187,
+      "severity": 0.397,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "nbc-news|general|2026-03-18|israel-says-it-killed-another-iranian-leader-but-that-doesn-t-mean-it-s-winning"
+    },
+    {
+      "id": "bbc-2026-03-18-assisted-dying-is-not-going-away-says-msp-behind-rejected-bi",
+      "published_at": "2026-03-18T11:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2r2qqw4npo",
+      "headline": "Assisted dying 'is not going away' says MSP behind rejected bill",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.109,
+      "severity": 0.427,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "bbc|general|2026-03-18|assisted-dying-is-not-going-away-says-msp-behind-rejected-bill"
+    },
+    {
+      "id": "indian-express-2026-03-18-microsoft-considers-legal-action-over-50-billion-amazon-open",
+      "published_at": "2026-03-18T13:00:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/microsoft-considers-legal-action-over-50-billion-amazon-openai-cloud-deal-report-10589021/",
+      "headline": "Microsoft considers legal action over $50 billion Amazon-OpenAI cloud deal: Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSFT",
+        "AMZN"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.269,
+      "severity": 0.567,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "indian-express|general|2026-03-18|microsoft-considers-legal-action-over-50-billion-amazon-openai-cloud-deal-report"
+    },
+    {
+      "id": "indian-express-2026-03-18-fitbit-s-ai-coach-can-now-see-your-medical-records-here-s-ho",
+      "published_at": "2026-03-18T13:21:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/technology/tech-news-technology/fitbits-ai-coach-can-now-see-your-medical-records-heres-how-it-changes-your-health-tracking-10589051/",
+      "headline": "Fitbit's AI Coach can now see your medical records; here's how it changes your health tracking | Technology News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.134,
+      "severity": 0.433,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "indian-express|general|2026-03-18|fitbit-s-ai-coach-can-now-see-your-medical-records-here-s-how-it-changes-your-he"
+    },
+    {
+      "id": "abc-australia-2026-03-18-military-officers-arrested-over-acid-attack-on-human-rights-",
+      "published_at": "2026-03-18T13:25:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-19/military-officers-arrested-over-indonesia-acid-attack/106471030",
+      "headline": "Military officers arrested over acid attack on human rights campaigner Andrie Yunus in Jakarta",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.341,
+      "severity": 0.435,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "abc-australia|general|2026-03-18|military-officers-arrested-over-acid-attack-on-human-rights-campaigner-andrie-yu"
+    },
+    {
+      "id": "the-hindu-2026-03-18-after-student-s-death-protest-at-rgukt-over-ill-equipped-hea",
+      "published_at": "2026-03-18T13:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/after-students-death-protest-at-rgukt-over-ill-equipped-health-centre-on-campus/article70757931.ece",
+      "headline": "After student's death, protest at RGUKT over ill-equipped health centre on campus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "the-hindu|general|2026-03-18|after-student-s-death-protest-at-rgukt-over-ill-equipped-health-centre-on-campus"
+    },
+    {
+      "id": "bbc-2026-03-18-very-difficult-to-stop-bbc-visits-scene-of-iran-cluster-bomb",
+      "published_at": "2026-03-18T16:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwy9yldgn7qo",
+      "headline": "'Very difficult to stop': BBC visits scene of Iran cluster bomb strike on Israel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.254,
+      "severity": 0.413,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "bbc|general|2026-03-18|very-difficult-to-stop-bbc-visits-scene-of-iran-cluster-bomb-strike-on-israel"
+    },
+    {
+      "id": "bbc-2026-03-18-iran-s-intelligence-minister-esmail-khatib-killed-in-air-str",
+      "published_at": "2026-03-18T17:05:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c2d1dz14k51o",
+      "headline": "Iran's intelligence minister Esmail Khatib killed in air strike, Israel says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.07,
+      "severity": 0.417,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "bbc|general|2026-03-18|iran-s-intelligence-minister-esmail-khatib-killed-in-air-strike-israel-says"
+    },
+    {
+      "id": "the-hindu-2026-03-18-iran-vows-to-attack-gulf-energy-centres-after-u-s-israel-str",
+      "published_at": "2026-03-18T17:28:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/iran-vows-to-attack-gulf-energy-centres-after-us-israel-strike-on-its-gas-field/article70758723.ece",
+      "headline": "Iran vows to attack Gulf energy centres after U.S.-Israel strike on its gas field",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.232,
+      "severity": 0.408,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "the-hindu|general|2026-03-18|iran-vows-to-attack-gulf-energy-centres-after-u-s-israel-strike-on-its-gas-field"
+    },
+    {
+      "id": "bbc-2026-03-18-spider-man-brand-new-day-trailer-release-is-genius-says-fan",
+      "published_at": "2026-03-18T17:47:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx2l2pvxk6po",
+      "headline": "Spider-Man: Brand New Day trailer release is genius, says fan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.192,
+      "severity": 0.498,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "bbc|general|2026-03-18|spider-man-brand-new-day-trailer-release-is-genius-says-fan"
+    },
+    {
+      "id": "daily-mail-2026-03-18-a-very-somber-trump-gives-a-final-salute-to-six-more-us-troo",
+      "published_at": "2026-03-18T19:04:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15658091/A-somber-Trump-gives-final-salute-six-US-troops-killed-Iran-war-death-toll-continues-rise.html",
+      "headline": "A very somber Trump gives a final salute to six more US troops killed in Iran war as death toll continues to rise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:42:46Z",
+      "dedup_key": "daily-mail|general|2026-03-18|a-very-somber-trump-gives-a-final-salute-to-six-more-us-troops-killed-in-iran-wa"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:21:50Z",
+    "collection_window_start": "2025-12-31T00:00:00Z",
+    "collection_window_end": "2025-12-31T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 308 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2025-12-31-dow-jones-top-company-headlines-at-7-pm-et-hyatt-hotels-cuts",
+      "published_at": "2025-12-31T00:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202512305564/dow-jones-top-company-headlines-at-7-pm-et-hyatt-hotels-cuts-full-year-guidance-due-to-hurricane-damage-in-jamaica-csx",
+      "headline": "Dow Jones Top Company Headlines at 7 PM ET: Hyatt Hotels Cuts Full-Year Guidance Due to Hurricane Damage in Jamaica | CSX ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.151,
+      "severity": 0.488,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "morningstar|general|2025-12-31|dow-jones-top-company-headlines-at-7-pm-et-hyatt-hotels-cuts-full-year-guidance"
+    },
+    {
+      "id": "bbc-2025-12-31-machu-picchu-train-crash-leaves-one-dead-and-dozens-injured",
+      "published_at": "2025-12-31T01:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cn9zl309dz8o",
+      "headline": "Machu Picchu train crash leaves one dead and dozens injured",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.471,
+      "severity": 0.468,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "bbc|general|2025-12-31|machu-picchu-train-crash-leaves-one-dead-and-dozens-injured"
+    },
+    {
+      "id": "daily-mail-2025-12-31-did-you-have-a-surprisingly-blissful-christmas-this-is-why-i",
+      "published_at": "2025-12-31T01:20:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/lifestyle/article-15423059/Did-you-surprisingly-blissful-Christmas-time-worry-reveal-eight-subtle-signs-partner-drop-divorce-bomb-SARA-DAVISON.html",
+      "headline": "Did you have a surprisingly blissful Christmas? This is why it's time to worry... as we reveal the eight subtle signs your partner is about to drop the divorce bomb: SARA DAVISON",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.283,
+      "severity": 0.421,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "daily-mail|general|2025-12-31|did-you-have-a-surprisingly-blissful-christmas-this-is-why-it-s-time-to-worry-as"
+    },
+    {
+      "id": "nz-herald-2025-12-31-napier-road-death-police-name-man-who-died-in-hospital-after",
+      "published_at": "2025-12-31T01:34:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/napier-road-death-police-name-man-who-died-in-hospital-after-being-struck-on-boxing-day/HEW3NTWCJZCC3IPXDMX65T2QZQ/",
+      "headline": "Napier road death: Police name man who died in hospital after being struck on Boxing Day",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "nz-herald|general|2025-12-31|napier-road-death-police-name-man-who-died-in-hospital-after-being-struck-on-box"
+    },
+    {
+      "id": "daily-mail-2025-12-31-chilling-omen-of-house-price-crash-as-america-s-no-2-homebui",
+      "published_at": "2025-12-31T05:22:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/real-estate/article-15422547/lennar-homebuilder-housing-market-prices.html",
+      "headline": "Chilling omen of house price crash as America's No 2 homebuilder forced to slash prices by 10%",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.389,
+      "severity": 0.447,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "daily-mail|general|2025-12-31|chilling-omen-of-house-price-crash-as-america-s-no-2-homebuilder-forced-to-slash"
+    },
+    {
+      "id": "the-hindu-2025-12-31-thailand-frees-18-cambodian-soldiers-as-ceasefire-holds",
+      "published_at": "2025-12-31T05:24:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/thailand-frees-18-cambodian-soldiers-as-ceasefire-holds/article70455852.ece",
+      "headline": "Thailand frees 18 Cambodian soldiers as ceasefire holds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.004,
+      "severity": 0.401,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "the-hindu|general|2025-12-31|thailand-frees-18-cambodian-soldiers-as-ceasefire-holds"
+    },
+    {
+      "id": "cnn-2025-12-31-new-year-s-brings-new-flood-threat-to-california-rainfall-to",
+      "published_at": "2025-12-31T07:15:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2025/12/31/weather/california-storms-rain-flooding-new-years-rose-parade-climate-hnk",
+      "headline": "New Year's brings new flood threat to California, rainfall to Rose Parade for first time in two decades",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.096,
+      "severity": 0.374,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "cnn|general|2025-12-31|new-year-s-brings-new-flood-threat-to-california-rainfall-to-rose-parade-for-fir"
+    },
+    {
+      "id": "dw-2025-12-31-israel-moves-to-suspend-major-aid-groups-in-gaza-dw-12-31-20",
+      "published_at": "2025-12-31T08:00:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/israel-moves-to-suspend-major-aid-groups-in-gaza/a-75347346",
+      "headline": "Israel moves to suspend major aid groups in Gaza – DW – 12/31/2025",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.185,
+      "severity": 0.446,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "dw|general|2025-12-31|israel-moves-to-suspend-major-aid-groups-in-gaza-dw-12-31-2025"
+    },
+    {
+      "id": "cbc-2025-12-31-death-of-skier-who-fell-into-snow-in-banff-alta-raises-a-dan",
+      "published_at": "2025-12-31T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/snow-immersion-suffocation-skiing-9.7030730",
+      "headline": "Death of skier who fell into snow in Banff, Alta., raises a danger of snow sports",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.334,
+      "severity": 0.433,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "cbc|general|2025-12-31|death-of-skier-who-fell-into-snow-in-banff-alta-raises-a-danger-of-snow-sports"
+    },
+    {
+      "id": "the-hindu-2025-12-31-khaleda-zia-s-funeral-jaishankar-meets-tarique-rahman-in-dha",
+      "published_at": "2025-12-31T09:27:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/khaleda-zias-funeral-jaishankar-meets-tarique-rahman-in-dhaka-hands-over-pm-modis-condolence-letter/article70456346.ece",
+      "headline": "Khaleda Zia's funeral: Jaishankar meets Tarique Rahman in Dhaka, hands over PM Modi's condolence letter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.06,
+      "severity": 0.415,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "the-hindu|general|2025-12-31|khaleda-zia-s-funeral-jaishankar-meets-tarique-rahman-in-dhaka-hands-over-pm-mod"
+    },
+    {
+      "id": "bbc-2025-12-31-heavy-police-presence-in-sydney-for-new-year-s-celebrations-",
+      "published_at": "2025-12-31T11:49:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/clye3xz52e5o",
+      "headline": "Heavy police presence in Sydney for New Year's celebrations after Bondi attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.075,
+      "severity": 0.369,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "bbc|general|2025-12-31|heavy-police-presence-in-sydney-for-new-year-s-celebrations-after-bondi-attack"
+    },
+    {
+      "id": "nbc-news-2025-12-31-suspect-in-death-threat-against-richard-grenell-ordered-held",
+      "published_at": "2025-12-31T13:25:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/justice-department/suspect-death-threat-richard-grenell-president-kennedy-center-trump-rcna251657",
+      "headline": "Suspect in death threat against Richard Grenell ordered held without bond",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.299,
+      "severity": 0.425,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "nbc-news|general|2025-12-31|suspect-in-death-threat-against-richard-grenell-ordered-held-without-bond"
+    },
+    {
+      "id": "bbc-2025-12-31-eu-s-top-diplomat-rejects-russian-claims-of-ukrainian-attack",
+      "published_at": "2025-12-31T14:44:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c0q4e4e4ldyo",
+      "headline": "EU's top diplomat rejects Russian claims of Ukrainian attack on government sites",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.241,
+      "severity": 0.41,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "bbc|general|2025-12-31|eu-s-top-diplomat-rejects-russian-claims-of-ukrainian-attack-on-government-sites"
+    },
+    {
+      "id": "sydney-morning-herald-2025-12-31-maroubra-beach-death-woman-dead-after-being-knocked-into-wat",
+      "published_at": "2025-12-31T19:40:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/woman-dead-after-being-knocked-into-water-at-sydney-beach-20260101-p5nr0m.html",
+      "headline": "Maroubra beach death: Woman dead after being knocked into water at Sydney beach",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.145,
+      "severity": 0.386,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-31|maroubra-beach-death-woman-dead-after-being-knocked-into-water-at-sydney-beach"
+    },
+    {
+      "id": "cbc-2025-12-31-barrie-ont-cancels-new-year-s-eve-event-due-to-severe-weathe",
+      "published_at": "2025-12-31T20:23:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/barrie-cancels-nye-severe-weather-9.7031478",
+      "headline": "Barrie, Ont., cancels New Year's Eve event due to severe weather",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.104,
+      "severity": 0.426,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:21:50Z",
+      "dedup_key": "cbc|general|2025-12-31|barrie-ont-cancels-new-year-s-eve-event-due-to-severe-weather"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:20:17Z",
+    "collection_window_start": "2026-08-13T00:00:00Z",
+    "collection_window_end": "2026-08-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "scientific-american": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 242 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-08-13-missile-threat-prompted-secret-service-to-move-trump-off-air",
+      "published_at": "2026-08-13T00:02:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-missile-threat-prompted-secret-service-to-move-trump-off-air-force-one/",
+      "headline": "Missile threat prompted Secret Service to move Trump off Air Force One, source says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.107,
+      "severity": 0.377,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "globe-and-mail|general|2026-08-13|missile-threat-prompted-secret-service-to-move-trump-off-air-force-one-source-sa"
+    },
+    {
+      "id": "cnn-2026-08-13-christopher-gillum-ex-officer-accused-of-plotting-new-orlean",
+      "published_at": "2026-08-13T02:06:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/08/12/us/gillum-jazz-fest-plot-released",
+      "headline": "Christopher Gillum, ex-officer accused of plotting New Orleans attack, released after grand jury declines to indict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.36,
+      "severity": 0.44,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "cnn|general|2026-08-13|christopher-gillum-ex-officer-accused-of-plotting-new-orleans-attack-released-af"
+    },
+    {
+      "id": "abc-australia-2026-08-13-coroner-finds-man-died-at-rah-amid-systemic-failings-of-over",
+      "published_at": "2026-08-13T05:03:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-13/inquest-finds-petar-josipovic-died-after-surgery-delays/107033270",
+      "headline": "Coroner finds man died at RAH amid 'systemic failings' of 'overworked' health system",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.269,
+      "severity": 0.417,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "abc-australia|general|2026-08-13|coroner-finds-man-died-at-rah-amid-systemic-failings-of-overworked-health-system"
+    },
+    {
+      "id": "abc-australia-2026-08-13-four-women-killed-in-alleged-violence-in-queensland-in-less-",
+      "published_at": "2026-08-13T05:28:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-13/domestic-violence-women-killed-in-queensland/107031726",
+      "headline": "Four women killed in alleged violence in Queensland in less than two months",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "abc-australia|general|2026-08-13|four-women-killed-in-alleged-violence-in-queensland-in-less-than-two-months"
+    },
+    {
+      "id": "nbc-news-2026-08-13-colombia-s-earthquake-is-d-j-vu-for-venezuelans",
+      "published_at": "2026-08-13T08:59:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/south-america/colombias-earthquake-deja-vu-venezuelans-rcna592279",
+      "headline": "Colombia's earthquake is déjà vu for Venezuelans",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.254,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "nbc-news|general|2026-08-13|colombia-s-earthquake-is-d-j-vu-for-venezuelans"
+    },
+    {
+      "id": "bbc-2026-08-13-man-dies-days-after-explosion-at-newton-longville-bungalow",
+      "published_at": "2026-08-13T09:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c74grygm2neo",
+      "headline": "Man dies days after explosion at Newton Longville bungalow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.091,
+      "severity": 0.373,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "bbc|general|2026-08-13|man-dies-days-after-explosion-at-newton-longville-bungalow"
+    },
+    {
+      "id": "globe-and-mail-2026-08-13-reform-uk-leader-nigel-farage-faces-off-against-count-binfac",
+      "published_at": "2026-08-13T09:50:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-nigel-farage-count-binface-british-special-election-clacton-uk/",
+      "headline": "Reform UK leader Nigel Farage faces off against Count Binface in British special election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.016,
+      "severity": 0.404,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "globe-and-mail|general|2026-08-13|reform-uk-leader-nigel-farage-faces-off-against-count-binface-in-british-special"
+    },
+    {
+      "id": "the-hindu-2026-08-13-family-of-mayiladuthurai-fisherman-killed-in-saudi-arabia-se",
+      "published_at": "2026-08-13T13:22:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/family-of-mayiladuthurai-fisherman-killed-in-saudi-arabia-seek-early-repatriation-of-body/article71341016.ece",
+      "headline": "Family of Mayiladuthurai fisherman killed in Saudi Arabia seek early repatriation of body",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.173,
+      "severity": 0.393,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "the-hindu|general|2026-08-13|family-of-mayiladuthurai-fisherman-killed-in-saudi-arabia-seek-early-repatriatio"
+    },
+    {
+      "id": "globe-and-mail-2026-08-13-iran-and-u-s-make-competing-claims-over-control-of-strait-of",
+      "published_at": "2026-08-13T13:27:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-iran-us-strait-of-hormuz/",
+      "headline": "Iran and U.S. make competing claims over control of Strait of Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.128,
+      "severity": 0.432,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "globe-and-mail|general|2026-08-13|iran-and-u-s-make-competing-claims-over-control-of-strait-of-hormuz"
+    },
+    {
+      "id": "the-hindu-2026-08-13-woman-toddler-grandson-killed-four-injured-in-namakkal-crash",
+      "published_at": "2026-08-13T13:27:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/woman-toddler-grandson-killed-four-injured-in-namakkal-crash/article71340707.ece",
+      "headline": "Woman, toddler grandson killed, four injured in Namakkal crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.622,
+      "severity": 0.505,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "the-hindu|general|2026-08-13|woman-toddler-grandson-killed-four-injured-in-namakkal-crash"
+    },
+    {
+      "id": "bbc-2026-08-13-ngorongoro-tanzanian-police-arrest-rangers-over-death-in-con",
+      "published_at": "2026-08-13T14:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cd7lp92xv8go",
+      "headline": "Ngorongoro: Tanzanian police arrest rangers over death in conservation area",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "bbc|general|2026-08-13|ngorongoro-tanzanian-police-arrest-rangers-over-death-in-conservation-area"
+    },
+    {
+      "id": "bbc-2026-08-13-person-fined-for-using-foghorn-to-wake-sleeping-polar-bear",
+      "published_at": "2026-08-13T15:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2k1r97vx7o",
+      "headline": "Person fined for using foghorn to wake sleeping polar bear",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "bbc|general|2026-08-13|person-fined-for-using-foghorn-to-wake-sleeping-polar-bear"
+    },
+    {
+      "id": "bbc-2026-08-13-two-seriously-hurt-as-passenger-train-derails-in-lewes",
+      "published_at": "2026-08-13T15:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cz972d30l30o",
+      "headline": "Two seriously hurt as passenger train derails in Lewes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.343,
+      "severity": 0.486,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "bbc|general|2026-08-13|two-seriously-hurt-as-passenger-train-derails-in-lewes"
+    },
+    {
+      "id": "scientific-american-2026-08-13-rare-tropical-storm-lala-on-course-for-hawaii-with-hurricane",
+      "published_at": "2026-08-13T17:30:00Z",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/rare-tropical-storm-lala-on-course-for-hawaii-with-hurricane-conditions-possible/",
+      "headline": "Rare Tropical Storm Lala on course for Hawaii, with hurricane conditions possible",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.181,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "scientific-american|general|2026-08-13|rare-tropical-storm-lala-on-course-for-hawaii-with-hurricane-conditions-possible"
+    },
+    {
+      "id": "nz-herald-2026-08-13-at-43-i-was-a-fit-marathon-runner-i-never-expected-to-have-a",
+      "published_at": "2026-08-13T18:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/lifestyle/at-43-i-was-a-fit-marathon-runner-i-never-expected-to-have-a-heart-attack/premium/Z3O4DBPPXFETFLF5XPMNPHCDFM/",
+      "headline": "At 43, I was a fit marathon runner – I never expected to have a heart attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.073,
+      "severity": 0.368,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:20:17Z",
+      "dedup_key": "nz-herald|general|2026-08-13|at-43-i-was-a-fit-marathon-runner-i-never-expected-to-have-a-heart-attack"
+    }
+  ]
+}

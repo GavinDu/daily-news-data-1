@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:39:07Z",
+    "collection_window_start": "2026-03-04T00:00:00Z",
+    "collection_window_end": "2026-03-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 424 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "daily-mail-2026-03-04-megyn-kelly-doubles-down-on-criticism-of-trump-s-attack-on-i",
+      "published_at": "2026-03-04T00:04:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15611459/Megyn-Kelly-Trumps-attack-Iran.html",
+      "headline": "Megyn Kelly doubles down on criticism of Trump's attack on Iran and warns it is costing president female support",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.195,
+      "severity": 0.399,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "daily-mail|general|2026-03-04|megyn-kelly-doubles-down-on-criticism-of-trump-s-attack-on-iran-and-warns-it-is"
+    },
+    {
+      "id": "business-insider-2026-03-04-us-releases-names-of-4-service-members-killed-in-the-iran-co",
+      "published_at": "2026-03-04T01:27:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/us-releases-names-service-members-killed-in-the-iran-conflict-2026-3",
+      "headline": "US Releases Names of 4 Service Members Killed in the Iran Conflict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "business-insider|general|2026-03-04|us-releases-names-of-4-service-members-killed-in-the-iran-conflict"
+    },
+    {
+      "id": "japan-times-2026-03-04-trump-threatens-spain-ties-over-iran-war-refusal",
+      "published_at": "2026-03-04T01:35:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/03/04/world/politics/trump-spain-ties-iran-war/",
+      "headline": "Trump threatens Spain ties over Iran war refusal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.306,
+      "severity": 0.476,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "japan-times|general|2026-03-04|trump-threatens-spain-ties-over-iran-war-refusal"
+    },
+    {
+      "id": "bbc-2026-03-04-uk-announces-first-repatriation-flight-out-of-middle-east",
+      "published_at": "2026-03-04T03:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cy4wwd2jlypo",
+      "headline": "UK announces first repatriation flight out of Middle East",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "bbc|general|2026-03-04|uk-announces-first-repatriation-flight-out-of-middle-east"
+    },
+    {
+      "id": "daily-mail-2026-03-04-us-military-launches-joint-operation-with-ecuador-against-te",
+      "published_at": "2026-03-04T05:29:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15612227/US-military-Ecuador-terrorist-groups.html",
+      "headline": "US military launches joint operation with Ecuador against terrorist groups in South American country",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.281,
+      "severity": 0.52,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "daily-mail|general|2026-03-04|us-military-launches-joint-operation-with-ecuador-against-terrorist-groups-in-so"
+    },
+    {
+      "id": "sydney-morning-herald-2026-03-04-war-crimes-charge-over-the-attack-on-iran-go-too-far",
+      "published_at": "2026-03-04T07:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/war-crimes-charge-over-the-attack-on-iran-go-too-far-20260304-p5o79s.html",
+      "headline": "War crimes charge over the attack on Iran go too far",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.209,
+      "severity": 0.402,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "sydney-morning-herald|general|2026-03-04|war-crimes-charge-over-the-attack-on-iran-go-too-far"
+    },
+    {
+      "id": "cnbc-2026-03-04-trump-tariffs-bessent-says-15-this-week-ieepa-levels-later",
+      "published_at": "2026-03-04T12:28:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/04/bessent-says-global-15percent-tariff-starts-this-week-move-back-to-prior-rates-within-5-months.html",
+      "headline": "Trump tariffs: Bessent says 15% this week, IEEPA levels later",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.055,
+      "severity": 0.414,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "cnbc|general|2026-03-04|trump-tariffs-bessent-says-15-this-week-ieepa-levels-later"
+    },
+    {
+      "id": "daily-mail-2026-03-04-megyn-kelly-launches-astonishing-attack-on-her-old-fox-news-",
+      "published_at": "2026-03-04T12:43:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/media/article-15613507/Megyn-Kelly-Iran-Sean-Hannity-Trump-supplicant-insult.html",
+      "headline": "Megyn Kelly launches astonishing attack on her old Fox News stablemate",
+      "summary": "this is your idea and it a great one and you're the leader of the free world and we need you",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.204,
+      "severity": 0.401,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "daily-mail|general|2026-03-04|megyn-kelly-launches-astonishing-attack-on-her-old-fox-news-stablemate"
+    },
+    {
+      "id": "japan-times-2026-03-04-nearly-150-missing-after-iranian-warship-sinks-off-sri-lanka",
+      "published_at": "2026-03-04T12:43:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/03/04/world/iran-warship-sinks/",
+      "headline": "Nearly 150 missing after Iranian warship sinks off Sri Lanka",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.23,
+      "severity": 0.457,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "japan-times|general|2026-03-04|nearly-150-missing-after-iranian-warship-sinks-off-sri-lanka"
+    },
+    {
+      "id": "the-independent-2026-03-04-tributes-paid-to-six-us-troops-killed-in-iran-drone-strike-i",
+      "published_at": "2026-03-04T13:30:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/iran-airstrikes-casualties-nicole-amor-cody-khork-tietjens-b2931557.html",
+      "headline": "Tributes paid to six US troops killed in Iran drone strike including mother who was two days away from returning home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.031,
+      "severity": 0.358,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "the-independent|general|2026-03-04|tributes-paid-to-six-us-troops-killed-in-iran-drone-strike-including-mother-who"
+    },
+    {
+      "id": "the-independent-2026-03-04-iran-conflict-latest-uk-troops-on-high-alert-and-ready-for-d",
+      "published_at": "2026-03-04T15:14:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/politics/iran-war-middle-east-uk-army-cyprus-b2931835.html",
+      "headline": "Iran conflict latest: UK troops on high alert and ready for deployment in Cyprus, Western officials say",
+      "summary": "haphazard and hugely escalatory#1529|47||almost every hour and could go on for some time#1692|50||not just short term",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.137,
+      "severity": 0.384,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "the-independent|general|2026-03-04|iran-conflict-latest-uk-troops-on-high-alert-and-ready-for-deployment-in-cyprus"
+    },
+    {
+      "id": "dw-2026-03-04-charting-the-us-israel-war-with-iran",
+      "published_at": "2026-03-04T15:16:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/charting-the-us-israel-war-with-iran/a-76209201",
+      "headline": "Charting the US-Israel war with Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.236,
+      "severity": 0.659,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "dw|general|2026-03-04|charting-the-us-israel-war-with-iran"
+    },
+    {
+      "id": "dw-2026-03-04-us-submarine-torpedoes-iranian-warship-in-indian-ocean",
+      "published_at": "2026-03-04T15:20:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-submarine-torpedoes-iranian-warship-in-indian-ocean/a-76216943",
+      "headline": "US submarine torpedoes Iranian warship in Indian Ocean",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.215,
+      "severity": 0.504,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "dw|general|2026-03-04|us-submarine-torpedoes-iranian-warship-in-indian-ocean"
+    },
+    {
+      "id": "nbc-news-2026-03-04-apple-announces-macbook-neo-iphone-17e-macbook-air-and-more",
+      "published_at": "2026-03-04T15:44:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/select/shopping/apple-iphone-17e-macbook-neo-m5-launch-preorder-rcna261675",
+      "headline": "Apple Announces MacBook Neo, iPhone 17e, MacBook Air and More.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.04,
+      "severity": 0.51,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "nbc-news|general|2026-03-04|apple-announces-macbook-neo-iphone-17e-macbook-air-and-more"
+    },
+    {
+      "id": "nbc-news-2026-03-04-blackout-in-cuba-leaves-millions-without-power",
+      "published_at": "2026-03-04T19:15:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/cuba/blackout-cuba-leaves-millions-power-rcna261755",
+      "headline": "Blackout in Cuba leaves millions without power",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.448,
+      "severity": 0.512,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:39:07Z",
+      "dedup_key": "nbc-news|general|2026-03-04|blackout-in-cuba-leaves-millions-without-power"
+    }
+  ]
+}

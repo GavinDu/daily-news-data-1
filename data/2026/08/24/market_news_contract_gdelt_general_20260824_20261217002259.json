@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:22:59Z",
+    "collection_window_start": "2026-08-24T00:00:00Z",
+    "collection_window_end": "2026-08-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 248 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-08-24-fast-moving-wildfire-amid-shifting-winds-threatens-reno-neva",
+      "published_at": "2026-08-24T01:17:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/fast-moving-wildfire-amid-shifting-winds-threatens-reno-nevada-forcing-thousands-to-evacuate/article71383006.ece",
+      "headline": "Fast-moving wildfire amid shifting winds threatens Reno, Nevada, forcing thousands to evacuate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "the-hindu|general|2026-08-24|fast-moving-wildfire-amid-shifting-winds-threatens-reno-nevada-forcing-thousands"
+    },
+    {
+      "id": "nbc-news-2026-08-24-french-tourist-dies-in-death-valley-heat-after-vehicle-gets-",
+      "published_at": "2026-08-24T01:24:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/french-tourist-dies-death-valley-heat-rcna594043",
+      "headline": "French tourist dies in Death Valley heat after vehicle gets stuck in mud",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.187,
+      "severity": 0.397,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "nbc-news|general|2026-08-24|french-tourist-dies-in-death-valley-heat-after-vehicle-gets-stuck-in-mud"
+    },
+    {
+      "id": "nbc-news-2026-08-24-suspect-in-quintuple-homicide-on-rural-property-outside-port",
+      "published_at": "2026-08-24T02:19:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/suspect-quintuple-homicide-rural-property-portland-found-dead-rcna594055",
+      "headline": "Suspect in quintuple homicide on rural property outside Portland found dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.204,
+      "severity": 0.401,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "nbc-news|general|2026-08-24|suspect-in-quintuple-homicide-on-rural-property-outside-portland-found-dead"
+    },
+    {
+      "id": "dw-2026-08-24-us-wildfire-forces-mass-evacuations-near-reno-nevada",
+      "published_at": "2026-08-24T05:18:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-wildfire-forces-mass-evacuations-near-reno-nevada/a-78480080",
+      "headline": "US: Wildfire forces mass evacuations near Reno, Nevada",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.241,
+      "severity": 0.41,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "dw|general|2026-08-24|us-wildfire-forces-mass-evacuations-near-reno-nevada"
+    },
+    {
+      "id": "time-2026-08-24-a-tsunami-for-ukraine-zelensky-rejects-wartime-elections",
+      "published_at": "2026-08-24T07:00:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/08/24/volodymyr-zelensky-elections-ukraine-wartime-mykhailo-fedorov/",
+      "headline": "A 'Tsunami' for Ukraine: Zelensky Rejects Wartime Elections",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.193,
+      "severity": 0.398,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "time|general|2026-08-24|a-tsunami-for-ukraine-zelensky-rejects-wartime-elections"
+    },
+    {
+      "id": "cnn-2026-08-24-us-launches-deadly-strike-on-alleged-drug-boat-believed-to-b",
+      "published_at": "2026-08-24T07:09:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/08/24/politics/us-military-strike-alleged-drug-boat-intl-hnk",
+      "headline": "US launches deadly strike on alleged drug boat, believed to be the first in two months",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.352,
+      "severity": 0.438,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "cnn|general|2026-08-24|us-launches-deadly-strike-on-alleged-drug-boat-believed-to-be-the-first-in-two-m"
+    },
+    {
+      "id": "cnn-2026-08-24-us-army-attack-helicopters-crashing-at-historically-high-rat",
+      "published_at": "2026-08-24T08:00:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/08/24/politics/us-army-attack-helicopters-crashing-at-historically-high-rate",
+      "headline": "US Army attack helicopters crashing at historically high rate amid mechanical issues",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.207,
+      "severity": 0.402,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "cnn|general|2026-08-24|us-army-attack-helicopters-crashing-at-historically-high-rate-amid-mechanical-is"
+    },
+    {
+      "id": "the-independent-2026-08-24-chinese-institute-apologises-for-issuing-7-7-magnitude-alert",
+      "published_at": "2026-08-24T08:11:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/china/china-7-7-earthquake-alarm-apology-b3038033.html",
+      "headline": "Chinese institute apologises for issuing 7.7-magnitude alert for much smaller earthquake",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.184,
+      "severity": 0.396,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "the-independent|general|2026-08-24|chinese-institute-apologises-for-issuing-7-7-magnitude-alert-for-much-smaller-ea"
+    },
+    {
+      "id": "bbc-2026-08-24-hawk-fire-90-000-told-to-evacuate-as-wildfire-approaches-ren",
+      "published_at": "2026-08-24T08:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c4gqlp0yzyjo",
+      "headline": "Hawk fire: 90,000 told to evacuate as wildfire approaches Reno, Nevada",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.37,
+      "severity": 0.443,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "bbc|general|2026-08-24|hawk-fire-90-000-told-to-evacuate-as-wildfire-approaches-reno-nevada"
+    },
+    {
+      "id": "bbc-2026-08-24-ogogo-nollywood-mourns-acting-legend-taiwo-hassan-who-died-a",
+      "published_at": "2026-08-24T08:53:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cg7k9rp10l0o",
+      "headline": "Ogogo: Nollywood mourns acting legend Taiwo Hassan who died at 66",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.472,
+      "severity": 0.468,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "bbc|general|2026-08-24|ogogo-nollywood-mourns-acting-legend-taiwo-hassan-who-died-at-66"
+    },
+    {
+      "id": "the-independent-2026-08-24-death-toll-from-earthquake-in-indonesia-s-flores-reaches-100",
+      "published_at": "2026-08-24T10:54:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/southeast-asia/indonesia-death-toll-earthquake-flores-b3038147.html",
+      "headline": "Death toll from earthquake in Indonesia's Flores reaches 100",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.363,
+      "severity": 0.441,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "the-independent|general|2026-08-24|death-toll-from-earthquake-in-indonesia-s-flores-reaches-100"
+    },
+    {
+      "id": "cbc-2026-08-24-food-conditioned-bear-killed-in-fort-nelson-as-resident-laun",
+      "published_at": "2026-08-24T11:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/food-conditioned-bears-killed-fort-nelson-9.7314756",
+      "headline": "Food-conditioned bear killed in Fort Nelson, as resident launches community safety petition",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.126,
+      "severity": 0.381,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "cbc|general|2026-08-24|food-conditioned-bear-killed-in-fort-nelson-as-resident-launches-community-safet"
+    },
+    {
+      "id": "the-hindu-2026-08-24-iran-s-rial-currency-hits-new-record-low-as-u-s-prepares-to-",
+      "published_at": "2026-08-24T11:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/irans-rial-currency-hits-new-record-low-as-us-prepares-to-announce-more-sanctions/article71384197.ece",
+      "headline": "Iran's rial currency hits new record low as U.S. prepares to announce more sanctions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.281,
+      "severity": 0.47,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "the-hindu|general|2026-08-24|iran-s-rial-currency-hits-new-record-low-as-u-s-prepares-to-announce-more-sancti"
+    },
+    {
+      "id": "cbc-2026-08-24-evacuation-alert-issued-for-wildfire-burning-near-lions-bay-",
+      "published_at": "2026-08-24T13:19:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/lions-bay-wildfire-evacuation-alert-9.7317679",
+      "headline": "Evacuation alert issued for wildfire burning near Lions Bay, B.C.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.403,
+      "severity": 0.451,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "cbc|general|2026-08-24|evacuation-alert-issued-for-wildfire-burning-near-lions-bay-b-c"
+    },
+    {
+      "id": "bbc-2026-08-24-racing-leeds-driver-on-trial-over-scott-hall-road-mum-and-da",
+      "published_at": "2026-08-24T16:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c70d367wzx5o",
+      "headline": "\"Racing\" Leeds driver on trial over Scott Hall Road mum and daughter deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.244,
+      "severity": 0.411,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:22:59Z",
+      "dedup_key": "bbc|general|2026-08-24|racing-leeds-driver-on-trial-over-scott-hall-road-mum-and-daughter-deaths"
+    }
+  ]
+}

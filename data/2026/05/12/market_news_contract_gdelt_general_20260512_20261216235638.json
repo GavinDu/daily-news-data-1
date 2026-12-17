@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:56:38Z",
+    "collection_window_start": "2026-05-12T00:00:00Z",
+    "collection_window_end": "2026-05-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 367 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-05-12-soldier-dies-during-parachute-training-course",
+      "published_at": "2026-05-12T01:22:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/soldier-dies-during-parachute-training-course-20260512-p5zvy5.html",
+      "headline": "Soldier dies during parachute training course",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.183,
+      "severity": 0.396,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "sydney-morning-herald|general|2026-05-12|soldier-dies-during-parachute-training-course"
+    },
+    {
+      "id": "the-hindu-2026-05-12-kyiv-under-air-attack-after-truce-expires-ukrainian-authorit",
+      "published_at": "2026-05-12T03:14:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/kyiv-under-air-attack-after-truce-expires-ukrainian-authorities/article70968157.ece",
+      "headline": "Kyiv under air attack after truce expires: Ukrainian authorities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.215,
+      "severity": 0.454,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "the-hindu|general|2026-05-12|kyiv-under-air-attack-after-truce-expires-ukrainian-authorities"
+    },
+    {
+      "id": "abc-australia-2026-05-12-senator-price-delivered-an-emotional-speech-in-wake-of-niece",
+      "published_at": "2026-05-12T08:06:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-12/senator-price-delivers-emotional-speech-in-wake-of-niece-death/106670500",
+      "headline": "Senator Price delivered an emotional speech in wake of niece's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.185,
+      "severity": 0.396,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "abc-australia|general|2026-05-12|senator-price-delivered-an-emotional-speech-in-wake-of-niece-s-death"
+    },
+    {
+      "id": "straits-times-2026-05-12-trump-s-beijing-visit-trade-tensions-and-rivalry",
+      "published_at": "2026-05-12T10:10:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/east-asia/trump-heads-to-beijing-amid-war-trade-tensions-and-hardened-rivalry",
+      "headline": "Trump's Beijing visit: Trade tensions and rivalry",
+      "summary": "we also see China still very much wants stability with the US",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.055,
+      "severity": 0.414,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "straits-times|general|2026-05-12|trump-s-beijing-visit-trade-tensions-and-rivalry"
+    },
+    {
+      "id": "bbc-2026-05-12-mayor-of-californian-city-resigns-over-chinese-agent-charge",
+      "published_at": "2026-05-12T11:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvgz87vmj65o",
+      "headline": "Mayor of Californian city resigns over Chinese agent charge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.319,
+      "severity": 0.48,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "bbc|general|2026-05-12|mayor-of-californian-city-resigns-over-chinese-agent-charge"
+    },
+    {
+      "id": "straits-times-2026-05-12-hezbollah-chief-says-group-s-weapons-not-part-of-talks-with-",
+      "published_at": "2026-05-12T11:15:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/middle-east/hezbollah-chief-says-groups-weapons-not-part-of-talks-with-israel",
+      "headline": "Hezbollah chief says group's weapons not part of talks with Israel",
+      "summary": "which are pure gains for Israel and free concessions by the Lebanese authorities#1639|77||a peace deal between Lebanon and Israel is eminently achievable and should be#1895|119||that comprehensive peace is contingent on the full restoration of Lebanese state authority and the complete disarmament#21",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.213,
+      "severity": 0.453,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "straits-times|general|2026-05-12|hezbollah-chief-says-group-s-weapons-not-part-of-talks-with-israel"
+    },
+    {
+      "id": "the-hindu-2026-05-12-at-least-100-killed-in-nigerian-airstrike-on-zamfara-market-",
+      "published_at": "2026-05-12T11:29:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/at-least-100-killed-in-nigerian-airstrike-on-zamfara-market-says-amnesty/article70969252.ece",
+      "headline": "At least 100 killed in Nigerian airstrike on Zamfara market, says Amnesty",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.296,
+      "severity": 0.424,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "the-hindu|general|2026-05-12|at-least-100-killed-in-nigerian-airstrike-on-zamfara-market-says-amnesty"
+    },
+    {
+      "id": "abc-australia-2026-05-12-who-are-the-budget-winners-and-losers",
+      "published_at": "2026-05-12T12:22:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-12/naus_winnerslosersupdate2_1205/106672632",
+      "headline": "Who are the budget winners and losers?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "abc-australia|general|2026-05-12|who-are-the-budget-winners-and-losers"
+    },
+    {
+      "id": "arab-news-2026-05-12-iran-says-us-must-accept-peace-plan-or-face-failure",
+      "published_at": "2026-05-12T13:26:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2643296/middle-east",
+      "headline": "Iran says US must accept peace plan or face 'failure'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.314,
+      "severity": 0.478,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "arab-news|general|2026-05-12|iran-says-us-must-accept-peace-plan-or-face-failure"
+    },
+    {
+      "id": "cnbc-2026-05-12-openai-trial-updates-sam-altman-set-to-testify-in-musk-suit",
+      "published_at": "2026-05-12T14:10:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/12/openai-trial-updates-sam-altman-set-to-testify-in-musk-suit.html",
+      "headline": "OpenAI trial updates: Sam Altman set to testify in Musk suit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.048,
+      "severity": 0.412,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "cnbc|general|2026-05-12|openai-trial-updates-sam-altman-set-to-testify-in-musk-suit"
+    },
+    {
+      "id": "cbc-2026-05-12-quebec-police-say-man-missing-since-october-killed-bobby-the",
+      "published_at": "2026-05-12T16:38:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/montreal-organized-crime-death-9.7196657",
+      "headline": "Quebec police say man missing since October killed 'Bobby the Greek' in Starbucks shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.468,
+      "severity": 0.467,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "cbc|general|2026-05-12|quebec-police-say-man-missing-since-october-killed-bobby-the-greek-in-starbucks"
+    },
+    {
+      "id": "globe-and-mail-2026-05-12-wildfire-near-whitecourt-alta-forces-about-100-families-out-",
+      "published_at": "2026-05-12T17:24:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/alberta/article-alberta-wildfire-whitecourt-evacuation/",
+      "headline": "Wildfire near Whitecourt, Alta., forces about 100 families out of their homes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.139,
+      "severity": 0.385,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "globe-and-mail|general|2026-05-12|wildfire-near-whitecourt-alta-forces-about-100-families-out-of-their-homes"
+    },
+    {
+      "id": "forbes-2026-05-12-fda-commissioner-marty-makary-resigns",
+      "published_at": "2026-05-12T17:37:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/saradorn/2026/05/12/fda-commissioner-marty-makary-resigns/",
+      "headline": "FDA Commissioner Marty Makary Resigns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.197,
+      "severity": 0.499,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "forbes|general|2026-05-12|fda-commissioner-marty-makary-resigns"
+    },
+    {
+      "id": "the-independent-2026-05-12-trump-brushes-off-iran-war-s-cost-at-home-i-don-t-think-abou",
+      "published_at": "2026-05-12T19:46:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-iran-war-cost-economy-nuclear-weapons-b2975285.html",
+      "headline": "Trump brushes off Iran war's cost at home: 'I don't think about American financial situation'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.166,
+      "severity": 0.441,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "the-independent|general|2026-05-12|trump-brushes-off-iran-war-s-cost-at-home-i-don-t-think-about-american-financial"
+    },
+    {
+      "id": "cbc-2026-05-12-3-dawson-creek-residents-honoured-for-courage-bravery-after-",
+      "published_at": "2026-05-12T21:07:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/dawson-creek-bear-attack-survivors-bravery-medals-9.7196692",
+      "headline": "3 Dawson Creek residents honoured for courage, bravery after 2022 bear attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.067,
+      "severity": 0.367,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:56:38Z",
+      "dedup_key": "cbc|general|2026-05-12|3-dawson-creek-residents-honoured-for-courage-bravery-after-2022-bear-attack"
+    }
+  ]
+}

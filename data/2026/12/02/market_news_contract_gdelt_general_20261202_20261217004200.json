@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:42:00Z",
+    "collection_window_start": "2026-12-02T00:00:00Z",
+    "collection_window_end": "2026-12-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "moscow-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "national-review": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 178 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-independent-2026-12-02-warren-buffett-s-philanthropy-set-a-new-bar-for-the-ultrawea",
+      "published_at": "2026-12-02T00:22:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-bill-gates-gates-foundation-new-york-giving-pledge-b3095054.html",
+      "headline": "Warren Buffett's philanthropy set a new bar for the ultrawealthy in life and in death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.191,
+      "severity": 0.398,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "the-independent|general|2026-12-02|warren-buffett-s-philanthropy-set-a-new-bar-for-the-ultrawealthy-in-life-and-in"
+    },
+    {
+      "id": "bbc-2026-12-02-what-s-the-cyber-security-risk-in-modern-cars",
+      "published_at": "2026-12-02T00:49:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm98x37pn9z2o",
+      "headline": "What's the cyber security risk in modern cars?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.504,
+      "severity": 0.476,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "bbc|general|2026-12-02|what-s-the-cyber-security-risk-in-modern-cars"
+    },
+    {
+      "id": "the-independent-2026-12-02-warren-buffett-billionaire-and-legendary-investor-dies-at-ag",
+      "published_at": "2026-12-02T00:55:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/warren-buffett-dies-berkshire-hathaway-b3095023.html",
+      "headline": "Warren Buffett, billionaire and legendary investor, dies at age 96",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.148,
+      "severity": 0.387,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "the-independent|general|2026-12-02|warren-buffett-billionaire-and-legendary-investor-dies-at-age-96"
+    },
+    {
+      "id": "abc-australia-2026-12-02-california-county-votes-to-pull-john-wayne-s-name-from-airpo",
+      "published_at": "2026-12-02T02:12:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-02/john-wayne-airport-california-to-be-renamed-over-racist-comments/107450608",
+      "headline": "California county votes to pull John Wayne's name from airport over racist comments",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.036,
+      "severity": 0.409,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "abc-australia|general|2026-12-02|california-county-votes-to-pull-john-wayne-s-name-from-airport-over-racist-comme"
+    },
+    {
+      "id": "the-hindu-2026-12-02-two-from-nepal-killed-in-arunachal-accident",
+      "published_at": "2026-12-02T05:14:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/arunachal-pradesh/nepal-citizens-killed-in-arunachal-pradesh-road-accident-december-2-2026/article71767815.ece",
+      "headline": "Two from Nepal killed in Arunachal accident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.153,
+      "severity": 0.388,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "the-hindu|general|2026-12-02|two-from-nepal-killed-in-arunachal-accident"
+    },
+    {
+      "id": "abc-australia-2026-12-02-dead-carp-in-lake-menindee-spell-dire-warning-for-mass-fish-",
+      "published_at": "2026-12-02T06:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-02/thousands-of-carp-lake-menindee-ahead-summer-fish-kill-event/107446638",
+      "headline": "Dead carp in Lake Menindee spell dire warning for mass fish kill event",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.478,
+      "severity": 0.469,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "abc-australia|general|2026-12-02|dead-carp-in-lake-menindee-spell-dire-warning-for-mass-fish-kill-event"
+    },
+    {
+      "id": "arab-news-2026-12-02-arab-news-rubio-attends-nato-meeting-amid-rising-frustration",
+      "published_at": "2026-12-02T07:05:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/rubio-attends-nato-meeting-amid-rising-frustration-over-us-handling-of-ukraine-war-3014856",
+      "headline": "Arab News | Rubio attends NATO meeting amid rising frustration over US handling of Ukraine war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.201,
+      "severity": 0.4,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "arab-news|general|2026-12-02|arab-news-rubio-attends-nato-meeting-amid-rising-frustration-over-us-handling-of"
+    },
+    {
+      "id": "moscow-times-2026-12-02-moscow-photographer-captures-how-war-in-ukraine-became-part-",
+      "published_at": "2026-12-02T12:39:00Z",
+      "source": "Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/02/moscow-photographer-captures-how-war-in-ukraine-became-part-of-everyday-life-a812410",
+      "headline": "Moscow Photographer Captures How War in Ukraine Became Part of Everyday Life",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "moscow-times|general|2026-12-02|moscow-photographer-captures-how-war-in-ukraine-became-part-of-everyday-life"
+    },
+    {
+      "id": "the-hindu-2026-12-02-family-s-journey-to-cast-votes-ends-in-tragedy-boy-killed-si",
+      "published_at": "2026-12-02T15:40:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/familys-journey-to-cast-votes-ends-in-tragedy-boy-killed-six-others-injured-as-mini-van-overturns/article71770227.ece",
+      "headline": "Family's journey to cast votes ends in tragedy; boy killed, six others injured as mini-van overturns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.282,
+      "severity": 0.42,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "the-hindu|general|2026-12-02|family-s-journey-to-cast-votes-ends-in-tragedy-boy-killed-six-others-injured-as"
+    },
+    {
+      "id": "national-review-2026-12-02-richard-blumenthal-and-the-gop-s-warning-about-the-courts",
+      "published_at": "2026-12-02T16:06:00Z",
+      "source": "National Review",
+      "url": "https://www.nationalreview.com/corner/richard-blumenthal-admits-the-gop-is-right-about-the-democratic-threat-to-the-courts",
+      "headline": "Richard Blumenthal and the GOP's Warning About the Courts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "national-review|general|2026-12-02|richard-blumenthal-and-the-gop-s-warning-about-the-courts"
+    },
+    {
+      "id": "arab-news-2026-12-02-arab-news-aid-cuts-neglected-infrastructure-worsened-congo-e",
+      "published_at": "2026-12-02T16:38:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/aid-cuts-neglected-infrastructure-worsened-congo-ebola-outbreak-oxfam-says-3014948",
+      "headline": "Arab News | Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.305,
+      "severity": 0.426,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "arab-news|general|2026-12-02|arab-news-aid-cuts-neglected-infrastructure-worsened-congo-ebola-outbreak-oxfam"
+    },
+    {
+      "id": "national-review-2026-12-02-mr-vice-president-will-you-stand-up-for-the-unborn",
+      "published_at": "2026-12-02T17:05:00Z",
+      "source": "National Review",
+      "url": "https://www.nationalreview.com/corner/mr-vice-president-so-how-about-standing-up-for-the-unborn",
+      "headline": "Mr. Vice President, Will You Stand Up for the Unborn?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.244,
+      "severity": 0.411,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "national-review|general|2026-12-02|mr-vice-president-will-you-stand-up-for-the-unborn"
+    },
+    {
+      "id": "nz-herald-2026-12-02-china-north-korea-agree-to-tighten-ties-on-historic-kim-jong",
+      "published_at": "2026-12-02T17:23:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/china-north-korea-agree-to-tighten-ties-on-historic-kim-visit-xi/JR4KF6EPZFCFDKREVPP4WOKNPU/",
+      "headline": "China, North Korea agree to tighten ties on 'historic' Kim Jong Un visit, Xi Jinping says",
+      "summary": "sincere and durable#1798|166||steadily advance cross-border infrastructure construction",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.13,
+      "severity": 0.432,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "nz-herald|general|2026-12-02|china-north-korea-agree-to-tighten-ties-on-historic-kim-jong-un-visit-xi-jinping"
+    },
+    {
+      "id": "bbc-2026-12-02-coagh-daughter-of-ira-man-killed-by-sas-fails-in-supreme-cou",
+      "published_at": "2026-12-02T17:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c60745ydrl8go",
+      "headline": "Coagh: Daughter of IRA man killed by SAS fails in supreme court bid",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.248,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "bbc|general|2026-12-02|coagh-daughter-of-ira-man-killed-by-sas-fails-in-supreme-court-bid"
+    },
+    {
+      "id": "arab-news-2026-12-02-arab-news-ugandan-music-icon-jose-chameleone-dies-days-befor",
+      "published_at": "2026-12-02T18:00:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/ugandan-music-icon-jose-chameleone-dies-days-before-farewell-concert-3014964",
+      "headline": "Arab News | Ugandan music icon Jose Chameleone dies days before farewell concert",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.048,
+      "severity": 0.362,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:42:00Z",
+      "dedup_key": "arab-news|general|2026-12-02|arab-news-ugandan-music-icon-jose-chameleone-dies-days-before-farewell-concert"
+    }
+  ]
+}

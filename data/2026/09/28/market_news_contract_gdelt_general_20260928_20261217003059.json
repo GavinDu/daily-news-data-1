@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:30:59Z",
+    "collection_window_start": "2026-09-28T00:00:00Z",
+    "collection_window_end": "2026-09-28T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "military-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 207 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-09-28-trump-asked-china-s-president-if-he-wants-to-buy-u-s-arms-am",
+      "published_at": "2026-09-28T01:29:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/trump-asked-chinas-president-if-he-wants-to-buy-us-arms-ambassador-says/article71518145.ece",
+      "headline": "Trump asked China's President if he wants to buy U.S. arms, Ambassador says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "the-hindu|general|2026-09-28|trump-asked-china-s-president-if-he-wants-to-buy-u-s-arms-ambassador-says"
+    },
+    {
+      "id": "nz-herald-2026-09-28-flood-resilience-work-along-southland-s-mataura-river-progre",
+      "published_at": "2026-09-28T01:35:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/the-country/news/flood-resilience-work-along-southlands-mataura-river-progresses-mayor-wants-more/DSPINGASQJHIFOZHAQCXDW6DPI/",
+      "headline": "Flood resilience work along Southland's Mataura River progresses, mayor wants more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.132,
+      "severity": 0.383,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "nz-herald|general|2026-09-28|flood-resilience-work-along-southland-s-mataura-river-progresses-mayor-wants-mor"
+    },
+    {
+      "id": "cnbc-2026-09-28-police-investigate-iran-link-to-alleged-bomb-threat-against-",
+      "published_at": "2026-09-28T07:30:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/28/iran-war-trump-hormuz.html",
+      "headline": "Police 'investigate Iran link' to alleged bomb threat against air base",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.271,
+      "severity": 0.418,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "cnbc|general|2026-09-28|police-investigate-iran-link-to-alleged-bomb-threat-against-air-base"
+    },
+    {
+      "id": "bbc-2026-09-28-three-dead-including-child-in-channel-crossing-attempt",
+      "published_at": "2026-09-28T10:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6vgy71rle35o",
+      "headline": "Three dead, including child, in Channel crossing attempt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.102,
+      "severity": 0.376,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "bbc|general|2026-09-28|three-dead-including-child-in-channel-crossing-attempt"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-28-spacex-s-starship-launches-into-orbit-for-first-time",
+      "published_at": "2026-09-28T13:39:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/spacex-s-starship-launches-into-orbit-for-first-time-20260928-p61180.html",
+      "headline": "SpaceX's Starship launches into orbit for first time",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-28|spacex-s-starship-launches-into-orbit-for-first-time"
+    },
+    {
+      "id": "nbc-news-2026-09-28-congo-ebola-outbreak-tops-8-000-cases-as-health-worker-short",
+      "published_at": "2026-09-28T14:53:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/africa/ebola-congo-outbreak-record-cases-health-worker-shortages-worsens-rcna600244",
+      "headline": "Congo Ebola outbreak tops 8,000 cases as health worker shortages worsen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.321,
+      "severity": 0.43,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "nbc-news|general|2026-09-28|congo-ebola-outbreak-tops-8-000-cases-as-health-worker-shortages-worsen"
+    },
+    {
+      "id": "arab-news-2026-09-28-arab-news-riyadh-summit-puts-gulf-europe-investment-in-ai-an",
+      "published_at": "2026-09-28T15:01:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/business/riyadh-summit-puts-gulf-europe-investment-in-ai-and-technology-in-focus-3003571",
+      "headline": "Arab News | Riyadh summit puts Gulf-Europe investment in AI and technology in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.17,
+      "severity": 0.392,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "arab-news|general|2026-09-28|arab-news-riyadh-summit-puts-gulf-europe-investment-in-ai-and-technology-in-focu"
+    },
+    {
+      "id": "bbc-2026-09-28-nigeria-s-ben-dancer-attempts-to-break-world-record-for-non-",
+      "published_at": "2026-09-28T15:39:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq8r6z2gjzd1o",
+      "headline": "Nigeria's Ben Dancer attempts to break world record for non-stop dancing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.381,
+      "severity": 0.445,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "bbc|general|2026-09-28|nigeria-s-ben-dancer-attempts-to-break-world-record-for-non-stop-dancing"
+    },
+    {
+      "id": "cbc-2026-09-28-myanmar-military-airstrike-hits-market-killing-at-least-33-p",
+      "published_at": "2026-09-28T17:06:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/myanmar-rakhine-arakan-airstrike-9.7361108",
+      "headline": "Myanmar military airstrike hits market, killing at least 33 people in Rakhine state",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.307,
+      "severity": 0.427,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "cbc|general|2026-09-28|myanmar-military-airstrike-hits-market-killing-at-least-33-people-in-rakhine-sta"
+    },
+    {
+      "id": "military-times-2026-09-28-air-force-identifies-airman-found-dead-in-burnt-car-near-flo",
+      "published_at": "2026-09-28T17:12:00Z",
+      "source": "Military Times",
+      "url": "https://www.militarytimes.com/news/your-military/2026/09/28/air-force-identifies-airman-found-dead-in-burnt-car-near-florida-base/",
+      "headline": "Air Force identifies airman found dead in burnt car near Florida base",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.026,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "military-times|general|2026-09-28|air-force-identifies-airman-found-dead-in-burnt-car-near-florida-base"
+    },
+    {
+      "id": "the-conversation-2026-09-28-originalism-what-it-is-what-it-isn-t-and-why-it-s-the-most-d",
+      "published_at": "2026-09-28T17:30:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/originalism-what-it-is-what-it-isnt-and-why-its-the-most-democratic-option-for-the-supreme-court-291115",
+      "headline": "Originalism: What it is, what it isn't and why it's the most democratic option for the Supreme Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.138,
+      "severity": 0.384,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "the-conversation|general|2026-09-28|originalism-what-it-is-what-it-isn-t-and-why-it-s-the-most-democratic-option-for"
+    },
+    {
+      "id": "the-hindu-2026-09-28-iran-denies-link-to-suspected-bomb-plot-at-u-k-airbase-used-",
+      "published_at": "2026-09-28T17:42:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/iran-denies-link-to-suspected-bomb-plot-at-uk-airbase-used-by-us/article71521258.ece",
+      "headline": "Iran denies link to suspected bomb plot at U.K. airbase used by U.S.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.261,
+      "severity": 0.415,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "the-hindu|general|2026-09-28|iran-denies-link-to-suspected-bomb-plot-at-u-k-airbase-used-by-u-s"
+    },
+    {
+      "id": "military-times-2026-09-28-soldier-charged-in-shooting-death-of-infant",
+      "published_at": "2026-09-28T19:01:00Z",
+      "source": "Military Times",
+      "url": "https://www.militarytimes.com/news/your-military/2026/09/28/soldier-charged-in-shooting-death-of-infant/",
+      "headline": "Soldier charged in shooting death of infant",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.176,
+      "severity": 0.394,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "military-times|general|2026-09-28|soldier-charged-in-shooting-death-of-infant"
+    },
+    {
+      "id": "cbc-2026-09-28-homelessness-tops-windsor-election-survey-here-s-what-reside",
+      "published_at": "2026-09-28T19:23:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/windsor/homelessness-encampments-top-of-mind-for-windsor-voters-9.7360793",
+      "headline": "Homelessness tops Windsor election survey.  Here's what residents who lived it want changed.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.103,
+      "severity": 0.376,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "cbc|general|2026-09-28|homelessness-tops-windsor-election-survey-here-s-what-residents-who-lived-it-wan"
+    },
+    {
+      "id": "haaretz-2026-09-28-likud-candidate-i-wish-i-could-send-ungrateful-former-oct-7-",
+      "published_at": "2026-09-28T19:56:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2026-09-28/ty-article/.premium/likud-candidate-send-ungrateful-former-oct-7-hostage-back-to-hamas/000001a0-e820-de0a-a5bc-e8add63c0000",
+      "headline": "Likud Candidate: I Wish I Could Send 'Ungrateful' Former Oct. 7 Hostage 'Back to Hamas'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.098,
+      "severity": 0.374,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:59Z",
+      "dedup_key": "haaretz|general|2026-09-28|likud-candidate-i-wish-i-could-send-ungrateful-former-oct-7-hostage-back-to-hama"
+    }
+  ]
+}

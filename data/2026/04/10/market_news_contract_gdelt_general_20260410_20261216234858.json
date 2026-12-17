@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:48:58Z",
+    "collection_window_start": "2026-04-10T00:00:00Z",
+    "collection_window_end": "2026-04-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 313 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nbc-news-2026-04-10-i-wouldn-t-be-here-cadets-pay-tribute-to-officer-who-died-st",
+      "published_at": "2026-04-10T01:04:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/-wouldnt-cadets-pay-tribute-officer-died-stopping-old-dominion-shooter-rcna267549",
+      "headline": "'I wouldn't be here': Cadets pay tribute to officer who died stopping Old Dominion shooter",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.259,
+      "severity": 0.415,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "nbc-news|general|2026-04-10|i-wouldn-t-be-here-cadets-pay-tribute-to-officer-who-died-stopping-old-dominion"
+    },
+    {
+      "id": "nbc-news-2026-04-10-afrika-bambaataa-a-pioneer-of-hip-hop-dies-at-age-68",
+      "published_at": "2026-04-10T01:08:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/obituaries/afrika-bambaataa-pioneer-hip-hop-dies-age-68-rcna267550",
+      "headline": "Afrika Bambaataa, a pioneer of hip-hop, dies at age 68",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "nbc-news|general|2026-04-10|afrika-bambaataa-a-pioneer-of-hip-hop-dies-at-age-68"
+    },
+    {
+      "id": "abc-australia-2026-04-10-death-toll-in-lebanon-climbs-above-300",
+      "published_at": "2026-04-10T03:17:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/death-toll-in-lebanon-climbs-above-300/106551330",
+      "headline": "Death toll in Lebanon climbs above 300",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.156,
+      "severity": 0.389,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "abc-australia|general|2026-04-10|death-toll-in-lebanon-climbs-above-300"
+    },
+    {
+      "id": "the-hindu-2026-04-10-artemis-astronauts-gird-for-re-entry-and-splashdown",
+      "published_at": "2026-04-10T03:42:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/science/artemis-astronauts-gird-for-re-entry-and-splashdown/article70845869.ece",
+      "headline": "Artemis astronauts gird for re-entry and splashdown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.127,
+      "severity": 0.432,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "the-hindu|general|2026-04-10|artemis-astronauts-gird-for-re-entry-and-splashdown"
+    },
+    {
+      "id": "the-independent-2026-04-10-hunter-biden-challenges-donald-trump-s-sons-eric-and-don-jr-",
+      "published_at": "2026-04-10T04:30:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/hunter-biden-donald-trump-eric-sons-cage-match-b2955006.html",
+      "headline": "Hunter Biden challenges Donald Trump's sons Eric and Don Jr to a cage match",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.092,
+      "severity": 0.423,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "the-independent|general|2026-04-10|hunter-biden-challenges-donald-trump-s-sons-eric-and-don-jr-to-a-cage-match"
+    },
+    {
+      "id": "nz-herald-2026-04-10-hard-lesson-long-time-criminal-damien-whitlow-says-the-death",
+      "published_at": "2026-04-10T07:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/crime/hard-lesson-long-time-criminal-damien-whitlow-says-death-of-friend-in-car-crash-huge-wake-up-call/KFRKYJSZSZCW5JD26LSX3RT72M/",
+      "headline": "Hard lesson: Long-time criminal Damien Whitlow says the death of his friend in a car crash was a huge wake-up call",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.564,
+      "severity": 0.491,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "nz-herald|general|2026-04-10|hard-lesson-long-time-criminal-damien-whitlow-says-the-death-of-his-friend-in-a"
+    },
+    {
+      "id": "abc-australia-2026-04-10-man-jailed-for-stomping-on-head-of-off-duty-police-officer-i",
+      "published_at": "2026-04-10T07:17:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-10/three-men-sentenced-after-assaulting-off-duty-police-officers/106551648",
+      "headline": "Man jailed for stomping on head of off-duty police officer in Newtown attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "abc-australia|general|2026-04-10|man-jailed-for-stomping-on-head-of-off-duty-police-officer-in-newtown-attack"
+    },
+    {
+      "id": "globe-and-mail-2026-04-10-u-s-and-iran-prepare-for-ceasefire-talks-as-kuwait-comes-und",
+      "published_at": "2026-04-10T09:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-us-iran-ceasefire-talks/",
+      "headline": "U.S. and Iran prepare for ceasefire talks as Kuwait comes under attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.128,
+      "severity": 0.382,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "globe-and-mail|general|2026-04-10|u-s-and-iran-prepare-for-ceasefire-talks-as-kuwait-comes-under-attack"
+    },
+    {
+      "id": "fortune-2026-04-10-next-generation-of-senators-inherits-a-national-debt-time-bo",
+      "published_at": "2026-04-10T10:53:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/04/10/next-generation-senators-social-security-deadline-national-debt-question/",
+      "headline": "Next generation of senators inherits a national debt time bomb: Social Security's insolvency",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "fortune|general|2026-04-10|next-generation-of-senators-inherits-a-national-debt-time-bomb-social-security-s"
+    },
+    {
+      "id": "indian-express-2026-04-10-the-great-unmaskings-of-2026-banksy-freida-mcfadden-and-the-",
+      "published_at": "2026-04-10T13:35:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/books-and-literature/unmasking-2026-banksy-freida-mcfadden-anonymous-housemaid-10629694/",
+      "headline": "The great unmaskings of 2026: Banksy, Freida McFadden and the death of Anonymous",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.093,
+      "severity": 0.373,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "indian-express|general|2026-04-10|the-great-unmaskings-of-2026-banksy-freida-mcfadden-and-the-death-of-anonymous"
+    },
+    {
+      "id": "indian-express-2026-04-10-thousands-of-fish-dead-in-pashan-lake-why-a-brand-new-1-cror",
+      "published_at": "2026-04-10T13:44:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/pashan-lake-dead-fishes-sewage-mismanagement-plea-10629947/",
+      "headline": "Thousands of Fish Dead in Pashan Lake: Why a Brand New ₹1 Crore STP Failed in Just One Year",
+      "summary": "Ram Sutar gave Pune a lasting gift#2522|55||The Pune institute where MA Jinnah was once chief guest#2835|89||Satyajit Ray",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.06,
+      "severity": 0.365,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "indian-express|general|2026-04-10|thousands-of-fish-dead-in-pashan-lake-why-a-brand-new-1-crore-stp-failed-in-just"
+    },
+    {
+      "id": "bbc-2026-04-10-man-dead-after-bus-carrying-british-tourists-crashes-in-cana",
+      "published_at": "2026-04-10T15:49:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c75kv5vz66yo",
+      "headline": "Man dead after bus carrying British tourists crashes in Canary Islands",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.152,
+      "severity": 0.388,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "bbc|general|2026-04-10|man-dead-after-bus-carrying-british-tourists-crashes-in-canary-islands"
+    },
+    {
+      "id": "the-hindu-2026-04-10-iran-has-no-cards-beyond-strait-of-hormuz-control-says-trump",
+      "published_at": "2026-04-10T17:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/iran-has-no-cards-beyond-strait-of-hormuz-control-says-trump-ahead-of-talks-in-islamabad/article70848818.ece",
+      "headline": "Iran has 'no cards' beyond Strait of Hormuz control, says Trump ahead of talks in Islamabad",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "the-hindu|general|2026-04-10|iran-has-no-cards-beyond-strait-of-hormuz-control-says-trump-ahead-of-talks-in-i"
+    },
+    {
+      "id": "cbc-2026-04-10-landlord-says-woman-who-died-in-suspicious-saskatoon-house-f",
+      "published_at": "2026-04-10T18:09:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/saskatoon-landlord-remembers-tenant-who-died-in-suspicious-fire-2026-9.7159318",
+      "headline": "Landlord says woman who died in suspicious Saskatoon house fire was a model tenant",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.202,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "cbc|general|2026-04-10|landlord-says-woman-who-died-in-suspicious-saskatoon-house-fire-was-a-model-tena"
+    },
+    {
+      "id": "dw-2026-04-10-molotov-cocktail-thrown-at-sam-altman-s-home-man-arrested",
+      "published_at": "2026-04-10T18:50:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/molotov-cocktail-thrown-at-sam-altmans-home-man-arrested/a-76744259",
+      "headline": "Molotov cocktail thrown at Sam Altman's home, man arrested",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.172,
+      "severity": 0.443,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:48:58Z",
+      "dedup_key": "dw|general|2026-04-10|molotov-cocktail-thrown-at-sam-altman-s-home-man-arrested"
+    }
+  ]
+}

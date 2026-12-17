@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:33:43Z",
+    "collection_window_start": "2026-10-08T00:00:00Z",
+    "collection_window_end": "2026-10-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 189 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-10-08-teenager-charged-over-death-of-21-year-old-in-city-centre",
+      "published_at": "2026-10-08T06:55:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqm2dev92nw7o",
+      "headline": "Teenager charged over death of 21-year-old in city centre",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.368,
+      "severity": 0.442,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "bbc|general|2026-10-08|teenager-charged-over-death-of-21-year-old-in-city-centre"
+    },
+    {
+      "id": "dw-2026-10-08-margaret-hamilton-nasa-apollo-program-pioneer-dies",
+      "published_at": "2026-10-08T09:00:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/nasa-apollo-program-pioneer-margaret-hamilton-dies/a-79589778",
+      "headline": "Margaret Hamilton, NASA Apollo program pioneer, dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.038,
+      "severity": 0.359,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "dw|general|2026-10-08|margaret-hamilton-nasa-apollo-program-pioneer-dies"
+    },
+    {
+      "id": "globe-and-mail-2026-10-08-a-border-town-on-the-front-lines-of-the-trade-war",
+      "published_at": "2026-10-08T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/podcasts/the-decibel/article-a-border-town-on-the-front-lines-of-the-trade-war/",
+      "headline": "A border town on the front lines of the trade war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.123,
+      "severity": 0.381,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "globe-and-mail|general|2026-10-08|a-border-town-on-the-front-lines-of-the-trade-war"
+    },
+    {
+      "id": "dw-2026-10-08-france-s-student-protests-latest-news-and-analysis",
+      "published_at": "2026-10-08T10:35:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/student-protests-in-france/a-79592282",
+      "headline": "France's student protests: Latest news and analysis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "dw|general|2026-10-08|france-s-student-protests-latest-news-and-analysis"
+    },
+    {
+      "id": "bbc-2026-10-08-caretaker-killed-and-two-teachers-injured-in-knife-attack-at",
+      "published_at": "2026-10-08T10:49:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq2e9xjv0jm2o",
+      "headline": "Caretaker killed and two teachers injured in knife attack at Poland school",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.339,
+      "severity": 0.485,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "bbc|general|2026-10-08|caretaker-killed-and-two-teachers-injured-in-knife-attack-at-poland-school"
+    },
+    {
+      "id": "bbc-2026-10-08-anne-carson-bold-and-inventive-canadian-poet-wins-nobel-priz",
+      "published_at": "2026-10-08T11:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq4g1j54nepyo",
+      "headline": "Anne Carson: 'Bold and inventive' Canadian poet wins Nobel Prize in Literature",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.202,
+      "severity": 0.5,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "bbc|general|2026-10-08|anne-carson-bold-and-inventive-canadian-poet-wins-nobel-prize-in-literature"
+    },
+    {
+      "id": "bbc-2026-10-08-bear-kills-man-in-home-attack-near-mongolian-capital",
+      "published_at": "2026-10-08T11:52:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckvg79wz9v2yo",
+      "headline": "Bear kills man in home attack near Mongolian capital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.312,
+      "severity": 0.428,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "bbc|general|2026-10-08|bear-kills-man-in-home-attack-near-mongolian-capital"
+    },
+    {
+      "id": "cnbc-2026-10-08-ex-u-s-defense-secretary-esper-no-end-in-sight-for-the-iran-",
+      "published_at": "2026-10-08T12:50:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/08/trump-iran-war-mark-esper.html",
+      "headline": "Ex-U.S. defense secretary Esper: No end in sight for the Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.094,
+      "severity": 0.373,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "cnbc|general|2026-10-08|ex-u-s-defense-secretary-esper-no-end-in-sight-for-the-iran-war"
+    },
+    {
+      "id": "cbc-2026-10-08-homelessness-as-a-top-windsor-election-issue-q-a-with-family",
+      "published_at": "2026-10-08T13:46:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/windsor/q-n-a-with-medical-director-at-windsor-shelter-health-9.7373857",
+      "headline": "Homelessness as a top Windsor election issue: Q&A with family doctor Jennifer Bondy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.016,
+      "severity": 0.354,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "cbc|general|2026-10-08|homelessness-as-a-top-windsor-election-issue-q-a-with-family-doctor-jennifer-bon"
+    },
+    {
+      "id": "haaretz-2026-10-08-three-killed-in-attacks-on-saudi-airports-as-yemen-fighting-",
+      "published_at": "2026-10-08T15:12:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/2026-10-08/ty-article/three-killed-in-attacks-on-saudi-airports-as-yemen-fighting-escalates/000001a1-1b32-da49-a5e9-1bba56e10000",
+      "headline": "Three Killed in Attacks on Saudi Airports as Yemen Fighting Escalates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.385,
+      "severity": 0.446,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "haaretz|general|2026-10-08|three-killed-in-attacks-on-saudi-airports-as-yemen-fighting-escalates"
+    },
+    {
+      "id": "the-hindu-2026-10-08-finance-firm-employee-found-dead-in-a-village-tank-near-madu",
+      "published_at": "2026-10-08T15:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/finance-firm-employee-found-dead-in-a-village-tank-near-madurai/article71560845.ece",
+      "headline": "Finance firm employee found dead in a village tank near Madurai",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "the-hindu|general|2026-10-08|finance-firm-employee-found-dead-in-a-village-tank-near-madurai"
+    },
+    {
+      "id": "the-hindu-2026-10-08-death-sentence-for-preacher-referred-to-high-court",
+      "published_at": "2026-10-08T15:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/death-sentence-for-preacher-referred-to-high-court/article71560832.ece",
+      "headline": "Death sentence for preacher referred to High Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.119,
+      "severity": 0.38,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "the-hindu|general|2026-10-08|death-sentence-for-preacher-referred-to-high-court"
+    },
+    {
+      "id": "the-conversation-2026-10-08-almost-300-000-people-now-live-in-flood-prone-areas-in-the-n",
+      "published_at": "2026-10-08T16:29:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/almost-300-000-people-now-live-in-flood-prone-areas-in-the-nepalese-himalayas-new-research-293981",
+      "headline": "Almost 300,000 people now live in flood-prone areas in the Nepalese Himalayas – new research",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "the-conversation|general|2026-10-08|almost-300-000-people-now-live-in-flood-prone-areas-in-the-nepalese-himalayas-ne"
+    },
+    {
+      "id": "globe-and-mail-2026-10-08-two-latvian-men-arrested-inside-perimeter-of-u-k-base-housin",
+      "published_at": "2026-10-08T17:19:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-uk-arrests-base-cambridgeshire-us-nato-intelligence-operations/",
+      "headline": "Two Latvian men arrested inside perimeter of U.K. base housing U.S. and NATO intelligence operations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.195,
+      "severity": 0.399,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "globe-and-mail|general|2026-10-08|two-latvian-men-arrested-inside-perimeter-of-u-k-base-housing-u-s-and-nato-intel"
+    },
+    {
+      "id": "cbc-2026-10-08-b-c-conservatives-drop-victoria-beacon-hill-candidate-after-",
+      "published_at": "2026-10-08T21:24:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/b-c-conservatives-drop-candidate-for-victoria-beacon-hill-after-offensive-social-media-posts-9.7374798",
+      "headline": "B.C. Conservatives drop Victoria-Beacon Hill candidate after offensive social media posts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.457,
+      "severity": 0.514,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:33:43Z",
+      "dedup_key": "cbc|general|2026-10-08|b-c-conservatives-drop-victoria-beacon-hill-candidate-after-offensive-social-med"
+    }
+  ]
+}

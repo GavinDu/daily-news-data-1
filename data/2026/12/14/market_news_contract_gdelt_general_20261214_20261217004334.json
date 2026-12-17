@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:43:34Z",
+    "collection_window_start": "2026-12-14T00:00:00Z",
+    "collection_window_end": "2026-12-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "financial-post": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 196 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-12-14-has-zambia-s-president-hakainde-hichilema-gone-from-democrat",
+      "published_at": "2026-12-14T00:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/crz9dln5z720o",
+      "headline": "Has Zambia's President Hakainde Hichilema gone from democratic darling to 'ruthless autocrat'?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.217,
+      "severity": 0.404,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "bbc|general|2026-12-14|has-zambia-s-president-hakainde-hichilema-gone-from-democratic-darling-to-ruthle"
+    },
+    {
+      "id": "fortune-2026-12-14-bp-exits-its-historic-uk-north-sea-operations-after-more-tha",
+      "published_at": "2026-12-14T00:45:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/13/bp-exits-historic-uk-north-sea-60-years/",
+      "headline": "BP exits its historic UK North Sea operations after more than 60 years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.016,
+      "severity": 0.354,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "fortune|general|2026-12-14|bp-exits-its-historic-uk-north-sea-operations-after-more-than-60-years"
+    },
+    {
+      "id": "bbc-2026-12-14-china-14-dead-in-earthquake-in-gansu-state-media-report",
+      "published_at": "2026-12-14T01:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6p9d30727jro",
+      "headline": "China: 14 dead in earthquake in Gansu, state media report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.156,
+      "severity": 0.489,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "bbc|general|2026-12-14|china-14-dead-in-earthquake-in-gansu-state-media-report"
+    },
+    {
+      "id": "dw-2026-12-14-former-canadian-prime-minister-paul-martin-dies-at-88",
+      "published_at": "2026-12-14T02:54:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/former-canadian-prime-minister-paul-martin-dies-at-88/a-80214602",
+      "headline": "Former Canadian Prime Minister Paul Martin dies at 88",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.013,
+      "severity": 0.403,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "dw|general|2026-12-14|former-canadian-prime-minister-paul-martin-dies-at-88"
+    },
+    {
+      "id": "abc-australia-2026-12-14-bondi-remembers-16-terror-attack-victims-abc-news-top-storie",
+      "published_at": "2026-12-14T04:59:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/bondi-remembers-16-terror-attack-victims/107498248",
+      "headline": "Bondi remembers 16 terror attack victims | ABC News Top Stories",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.28,
+      "severity": 0.42,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "abc-australia|general|2026-12-14|bondi-remembers-16-terror-attack-victims-abc-news-top-stories"
+    },
+    {
+      "id": "abc-australia-2026-12-14-cyber-attack-costs-woolworths-180m",
+      "published_at": "2026-12-14T05:13:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-business-daily/cyberattack-costs-woolworths-180m/107497946",
+      "headline": "Cyber attack costs Woolworths $180M",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.234,
+      "severity": 0.408,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "abc-australia|general|2026-12-14|cyber-attack-costs-woolworths-180m"
+    },
+    {
+      "id": "cbc-2026-12-14-watching-for-danielle-smith-s-pivot-to-the-2027-election-jus",
+      "published_at": "2026-12-14T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/watching-for-danielle-smith-s-pivot-to-the-2027-election-just-like-she-did-in-2023-9.7458443",
+      "headline": "Watching for Danielle Smith's pivot to the 2027 election, just like she did in 2023",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.018,
+      "severity": 0.354,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "cbc|general|2026-12-14|watching-for-danielle-smith-s-pivot-to-the-2027-election-just-like-she-did-in-20"
+    },
+    {
+      "id": "the-hindu-2026-12-14-supreme-court-agrees-to-hear-plea-challenging-anticipatory-b",
+      "published_at": "2026-12-14T09:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/supreme-court-agrees-to-hear-plea-challenging-anticipatory-bail-granted-to-judicial-officer-in-fatal-car-crash-case/article71813348.ece",
+      "headline": "Supreme Court agrees to hear plea challenging anticipatory bail granted to judicial officer in fatal car crash case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.596,
+      "severity": 0.499,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "the-hindu|general|2026-12-14|supreme-court-agrees-to-hear-plea-challenging-anticipatory-bail-granted-to-judic"
+    },
+    {
+      "id": "the-hindu-2026-12-14-40-year-old-man-arrested-for-beating-his-father-to-death-nea",
+      "published_at": "2026-12-14T13:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/man-arrested-for-beating-his-70-year-old-father-to-death-near-gummidipoondi/article71813555.ece",
+      "headline": "40-year-old man arrested for beating his father to death near Gummidipoondi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.454,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "the-hindu|general|2026-12-14|40-year-old-man-arrested-for-beating-his-father-to-death-near-gummidipoondi"
+    },
+    {
+      "id": "nbc-news-2026-12-14-belgrade-factory-explosion-recovery-starts-after-14-killed",
+      "published_at": "2026-12-14T15:38:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/europe/belgrade-factory-explosion-recovery-starts-14-killed-rcna614502",
+      "headline": "Belgrade factory explosion: Recovery starts after 14 killed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.015,
+      "severity": 0.354,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "nbc-news|general|2026-12-14|belgrade-factory-explosion-recovery-starts-after-14-killed"
+    },
+    {
+      "id": "financial-post-2026-12-14-brightfin-launches-ai-clarity-to-help-enterprises-control-ai",
+      "published_at": "2026-12-14T16:04:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/business-wire/brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-first-partner/",
+      "headline": "Brightfin Launches AI Clarity to Help Enterprises Control AI Spend, with E78 as First Partner",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.196,
+      "severity": 0.399,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "financial-post|general|2026-12-14|brightfin-launches-ai-clarity-to-help-enterprises-control-ai-spend-with-e78-as-f"
+    },
+    {
+      "id": "nz-herald-2026-12-14-dante-lamont-trial-defence-questions-blood-sample-collection",
+      "published_at": "2026-12-14T17:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/dante-lamont-trial-defence-questions-blood-sample-from-rotorua-crash/VV32TPF3NNGU3JLPJ37PKHQT4E/",
+      "headline": "Dante Lamont trial: Defence questions blood sample collection after Rotorua crash that killed 4",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.528,
+      "severity": 0.482,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "nz-herald|general|2026-12-14|dante-lamont-trial-defence-questions-blood-sample-collection-after-rotorua-crash"
+    },
+    {
+      "id": "nbc-news-2026-12-14-deen-castronovo-drummer-for-journey-dies-at-62",
+      "published_at": "2026-12-14T17:33:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/deen-castronovo-drummer-journey-dies-62-rcna614505",
+      "headline": "Deen Castronovo, drummer for Journey, dies at 62",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.203,
+      "severity": 0.401,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "nbc-news|general|2026-12-14|deen-castronovo-drummer-for-journey-dies-at-62"
+    },
+    {
+      "id": "nz-herald-2026-12-14-william-the-conqueror-to-be-exhumed-to-reveal-cause-of-death",
+      "published_at": "2026-12-14T18:28:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/william-the-conqueror-to-be-exhumed-to-reveal-cause-of-death/X2REQK5EYNC7VORGU3ATDKNN4A/",
+      "headline": "William the Conqueror to be exhumed to reveal cause of death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.289,
+      "severity": 0.422,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "nz-herald|general|2026-12-14|william-the-conqueror-to-be-exhumed-to-reveal-cause-of-death"
+    },
+    {
+      "id": "arab-news-2026-12-14-arab-news-israeli-strike-kills-1-palestinian-wounds-5-in-sou",
+      "published_at": "2026-12-14T19:24:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/israeli-strike-kills-1-palestinian-wounds-5-in-southern-gaza-medics-say-3016467",
+      "headline": "Arab News | Israeli strike kills 1 Palestinian, wounds 5 in southern Gaza, medics say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:43:34Z",
+      "dedup_key": "arab-news|general|2026-12-14|arab-news-israeli-strike-kills-1-palestinian-wounds-5-in-southern-gaza-medics-sa"
+    }
+  ]
+}

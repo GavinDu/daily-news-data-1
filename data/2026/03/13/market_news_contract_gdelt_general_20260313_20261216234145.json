@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:41:45Z",
+    "collection_window_start": "2026-03-13T00:00:00Z",
+    "collection_window_end": "2026-03-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "defense-one": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 381 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-03-13-qantas-covid-pandemic-flight-credits-could-be-on-their-way-t",
+      "published_at": "2026-03-13T01:16:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-13/qantas-covid-pandemic-flight-credits-on-their-way-to-customers/106450562",
+      "headline": "Qantas COVID pandemic flight credits could be on their way to customers this year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "abc-australia|general|2026-03-13|qantas-covid-pandemic-flight-credits-could-be-on-their-way-to-customers-this-yea"
+    },
+    {
+      "id": "bbc-2026-03-13-uk-weather-wintry-weather-returns-to-uk-as-wind-snow-and-rai",
+      "published_at": "2026-03-13T03:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/weather/articles/c39we83jgydo",
+      "headline": "UK weather: Wintry weather returns to UK as wind, snow and rain forecast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.066,
+      "severity": 0.416,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "bbc|general|2026-03-13|uk-weather-wintry-weather-returns-to-uk-as-wind-snow-and-rain-forecast"
+    },
+    {
+      "id": "indian-express-2026-03-13-us-israel-iran-war-day-14-kc-135-crash-in-iraq-khamenei-vows",
+      "published_at": "2026-03-13T05:08:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/us-mojtaba-khamenei-vows-revenge-us-israel-and-iran-war-10579292/",
+      "headline": "US-Israel Iran war Day 14: KC-135 crash in Iraq, Khamenei vows revenge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.211,
+      "severity": 0.403,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "indian-express|general|2026-03-13|us-israel-iran-war-day-14-kc-135-crash-in-iraq-khamenei-vows-revenge"
+    },
+    {
+      "id": "straits-times-2026-03-13-cambodia-approves-draft-law-targeting-cyberscammers",
+      "published_at": "2026-03-13T06:46:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/cambodia-approves-draft-law-targeting-cyberscammers",
+      "headline": "Cambodia approves draft law targeting cyberscammers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.341,
+      "severity": 0.485,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "straits-times|general|2026-03-13|cambodia-approves-draft-law-targeting-cyberscammers"
+    },
+    {
+      "id": "cbc-2026-03-13-we-are-more-than-just-a-shooting-mayor-says-as-tumbler-ridge",
+      "published_at": "2026-03-13T10:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-30-days-after-mass-shooting-9.7126675",
+      "headline": "'We are more than just a shooting,' mayor says as Tumbler Ridge looks to rebuild 30 days after tragedy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.071,
+      "severity": 0.368,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "cbc|general|2026-03-13|we-are-more-than-just-a-shooting-mayor-says-as-tumbler-ridge-looks-to-rebuild-30"
+    },
+    {
+      "id": "indian-express-2026-03-13-vrs-approved-tenure-ending-march-31-why-an-hpcl-dgm-was-kill",
+      "published_at": "2026-03-13T15:10:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/lucknow/badaun-hpcl-ethanol-plant-double-murder-dgm-sudhir-gupta-killed-stubble-supplier-10580593/",
+      "headline": "VRS approved, tenure ending March 31: Why an HPCL DGM was killed weeks before retirement in UP's Badaun",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.338,
+      "severity": 0.434,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "indian-express|general|2026-03-13|vrs-approved-tenure-ending-march-31-why-an-hpcl-dgm-was-killed-weeks-before-reti"
+    },
+    {
+      "id": "defense-one-2026-03-13-the-d-brief-6-die-in-tanker-crash-russia-s-us-war-windfall-i",
+      "published_at": "2026-03-13T15:18:00Z",
+      "source": "Defense One",
+      "url": "https://www.defenseone.com/threats/2026/03/the-d-brief-march-13-2026/412113/",
+      "headline": "The D Brief: 6 die in tanker crash; Russia's US-war windfall; Iran's industry 'functionally defeated'; Escorts for Hormuz vessels?; And a bit more.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.493,
+      "severity": 0.473,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "defense-one|general|2026-03-13|the-d-brief-6-die-in-tanker-crash-russia-s-us-war-windfall-iran-s-industry-funct"
+    },
+    {
+      "id": "the-hindu-2026-03-13-congress-stages-protest-outside-itc-factory-near-yelwal-over",
+      "published_at": "2026-03-13T15:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/congress-stages-protest-outside-itc-factory-near-yelwal-over-tobacco-price-crash/article70740540.ece",
+      "headline": "Congress stages protest outside ITC factory near Yelwal over tobacco price crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.432,
+      "severity": 0.458,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "the-hindu|general|2026-03-13|congress-stages-protest-outside-itc-factory-near-yelwal-over-tobacco-price-crash"
+    },
+    {
+      "id": "cnn-2026-03-13-michigan-synagogue-attacker-s-relatives-killed-in-israeli-ai",
+      "published_at": "2026-03-13T16:14:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/03/13/us/michigan-synagogue-attacker-relatives-killed-airstrike-invs",
+      "headline": "Michigan synagogue attacker's relatives killed in Israeli airstrike in Lebanon, officials say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.273,
+      "severity": 0.418,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "cnn|general|2026-03-13|michigan-synagogue-attacker-s-relatives-killed-in-israeli-airstrike-in-lebanon-o"
+    },
+    {
+      "id": "bbc-2026-03-13-fp-mccann-fined-110k-after-falling-stone-killed-man",
+      "published_at": "2026-03-13T17:20:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c747k729zvdo",
+      "headline": "FP McCann fined £110k after falling stone killed man",
+      "summary": "or repair or remove the hurt and grief suffered by them#1090|249||being an employer",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.304,
+      "severity": 0.426,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "bbc|general|2026-03-13|fp-mccann-fined-110k-after-falling-stone-killed-man"
+    },
+    {
+      "id": "cnn-2026-03-13-west-bloomfield-s-temple-israel-was-prepared-for-an-attack-j",
+      "published_at": "2026-03-13T17:26:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/03/13/us/michigan-temple-israel-jewish-security",
+      "headline": "West Bloomfield's Temple Israel was prepared for an attack. Jewish institutions have to be",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.363,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "cnn|general|2026-03-13|west-bloomfield-s-temple-israel-was-prepared-for-an-attack-jewish-institutions-h"
+    },
+    {
+      "id": "bbc-2026-03-13-new-driver-jailed-for-marston-high-speed-death-crash",
+      "published_at": "2026-03-13T17:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c1e959dp6qpo",
+      "headline": "New driver jailed for Marston high-speed death crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.553,
+      "severity": 0.488,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "bbc|general|2026-03-13|new-driver-jailed-for-marston-high-speed-death-crash"
+    },
+    {
+      "id": "sydney-morning-herald-2026-03-13-lake-cargelligo-gripped-by-fear-of-return-of-accused-murdere",
+      "published_at": "2026-03-13T18:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/a-town-gripped-by-feuds-drugs-and-a-paralysing-fear-that-an-accused-killer-could-soon-return-20260310-p5o96o.html",
+      "headline": "Lake Cargelligo gripped by fear of return of accused murderer Julian Ingram after Sophie Quinn, Nerida Quinn and John Harris deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.462,
+      "severity": 0.465,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "sydney-morning-herald|general|2026-03-13|lake-cargelligo-gripped-by-fear-of-return-of-accused-murderer-julian-ingram-afte"
+    },
+    {
+      "id": "the-hindu-2026-03-13-three-arrested-for-beating-man-to-death",
+      "published_at": "2026-03-13T19:05:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/three-arrested-for-beating-man-to-death/article70739954.ece",
+      "headline": "Three arrested for beating man to death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "the-hindu|general|2026-03-13|three-arrested-for-beating-man-to-death"
+    },
+    {
+      "id": "cbc-2026-03-13-hyundai-recalls-thousands-of-2026-palisade-suvs-halts-some-s",
+      "published_at": "2026-03-13T20:34:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/business/hyundai-palisade-sales-stop-recall-canada-us-9.7128056",
+      "headline": "Hyundai recalls thousands of 2026 Palisade SUVs, halts some sales after death of toddler in Ohio",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.018,
+      "severity": 0.354,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:41:45Z",
+      "dedup_key": "cbc|general|2026-03-13|hyundai-recalls-thousands-of-2026-palisade-suvs-halts-some-sales-after-death-of"
+    }
+  ]
+}

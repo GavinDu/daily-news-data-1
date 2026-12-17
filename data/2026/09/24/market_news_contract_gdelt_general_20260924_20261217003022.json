@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:30:22Z",
+    "collection_window_start": "2026-09-24T00:00:00Z",
+    "collection_window_end": "2026-09-24T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 257 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-09-24-nelson-court-parolee-peter-coulsen-jailed-again-after-meth-c",
+      "published_at": "2026-09-24T01:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/crime/nelson-court-parolee-peter-coulsen-jailed-again-after-meth-crash-blamed-on-rabbit/442SY3CCDJCMNNPMAMLKQS6HJY/",
+      "headline": "Nelson court: Parolee Peter Coulsen jailed again after meth crash blamed on rabbit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.557,
+      "severity": 0.489,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "nz-herald|general|2026-09-24|nelson-court-parolee-peter-coulsen-jailed-again-after-meth-crash-blamed-on-rabbi"
+    },
+    {
+      "id": "nz-herald-2026-09-24-alexandra-crash-person-dies-after-being-struck-by-vehicle-in",
+      "published_at": "2026-09-24T01:06:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/alexandra-crash-person-dies-after-being-struck-by-vehicle-in-driveway/SB5FI7ZU6NDFVNPO7KQCV7GXV4/",
+      "headline": "Alexandra crash: Person dies after being struck by vehicle in driveway",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.336,
+      "severity": 0.434,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "nz-herald|general|2026-09-24|alexandra-crash-person-dies-after-being-struck-by-vehicle-in-driveway"
+    },
+    {
+      "id": "the-hindu-2026-09-24-one-year-of-leh-violence-that-killed-four-what-happened-in-2",
+      "published_at": "2026-09-24T01:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ladakh/2025-leh-protests-what-was-it-sonam-wangchuks-role-explained/article71498281.ece",
+      "headline": "One year of Leh violence that killed four: What happened in 2025?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.281,
+      "severity": 0.42,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "the-hindu|general|2026-09-24|one-year-of-leh-violence-that-killed-four-what-happened-in-2025"
+    },
+    {
+      "id": "cnbc-2026-09-24-china-s-ai-chip-blitz-gives-president-xi-leverage-as-leaders",
+      "published_at": "2026-09-24T03:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/09/24/trump-xi-china-summit-ai-export-control-nvidia-huawei-alibaba-.html",
+      "headline": "China's AI chip blitz gives President Xi leverage as leaders meet",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.105,
+      "severity": 0.376,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "cnbc|general|2026-09-24|china-s-ai-chip-blitz-gives-president-xi-leverage-as-leaders-meet"
+    },
+    {
+      "id": "bbc-2026-09-24-cec-gyanesh-kumar-why-india-s-election-commission-is-in-the-",
+      "published_at": "2026-09-24T08:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgw68yjg29o",
+      "headline": "CEC Gyanesh Kumar: Why India's Election Commission is in the eye of a storm - again",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.154,
+      "severity": 0.388,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "bbc|general|2026-09-24|cec-gyanesh-kumar-why-india-s-election-commission-is-in-the-eye-of-a-storm-again"
+    },
+    {
+      "id": "bbc-2026-09-24-daniel-thomas-arrested-over-video-of-dinghy-slashing",
+      "published_at": "2026-09-24T08:42:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6eq8e98wnr7o",
+      "headline": "Daniel Thomas arrested over video of dinghy slashing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.326,
+      "severity": 0.481,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "bbc|general|2026-09-24|daniel-thomas-arrested-over-video-of-dinghy-slashing"
+    },
+    {
+      "id": "bbc-2026-09-24-cardiff-woman-heartbroken-after-fiance-dies-on-holiday-in-cy",
+      "published_at": "2026-09-24T09:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmrr484e77vko",
+      "headline": "Cardiff woman heartbroken after fiance dies on holiday in Cyprus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.022,
+      "severity": 0.355,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "bbc|general|2026-09-24|cardiff-woman-heartbroken-after-fiance-dies-on-holiday-in-cyprus"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-24-blue-mountains-1-year-old-child-killed-after-stabbing-attack",
+      "published_at": "2026-09-24T09:44:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/second-child-allegedly-stabbed-by-mother-in-blue-mountains-attack-dies-in-hospital-20260924-p610d5.html",
+      "headline": "Blue Mountains: 1-year-old child killed after stabbing attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-24|blue-mountains-1-year-old-child-killed-after-stabbing-attack"
+    },
+    {
+      "id": "abc-australia-2026-09-24-second-child-dies-after-blue-mountains-stabbing-mother-remai",
+      "published_at": "2026-09-24T09:57:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-24/nsw-blue-mountains-second-child-dies-valley-heights-stabbings/107193536",
+      "headline": "Second child dies after Blue Mountains stabbing, mother remains before the courts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "abc-australia|general|2026-09-24|second-child-dies-after-blue-mountains-stabbing-mother-remains-before-the-courts"
+    },
+    {
+      "id": "abc-australia-2026-09-24-woman-found-dead-after-frankston-unit-fire",
+      "published_at": "2026-09-24T11:14:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-24/frankston-fatal-fire-suspicious/107193610",
+      "headline": "Woman found dead after Frankston unit fire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.144,
+      "severity": 0.386,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "abc-australia|general|2026-09-24|woman-found-dead-after-frankston-unit-fire"
+    },
+    {
+      "id": "the-hindu-2026-09-24-iit-bombay-student-death-parents-begin-hunger-strike-at-azad",
+      "published_at": "2026-09-24T13:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/mumbai/iit-bombay-student-death-sahil-wakode-parents-hunger-strike-at-azad-maidan/article71504356.ece",
+      "headline": "IIT-Bombay student death: Parents begin hunger strike at Azad Maidan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.373,
+      "severity": 0.443,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "the-hindu|general|2026-09-24|iit-bombay-student-death-parents-begin-hunger-strike-at-azad-maidan"
+    },
+    {
+      "id": "bbc-2026-09-24-105-year-old-investigated-over-murders-at-nazi-pow-camp-in-g",
+      "published_at": "2026-09-24T14:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwzrzjy3pynvo",
+      "headline": "105-year-old investigated over murders at Nazi PoW camp in Germany",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "bbc|general|2026-09-24|105-year-old-investigated-over-murders-at-nazi-pow-camp-in-germany"
+    },
+    {
+      "id": "the-conversation-2026-09-24-what-the-u-s-supreme-court-s-pesticide-ruling-means-for-gard",
+      "published_at": "2026-09-24T15:34:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/what-the-u-s-supreme-courts-pesticide-ruling-means-for-gardeners-and-farm-workers-287353",
+      "headline": "What the U.S. Supreme Court's pesticide ruling means for gardeners and farm workers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.227,
+      "severity": 0.407,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "the-conversation|general|2026-09-24|what-the-u-s-supreme-court-s-pesticide-ruling-means-for-gardeners-and-farm-worke"
+    },
+    {
+      "id": "dw-2026-09-24-ethiopia-s-military-says-it-killed-hundreds-of-tplf-rebels",
+      "published_at": "2026-09-24T18:37:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ethiopia-tigray-tplf-fighting-war/a-79419173",
+      "headline": "Ethiopia's military says it killed hundreds of TPLF rebels",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.297,
+      "severity": 0.524,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "dw|general|2026-09-24|ethiopia-s-military-says-it-killed-hundreds-of-tplf-rebels"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-24-trump-xi-meeting-us-president-mocks-joe-biden-with-autopen-p",
+      "published_at": "2026-09-24T21:44:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/he-has-great-interest-in-granite-trump-shows-xi-his-new-helipad-portrait-of-autopen-20260925-p610dz.html",
+      "headline": "Trump-Xi meeting: US President mocks Joe Biden with 'autopen' portrait during tour of White House upgrades, granite helipad",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.089,
+      "severity": 0.372,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:22Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-24|trump-xi-meeting-us-president-mocks-joe-biden-with-autopen-portrait-during-tour"
+    }
+  ]
+}

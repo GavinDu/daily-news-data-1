@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:51:06Z",
+    "collection_window_start": "2026-04-20T00:00:00Z",
+    "collection_window_end": "2026-04-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "techcrunch": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 305 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-04-20-louisiana-shooting-gunman-kills-his-own-children-was-dealing",
+      "published_at": "2026-04-20T05:33:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/us-news/louisiana-shooting-gunman-kills-his-own-children-was-dealing-with-mental-health-issues-10645929/",
+      "headline": "Louisiana shooting: Gunman kills his own children, was dealing with mental health issues",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.039,
+      "severity": 0.36,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "indian-express|general|2026-04-20|louisiana-shooting-gunman-kills-his-own-children-was-dealing-with-mental-health"
+    },
+    {
+      "id": "bbc-2026-04-20-two-arrested-over-kenton-synagogue-arson-attack",
+      "published_at": "2026-04-20T06:57:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cd6l9wdpqgdo",
+      "headline": "Two arrested over Kenton synagogue arson attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.128,
+      "severity": 0.382,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "bbc|general|2026-04-20|two-arrested-over-kenton-synagogue-arson-attack"
+    },
+    {
+      "id": "forbes-2026-04-20-back-from-the-dead-australia-s-oil-exploration-industry-stir",
+      "published_at": "2026-04-20T07:39:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/timtreadgold/2026/04/20/back-from-the-dead-australias-oil-exploration-industry-stirs/",
+      "headline": "Back From The Dead. Australia's Oil Exploration Industry Stirs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.186,
+      "severity": 0.396,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "forbes|general|2026-04-20|back-from-the-dead-australia-s-oil-exploration-industry-stirs"
+    },
+    {
+      "id": "forbes-2026-04-20-see-shooting-stars-and-a-lingering-comet-pan-starrs-on-tuesd",
+      "published_at": "2026-04-20T08:00:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/jamiecartereurope/2026/04/20/see-shooting-stars-and-a-lingering-comet-pan-starrs-on-tuesday/",
+      "headline": "See 'Shooting Stars' And A Lingering Comet Pan-STARRS On Tuesday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.085,
+      "severity": 0.371,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "forbes|general|2026-04-20|see-shooting-stars-and-a-lingering-comet-pan-starrs-on-tuesday"
+    },
+    {
+      "id": "bbc-2026-04-20-japan-earthquake-7-7-magnitude-quake-triggers-tsunami-warnin",
+      "published_at": "2026-04-20T12:53:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/czd7m7d699do",
+      "headline": "Japan earthquake: 7.7 magnitude quake triggers tsunami warning",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.354,
+      "severity": 0.489,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "bbc|general|2026-04-20|japan-earthquake-7-7-magnitude-quake-triggers-tsunami-warning"
+    },
+    {
+      "id": "bbc-2026-04-20-kilkeel-man-arrested-after-firing-crossbow-at-police-during-",
+      "published_at": "2026-04-20T13:09:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cjd84gkzz32o",
+      "headline": "Kilkeel: Man arrested after firing crossbow at police during four hour stand-off",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "bbc|general|2026-04-20|kilkeel-man-arrested-after-firing-crossbow-at-police-during-four-hour-stand-off"
+    },
+    {
+      "id": "haaretz-2026-04-20-five-israeli-families-of-killed-hostages-five-different-stor",
+      "published_at": "2026-04-20T13:45:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2026-04-20/ty-article-magazine/five-israeli-families-of-killed-hostages-five-different-stories-of-remembrance/0000019d-aa0d-d669-adff-fa2dbe9f0000",
+      "headline": "Five Israeli Families of Killed Hostages. Five Different Stories of Remembrance",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.265,
+      "severity": 0.416,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "haaretz|general|2026-04-20|five-israeli-families-of-killed-hostages-five-different-stories-of-remembrance"
+    },
+    {
+      "id": "bbc-2026-04-20-outrage-over-israeli-soldier-s-vandalism-of-jesus-statue-in-",
+      "published_at": "2026-04-20T14:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cpd575n1znzo",
+      "headline": "Outrage over Israeli soldier's vandalism of Jesus statue in Lebanon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.153,
+      "severity": 0.538,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "bbc|general|2026-04-20|outrage-over-israeli-soldier-s-vandalism-of-jesus-statue-in-lebanon"
+    },
+    {
+      "id": "haaretz-2026-04-20-rachel-goldberg-polin-on-grief-and-her-failure-to-bring-host",
+      "published_at": "2026-04-20T16:48:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-04-20/ty-article/rachel-goldberg-polin-on-grief-and-her-failure-to-bring-son-hersh-home-alive/0000019d-ab50-ded5-abdd-bf78d0240000",
+      "headline": "Rachel Goldberg-Polin on Grief and Her 'Failure' to Bring Hostage Son Hersh Home Alive",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "haaretz|general|2026-04-20|rachel-goldberg-polin-on-grief-and-her-failure-to-bring-hostage-son-hersh-home-a"
+    },
+    {
+      "id": "techcrunch-2026-04-20-mastodon-says-its-flagship-server-was-hit-by-a-ddos-attack",
+      "published_at": "2026-04-20T16:58:00Z",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/04/20/mastodon-says-its-flagship-server-was-hit-by-a-ddos-attack/",
+      "headline": "Mastodon says its flagship server was hit by a DDoS attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "techcrunch|general|2026-04-20|mastodon-says-its-flagship-server-was-hit-by-a-ddos-attack"
+    },
+    {
+      "id": "indian-express-2026-04-20-250-million-showdown-fbi-director-kash-patel-sues-the-atlant",
+      "published_at": "2026-04-20T17:25:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/fbi-director-kash-patel-defamation-lawsuit-the-atlantic-250-million-10646996/",
+      "headline": "$250 million showdown: FBI Director Kash Patel sues The Atlantic over 'alcohol-fuelled' allegations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.039,
+      "severity": 0.46,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "indian-express|general|2026-04-20|250-million-showdown-fbi-director-kash-patel-sues-the-atlantic-over-alcohol-fuel"
+    },
+    {
+      "id": "daily-mail-2026-04-20-singer-d4vd-facing-death-penalty-in-murder-of-14-year-old-gi",
+      "published_at": "2026-04-20T17:30:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15749469/Singer-D4vd-death-penalty-charged-murder-Celeste-Rivas.html",
+      "headline": "Singer D4vd facing death penalty in murder of 14-year-old girl found in trunk of his Tesla",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.356,
+      "severity": 0.589,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "daily-mail|general|2026-04-20|singer-d4vd-facing-death-penalty-in-murder-of-14-year-old-girl-found-in-trunk-of"
+    },
+    {
+      "id": "sydney-morning-herald-2026-04-20-mother-goes-to-nsw-supreme-court-to-access-files-from-dubbo-",
+      "published_at": "2026-04-20T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/after-her-sister-died-jessica-went-for-a-check-up-four-months-later-she-was-dead-20251208-p5nlny.html",
+      "headline": "Mother goes to NSW Supreme Court to access files from Dubbo Aboriginal Medical Service after deaths of two daughters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.165,
+      "severity": 0.391,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "sydney-morning-herald|general|2026-04-20|mother-goes-to-nsw-supreme-court-to-access-files-from-dubbo-aboriginal-medical-s"
+    },
+    {
+      "id": "wired-2026-04-20-apple-ceo-tim-cook-is-stepping-down",
+      "published_at": "2026-04-20T21:02:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/tim-cook-stepping-down-ceo-apple-john-ternus/",
+      "headline": "Apple CEO Tim Cook Is Stepping Down",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.147,
+      "severity": 0.637,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "wired|general|2026-04-20|apple-ceo-tim-cook-is-stepping-down"
+    },
+    {
+      "id": "nbc-news-2026-04-20-labor-secretary-lori-chavez-deremer-resigns",
+      "published_at": "2026-04-20T21:21:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/trump-administration/labor-secretary-lori-chavez-deremer-resigns-rcna266579",
+      "headline": "Labor Secretary Lori Chavez-DeRemer resigns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.059,
+      "severity": 0.415,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:51:06Z",
+      "dedup_key": "nbc-news|general|2026-04-20|labor-secretary-lori-chavez-deremer-resigns"
+    }
+  ]
+}

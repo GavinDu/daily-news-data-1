@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:57:17Z",
+    "collection_window_start": "2026-05-14T00:00:00Z",
+    "collection_window_end": "2026-05-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-verge": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 256 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-05-14-harry-warns-of-deeply-troubling-rise-in-antisemitism-in-uk",
+      "published_at": "2026-05-14T00:56:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8xw55q0elvo",
+      "headline": "Harry warns of 'deeply troubling' rise in antisemitism in UK",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.023,
+      "severity": 0.406,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "bbc|general|2026-05-14|harry-warns-of-deeply-troubling-rise-in-antisemitism-in-uk"
+    },
+    {
+      "id": "business-insider-2026-05-14-russia-s-rare-daytime-drone-attack-turned-into-nighttime-mis",
+      "published_at": "2026-05-14T04:50:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/russia-daytime-drone-attack-nighttime-missile-barrage-2026-5",
+      "headline": "Russia's Rare Daytime Drone Attack Turned Into Nighttime Missile Barrage",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.34,
+      "severity": 0.435,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "business-insider|general|2026-05-14|russia-s-rare-daytime-drone-attack-turned-into-nighttime-missile-barrage"
+    },
+    {
+      "id": "bbc-2026-05-14-sepsis-the-man-who-died-and-came-back-to-life",
+      "published_at": "2026-05-14T05:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cgjp2w03v10o",
+      "headline": "Sepsis: The man who 'died' and came back to life",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.455,
+      "severity": 0.464,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "bbc|general|2026-05-14|sepsis-the-man-who-died-and-came-back-to-life"
+    },
+    {
+      "id": "abc-australia-2026-05-14-roads-of-dead-mice-as-plague-blights-standards-of-living-in-",
+      "published_at": "2026-05-14T05:36:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-14/mouse-plague-horror-in-western-australia-standard-of-living/106678730",
+      "headline": "Roads of dead mice as plague blights standards of living in WA towns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.246,
+      "severity": 0.411,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "abc-australia|general|2026-05-14|roads-of-dead-mice-as-plague-blights-standards-of-living-in-wa-towns"
+    },
+    {
+      "id": "abc-australia-2026-05-14-woman-dead-man-arrested-after-stabbing-in-canberra-s-inner-n",
+      "published_at": "2026-05-14T05:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-14/woman-stabbed-canberra-oconnor-police-say/106680220",
+      "headline": "Woman dead, man arrested after stabbing in Canberra's inner north",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.405,
+      "severity": 0.451,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "abc-australia|general|2026-05-14|woman-dead-man-arrested-after-stabbing-in-canberra-s-inner-north"
+    },
+    {
+      "id": "bbc-2026-05-14-deaths-of-three-women-in-sea-in-brighton-tragic-and-horrendo",
+      "published_at": "2026-05-14T07:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5y9k2z81n7o",
+      "headline": "Deaths of three women in sea in Brighton 'tragic and horrendous'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.139,
+      "severity": 0.385,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "bbc|general|2026-05-14|deaths-of-three-women-in-sea-in-brighton-tragic-and-horrendous"
+    },
+    {
+      "id": "the-hindu-2026-05-14-red-fort-bomb-blast-case-nia-files-7-500-page-charge-sheet-a",
+      "published_at": "2026-05-14T07:24:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/red-fort-area-blast-case-nia-files-7500-page-chargesheet-against-10-accused/article70977317.ece",
+      "headline": "Red Fort bomb blast case: NIA files 7,500-page charge sheet against 10 accused",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.345,
+      "severity": 0.436,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "the-hindu|general|2026-05-14|red-fort-bomb-blast-case-nia-files-7-500-page-charge-sheet-against-10-accused"
+    },
+    {
+      "id": "the-hindu-2026-05-14-covid-19-linked-to-22-1-million-excess-deaths-globally-betwe",
+      "published_at": "2026-05-14T09:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/covid-19-linked-to-221-million-excess-deaths-globally-between-2020-and-2023-who-report/article70977666.ece",
+      "headline": "COVID-19 linked to 22.1 million excess deaths globally between 2020 and 2023: WHO report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.155,
+      "severity": 0.389,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "the-hindu|general|2026-05-14|covid-19-linked-to-22-1-million-excess-deaths-globally-between-2020-and-2023-who"
+    },
+    {
+      "id": "haaretz-2026-05-14-even-after-four-were-killed-israeli-soldiers-in-south-lebano",
+      "published_at": "2026-05-14T11:26:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-05-14/ty-article-magazine/.premium/facing-hezbollah-drones-israeli-soldiers-say-they-have-little-to-do-but-duck/0000019e-2314-dccb-abde-6b7682590000",
+      "headline": "Even After Four Were Killed, Israeli Soldiers in South Lebanon Find Themselves Vulnerable to Drones",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.185,
+      "severity": 0.396,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "haaretz|general|2026-05-14|even-after-four-were-killed-israeli-soldiers-in-south-lebanon-find-themselves-vu"
+    },
+    {
+      "id": "indian-express-2026-05-14-ravi-kishan-reacts-to-prateek-yadav-s-death-at-38-says-i-kne",
+      "published_at": "2026-05-14T11:33:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/ravi-kishan-reacts-to-prateek-yadavs-death-at-38-says-i-knew-him-very-well-10689393/",
+      "headline": "Ravi Kishan reacts to Prateek Yadav's death at 38, says 'I knew him very well' | Bollywood News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.157,
+      "severity": 0.389,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "indian-express|general|2026-05-14|ravi-kishan-reacts-to-prateek-yadav-s-death-at-38-says-i-knew-him-very-well-boll"
+    },
+    {
+      "id": "the-verge-2026-05-14-at-t-t-mobile-and-verizon-team-up-to-eliminate-coverage-dead",
+      "published_at": "2026-05-14T12:48:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/930336/att-tmobile-verizon-joint-venture-agreement-satellite-coverage",
+      "headline": "AT&T, T-Mobile, and Verizon team up to eliminate coverage dead zones",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.185,
+      "severity": 0.396,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "the-verge|general|2026-05-14|at-t-t-mobile-and-verizon-team-up-to-eliminate-coverage-dead-zones"
+    },
+    {
+      "id": "bloomberg-2026-05-14-michael-carr-longtime-top-goldman-investment-banker-dies-at-",
+      "published_at": "2026-05-14T16:19:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-05-14/michael-carr-longtime-top-goldman-investment-banker-dies-at-68",
+      "headline": "Michael Carr, Longtime Top Goldman Investment Banker, Dies at 68",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.282,
+      "severity": 0.52,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "bloomberg|general|2026-05-14|michael-carr-longtime-top-goldman-investment-banker-dies-at-68"
+    },
+    {
+      "id": "globe-and-mail-2026-05-14-russia-hits-ukraine-with-largest-aerial-attack-since-war-beg",
+      "published_at": "2026-05-14T16:22:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-drone-attacks/",
+      "headline": "Russia hits Ukraine with largest aerial attack since war began",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.279,
+      "severity": 0.42,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "globe-and-mail|general|2026-05-14|russia-hits-ukraine-with-largest-aerial-attack-since-war-began"
+    },
+    {
+      "id": "cnbc-2026-05-14-goldman-says-tech-stock-up-crash-is-sign-of-even-more-gains-",
+      "published_at": "2026-05-14T17:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/14/goldman-says-tech-stock-up-crash-is-sign-of-even-more-gains-to-come.html",
+      "headline": "Goldman says tech stock 'up crash' is sign of even more gains to come",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GS"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.419,
+      "severity": 0.555,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "cnbc|general|2026-05-14|goldman-says-tech-stock-up-crash-is-sign-of-even-more-gains-to-come"
+    },
+    {
+      "id": "globe-and-mail-2026-05-14-canada-s-not-ready-for-the-next-viral-outbreak-we-didn-t-eve",
+      "published_at": "2026-05-14T17:23:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/opinion/article-canada-not-ready-viral-outbreak-covid-19-inquiry/",
+      "headline": "Canada's not ready for the next viral outbreak. We didn't even bother with an inquiry on the last one",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.18,
+      "severity": 0.395,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:57:17Z",
+      "dedup_key": "globe-and-mail|general|2026-05-14|canada-s-not-ready-for-the-next-viral-outbreak-we-didn-t-even-bother-with-an-inq"
+    }
+  ]
+}

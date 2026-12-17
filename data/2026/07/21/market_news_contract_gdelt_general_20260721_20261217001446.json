@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:14:46Z",
+    "collection_window_start": "2026-07-21T00:00:00Z",
+    "collection_window_end": "2026-07-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 208 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-07-21-suspect-arrested-1-year-after-cyclist-died-in-okanagan-granf",
+      "published_at": "2026-07-21T00:14:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/okanagan-cyclist-death-arrest-9.7277378",
+      "headline": "Suspect arrested 1 year after cyclist died in Okanagan Granfondo",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.454,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "cbc|general|2026-07-21|suspect-arrested-1-year-after-cyclist-died-in-okanagan-granfondo"
+    },
+    {
+      "id": "bbc-2026-07-21-two-pedestrians-in-critical-condition-after-crash-outside-th",
+      "published_at": "2026-07-21T08:54:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cpw927lxd15o",
+      "headline": "Two pedestrians in critical condition after crash outside the Royal Infirmary of Edinburgh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.291,
+      "severity": 0.423,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "bbc|general|2026-07-21|two-pedestrians-in-critical-condition-after-crash-outside-the-royal-infirmary-of"
+    },
+    {
+      "id": "sydney-morning-herald-2026-07-21-divine-playhouse-organiser-of-cancelled-queer-venue-says-she",
+      "published_at": "2026-07-21T09:20:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/culture/theatre/organiser-of-cancelled-queer-venue-says-she-s-received-death-threats-20260721-p60h43.html",
+      "headline": "Divine Playhouse: Organiser of cancelled queer venue says she's received constant death threats",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.184,
+      "severity": 0.396,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "sydney-morning-herald|general|2026-07-21|divine-playhouse-organiser-of-cancelled-queer-venue-says-she-s-received-constant"
+    },
+    {
+      "id": "time-2026-07-21-trump-imposes-50-tariff-hike-on-canadian-goods",
+      "published_at": "2026-07-21T09:30:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/07/21/trump-tariffs-canada-alcohol-motor-vehicles-dairy/",
+      "headline": "Trump Imposes 50% Tariff Hike on Canadian Goods",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.283,
+      "severity": 0.471,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "time|general|2026-07-21|trump-imposes-50-tariff-hike-on-canadian-goods"
+    },
+    {
+      "id": "sydney-morning-herald-2026-07-21-cyclospora-outbreak-the-explosive-diarrhoea-bug-that-austral",
+      "published_at": "2026-07-21T09:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/the-bug-causing-explosive-diarrhoea-that-australia-should-beware-of-20260721-p60h2e.html",
+      "headline": "Cyclospora outbreak: The explosive diarrhoea bug that Australia should beware",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.268,
+      "severity": 0.417,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "sydney-morning-herald|general|2026-07-21|cyclospora-outbreak-the-explosive-diarrhoea-bug-that-australia-should-beware"
+    },
+    {
+      "id": "the-hindu-2026-07-21-death-of-bds-student-nithin-raj-kerala-home-minister-seeks-r",
+      "published_at": "2026-07-21T09:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/death-of-bds-student-nithin-raj-kerala-home-minister-seeks-report-on-flawed-arrest-of-accused-dr-ram/article71248620.ece",
+      "headline": "Death of BDS student Nithin Raj: Kerala Home Minister seeks report on 'flawed arrest' of accused Dr. Ram",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.489,
+      "severity": 0.472,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "the-hindu|general|2026-07-21|death-of-bds-student-nithin-raj-kerala-home-minister-seeks-report-on-flawed-arre"
+    },
+    {
+      "id": "globe-and-mail-2026-07-21-b-c-firefighters-use-drone-to-ignite-a-controlled-burn-while",
+      "published_at": "2026-07-21T16:29:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-bc-wildfire-firefighters-use-drone/",
+      "headline": "B.C. firefighters use drone to ignite a controlled burn while fighting an active wildfire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.056,
+      "severity": 0.364,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "globe-and-mail|general|2026-07-21|b-c-firefighters-use-drone-to-ignite-a-controlled-burn-while-fighting-an-active"
+    },
+    {
+      "id": "bbc-2026-07-21-kaylee-hottle-godzilla-vs-kong-actress-dies-in-car-crash-at-",
+      "published_at": "2026-07-21T17:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c62v7e2dw12o",
+      "headline": "Kaylee Hottle: Godzilla vs Kong actress dies in car crash at 18",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.587,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "bbc|general|2026-07-21|kaylee-hottle-godzilla-vs-kong-actress-dies-in-car-crash-at-18"
+    },
+    {
+      "id": "the-hindu-2026-07-21-venezuela-earthquakes-death-toll-rises-to-5-278",
+      "published_at": "2026-07-21T17:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/venezuela-earthquakes-death-toll-rises-to-5278/article71250796.ece",
+      "headline": "Venezuela earthquakes death toll rises to 5,278",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.241,
+      "severity": 0.41,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "the-hindu|general|2026-07-21|venezuela-earthquakes-death-toll-rises-to-5-278"
+    },
+    {
+      "id": "wired-2026-07-21-taylor-farms-spent-big-on-maga-and-anti-regulatory-lobbying-",
+      "published_at": "2026-07-21T19:10:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/diarrhea-outbreak-taylor-farms-maga-donations-lobbying/",
+      "headline": "Taylor Farms Spent Big on MAGA and Anti-Regulatory Lobbying Before Diarrhea Outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.145,
+      "severity": 0.386,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "wired|general|2026-07-21|taylor-farms-spent-big-on-maga-and-anti-regulatory-lobbying-before-diarrhea-outb"
+    },
+    {
+      "id": "cnn-2026-07-21-malcolm-jamal-warner-died-tragically-one-year-ago-now-his-wi",
+      "published_at": "2026-07-21T19:22:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/07/21/entertainment/malcolm-jamal-warner-widow-lawsuit",
+      "headline": "Malcolm-Jamal Warner died tragically one year ago. Now his widow is suing his mother",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.061,
+      "severity": 0.365,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "cnn|general|2026-07-21|malcolm-jamal-warner-died-tragically-one-year-ago-now-his-widow-is-suing-his-mot"
+    },
+    {
+      "id": "bbc-2026-07-21-ukraine-russia-war-zelensky-sacks-top-army-commander-after-d",
+      "published_at": "2026-07-21T19:43:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cyvl35z3917o",
+      "headline": "Ukraine Russia war: Zelensky sacks top army commander after days of protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.196,
+      "severity": 0.449,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "bbc|general|2026-07-21|ukraine-russia-war-zelensky-sacks-top-army-commander-after-days-of-protests"
+    },
+    {
+      "id": "cbc-2026-07-21-cyclist-killed-in-halifax-was-leader-in-city-s-muslim-commun",
+      "published_at": "2026-07-21T20:35:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/nouman-ali-cyclist-killed-halifax-muslim-community-leader-9.7278342",
+      "headline": "Cyclist killed in Halifax was leader in city's Muslim community",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "cbc|general|2026-07-21|cyclist-killed-in-halifax-was-leader-in-city-s-muslim-community"
+    },
+    {
+      "id": "globe-and-mail-2026-07-21-zelensky-names-replacement-military-chief-after-mass-protest",
+      "published_at": "2026-07-21T20:43:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-mykhailo-drapatyi-ukraine-zelensky-commander/",
+      "headline": "Zelensky names replacement military chief after mass protests in Ukraine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.01,
+      "severity": 0.402,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "globe-and-mail|general|2026-07-21|zelensky-names-replacement-military-chief-after-mass-protests-in-ukraine"
+    },
+    {
+      "id": "bbc-2026-07-21-grandfather-recounts-terrifying-yellowstone-park-bison-attac",
+      "published_at": "2026-07-21T20:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cgr7wzjln4zo",
+      "headline": "Grandfather recounts terrifying Yellowstone Park bison attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.116,
+      "severity": 0.379,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:14:46Z",
+      "dedup_key": "bbc|general|2026-07-21|grandfather-recounts-terrifying-yellowstone-park-bison-attack"
+    }
+  ]
+}

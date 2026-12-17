@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:35:15Z",
+    "collection_window_start": "2026-02-18T00:00:00Z",
+    "collection_window_end": "2026-02-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "vox": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 438 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-02-18-asked-to-explain-indore-drinking-water-deaths-bjp-s-vijayvar",
+      "published_at": "2026-02-18T02:19:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/asked-to-explain-indore-drinking-water-deaths-bjps-vijayvargiya-reminds-congress-of-1984-bhopal-gas-tragedy-10537742/",
+      "headline": "Asked to explain Indore drinking water deaths, BJP's Vijayvargiya reminds Congress of 1984 Bhopal gas tragedy | India News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.336,
+      "severity": 0.434,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "indian-express|general|2026-02-18|asked-to-explain-indore-drinking-water-deaths-bjp-s-vijayvargiya-reminds-congres"
+    },
+    {
+      "id": "al-jazeera-2026-02-18-philippine-vp-sara-duterte-announces-run-for-president-in-20",
+      "published_at": "2026-02-18T06:00:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/2/18/philippine-vp-sara-duterte-announces-run-for-president-in-2028",
+      "headline": "Philippine VP Sara Duterte announces run for president in 2028",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.332,
+      "severity": 0.483,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "al-jazeera|general|2026-02-18|philippine-vp-sara-duterte-announces-run-for-president-in-2028"
+    },
+    {
+      "id": "bbc-2026-02-18-lorry-driver-arrested-after-man-dies-in-a46-crash-in-leicest",
+      "published_at": "2026-02-18T07:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c98q480180zo",
+      "headline": "Lorry driver arrested after man dies in A46 crash in Leicester",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.705,
+      "severity": 0.526,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "bbc|general|2026-02-18|lorry-driver-arrested-after-man-dies-in-a46-crash-in-leicester"
+    },
+    {
+      "id": "the-hindu-2026-02-18-motorist-crashes-into-parked-mini-truck-in-maduravoyal-dies",
+      "published_at": "2026-02-18T07:27:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/motorist-crashes-into-parked-mini-truck-in-maduravoyal-dies/article70646388.ece",
+      "headline": "Motorist crashes into parked mini-truck in Maduravoyal, dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.489,
+      "severity": 0.472,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "the-hindu|general|2026-02-18|motorist-crashes-into-parked-mini-truck-in-maduravoyal-dies"
+    },
+    {
+      "id": "indian-express-2026-02-18-800-000-flee-and-149-dead-why-cambodia-is-risking-a-colonial",
+      "published_at": "2026-02-18T09:44:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/cambodia-thailand-border-dispute-france-colonial-maps-preah-vihear-icj-explained-10538740/",
+      "headline": "800,000 Flee and 149 Dead: Why Cambodia is Risking a 'Colonial' Gamble to Stop a War With Thailand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.246,
+      "severity": 0.411,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "indian-express|general|2026-02-18|800-000-flee-and-149-dead-why-cambodia-is-risking-a-colonial-gamble-to-stop-a-wa"
+    },
+    {
+      "id": "bbc-2026-02-18-double-decker-hits-south-london-theatre-in-two-bus-crash",
+      "published_at": "2026-02-18T11:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cg5nq7ylmppo",
+      "headline": "Double decker hits south London theatre in two-bus crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.691,
+      "severity": 0.523,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "bbc|general|2026-02-18|double-decker-hits-south-london-theatre-in-two-bus-crash"
+    },
+    {
+      "id": "vox-2026-02-18-jesse-jackson-dead-at-84-what-the-civil-rights-leader-taught",
+      "published_at": "2026-02-18T11:15:00Z",
+      "source": "Vox",
+      "url": "https://www.vox.com/politics/479421/jesse-jackson-rainbow-coalition-1988-campaign-legacy-explained",
+      "headline": "Jesse Jackson dead at 84: What the civil rights leader taught Democrats",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.044,
+      "severity": 0.411,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "vox|general|2026-02-18|jesse-jackson-dead-at-84-what-the-civil-rights-leader-taught-democrats"
+    },
+    {
+      "id": "haaretz-2026-02-18-israeli-tehran-producer-found-dead-in-athens-her-unconventio",
+      "published_at": "2026-02-18T12:20:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/life/2026-02-18/ty-article-magazine/.premium/israeli-tehran-producer-found-dead-in-athens-her-unconventional-path-to-success/0000019c-6c65-d631-a3de-7dedfd6a0000",
+      "headline": "Israeli 'Tehran' Producer Found Dead in Athens: Her Unconventional Path to Success",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "haaretz|general|2026-02-18|israeli-tehran-producer-found-dead-in-athens-her-unconventional-path-to-success"
+    },
+    {
+      "id": "bbc-2026-02-18-van-driver-guilty-over-fatal-m4-smart-motorway-crash-in-berk",
+      "published_at": "2026-02-18T12:45:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8r1k0d2nreo",
+      "headline": "Van driver guilty over fatal M4 smart motorway crash in Berkshire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BRK.B"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.089,
+      "severity": 0.472,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "bbc|general|2026-02-18|van-driver-guilty-over-fatal-m4-smart-motorway-crash-in-berkshire"
+    },
+    {
+      "id": "the-hindu-2026-02-18-43-crpf-temporary-operating-bases-created-in-jammu-and-kashm",
+      "published_at": "2026-02-18T14:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/crpf-temporary-operating-bases-jammu-and-kashmir-pahalgam-attack/article70648234.ece",
+      "headline": "43 CRPF temporary operating bases created in Jammu and Kashmir post Pahalgam attack: Officials",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.182,
+      "severity": 0.395,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "the-hindu|general|2026-02-18|43-crpf-temporary-operating-bases-created-in-jammu-and-kashmir-post-pahalgam-att"
+    },
+    {
+      "id": "haaretz-2026-02-18-parents-of-israeli-soldier-killed-in-gaza-say-they-are-angry",
+      "published_at": "2026-02-18T15:38:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/2026-02-18/ty-article/.premium/idf-says-staff-sergeant-ofri-yafe-killed-in-southern-gaza-combat/0000019c-6ff1-de36-a19f-efffdcd80000",
+      "headline": "Parents of Israeli Soldier Killed in Gaza Say They Are Angry at the State",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "haaretz|general|2026-02-18|parents-of-israeli-soldier-killed-in-gaza-say-they-are-angry-at-the-state"
+    },
+    {
+      "id": "cbc-2026-02-18-young-woman-allegedly-killed-by-14-year-old-was-just-beginni",
+      "published_at": "2026-02-18T18:22:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/winnipeg-police-youth-arrested-second-degree-murder-9.7095775",
+      "headline": "Young woman allegedly killed by 14-year-old was 'just beginning her life': father",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "cbc|general|2026-02-18|young-woman-allegedly-killed-by-14-year-old-was-just-beginning-her-life-father"
+    },
+    {
+      "id": "cbc-2026-02-18-pedestrian-43-dead-after-being-hit-by-vehicle-near-brady-roa",
+      "published_at": "2026-02-18T19:50:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/pedestrian-fatal-winnipeg-2026-9.7095928",
+      "headline": "Pedestrian, 43, dead after being hit by vehicle near Brady Road landfill",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.354,
+      "severity": 0.439,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "cbc|general|2026-02-18|pedestrian-43-dead-after-being-hit-by-vehicle-near-brady-road-landfill"
+    },
+    {
+      "id": "bbc-2026-02-18-billionaire-lex-wexner-tells-lawmakers-he-was-naive-and-conn",
+      "published_at": "2026-02-18T20:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cy57rrrpvg7o",
+      "headline": "Billionaire Lex Wexner tells lawmakers he was 'naive' and 'conned' by Epstein",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.152,
+      "severity": 0.438,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "bbc|general|2026-02-18|billionaire-lex-wexner-tells-lawmakers-he-was-naive-and-conned-by-epstein"
+    },
+    {
+      "id": "bbc-2026-02-18-eight-skiers-found-dead-after-california-avalanche",
+      "published_at": "2026-02-18T21:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvg19dp4vxgo",
+      "headline": "Eight skiers found dead after California avalanche",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:15Z",
+      "dedup_key": "bbc|general|2026-02-18|eight-skiers-found-dead-after-california-avalanche"
+    }
+  ]
+}
