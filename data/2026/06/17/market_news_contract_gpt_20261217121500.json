@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-06-17T00:00:00Z",
+    "collection_window_end": "2026-06-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260617-001",
+      "published_at": "2026-06-17T21:06:00Z",
+      "source": "Reuters",
+      "url": "https://ca.investing.com/news/economy-news/trading-day-us-stocks-end-lower-dollar-jumps-as-federal-reserve-kicks-off-warsh-era-4696855",
+      "headline": "Trading Day: US stocks end lower, dollar jumps as Federal Reserve kicks off Warsh era",
+      "summary": "U.S. stocks reversed lower, the dollar strengthened and Treasury yields rose after the Federal Reserve held rates steady but signaled a possible rate hike later in the year. Policymakers' projections reflected renewed inflation concerns under new Chair Kevin Warsh.",
+      "entities": [
+        "Federal Reserve",
+        "Kevin Warsh",
+        "S&P 500",
+        "Nasdaq",
+        "U.S. dollar",
+        "U.S. Treasury"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.65,
+      "severity": 0.8,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-06-17|fed-hawkish-projections-stocks-fall-dollar-rises",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
