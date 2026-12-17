@@ -1,0 +1,54 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T14:30:00Z",
+    "collection_window_start": "2026-07-08T00:00:00Z",
+    "collection_window_end": "2026-07-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC publication window, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one independently verified Reuters market-news event was included for this UTC date.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260708-001",
+      "published_at": "2026-07-08T14:08:00Z",
+      "source": "Reuters",
+      "url": "https://www.lse.co.uk/news/global-markets-wall-street-jittery-and-oil-up-as-trump-says-interim-iran-deal-over-aun8wpr9930lv40.html",
+      "headline": "Oil jumps and global stocks and bonds fall as Iran ceasefire framework unravels",
+      "summary": "Oil prices surged more than 5% and global equities and bonds sold off after President Donald Trump said the memorandum of understanding underpinning the interim Iran framework was over. Renewed attacks heightened concerns about disruption to shipping through the Strait of Hormuz, inflation risks and the path of Federal Reserve policy. Semiconductor and AI-linked valuations were also under pressure.",
+      "entities": [
+        "Brent crude",
+        "WTI crude",
+        "Strait of Hormuz",
+        "Iran",
+        "United States",
+        "Federal Reserve",
+        "Samsung Electronics",
+        "U.S. Treasury"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.78,
+      "severity": 0.86,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T14:30:00Z",
+      "dedup_key": "reuters|2026-07-08|daily-global-markets"
+    }
+  ]
+}
