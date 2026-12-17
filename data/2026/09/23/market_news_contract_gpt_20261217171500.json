@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T17:15:00Z",
+    "collection_window_start": "2026-09-23T00:00:00Z",
+    "collection_window_end": "2026-09-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Required fields, allowed event type, UTC publication date, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one Reuters market report was included for this UTC date.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "The 100-event target was not met; no events were fabricated."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260923-001",
+      "published_at": "2026-09-23T19:00:00Z",
+      "source": "Reuters",
+      "url": "https://www.fidelity.com/news/article/us-markets/202609231600RTRSNEWSCOMBINED_L6N45F140_1",
+      "headline": "Wall Street ends down as oil prices, Treasury yields rise",
+      "summary": "Wall Street ended lower as rising Treasury yields and oil prices pressured equities, with Alphabet and Amazon among the large technology shares weighing on indexes. Oil gained nearly 4% after Iran's president rejected U.S. pressure, while stronger U.S. business activity data lifted yields and increased expectations of a Federal Reserve rate increase in October.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Dow Jones Industrial Average",
+        "Alphabet",
+        "Amazon",
+        "Brent crude",
+        "U.S. Treasury",
+        "Federal Reserve",
+        "United States",
+        "Iran"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.57,
+      "severity": 0.71,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T17:15:00Z",
+      "dedup_key": "reuters|2026-09-23|daily-global-markets"
+    }
+  ]
+}
