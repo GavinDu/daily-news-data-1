@@ -1,0 +1,71 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T19:30:00Z",
+    "collection_window_start": "2026-03-31T00:00:00Z",
+    "collection_window_end": "2026-03-31T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "US Bureau of Labor Statistics": "not_used"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure and required fields validated; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only timestamped and source-verifiable events included.",
+      "Not a complete 100-event collection."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260331-001",
+      "published_at": "2026-03-31T10:31:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-global-markets-2026-03-31/",
+      "headline": "Global stocks and bonds rebound on reports of possible Iran war de-escalation",
+      "summary": "Global equities and bonds rallied on unconfirmed reports that Iran might be ready to end the month-long war and Washington could wind down military action; oil remained volatile and the Strait of Hormuz continued to pose a major supply risk.",
+      "entities": [
+        "MSCI World",
+        "S&P 500",
+        "Nasdaq Composite",
+        "Brent crude",
+        "US Treasury yields",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.42,
+      "severity": 0.78,
+      "reliability": 0.96,
+      "dedup_key": "2026-03-31-reuters-global-markets-rebound-iran-deescalation",
+      "fetched_at": "2026-12-16T19:30:00Z"
+    },
+    {
+      "id": "gpt-20260331-002",
+      "published_at": "2026-03-31T09:02:00Z",
+      "source": "Reuters",
+      "url": "https://fixedincome.fidelity.com/ftgw/fi/FINewsArticle?id=202603310502RTRSNEWSCOMBINED_L1N40I0H9_1",
+      "headline": "Euro zone inflation jumps to 2.5% as energy shock creates ECB policy dilemma",
+      "summary": "Euro zone headline inflation rose to 2.5% in March from 1.9% in February, driven largely by higher energy costs, putting it above the ECB's 2% target and intensifying debate over whether monetary policy may need to tighten despite weaker growth risks.",
+      "entities": [
+        "Euro zone",
+        "European Central Bank",
+        "Eurostat",
+        "Energy prices"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.48,
+      "severity": 0.76,
+      "reliability": 0.95,
+      "dedup_key": "2026-03-31-reuters-eurozone-inflation-25-energy-ecb",
+      "fetched_at": "2026-12-16T19:30:00Z"
+    }
+  ]
+}
