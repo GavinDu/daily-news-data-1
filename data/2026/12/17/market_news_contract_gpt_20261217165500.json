@@ -1,0 +1,252 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T16:55:00Z",
+    "collection_window_start": "2026-12-16T16:55:00Z",
+    "collection_window_end": "2026-12-17T16:55:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 9,
+    "validated_event_count": 9,
+    "unique_dedup_keys": 9,
+    "source_status": {
+      "Reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 9,
+        "note": "Nine Reuters-origin stories with explicit UTC publication times were verified in the rolling 24-hour window."
+      },
+      "TradingView News": {
+        "status": "checked_no_eligible_timestamps",
+        "verified_event_count": 0,
+        "note": "TradingView News pages were reviewed, but displayed relative times or lacked a publication timestamp on article pages; excluded under the repository timestamp rule."
+      },
+      "Unusual Whales": {
+        "status": "public_feed_checked_no_eligible_rows",
+        "verified_event_count": 0,
+        "note": "Public news feed was reviewed but no verifiable row in this UTC window was available. Historical/headline API access requires a bearer-token subscription; no credentials were available in the connected context."
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "json_schema": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 9,
+      "schema_path": "schemas/news-event.schema.json",
+      "notes": "Pre-commit checks covered required event fields, enum values, timestamp window membership, numeric bounds, unique IDs, URLs and deduplication keys. Canonical Pydantic validation and repository CI were not run."
+    },
+    "limitations": [
+      "This is a partial rolling 24-hour snapshot, not a complete 100-event collection; 100 is a ceiling/target, never a quota to pad.",
+      "Only Reuters-origin records with explicit publication timestamps were included.",
+      "TradingView News items without verifiable timestamps were excluded.",
+      "Unusual Whales historical/API coverage remains blocked without an authorized API bearer token; no key was requested or stored.",
+      "Canonical Pydantic validation and GitHub Actions were not run."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261216-spacex-broadcom-ai-chip",
+      "published_at": "2026-12-16T21:05:51Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/spacex-developing-in-house-ai-chip-with-broadcom-sources-say-2026-12-16/",
+      "headline": "SpaceX developing in-house AI chip with Broadcom, sources say",
+      "summary": "SpaceX is working with Broadcom on a custom AI processor for its Earth-based data centers, potentially reducing reliance on Nvidia. Production could begin in 2028, although the design may not be ready for fabrication until 2029. The report describes an early-stage plan that Elon Musk publicly disputed, while Broadcom's custom-chip business is expanding among major AI developers.",
+      "entities": [
+        "SpaceX",
+        "Broadcom",
+        "Nvidia",
+        "TSMC",
+        "AI chips",
+        "data centers"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.35,
+      "severity": 0.72,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-16|spacex-broadcom-developing-in-house-ai-chip"
+    },
+    {
+      "id": "evt-20261217-global-markets-tech-central-banks",
+      "published_at": "2026-12-17T01:33:17Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
+      "headline": "Tech rally lifts shares as Europe's central banks diverge",
+      "summary": "Global equities rebounded as AI and technology shares rallied. The ECB raised rates by 25 basis points to 2.75%, while the Bank of England unexpectedly held at 4%, sending sterling lower. The dollar remained near a 21-month high, bond yields rose, and Brent crude approached $90 after tanker attacks near the Strait of Hormuz. US jobless claims fell sharply, although cyberattacks on state systems may have distorted the data.",
+      "entities": [
+        "ECB",
+        "Bank of England",
+        "Federal Reserve",
+        "AI stocks",
+        "Brent crude",
+        "Strait of Hormuz",
+        "US jobless claims"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.25,
+      "severity": 0.88,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-17|tech-rally-europe-central-bank-divergence"
+    },
+    {
+      "id": "evt-20261217-anthropic-mercor-cyberattack",
+      "published_at": "2026-12-17T03:08:16Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/",
+      "headline": "Anthropic halts work with AI data startup Mercor after cyberattack, Forbes reports",
+      "summary": "Anthropic suspended work with AI data provider Mercor following a cyberattack reportedly occurring in late November. Anthropic said it had no evidence that its models or customer data were accessed. The incident may have affected other major customers, including OpenAI and Google, and highlights supply-chain security exposure in AI training-data operations.",
+      "entities": [
+        "Anthropic",
+        "Mercor",
+        "OpenAI",
+        "Google",
+        "LiteLLM",
+        "AI security"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.55,
+      "severity": 0.88,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-17|anthropic-pauses-mercor-after-cyberattack"
+    },
+    {
+      "id": "evt-20261217-doj-fbi-nvidia-probe",
+      "published_at": "2026-12-17T09:50:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/",
+      "headline": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+      "summary": "House Judiciary Democrat Jamie Raskin asked the Justice Department and FBI to explain whether they failed to pursue a chip-smuggling investigation involving Nvidia CEO Jensen Huang. The inquiry focuses on alleged national-security risks, the handling of evidence concerning advanced-chip transfers to China and oversight of federal export-control enforcement. The agencies had not commented.",
+      "entities": [
+        "Nvidia",
+        "Jensen Huang",
+        "DOJ",
+        "FBI",
+        "Jamie Raskin",
+        "Megaspeed",
+        "AI chips",
+        "China"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.82,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-17|raskin-probes-doj-fbi-nvidia-chip-smuggling"
+    },
+    {
+      "id": "evt-20261217-lutnick-nvidia-hearing",
+      "published_at": "2026-12-17T11:13:24Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/",
+      "headline": "Commerce Secretary Lutnick expects indictment of key figure in Nvidia scandal",
+      "summary": "Commerce Secretary Howard Lutnick told senators he expected prosecutors to indict Alice Huang, a Chinese technology executive connected to the Megaspeed chip-smuggling investigation. Senators from both parties challenged the Commerce Department's delayed blacklisting of Megaspeed and scrutiny of Nvidia chip exports to China. The hearing is likely to intensify congressional oversight of advanced-chip export controls.",
+      "entities": [
+        "Howard Lutnick",
+        "Nvidia",
+        "Alice Huang",
+        "Megaspeed",
+        "Commerce Department",
+        "AI chips",
+        "China"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.45,
+      "severity": 0.9,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-17|lutnick-senate-hearing-nvidia-export-enforcement"
+    },
+    {
+      "id": "evt-20261217-tiktok-eu-dsa-fine",
+      "published_at": "2026-12-17T11:15:41Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/",
+      "headline": "TikTok fined record $1.91 billion by EU over harmful addictive designs",
+      "summary": "The European Commission imposed a €1.91 billion fine on TikTok under the Digital Services Act and ordered changes to features such as infinite scroll, autoplay and personalised feeds. TikTok said it would challenge the decision. The ruling raises regulatory and product-design risk for large consumer platforms and may influence enforcement against other social-media companies.",
+      "entities": [
+        "TikTok",
+        "ByteDance",
+        "European Commission",
+        "Digital Services Act",
+        "Meta",
+        "Snapchat"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.88,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-17|eu-fines-tiktok-addictive-designs"
+    },
+    {
+      "id": "evt-20261217-hormuz-tanker-mine-reports",
+      "published_at": "2026-12-17T11:34:17Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+      "headline": "Iran says two tankers hit mines during oil transfers in new Hormuz management phase",
+      "summary": "Iran's Revolutionary Guards navy said two tankers caught fire after striking mines east of the Strait of Hormuz, while Iran's regular navy reported another tanker incident. Reuters could not independently verify the accounts. The claims added to shipping and supply concerns as Tehran demanded vessels coordinate transit with Iranian authorities and Brent crude moved toward $90.",
+      "entities": [
+        "Iran",
+        "Strait of Hormuz",
+        "oil tankers",
+        "Brent crude",
+        "US Central Command",
+        "oil supply"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.7,
+      "severity": 0.95,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-17|iran-reports-tanker-mine-incidents-hormuz"
+    },
+    {
+      "id": "evt-20261217-morning-bid-europe-tightens",
+      "published_at": "2026-12-17T11:39:18Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-17/",
+      "headline": "Morning Bid: Europe tightens",
+      "summary": "Reuters' market commentary described a global equity rebound led by technology shares but warned that rising rates and AI-sector anxiety were putting global stocks on course for their weakest December since 2018. Investors were focused on ECB and Bank of England decisions, the dollar's 21-month high, US economic data and Nvidia-related congressional scrutiny.",
+      "entities": [
+        "ECB",
+        "Bank of England",
+        "Federal Reserve",
+        "Nvidia",
+        "AI stocks",
+        "MSCI All Country Index",
+        "US dollar"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.8,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-17|morning-bid-europe-tightens-market-outlook"
+    },
+    {
+      "id": "evt-20261217-lawmakers-nvidia-export-controls",
+      "published_at": "2026-12-17T12:00:22Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/five-questions-us-lawmakers-are-likely-ask-lutnick-involving-nvidia-2026-12-17/",
+      "headline": "Five questions US lawmakers are likely to ask Lutnick involving Nvidia",
+      "summary": "Ahead of a Senate Banking Committee hearing, Reuters outlined questions about China's access to Nvidia's advanced AI chips, the delayed addition of Singapore cloud provider Megaspeed to the Entity List, alleged ties involving Nvidia CEO Jensen Huang, chip-export licenses and remote access to advanced processors through overseas data centers. The issues frame a broader debate over export-control enforcement and US technology leadership.",
+      "entities": [
+        "Nvidia",
+        "Howard Lutnick",
+        "Megaspeed",
+        "Jensen Huang",
+        "Commerce Department",
+        "China",
+        "AI chips"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.88,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:55:00Z",
+      "dedup_key": "reuters|2026-12-17|five-questions-lutnick-nvidia-export-controls"
+    }
+  ]
+}
