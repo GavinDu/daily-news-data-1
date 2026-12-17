@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T16:30:00Z",
+    "collection_window_start": "2026-11-09T00:00:00Z",
+    "collection_window_end": "2026-11-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 2,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 2,
+        "note": "Reuters-origin items with explicit publication times were retained; no timestamp was inferred."
+      },
+      "tradingview_news": {
+        "status": "not_checked",
+        "verified_event_count": 0
+      },
+      "unusual_whales": {
+        "status": "not_checked",
+        "verified_event_count": 0
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "json_schema": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 2,
+      "schema_path": "schemas/news-event.schema.json",
+      "notes": "Required fields, event enum, UTC timestamps, numeric bounds, unique URLs and deduplication keys were checked against the repository JSON Schema contract. Canonical Pydantic validation was not run."
+    },
+    "limitations": [
+      "Snapshot is a date-bounded partial backfill, not a complete 100-event collection.",
+      "Only timestamp-verifiable Reuters items found in the reviewed sources were included; no records were fabricated or padded.",
+      "TradingView News and Unusual Whales were not checked for this snapshot.",
+      "Canonical Pydantic validation remains NOT_VERIFIED.",
+      "Reuters timestamps displayed in US Eastern Time were converted to UTC (EST, UTC-5)."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261109-reuters-take-five-tech-wreck",
+      "published_at": "2026-11-09T08:53:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/take-five-tech-wreck-and-roll-5010819",
+      "headline": "Take Five: Tech wreck and roll",
+      "summary": "Reuters outlined a week in which investors watched whether the technology selloff would deepen, whether the Iran conflict would escalate and whether US inflation data would alter the Federal Reserve path. The analysis highlighted the sharp prior-week Nasdaq decline, AI data-center cost concerns, regulatory backlash and oil-price sensitivity.",
+      "entities": [
+        "Nasdaq",
+        "AI",
+        "Federal Reserve",
+        "US-Iran conflict",
+        "oil"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.45,
+      "severity": 0.82,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:30:00Z",
+      "dedup_key": "reuters|2026-11-09|take-five-tech-wreck-and-roll"
+    },
+    {
+      "id": "evt-20261109-ai-rout-market-stress",
+      "published_at": "2026-11-09T15:06:00Z",
+      "source": "Reuters",
+      "url": "https://za.investing.com/news/economy-news/ai-rout-set-off-market-alarm-signals-heres-what-traders-are-watching-4560486",
+      "headline": "AI rout sets off market alarm signals; traders watch volatility and credit stress",
+      "summary": "Reuters described rising market stress as confidence in AI-related equities weakened. The VIX had climbed above 28, credit-default swap spreads on CoreWeave moved into distressed territory, high-yield risk premiums widened and investors shifted toward Treasuries and cash, while broader bond-market plumbing remained orderly.",
+      "entities": [
+        "CoreWeave",
+        "VIX",
+        "US Treasuries",
+        "high-yield credit",
+        "AI infrastructure"
+      ],
+      "event_type": "credit",
+      "sentiment": -0.7,
+      "severity": 0.9,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:30:00Z",
+      "dedup_key": "reuters|2026-11-09|ai-rout-market-alarm-signals-credit-stress"
+    }
+  ]
+}
