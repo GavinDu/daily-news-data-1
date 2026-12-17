@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T16:45:00Z",
+    "collection_window_start": "2026-12-05T00:00:00Z",
+    "collection_window_end": "2026-12-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 1,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 1,
+        "note": "Reuters-origin items with explicit publication times retained and converted to UTC."
+      },
+      "tradingview_news": {
+        "status": "not_checked",
+        "verified_event_count": 0
+      },
+      "unusual_whales": {
+        "status": "not_checked",
+        "verified_event_count": 0
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "json_schema": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 1,
+      "schema_path": "schemas/news-event.schema.json",
+      "notes": "Required fields, event enum, UTC timestamps, numeric bounds, unique URLs and deduplication keys checked against repository JSON Schema; canonical Pydantic validation not run."
+    },
+    "limitations": [
+      "Date-bounded partial backfill, not a complete 100-event collection.",
+      "Only timestamp-verifiable Reuters items identified in reviewed sources were included; no records fabricated or padded.",
+      "TradingView News and Unusual Whales not checked for this snapshot.",
+      "Canonical Pydantic validation remains NOT_VERIFIED.",
+      "Reuters timestamp 1:44 PM ET converted to 18:44 UTC (EST)."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261205-openai-anthropic-postquantum",
+      "published_at": "2026-12-05T18:44:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks-5069120",
+      "headline": "OpenAI and Anthropic speed up efforts to prevent cryptography attacks",
+      "summary": "OpenAI and Anthropic said they were accelerating safeguards against misuse of AI models to attack cryptographic systems. They supported migration to post-quantum cryptography and said they were bringing forward their own systems migration to the first half of 2027, while restricting access to sensitive research and tightening security around advanced models.",
+      "entities": [
+        "OpenAI",
+        "Anthropic",
+        "post-quantum cryptography",
+        "AI safety",
+        "Apple",
+        "Google",
+        "Oracle",
+        "Cloudflare"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.3,
+      "severity": 0.9,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-17T16:45:00Z",
+      "dedup_key": "reuters|2026-12-05|openai-anthropic-accelerate-cryptography-safeguards"
+    }
+  ]
+}
