@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T15:30:00Z",
+    "collection_window_start": "2026-08-04T00:00:00Z",
+    "collection_window_end": "2026-08-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Required fields, allowed event type, UTC publication date, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one independently verified Reuters report was included for this UTC date.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "The 100-event target was not met; no events were fabricated."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260804-001",
+      "published_at": "2026-08-04T20:00:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-08-04/",
+      "headline": "Stock indexes register records after upbeat company forecasts; oil drops",
+      "summary": "Major U.S. and European stock indexes reached record highs as strong corporate forecasts, including from Caterpillar and Palantir, reinforced optimism about demand for AI data-center infrastructure. Oil prices fell sharply on hopes that diplomacy could restore shipping through the Strait of Hormuz, while lower energy prices eased Treasury yields and reduced expectations of a near-term Federal Reserve rate increase.",
+      "entities": [
+        "Dow Jones Industrial Average",
+        "S&P 500",
+        "Nasdaq Composite",
+        "STOXX 600",
+        "Caterpillar",
+        "Palantir",
+        "Brent crude",
+        "WTI crude",
+        "Federal Reserve",
+        "Strait of Hormuz"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.62,
+      "severity": 0.52,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T15:30:00Z",
+      "dedup_key": "reuters|2026-08-04|daily-global-markets"
+    }
+  ]
+}
