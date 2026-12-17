@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T00:55:00Z",
+    "collection_window_start": "2026-03-20T00:00:00Z",
+    "collection_window_end": "2026-03-21T00:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "Timestamped Reuters reporting and Reuters-attributed syndications retained where publication time and UTC collection date were verifiable.",
+      "TradingView": "No additional independently timestamp-verified unique items retained in this pass.",
+      "Unusual Whales": "No additional independently timestamp-verified unique public news rows retained in this pass."
+    },
+    "validation": {
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "structural_integrity": {
+        "event_count": 2,
+        "unique_dedup_keys": 2,
+        "unique_urls": 2,
+        "duplicate_dedup_keys": 0,
+        "duplicate_urls": 0,
+        "all_timestamps_utc": true,
+        "all_publication_dates_match_window": true,
+        "all_event_types_allowed": true,
+        "sentiment_range_valid": true,
+        "severity_range_valid": true,
+        "reliability_range_valid": true,
+        "all_urls_https": true
+      },
+      "contract_note": "Structural checks cover required fields, UTC timestamps, day boundaries, uniqueness, allowed event types, numeric ranges and HTTPS URLs. Canonical NewsEvent Pydantic validation is not claimed."
+    },
+    "limitations": [
+      "Only 2 unique timestamp-verified events are included; the 100-event target is not met.",
+      "Partial public-source historical backfill, not a complete reconstruction of all market-news events.",
+      "No additional independently timestamp-verified unique public rows from TradingView or Unusual Whales were retained.",
+      "Canonical NewsEvent Pydantic validation remains unverified; validation is structural only."
+    ]
+  },
+  "events": [
+    {
+      "id": "global-shares-hawkish-central-bank-reassessment-iran-march20",
+      "published_at": "2026-03-20T09:56:00Z",
+      "source": "Reuters",
+      "url": "https://fixedincome.fidelity.com/ftgw/fi/FINewsArticle?id=202603200556RTRSNEWSCOMBINED_L6N4080EJ_1",
+      "headline": "Global shares struggle as Iran war drives hawkish central-bank reassessment",
+      "summary": "Global shares were choppy and headed for a weekly loss as central bankers warned that the Middle East war could reignite inflation. Bonds remained under pressure after a sharp repricing toward tighter policy, with traders considering possible rate increases from the Bank of England and European Central Bank while expecting the Fed to remain on hold.",
+      "entities": [
+        "MSCI World",
+        "Bank of England",
+        "European Central Bank",
+        "Federal Reserve",
+        "U.S. Treasury",
+        "Brent crude",
+        "Iran"
+      ],
+      "event_type": "fixed_income",
+      "sentiment": -0.48,
+      "severity": 0.88,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-20|global-shares-hawkish-central-bank-reassessment-iran-march20",
+      "fetched_at": "2026-12-17T00:55:00Z"
+    },
+    {
+      "id": "stocks-tumble-yields-jump-iran-inflation-concerns-march20",
+      "published_at": "2026-03-20T20:35:00Z",
+      "source": "Reuters",
+      "url": "https://www.marketscreener.com/news/stocks-tumble-bond-yields-jump-as-iran-war-fuels-central-bank-reassessment-ce7e5edfd18df02d",
+      "headline": "Stocks tumble and bond yields jump as Iran war fuels inflation concerns",
+      "summary": "Global shares fell for a third straight session and bond yields climbed as the Iran conflict threatened energy production and shipping. Higher oil prices intensified inflation concerns, while markets increasingly priced out Fed rate cuts and considered the possibility of rate increases in some major economies.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq",
+        "Dow Jones",
+        "Russell 2000",
+        "U.S. Treasury",
+        "Brent crude",
+        "WTI",
+        "Federal Reserve",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.82,
+      "severity": 0.96,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-03-20|stocks-tumble-yields-jump-iran-inflation-concerns-march20",
+      "fetched_at": "2026-12-17T00:55:00Z"
+    }
+  ]
+}
