@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T19:00:00Z",
+    "collection_window_start": "2026-09-07T00:00:00Z",
+    "collection_window_end": "2026-09-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Required fields, allowed event type, UTC publication date, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one Reuters market report was included for this UTC date.",
+      "U.S. cash markets were closed for Labor Day; the retained Reuters report covers global/Asian trading and energy markets.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "The 100-event target was not met; no events were fabricated."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260907-001",
+      "published_at": "2026-09-07T13:13:00Z",
+      "source": "Reuters",
+      "headline": "Asia tech shares rally, others hesitate as oil climbs",
+      "url": "https://www.lse.co.uk/news/global-markets-asia-tech-shares-rally-others-hesitate-as-oil-climbs-zp8qrwmosjfezen.html",
+      "event_type": "energy",
+      "entities": [
+        "Nikkei 225",
+        "MSCI Asia-Pacific",
+        "Brent crude",
+        "WTI crude",
+        "United States",
+        "Iran",
+        "Strait of Hormuz",
+        "Federal Reserve",
+        "European Central Bank"
+      ],
+      "summary": "Asian technology shares rallied as the strong U.S. jobs report was viewed as supportive of global growth, while oil edged higher after U.S. and Iranian forces exchanged attacks on ships in the Gulf. Tehran said it would announce a restricted zone outside the Strait of Hormuz. Brent rose toward $97 a barrel and U.S. crude also advanced, keeping inflation and central-bank rate expectations in focus.",
+      "sentiment": 0.12,
+      "severity": 0.69,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T19:00:00Z",
+      "dedup_key": "reuters|2026-09-07|asia-tech-rally-oil-gulf-risk"
+    }
+  ]
+}
