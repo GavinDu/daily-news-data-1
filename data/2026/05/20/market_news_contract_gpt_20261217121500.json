@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-05-20T00:00:00Z",
+    "collection_window_end": "2026-05-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260520-001",
+      "published_at": "2026-05-20T21:03:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/trading-day-lift-off-for-stocks-and-bonds-4702539",
+      "headline": "Trading Day: Lift off for stocks and bonds",
+      "summary": "Reuters reported that stocks rallied while oil and bond yields fell on growing hopes that a U.S.-Iran peace deal could be imminent. Nvidia shares slipped in after-hours trading after reporting results and issuing a revenue outlook above Wall Street expectations, while markets assessed the implications of lower energy costs for inflation and monetary policy.",
+      "entities": [
+        "S&P 500",
+        "Nasdaq Composite",
+        "Nvidia",
+        "Brent crude",
+        "WTI",
+        "U.S. Treasury yields",
+        "United States",
+        "Iran"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.68,
+      "severity": 0.71,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-05-20|trading-day-lift-off-stocks-bonds",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    },
+    {
+      "id": "gpt-20260520-002",
+      "published_at": "2026-05-20T21:30:00Z",
+      "source": "Reuters",
+      "url": "https://www.lse.co.uk/news/global-markets-bond-yields-oil-fall-amid-hopes-for-iran-deal-stocks-end-up-with-chip-shares--ncpzk6096t0hq7g.html?mobile_view=desktop",
+      "headline": "Bond yields and oil fall amid hopes for Iran deal; stocks end up with chip shares",
+      "summary": "Reuters reported that U.S. Treasury yields and oil prices fell as hopes grew for a deal between Washington and Tehran, while major stock indexes rose with semiconductor shares ahead of Nvidia's results. U.S. crude settled at $98.26 a barrel and Brent at $105.02; the dollar weakened from a six-week high as investors repriced the near-term inflation and rate outlook.",
+      "entities": [
+        "U.S. Treasury yields",
+        "Brent crude",
+        "WTI",
+        "S&P 500",
+        "Nasdaq Composite",
+        "Nvidia",
+        "United States",
+        "Iran",
+        "U.S. dollar"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": 0.72,
+      "severity": 0.78,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-05-20|bond-yields-oil-fall-iran-deal-stocks-chip-shares",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
