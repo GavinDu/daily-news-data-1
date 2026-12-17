@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-05-21T00:00:00Z",
+    "collection_window_end": "2026-05-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260521-001",
+      "published_at": "2026-05-21T10:22:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-muted-after-nvidia-results-retail-earnings-data-in-focus-4703462?ampMode=1",
+      "headline": "Wall Street indexes end slightly higher as investors focus on Middle East peace hopes",
+      "summary": "Reuters reported that Wall Street's three main indexes closed slightly higher after a volatile session as oil prices lost ground and officials cited some progress in U.S.-Iran talks. The Dow posted a record closing high; Walmart's weaker profit outlook weighed on consumer staples, while investors assessed Nvidia's results, resilient jobless claims and rising manufacturing activity.",
+      "entities": [
+        "Dow Jones Industrial Average",
+        "S&P 500",
+        "Nasdaq Composite",
+        "Brent crude",
+        "Walmart",
+        "Nvidia",
+        "Federal Reserve",
+        "United States",
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.42,
+      "severity": 0.68,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-05-21|wall-street-higher-middle-east-peace-hopes",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
