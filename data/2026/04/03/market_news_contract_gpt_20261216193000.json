@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-16T19:30:00Z",
+    "collection_window_start": "2026-04-03T00:00:00Z",
+    "collection_window_end": "2026-04-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "US Bureau of Labor Statistics": "available"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure and required fields validated; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only timestamped and source-verifiable events included.",
+      "Not a complete 100-event collection."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260403-001",
+      "published_at": "2026-04-03T13:21:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/instant-view-us-jobs-report-for-march-is-stronger-than-expected-likely-keeping-fed-on-sidelines-4597088",
+      "headline": "US payrolls rebound by 178,000 in March, supporting expectations for Fed pause",
+      "summary": "Nonfarm payrolls increased by 178,000, well above forecasts, while unemployment eased to 4.3%; Treasury yields and the dollar moved higher as the report reinforced expectations that the Federal Reserve would hold rates steady amid energy-driven inflation uncertainty.",
+      "entities": [
+        "US nonfarm payrolls",
+        "US unemployment rate",
+        "Federal Reserve",
+        "US Treasury yields",
+        "US dollar"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.36,
+      "severity": 0.65,
+      "reliability": 0.97,
+      "dedup_key": "2026-04-03-reuters-us-payrolls-178k-fed-hold",
+      "fetched_at": "2026-12-16T19:30:00Z"
+    },
+    {
+      "id": "gpt-20260403-002",
+      "published_at": "2026-04-03T12:30:00Z",
+      "source": "US Bureau of Labor Statistics",
+      "url": "https://www.bls.gov/news.release/archives/empsit_04032026.htm",
+      "headline": "BLS reports March payroll growth of 178,000 and unemployment rate of 4.3%",
+      "summary": "The official Employment Situation release reported a 178,000 increase in nonfarm payrolls and an unemployment rate of 4.3%; average hourly earnings rose 0.2% month over month and 3.5% over the year, while February payrolls were revised down to a 133,000 decline.",
+      "entities": [
+        "US Bureau of Labor Statistics",
+        "US nonfarm payrolls",
+        "US unemployment rate",
+        "Average hourly earnings"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.3,
+      "severity": 0.62,
+      "reliability": 0.99,
+      "dedup_key": "2026-04-03-bls-employment-situation-march-2026",
+      "fetched_at": "2026-12-16T19:30:00Z"
+    }
+  ]
+}
