@@ -1,0 +1,55 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T14:45:00Z",
+    "collection_window_start": "2026-07-17T00:00:00Z",
+    "collection_window_end": "2026-07-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "Required fields, event type, UTC date window, unique URL and deduplication key, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; one independently verified Reuters report was included for this UTC date.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "The 100-event target was not met; no events were fabricated."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260717-001",
+      "published_at": "2026-07-17T21:48:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/stocks-stumble-oil-set-for-weekly-gain-on-renewed-gulf-hostilities-4797335",
+      "headline": "World stocks fall in semiconductor rout; oil rises on Middle East escalation",
+      "summary": "Global share indexes tumbled as heavyweight chip stocks fell for a third consecutive session amid reduced enthusiasm for AI-linked equities and the release of a major AI system by China's Moonshot. Oil climbed to its highest level in more than a month as renewed U.S.-Iran attacks threatened key infrastructure and disrupted energy flows through the Strait of Hormuz. The Philadelphia semiconductor index extended its retreat from its June record.",
+      "entities": [
+        "MSCI World",
+        "Philadelphia Semiconductor Index",
+        "Nvidia",
+        "Moonshot AI",
+        "United States",
+        "Iran",
+        "Kuwait",
+        "Strait of Hormuz",
+        "Brent crude"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.76,
+      "severity": 0.84,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-17T14:45:00Z",
+      "dedup_key": "reuters|2026-07-17|daily-global-markets"
+    }
+  ]
+}
