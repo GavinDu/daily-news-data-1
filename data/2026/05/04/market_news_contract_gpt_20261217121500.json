@@ -1,0 +1,77 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-05-04T00:00:00Z",
+    "collection_window_end": "2026-05-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260504-001",
+      "published_at": "2026-05-04T00:58:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/stock-market-news/stocks-edge-up-in-asia-oil-flat-amid-middle-east-uncertainty-4654933",
+      "headline": "Oil jumps, stocks drop as Iran tightens grip on Strait of Hormuz",
+      "summary": "Reuters reported that oil prices rose sharply and U.S. equities declined as Iran escalated attacks on shipping in the Strait of Hormuz and a UAE oil port. Brent settled at $114.44 a barrel and WTI at $106.42, while the Dow, S&P 500 and Nasdaq all fell as investors repriced the risk of a prolonged energy supply disruption.",
+      "entities": [
+        "Brent crude",
+        "WTI",
+        "Iran",
+        "United States",
+        "Strait of Hormuz",
+        "United Arab Emirates",
+        "Dow Jones Industrial Average",
+        "S&P 500",
+        "Nasdaq Composite"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.76,
+      "severity": 0.91,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-05-04|iran-escalation-hormuz-oil-jumps-stocks-fall",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    },
+    {
+      "id": "gpt-20260504-002",
+      "published_at": "2026-05-04T21:01:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/trading-day-the-oil-bonds-tango-4657475",
+      "headline": "Trading Day: The oil, bonds tango",
+      "summary": "Reuters described how the oil shock pushed Treasury yields higher and weighed on equities as markets assessed the inflation consequences of prolonged disruption around the Strait of Hormuz. The column highlighted rising energy costs as a potential driver of renewed inflation pressure and a challenge for consumers, businesses and monetary policy.",
+      "entities": [
+        "Brent crude",
+        "U.S. Treasury yields",
+        "Federal Reserve",
+        "Strait of Hormuz",
+        "S&P 500",
+        "Energy markets"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.61,
+      "severity": 0.76,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-05-04|trading-day-oil-bonds-tango",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
