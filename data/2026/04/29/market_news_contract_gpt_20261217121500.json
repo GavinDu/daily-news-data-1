@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "generated_at": "2026-12-17T12:15:00Z",
+    "collection_window_start": "2026-04-29T00:00:00Z",
+    "collection_window_end": "2026-04-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": "available",
+      "TradingView News": "not_checked",
+      "Unusual Whales": "not_checked"
+    },
+    "validation": {
+      "structural_integrity": "PASS",
+      "pydantic_contract": "PROVISIONAL_ONLY",
+      "canonical_pydantic_contract": "NOT_VERIFIED",
+      "note": "JSON structure, required fields, allowed event types, UTC collection window, unique URLs and deduplication keys, and numeric ranges were checked; canonical repository Pydantic validation was not run."
+    },
+    "limitations": [
+      "Partial historical snapshot; only Reuters events with verifiable publication date and time in the UTC collection window were included.",
+      "TradingView News and Unusual Whales were not independently checked for this window.",
+      "Not a complete 100-event collection; no records were fabricated to meet the target."
+    ]
+  },
+  "events": [
+    {
+      "id": "gpt-20260429-001",
+      "published_at": "2026-04-29T18:00:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/view-fed-holds-rates-steady-board-vote-is-most-divided-since-1992-2026-04-29/",
+      "headline": "Fed holds rates steady, but board vote is most divided since 1992",
+      "summary": "Reuters reported that the Federal Reserve held its policy rate at 3.5%-3.75%, but the 8-4 vote was its most divided since 1992. Three officials objected to retaining an easing bias and one preferred a rate cut, underscoring disagreement over inflation risks amid elevated energy prices and complicating expectations for future policy.",
+      "entities": [
+        "Federal Reserve",
+        "Jerome Powell",
+        "Stephen Miran",
+        "U.S. interest rates",
+        "Treasury yields",
+        "Kevin Warsh"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.42,
+      "severity": 0.86,
+      "reliability": 0.99,
+      "dedup_key": "reuters|2026-04-29|fed-holds-rates-most-divided-since-1992",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    },
+    {
+      "id": "gpt-20260429-002",
+      "published_at": "2026-04-29T21:09:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/trading-day-fed-dissent-oil-ascent-4647088",
+      "headline": "Trading Day: Fed dissent, oil ascent",
+      "summary": "Reuters reported that oil surged toward $120 a barrel as supply fears deepened, bond yields jumped and U.S. stocks stumbled after the Federal Reserve's highly divided decision to hold rates steady. The combination highlighted the market's growing sensitivity to the inflationary effects of the Middle East energy disruption.",
+      "entities": [
+        "Brent crude",
+        "WTI",
+        "Federal Reserve",
+        "U.S. Treasury yields",
+        "S&P 500",
+        "Nasdaq Composite",
+        "Iran"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.68,
+      "severity": 0.82,
+      "reliability": 0.98,
+      "dedup_key": "reuters|2026-04-29|trading-day-fed-dissent-oil-ascent",
+      "fetched_at": "2026-12-17T12:15:00Z"
+    }
+  ]
+}
