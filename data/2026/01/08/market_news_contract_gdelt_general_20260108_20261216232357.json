@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:23:57Z",
+    "collection_window_start": "2026-01-08T00:00:00Z",
+    "collection_window_end": "2026-01-08T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 372 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-01-08-venezuela-to-turn-over-oil-to-us",
+      "published_at": "2026-01-08T00:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/am/venezuela-to-turn-over-oil-to-us/106208380",
+      "headline": "Venezuela to 'turn over' oil to US",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.14,
+      "severity": 0.485,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "abc-australia|general|2026-01-08|venezuela-to-turn-over-oil-to-us"
+    },
+    {
+      "id": "cbc-2026-01-08-neighbours-shocked-over-deaths-of-elderly-couple-inside-delt",
+      "published_at": "2026-01-08T00:52:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/delta-home-elderly-couple-deaths-9.7037317",
+      "headline": "Neighbours shocked over deaths of elderly couple inside Delta, B.C., home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.234,
+      "severity": 0.408,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "cbc|general|2026-01-08|neighbours-shocked-over-deaths-of-elderly-couple-inside-delta-b-c-home"
+    },
+    {
+      "id": "abc-australia-2026-01-08-man-shot-dead-by-nsw-police-during-siege",
+      "published_at": "2026-01-08T01:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-08/naus_nswpoliceshootingnc_0801/106209848",
+      "headline": "Man shot dead by NSW police during siege",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.357,
+      "severity": 0.439,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "abc-australia|general|2026-01-08|man-shot-dead-by-nsw-police-during-siege"
+    },
+    {
+      "id": "sydney-morning-herald-2026-01-08-minneapolis-ice-shooting-us-mayor-jacob-frey-demands-ice-age",
+      "published_at": "2026-01-08T04:45:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/that-s-on-you-this-us-mayor-has-a-blunt-message-for-trump-and-his-ice-agents-20260108-p5nsky.html",
+      "headline": "Minneapolis ICE shooting: US mayor Jacob Frey demands ICE agents leave his city",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.171,
+      "severity": 0.393,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "sydney-morning-herald|general|2026-01-08|minneapolis-ice-shooting-us-mayor-jacob-frey-demands-ice-agents-leave-his-city"
+    },
+    {
+      "id": "sydney-morning-herald-2026-01-08-bondi-shooting-royal-commission-anthony-albanese-bows-to-pre",
+      "published_at": "2026-01-08T05:45:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/anthony-albanese-bows-to-intense-pressure-will-call-royal-commission-into-bondi-killings-20260106-p5ns2n.html",
+      "headline": "Bondi shooting royal commission: Anthony Albanese bows to pressure, announces probe into antisemitic attacks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.544,
+      "severity": 0.486,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "sydney-morning-herald|general|2026-01-08|bondi-shooting-royal-commission-anthony-albanese-bows-to-pressure-announces-prob"
+    },
+    {
+      "id": "indian-express-2026-01-08-he-warned-kerala-before-wayanad-and-the-2018-floods-madhav-g",
+      "published_at": "2026-01-08T07:40:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/madhav-gadgils-voice-was-natural-disasters-10461590/",
+      "headline": "He Warned Kerala Before Wayanad and the 2018 Floods: Madhav Gadgil, 'Nature's Conscience', Dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.238,
+      "severity": 0.409,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "indian-express|general|2026-01-08|he-warned-kerala-before-wayanad-and-the-2018-floods-madhav-gadgil-nature-s-consc"
+    },
+    {
+      "id": "bbc-2026-01-08-drivers-who-killed-woman-in-111mph-race-jailed",
+      "published_at": "2026-01-08T11:50:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr4kr492p9ko",
+      "headline": "Drivers who killed woman in 111mph 'race' jailed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.43,
+      "severity": 0.457,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "bbc|general|2026-01-08|drivers-who-killed-woman-in-111mph-race-jailed"
+    },
+    {
+      "id": "the-independent-2026-01-08-warning-14-clifftop-homes-are-at-risk-of-collapse-in-storm-g",
+      "published_at": "2026-01-08T11:51:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/storm-goretti-clifftop-homes-collapse-hemsby-b2896718.html",
+      "headline": "Warning 14 clifftop homes are at risk of collapse in Storm Goretti",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.715,
+      "severity": 0.529,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "the-independent|general|2026-01-08|warning-14-clifftop-homes-are-at-risk-of-collapse-in-storm-goretti"
+    },
+    {
+      "id": "bbc-2026-01-08-chimamanda-ngozi-adichie-nigerian-author-devastated-by-death",
+      "published_at": "2026-01-08T14:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c62wx32re2po",
+      "headline": "Chimamanda Ngozi Adichie: Nigerian author 'devastated' by death of young son",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "bbc|general|2026-01-08|chimamanda-ngozi-adichie-nigerian-author-devastated-by-death-of-young-son"
+    },
+    {
+      "id": "cnn-2026-01-08-uvalde-shooting-jury-hears-911-call-from-robb-elementary-as-",
+      "published_at": "2026-01-08T17:02:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/01/08/us/uvalde-school-police-officer-trial",
+      "headline": "Uvalde shooting: Jury hears 911 call from Robb Elementary as teacher urged children to safety",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.377,
+      "severity": 0.444,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "cnn|general|2026-01-08|uvalde-shooting-jury-hears-911-call-from-robb-elementary-as-teacher-urged-childr"
+    },
+    {
+      "id": "the-hindu-2026-01-08-fifty-years-ago-january-9-1976-chinese-pm-chou-en-lai-dead",
+      "published_at": "2026-01-08T18:45:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/archives/fifty-years-chinese-pm-chou-en-lai-dead/article70487406.ece",
+      "headline": "Fifty years ago January 9, 1976: Chinese PM Chou En-lai dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.134,
+      "severity": 0.383,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "the-hindu|general|2026-01-08|fifty-years-ago-january-9-1976-chinese-pm-chou-en-lai-dead"
+    },
+    {
+      "id": "bbc-2026-01-08-two-starkly-opposed-americas-laid-bare-by-deadly-ice-shootin",
+      "published_at": "2026-01-08T19:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c93vny222geo",
+      "headline": "Two starkly opposed Americas laid bare by deadly ICE shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.394,
+      "severity": 0.449,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "bbc|general|2026-01-08|two-starkly-opposed-americas-laid-bare-by-deadly-ice-shooting"
+    },
+    {
+      "id": "bbc-2026-01-08-mum-died-after-being-hit-by-son-s-car-following-denbigh-gp-f",
+      "published_at": "2026-01-08T19:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9qp4wzyw4do",
+      "headline": "Mum died after being hit by son's car following Denbigh GP fall",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.507,
+      "severity": 0.477,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "bbc|general|2026-01-08|mum-died-after-being-hit-by-son-s-car-following-denbigh-gp-fall"
+    },
+    {
+      "id": "the-hindu-2026-01-08-bengal-governor-ananda-bose-gets-death-threat-email-police-o",
+      "published_at": "2026-01-08T19:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/bengal-governor-ananda-bose-gets-death-threat-email-police-on-high-alert/article70488209.ece",
+      "headline": "Bengal Governor Ananda Bose gets death threat email; police on high alert",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.118,
+      "severity": 0.379,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "the-hindu|general|2026-01-08|bengal-governor-ananda-bose-gets-death-threat-email-police-on-high-alert"
+    },
+    {
+      "id": "wired-2026-01-08-maga-is-already-rewriting-the-ice-shooting-in-minneapolis",
+      "published_at": "2026-01-08T20:17:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/maga-trump-rewriting-ice-shooting-minneapolis/",
+      "headline": "MAGA Is Already Rewriting the ICE Shooting in Minneapolis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.425,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:23:57Z",
+      "dedup_key": "wired|general|2026-01-08|maga-is-already-rewriting-the-ice-shooting-in-minneapolis"
+    }
+  ]
+}

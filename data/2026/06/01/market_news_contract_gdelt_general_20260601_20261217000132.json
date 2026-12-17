@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:01:32Z",
+    "collection_window_start": "2026-06-01T00:00:00Z",
+    "collection_window_end": "2026-06-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-new-yorker": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 254 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-06-01-police-defend-actions-after-dog-run-over-then-shot-dead-by-o",
+      "published_at": "2026-06-01T00:18:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-01/mount-isa-police-dog-shooting-/106743680",
+      "headline": "Police defend actions after dog run over then shot dead by officers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.281,
+      "severity": 0.42,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "abc-australia|general|2026-06-01|police-defend-actions-after-dog-run-over-then-shot-dead-by-officers"
+    },
+    {
+      "id": "straits-times-2026-06-01-death-toll-from-collapsed-philippine-building-rises-to-13",
+      "published_at": "2026-06-01T04:57:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/4-more-bodies-retrieved-from-rubble-of-collapsed-philippine-building-death-toll-rises-to-10",
+      "headline": "Death toll from collapsed Philippine building rises to 13",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "straits-times|general|2026-06-01|death-toll-from-collapsed-philippine-building-rises-to-13"
+    },
+    {
+      "id": "nbc-news-2026-06-01-u-s-says-it-struck-iranian-drone-and-radar-sites-as-iran-cla",
+      "published_at": "2026-06-01T05:07:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/middle-east/us-says-struck-iranian-drone-radar-sites-iran-claims-attack-air-base-rcna347809",
+      "headline": "U.S. says it struck Iranian drone and radar sites, as Iran claims attack on air base",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.211,
+      "severity": 0.403,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "nbc-news|general|2026-06-01|u-s-says-it-struck-iranian-drone-and-radar-sites-as-iran-claims-attack-on-air-ba"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-01-ebola-outbreak-brazil-italy-on-ebola-watch-as-travellers-ret",
+      "published_at": "2026-06-01T05:38:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/africa/brazil-italy-monitor-patients-for-ebola-as-travellers-return-from-africa-20260601-p602t9.html",
+      "headline": "Ebola outbreak:: Brazil. Italy on Ebola watch as travellers return from Africa",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.271,
+      "severity": 0.418,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-01|ebola-outbreak-brazil-italy-on-ebola-watch-as-travellers-return-from-africa"
+    },
+    {
+      "id": "dw-2026-06-01-ethiopia-votes-as-ruling-party-eyes-landslide-win",
+      "published_at": "2026-06-01T06:33:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ethiopia-votes-as-ruling-party-eyes-landslide-win/a-77369637",
+      "headline": "Ethiopia votes as ruling party eyes landslide win",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.116,
+      "severity": 0.379,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "dw|general|2026-06-01|ethiopia-votes-as-ruling-party-eyes-landslide-win"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-01-teen-on-terrorism-charges-accused-of-plotting-attack-on-scho",
+      "published_at": "2026-06-01T07:12:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/teen-on-terrorism-charges-accused-of-plotting-attack-on-school-20260601-p602wj.html",
+      "headline": "Teen on terrorism charges accused of plotting attack on school",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-01|teen-on-terrorism-charges-accused-of-plotting-attack-on-school"
+    },
+    {
+      "id": "indian-express-2026-06-01-a-perfect-wedding-ends-in-tragedy-indian-origin-groom-dies-i",
+      "published_at": "2026-06-01T07:32:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/us-news/indian-origin-pilot-killed-helicopter-crash-atlanta-10718128/",
+      "headline": "A 'perfect wedding' ends in tragedy: Indian-origin groom dies in Atlanta helicopter crash | World News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.334,
+      "severity": 0.433,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "indian-express|general|2026-06-01|a-perfect-wedding-ends-in-tragedy-indian-origin-groom-dies-in-atlanta-helicopter"
+    },
+    {
+      "id": "straits-times-2026-06-01-singaporean-motorcyclist-dies-in-malaysia-expressway-crash",
+      "published_at": "2026-06-01T08:15:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/singaporean-motorcyclist-dies-after-being-hit-by-a-lorry-along-malaysias-north-south-expressway",
+      "headline": "Singaporean motorcyclist dies in Malaysia expressway crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.705,
+      "severity": 0.526,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "straits-times|general|2026-06-01|singaporean-motorcyclist-dies-in-malaysia-expressway-crash"
+    },
+    {
+      "id": "al-jazeera-2026-06-01-iran-s-irgc-launches-retaliatory-strike-after-us-attacks-us-",
+      "published_at": "2026-06-01T08:53:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/6/1/irans-irgc-launches-retaliatory-strike-after-us-attacks",
+      "headline": "Iran's IRGC launches retaliatory strike after US attacks | US-Israel war on Iran News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "al-jazeera|general|2026-06-01|iran-s-irgc-launches-retaliatory-strike-after-us-attacks-us-israel-war-on-iran-n"
+    },
+    {
+      "id": "the-new-yorker-2026-06-01-love-and-death-in-the-american-novel-reviewed",
+      "published_at": "2026-06-01T10:00:00Z",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/magazine/2026/06/08/love-and-death-in-the-american-novel-leslie-fiedler-book-review",
+      "headline": "\"Love and Death in the American Novel,\" Reviewed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "the-new-yorker|general|2026-06-01|love-and-death-in-the-american-novel-reviewed"
+    },
+    {
+      "id": "cbc-2026-06-01-woman-23-in-custody-after-newborn-found-dead-in-brampton-pee",
+      "published_at": "2026-06-01T10:29:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/brampton-child-death-9.7218750",
+      "headline": "Woman, 23, in custody after newborn found dead in Brampton, Peel police say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.181,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "cbc|general|2026-06-01|woman-23-in-custody-after-newborn-found-dead-in-brampton-peel-police-say"
+    },
+    {
+      "id": "cbc-2026-06-01-man-shot-dead-in-etobicoke-apartment-building-toronto-police",
+      "published_at": "2026-06-01T11:45:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/fatal-apartment-shooting-toronto-9.7218749",
+      "headline": "Man shot dead in Etobicoke apartment building: Toronto police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "cbc|general|2026-06-01|man-shot-dead-in-etobicoke-apartment-building-toronto-police"
+    },
+    {
+      "id": "the-hindu-2026-06-01-south-coast-railway-zone-a-historic-milestone-for-andhra-pra",
+      "published_at": "2026-06-01T13:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/south-coast-railway-zone-a-historic-milestone-for-andhra-pradesh-says-bjp-state-president/article71048695.ece",
+      "headline": "South Coast Railway Zone a historic milestone for Andhra Pradesh, says BJP State president",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.247,
+      "severity": 0.412,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "the-hindu|general|2026-06-01|south-coast-railway-zone-a-historic-milestone-for-andhra-pradesh-says-bjp-state"
+    },
+    {
+      "id": "the-hindu-2026-06-01-congress-launches-talent-hunt-to-groom-young-spokespersons-i",
+      "published_at": "2026-06-01T13:33:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/congress-launches-talent-hunt-to-groom-young-spokespersons-in-telangana/article71048736.ece",
+      "headline": "Congress launches Talent Hunt to groom young spokespersons in Telangana",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.318,
+      "severity": 0.429,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "the-hindu|general|2026-06-01|congress-launches-talent-hunt-to-groom-young-spokespersons-in-telangana"
+    },
+    {
+      "id": "bbc-2026-06-01-brothers-were-racing-before-fatal-welshpool-crash-court-told",
+      "published_at": "2026-06-01T19:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwy24nyvyj2o",
+      "headline": "Brothers were racing before fatal Welshpool crash, court told",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.488,
+      "severity": 0.472,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:01:32Z",
+      "dedup_key": "bbc|general|2026-06-01|brothers-were-racing-before-fatal-welshpool-crash-court-told"
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:33:56Z",
+    "collection_window_start": "2026-02-13T00:00:00Z",
+    "collection_window_end": "2026-02-13T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 253 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-02-13-christchurch-mosque-gunman-appeal-crown-says-guilty-pleas-we",
+      "published_at": "2026-02-13T01:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/crime/christchurch-mosque-gunman-appeal-crown-says-guilty-pleas-were-informed-choice/CWGOQSHBRRFCPAW4I7HHG5HSHU/",
+      "headline": "Christchurch mosque gunman appeal: Crown says guilty pleas were informed choice",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.33,
+      "severity": 0.432,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "nz-herald|general|2026-02-13|christchurch-mosque-gunman-appeal-crown-says-guilty-pleas-were-informed-choice"
+    },
+    {
+      "id": "nikkei-2026-02-13-japan-s-takaichi-bets-her-big-election-win-will-help-boost-t",
+      "published_at": "2026-02-13T02:19:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/politics/international-relations/japan-s-takaichi-bets-her-big-election-win-will-help-boost-ties-with-trump",
+      "headline": "Japan's Takaichi bets her big election win will help boost ties with Trump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.125,
+      "severity": 0.381,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "nikkei|general|2026-02-13|japan-s-takaichi-bets-her-big-election-win-will-help-boost-ties-with-trump"
+    },
+    {
+      "id": "cnn-2026-02-13-bangladesh-election-results-tarique-rahman-s-bnp-wins-big-in",
+      "published_at": "2026-02-13T03:12:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/02/12/asia/bangladesh-election-results-rahman-bnp-win-intl-hnk",
+      "headline": "Bangladesh election results: Tarique Rahman's BNP wins big in historic parliamentary vote",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "cnn|general|2026-02-13|bangladesh-election-results-tarique-rahman-s-bnp-wins-big-in-historic-parliament"
+    },
+    {
+      "id": "foreign-policy-2026-02-13-trump-and-the-nuclear-order-after-new-start",
+      "published_at": "2026-02-13T05:01:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/02/13/trump-nuclear-order-arms-control/",
+      "headline": "Trump and the Nuclear Order After New START",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.169,
+      "severity": 0.392,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "foreign-policy|general|2026-02-13|trump-and-the-nuclear-order-after-new-start"
+    },
+    {
+      "id": "the-hindu-2026-02-13-former-bajrang-dal-district-president-murdered-in-pudukottai",
+      "published_at": "2026-02-13T09:18:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/former-bajrang-dal-district-president-murdered-in-pudukottai-financial-dispute-suspected/article70627523.ece",
+      "headline": "Former Bajrang Dal district president murdered in Pudukottai, financial dispute suspected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.451,
+      "severity": 0.463,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "the-hindu|general|2026-02-13|former-bajrang-dal-district-president-murdered-in-pudukottai-financial-dispute-s"
+    },
+    {
+      "id": "sydney-morning-herald-2026-02-13-ipswich-car-crash-two-teenagers-injured-after-car-mounts-nor",
+      "published_at": "2026-02-13T09:40:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/teen-pedestrians-injured-as-car-mounts-footpath-20260213-p5o27p.html",
+      "headline": "Ipswich car crash: Two teenagers injured after car mounts North Booval footpath",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.331,
+      "severity": 0.433,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "sydney-morning-herald|general|2026-02-13|ipswich-car-crash-two-teenagers-injured-after-car-mounts-north-booval-footpath"
+    },
+    {
+      "id": "dw-2026-02-13-storm-batters-france-spain-3-dead-thousands-without-power",
+      "published_at": "2026-02-13T09:40:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/storm-nils-batters-france-spain-3-dead-thousands-without-power/a-75945815",
+      "headline": "Storm batters France, Spain: 3 dead, thousands without power",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.42,
+      "severity": 0.455,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "dw|general|2026-02-13|storm-batters-france-spain-3-dead-thousands-without-power"
+    },
+    {
+      "id": "indian-express-2026-02-13-the-middle-east-is-dead-why-west-asia-is-the-new-geopolitica",
+      "published_at": "2026-02-13T11:00:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/columns/return-of-west-asia-middle-east-india-us-europe-trump-modi-saudi-arabia-qatar-10530380/",
+      "headline": "The Middle East is Dead: Why 'West Asia' is the New Geopolitical Gravity Center for India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.006,
+      "severity": 0.351,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "indian-express|general|2026-02-13|the-middle-east-is-dead-why-west-asia-is-the-new-geopolitical-gravity-center-for"
+    },
+    {
+      "id": "indian-express-2026-02-13-man-dies-at-vijay-s-political-rally-months-after-40-deaths-d",
+      "published_at": "2026-02-13T11:28:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/shorts/entertainment/tamil/man-dies-at-vijays-political-rally-months-after-40-deaths-during-karur-stampede-10530416/",
+      "headline": "Man dies at Vijay's political rally, months after 40 deaths during Karur stampede",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.176,
+      "severity": 0.394,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "indian-express|general|2026-02-13|man-dies-at-vijay-s-political-rally-months-after-40-deaths-during-karur-stampede"
+    },
+    {
+      "id": "bbc-2026-02-13-laos-methanol-poisoning-fines-over-backpacker-deaths-a-joke",
+      "published_at": "2026-02-13T12:12:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cz7gw28v57no",
+      "headline": "Laos methanol poisoning: Fines over backpacker deaths 'a joke'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "bbc|general|2026-02-13|laos-methanol-poisoning-fines-over-backpacker-deaths-a-joke"
+    },
+    {
+      "id": "bbc-2026-02-13-lorna-luxe-stars-pay-tribute-to-her-husband-john-andrew-s-de",
+      "published_at": "2026-02-13T15:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c05vpp0967mo",
+      "headline": "Lorna Luxe: Stars pay tribute to her husband John Andrew's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "bbc|general|2026-02-13|lorna-luxe-stars-pay-tribute-to-her-husband-john-andrew-s-death"
+    },
+    {
+      "id": "cbc-2026-02-13-man-53-who-died-in-st-catharines-tent-fire-was-victim-of-hom",
+      "published_at": "2026-02-13T16:05:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/hamilton/st-catharines-homicide-9.7088237",
+      "headline": "Man, 53, who died in St. Catharines tent fire was victim of homicide, police say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.219,
+      "severity": 0.405,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "cbc|general|2026-02-13|man-53-who-died-in-st-catharines-tent-fire-was-victim-of-homicide-police-say"
+    },
+    {
+      "id": "bbc-2026-02-13-two-britons-among-three-dead-in-french-alps-avalanche",
+      "published_at": "2026-02-13T18:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cd03elmng7do",
+      "headline": "Two Britons among three dead in French Alps avalanche",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.344,
+      "severity": 0.436,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "bbc|general|2026-02-13|two-britons-among-three-dead-in-french-alps-avalanche"
+    },
+    {
+      "id": "cbc-2026-02-13-first-nation-buys-8m-generator-system-after-wildfire-evacuat",
+      "published_at": "2026-02-13T19:05:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/first-nation-buys-8m-generator-system-after-wildfire-evacuations-says-province-ignoring-pleas-for-help-9.7088394",
+      "headline": "First Nation buys $8M generator system after wildfire evacuations, says province ignoring pleas for help",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.181,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "cbc|general|2026-02-13|first-nation-buys-8m-generator-system-after-wildfire-evacuations-says-province-i"
+    },
+    {
+      "id": "daily-mail-2026-02-13-woman-28-is-killed-by-her-ex-boyfriend-less-than-12-hours-af",
+      "published_at": "2026-02-13T20:36:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15558003/woman-philadelphia-killed-ex-boyfriend-domestic-violence.html",
+      "headline": "Woman, 28, is 'killed by her ex-boyfriend' less than 12 hours after she reported him to police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.249,
+      "severity": 0.412,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:33:56Z",
+      "dedup_key": "daily-mail|general|2026-02-13|woman-28-is-killed-by-her-ex-boyfriend-less-than-12-hours-after-she-reported-him"
+    }
+  ]
+}

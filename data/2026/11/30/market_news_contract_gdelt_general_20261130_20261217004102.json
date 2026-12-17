@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:41:02Z",
+    "collection_window_start": "2026-11-30T00:00:00Z",
+    "collection_window_end": "2026-11-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "carbon-brief": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 205 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "arab-news-2026-11-30-arab-news-a-magnitude-7-4-earthquake-shakes-southwestern-ala",
+      "published_at": "2026-11-30T09:13:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/a-magnitude-74-earthquake-shakes-southwestern-alaskan-islands-but-doesnt-cause-a-tsunami-3014577",
+      "headline": "Arab News | A magnitude 7.4 earthquake shakes southwestern Alaskan islands but doesn't cause a tsunami",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.372,
+      "severity": 0.443,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "arab-news|general|2026-11-30|arab-news-a-magnitude-7-4-earthquake-shakes-southwestern-alaskan-islands-but-doe"
+    },
+    {
+      "id": "arab-news-2026-11-30-arab-news-dozens-killed-as-lorry-slams-into-bus-in-india",
+      "published_at": "2026-11-30T09:37:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/dozens-killed-as-lorry-slams-into-bus-in-india-3014582",
+      "headline": "Arab News | Dozens killed as lorry slams into bus in India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "arab-news|general|2026-11-30|arab-news-dozens-killed-as-lorry-slams-into-bus-in-india"
+    },
+    {
+      "id": "nz-herald-2026-11-30-rihanna-says-she-feels-lucky-to-be-alive-after-shooting-at-h",
+      "published_at": "2026-11-30T10:51:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/entertainment/rihanna-says-she-feels-lucky-to-be-alive-after-shooting-at-her-home/GC4QHHLWN5AHREDN3IBVYN47AE/",
+      "headline": "Rihanna says she feels 'lucky' to be alive after shooting at her home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.208,
+      "severity": 0.402,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "nz-herald|general|2026-11-30|rihanna-says-she-feels-lucky-to-be-alive-after-shooting-at-her-home"
+    },
+    {
+      "id": "bbc-2026-11-30-st-lucia-hippo-attack-russian-doctor-killed-in-south-african",
+      "published_at": "2026-11-30T12:09:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6qj5wedydrzo",
+      "headline": "St Lucia hippo attack: Russian doctor killed in South African tourist town",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.466,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "bbc|general|2026-11-30|st-lucia-hippo-attack-russian-doctor-killed-in-south-african-tourist-town"
+    },
+    {
+      "id": "nbc-news-2026-11-30-fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-",
+      "published_at": "2026-11-30T12:25:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-ex-rcna611953",
+      "headline": "Fort Hood gunman goes to court in a last-minute bid to stop U.S. military's first execution in decades",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.371,
+      "severity": 0.443,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "nbc-news|general|2026-11-30|fort-hood-gunman-goes-to-court-in-a-last-minute-bid-to-stop-u-s-military-s-first"
+    },
+    {
+      "id": "bbc-2026-11-30-apricot-kernel-poisoning-warning-issued-after-man-s-death",
+      "published_at": "2026-11-30T13:21:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm2d9rnkn2wlo",
+      "headline": "Apricot kernel poisoning warning issued after man's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "bbc|general|2026-11-30|apricot-kernel-poisoning-warning-issued-after-man-s-death"
+    },
+    {
+      "id": "the-hindu-2026-11-30-action-sought-over-alleged-attack-on-revenue-officials-in-vi",
+      "published_at": "2026-11-30T13:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/action-sought-over-alleged-attack-on-revenue-officials-in-visakhapatnam/article71761285.ece",
+      "headline": "Action sought over alleged attack on revenue officials in Visakhapatnam",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": -0.306,
+      "severity": 0.426,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "the-hindu|general|2026-11-30|action-sought-over-alleged-attack-on-revenue-officials-in-visakhapatnam"
+    },
+    {
+      "id": "nbc-news-2026-11-30-calls-for-investigation-after-15-year-old-dies-in-brooklyn-j",
+      "published_at": "2026-11-30T13:56:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/calls-investigation-15-year-old-dies-brooklyn-juvenile-detention-rcna611961",
+      "headline": "Calls for investigation after 15-year-old dies in Brooklyn juvenile detention",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.476,
+      "severity": 0.469,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "nbc-news|general|2026-11-30|calls-for-investigation-after-15-year-old-dies-in-brooklyn-juvenile-detention"
+    },
+    {
+      "id": "nbc-news-2026-11-30-powerful-magnitude-6-8-earthquake-rocks-southern-mexico-with",
+      "published_at": "2026-11-30T14:30:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/mexico/powerful-68-earthquake-rocks-southern-mexico-no-immediate-damage-repor-rcna611973",
+      "headline": "Powerful magnitude-6.8 earthquake rocks southern Mexico, with no immediate damage reported",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.169,
+      "severity": 0.392,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "nbc-news|general|2026-11-30|powerful-magnitude-6-8-earthquake-rocks-southern-mexico-with-no-immediate-damage"
+    },
+    {
+      "id": "bbc-2026-11-30-pedro-pascal-speaks-of-grief-about-his-mother-s-death",
+      "published_at": "2026-11-30T15:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck5y193llx7ro",
+      "headline": "Pedro Pascal speaks of grief about his mother's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "bbc|general|2026-11-30|pedro-pascal-speaks-of-grief-about-his-mother-s-death"
+    },
+    {
+      "id": "carbon-brief-2026-11-30-q-a-what-does-right-wing-victory-in-spain-mean-for-climate-a",
+      "published_at": "2026-11-30T16:53:00Z",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/qa-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy",
+      "headline": "Q&A: What does right-wing victory in Spain mean for climate and energy?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.056,
+      "severity": 0.414,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "carbon-brief|general|2026-11-30|q-a-what-does-right-wing-victory-in-spain-mean-for-climate-and-energy"
+    },
+    {
+      "id": "cbc-2026-11-30-man-55-dead-after-crash-leaves-vehicle-upside-down-in-southe",
+      "published_at": "2026-11-30T17:37:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/fatal-crash-rollover-seine-river-giroux-9.7441901",
+      "headline": "Man, 55, dead after crash leaves vehicle upside down in southern Manitoba river",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.403,
+      "severity": 0.451,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "cbc|general|2026-11-30|man-55-dead-after-crash-leaves-vehicle-upside-down-in-southern-manitoba-river"
+    },
+    {
+      "id": "the-conversation-2026-11-30-when-a-family-member-dies-in-aged-care-how-do-you-get-money-",
+      "published_at": "2026-11-30T19:11:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/when-a-family-member-dies-in-aged-care-how-do-you-get-money-back-on-the-deposit-295448",
+      "headline": "When a family member dies in aged care, how do you get money back on the deposit?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.028,
+      "severity": 0.357,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "the-conversation|general|2026-11-30|when-a-family-member-dies-in-aged-care-how-do-you-get-money-back-on-the-deposit"
+    },
+    {
+      "id": "bbc-2026-11-30-what-spain-s-election-means-for-europe",
+      "published_at": "2026-11-30T19:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o",
+      "headline": "What Spain's election means for Europe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.442,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "bbc|general|2026-11-30|what-spain-s-election-means-for-europe"
+    },
+    {
+      "id": "nz-herald-2026-11-30-new-lynn-bus-crash-bus-blocks-two-lanes-at-station-causing-s",
+      "published_at": "2026-11-30T19:36:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/new-lynn-bus-crash-bus-blocks-two-lanes-at-station-causing-service-delays/OF6LP3A235GATBAUSIGUJKHCQ4/",
+      "headline": "New Lynn bus crash: Bus blocks two lanes at station, causing service delays",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.583,
+      "severity": 0.496,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:41:02Z",
+      "dedup_key": "nz-herald|general|2026-11-30|new-lynn-bus-crash-bus-blocks-two-lanes-at-station-causing-service-delays"
+    }
+  ]
+}

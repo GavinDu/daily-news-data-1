@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:42:57Z",
+    "collection_window_start": "2026-12-04T00:00:00Z",
+    "collection_window_end": "2026-12-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "reason": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "ars-technica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 178 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-12-04-victorian-election-results-how-the-record-breaking-swing-aga",
+      "published_at": "2026-12-04T00:45:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/victoria/victoria-s-historic-election-produced-nation-s-biggest-wipeout-20261204-p61j8q.html",
+      "headline": "Victorian election results: How the record-breaking swing against Labor compares to major political landslides in history",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.005,
+      "severity": 0.351,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "sydney-morning-herald|general|2026-12-04|victorian-election-results-how-the-record-breaking-swing-against-labor-compares"
+    },
+    {
+      "id": "the-hindu-2026-12-04-chhattisgarh-labourers-held-hostage-in-himachal-brick-kiln-t",
+      "published_at": "2026-12-04T03:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/chhattisgarh/chhattisgarh-labourers-held-hostage-in-himachal-brick-kiln-to-return-home-after-government-intervention/article71774216.ece",
+      "headline": "Chhattisgarh labourers held hostage in Himachal brick kiln to return home after government intervention",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "the-hindu|general|2026-12-04|chhattisgarh-labourers-held-hostage-in-himachal-brick-kiln-to-return-home-after"
+    },
+    {
+      "id": "abc-australia-2026-12-04-man-shot-dead-in-targeted-attack-at-canley-heights-pub-in-so",
+      "published_at": "2026-12-04T03:37:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-04/man-shot-dead-at-canley-heights-pub-sydney/107461916",
+      "headline": "Man shot dead in targeted attack at Canley Heights pub in south-west Sydney",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.144,
+      "severity": 0.436,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "abc-australia|general|2026-12-04|man-shot-dead-in-targeted-attack-at-canley-heights-pub-in-south-west-sydney"
+    },
+    {
+      "id": "the-hindu-2026-12-04-west-bengal-cm-receives-death-threat-ahead-of-diljit-dosanjh",
+      "published_at": "2026-12-04T07:20:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-cm-receives-death-threat-ahead-of-diljit-dosanjhs-concert-police-on-high-alert/article71773195.ece",
+      "headline": "West Bengal CM receives death threat ahead of Diljit Dosanjh's concert; Police on high alert",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.112,
+      "severity": 0.378,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "the-hindu|general|2026-12-04|west-bengal-cm-receives-death-threat-ahead-of-diljit-dosanjh-s-concert-police-on"
+    },
+    {
+      "id": "cbc-2026-12-04-ex-pilot-councillor-floats-idea-of-turning-gimli-airport-int",
+      "published_at": "2026-12-04T10:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/gimli-airport-national-wild-fire-training-centre-9.7447397",
+      "headline": "Ex-pilot, councillor floats idea of turning Gimli airport into national wildfire training centre",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.044,
+      "severity": 0.361,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "cbc|general|2026-12-04|ex-pilot-councillor-floats-idea-of-turning-gimli-airport-into-national-wildfire"
+    },
+    {
+      "id": "bbc-2026-12-04-botswana-star-diamond-set-for-world-tour-before-it-is-cut-up",
+      "published_at": "2026-12-04T14:55:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6j4rlg0ln0jo",
+      "headline": "Botswana Star diamond set for world tour before it is cut up and auctioned",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.141,
+      "severity": 0.435,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "bbc|general|2026-12-04|botswana-star-diamond-set-for-world-tour-before-it-is-cut-up-and-auctioned"
+    },
+    {
+      "id": "cbc-2026-12-04-siu-investigating-after-5-injured-in-whitby-crash-involving-",
+      "published_at": "2026-12-04T15:07:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/siu-investigating-whitby-crash-9.7447924",
+      "headline": "SIU investigating after 5 injured in Whitby crash involving police cruiser",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.583,
+      "severity": 0.496,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "cbc|general|2026-12-04|siu-investigating-after-5-injured-in-whitby-crash-involving-police-cruiser"
+    },
+    {
+      "id": "bbc-2026-12-04-man-28-denies-killing-politician-ann-widdecombe",
+      "published_at": "2026-12-04T15:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cmpw4n9wyz2eo",
+      "headline": "Man, 28, denies killing politician Ann Widdecombe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.484,
+      "severity": 0.521,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "bbc|general|2026-12-04|man-28-denies-killing-politician-ann-widdecombe"
+    },
+    {
+      "id": "nz-herald-2026-12-04-kim-returns-to-north-korea-after-china-trip",
+      "published_at": "2026-12-04T17:09:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/kim-returns-to-north-korea-after-china-trip/XUABNK25GJHYJMHDFU7NWH4RQM/",
+      "headline": "Kim returns to North Korea after China trip",
+      "summary": "the automatic production line operated by a digital and intelligent production system",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.03,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "nz-herald|general|2026-12-04|kim-returns-to-north-korea-after-china-trip"
+    },
+    {
+      "id": "dw-2026-12-04-cuba-plane-drops-independence-leaflets-over-havana",
+      "published_at": "2026-12-04T17:38:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/cuba-plane-drops-independence-leaflets-over-havana/a-80145361",
+      "headline": "Cuba: Plane drops 'independence' leaflets over Havana",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "dw|general|2026-12-04|cuba-plane-drops-independence-leaflets-over-havana"
+    },
+    {
+      "id": "nz-herald-2026-12-04-five-dead-in-explosion-at-russian-nuclear-weapons-centre",
+      "published_at": "2026-12-04T18:19:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/five-dead-in-explosion-at-russian-nuclear-weapons-centre/BORFA6M5A5CEBCTFISLXOEIZHI/",
+      "headline": "Five dead in explosion at Russian nuclear weapons centre",
+      "summary": "and the main thing was to provide help to the families of those who died",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.212,
+      "severity": 0.403,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "nz-herald|general|2026-12-04|five-dead-in-explosion-at-russian-nuclear-weapons-centre"
+    },
+    {
+      "id": "nbc-news-2026-12-04-houston-area-shooting-leaves-4-deputies-and-a-child-injured",
+      "published_at": "2026-12-04T18:51:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/houston-shooting-leaves-4-deputies-child-injured-rcna612863",
+      "headline": "Houston-area shooting leaves 4 deputies and a child injured",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.438,
+      "severity": 0.459,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "nbc-news|general|2026-12-04|houston-area-shooting-leaves-4-deputies-and-a-child-injured"
+    },
+    {
+      "id": "nbc-news-2026-12-04-second-child-dies-of-measles-in-new-york-bringing-nationwide",
+      "published_at": "2026-12-04T19:22:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/second-child-dies-measles-new-york-us-death-toll-16-rcna612843",
+      "headline": "Second child dies of measles in New York, bringing nationwide death toll to 16",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "nbc-news|general|2026-12-04|second-child-dies-of-measles-in-new-york-bringing-nationwide-death-toll-to-16"
+    },
+    {
+      "id": "reason-2026-12-04-misleading-studies-fuel-alarming-headlines-about-europe-s-he",
+      "published_at": "2026-12-04T19:25:00Z",
+      "source": "Reason",
+      "url": "https://reason.com/2026/12/04/misleading-studies-fuel-alarming-headlines-about-europes-heat-deaths/",
+      "headline": "Misleading studies fuel alarming headlines about Europe's heat deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.223,
+      "severity": 0.406,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "reason|general|2026-12-04|misleading-studies-fuel-alarming-headlines-about-europe-s-heat-deaths"
+    },
+    {
+      "id": "ars-technica-2026-12-04-unbelievable-jensen-huang-s-biggest-stumbles-at-the-senate-h",
+      "published_at": "2026-12-04T21:12:00Z",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+      "headline": "\"Unbelievable\": Jensen Huang's biggest stumbles at the Senate hearing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.172,
+      "severity": 0.443,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:42:57Z",
+      "dedup_key": "ars-technica|general|2026-12-04|unbelievable-jensen-huang-s-biggest-stumbles-at-the-senate-hearing"
+    }
+  ]
+}

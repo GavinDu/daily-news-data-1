@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:02:27Z",
+    "collection_window_start": "2026-06-04T00:00:00Z",
+    "collection_window_end": "2026-06-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 261 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-06-04-woman-80-to-plead-guilty-over-canberra-crash-that-killed-4yo",
+      "published_at": "2026-06-04T01:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-04/act-80yo-woman-to-plead-guilty-over-fatal-crash/106758176",
+      "headline": "Woman, 80, to plead guilty over Canberra crash that killed 4yo boy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "abc-australia|general|2026-06-04|woman-80-to-plead-guilty-over-canberra-crash-that-killed-4yo-boy"
+    },
+    {
+      "id": "bbc-2026-06-04-senate-advances-funding-bill-after-republicans-cut-1bn-for-w",
+      "published_at": "2026-06-04T01:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c0r2kxrvlgpo",
+      "headline": "Senate advances funding bill after Republicans cut $1bn for White House ballroom",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.552,
+      "severity": 0.488,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "bbc|general|2026-06-04|senate-advances-funding-bill-after-republicans-cut-1bn-for-white-house-ballroom"
+    },
+    {
+      "id": "abc-australia-2026-06-04-maua-lagaaia-not-guilty-of-fatal-punch-death-of-lincoln-hoad",
+      "published_at": "2026-06-04T07:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-04/maua-lagaaia-lincoln-hoad-punch-death-dalby-supreme-toowoomba/106752988",
+      "headline": "Maua Lagaaia not guilty of fatal punch death of Lincoln Hoad, Supreme Court jury finds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.095,
+      "severity": 0.374,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "abc-australia|general|2026-06-04|maua-lagaaia-not-guilty-of-fatal-punch-death-of-lincoln-hoad-supreme-court-jury"
+    },
+    {
+      "id": "globe-and-mail-2026-06-04-to-get-its-first-new-nuclear-reactor-in-decades-canada-must-",
+      "published_at": "2026-06-04T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-nuclear-reactor-ontario-power-generation-utility/",
+      "headline": "To get its first new nuclear reactor in decades, Canada must beat the clock – and the odds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.236,
+      "severity": 0.409,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "globe-and-mail|general|2026-06-04|to-get-its-first-new-nuclear-reactor-in-decades-canada-must-beat-the-clock-and-t"
+    },
+    {
+      "id": "time-2026-06-04-house-votes-to-restrain-trump-s-iran-war-powers-in-bipartisa",
+      "published_at": "2026-06-04T09:30:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/06/04/trump-iran-war-powers-resolution-house-republicans/",
+      "headline": "House Votes to Restrain Trump's Iran War Powers in Bipartisan Rebuke",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "time|general|2026-06-04|house-votes-to-restrain-trump-s-iran-war-powers-in-bipartisan-rebuke"
+    },
+    {
+      "id": "indian-express-2026-06-04-kim-jong-un-inside-secretive-nuclear-facility-north-korea-un",
+      "published_at": "2026-06-04T09:34:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/north-korea-unveils-nuclear-fuel-plant-kim-vows-exponential-growth-arsenal-10723487/",
+      "headline": "Kim Jong Un Inside Secretive Nuclear Facility: North Korea Unveils Rows of Advanced Centrifuges and Alleged Warhead Design for 'Exponential' Bomb Production",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.059,
+      "severity": 0.365,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "indian-express|general|2026-06-04|kim-jong-un-inside-secretive-nuclear-facility-north-korea-unveils-rows-of-advanc"
+    },
+    {
+      "id": "cnn-2026-06-04-marjane-satrapi-french-iranian-artist-and-author-behind-pers",
+      "published_at": "2026-06-04T10:45:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/06/04/middleeast/marjane-satrapi-persepolis-author-dies-intl",
+      "headline": "Marjane Satrapi, French Iranian artist and author behind 'Persepolis,' dies at 56",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.301,
+      "severity": 0.525,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "cnn|general|2026-06-04|marjane-satrapi-french-iranian-artist-and-author-behind-persepolis-dies-at-56"
+    },
+    {
+      "id": "cbc-2026-06-04-family-of-man-shot-dead-in-montreal-lake-sask-struggles-to-u",
+      "published_at": "2026-06-04T11:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/montreal-lake-cree-nation-murder-9.7222276",
+      "headline": "Family of man shot dead in Montreal Lake, Sask. struggles to understand what happened",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.092,
+      "severity": 0.373,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "cbc|general|2026-06-04|family-of-man-shot-dead-in-montreal-lake-sask-struggles-to-understand-what-happe"
+    },
+    {
+      "id": "bbc-2026-06-04-bondi-beach-shooting-hero-ahmed-al-ahmed-charged-with-assaul",
+      "published_at": "2026-06-04T11:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cd7p11010g5o",
+      "headline": "Bondi Beach shooting hero Ahmed al Ahmed charged with assault",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "bbc|general|2026-06-04|bondi-beach-shooting-hero-ahmed-al-ahmed-charged-with-assault"
+    },
+    {
+      "id": "cnn-2026-06-04-california-hostage-situation-a-cryptic-message-was-the-begin",
+      "published_at": "2026-06-04T11:30:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/06/04/us/inside-california-bakersfield-hostage-situation",
+      "headline": "California hostage situation: A cryptic message was the beginning of a 15-hour standoff in Bakersfield",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.291,
+      "severity": 0.423,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "cnn|general|2026-06-04|california-hostage-situation-a-cryptic-message-was-the-beginning-of-a-15-hour-st"
+    },
+    {
+      "id": "the-hindu-2026-06-04-nine-killed-in-overnight-strikes-in-gaza-says-hospital",
+      "published_at": "2026-06-04T11:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/many-killed-in-overnight-strikes-in-gaza-hospital-says/article71060564.ece",
+      "headline": "Nine killed in overnight strikes in Gaza, says hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "the-hindu|general|2026-06-04|nine-killed-in-overnight-strikes-in-gaza-says-hospital"
+    },
+    {
+      "id": "bbc-2026-06-04-murder-arrest-after-52-year-old-woman-dies-in-caldicot",
+      "published_at": "2026-06-04T13:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c7595n4zv09o",
+      "headline": "Murder arrest after 52-year-old woman dies in Caldicot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.27,
+      "severity": 0.417,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "bbc|general|2026-06-04|murder-arrest-after-52-year-old-woman-dies-in-caldicot"
+    },
+    {
+      "id": "cnn-2026-06-04-exclusive-john-bolton-reaches-plea-deal-over-mishandling-of-",
+      "published_at": "2026-06-04T14:18:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/06/04/politics/john-bolton-guilty-plea-agreement-trump-critic",
+      "headline": "Exclusive: John Bolton reaches plea deal over mishandling of sensitive national security documents",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.442,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "cnn|general|2026-06-04|exclusive-john-bolton-reaches-plea-deal-over-mishandling-of-sensitive-national-s"
+    },
+    {
+      "id": "the-hindu-2026-06-04-alleged-attack-on-women-in-kochi-hunt-on-for-key-accused",
+      "published_at": "2026-06-04T19:29:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/alleged-attack-on-women-in-kochi-hunt-on-for-key-accused/article71061106.ece",
+      "headline": "Alleged attack on women in Kochi: hunt on for key accused",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.363,
+      "severity": 0.441,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "the-hindu|general|2026-06-04|alleged-attack-on-women-in-kochi-hunt-on-for-key-accused"
+    },
+    {
+      "id": "cbc-2026-06-04-court-hears-conflicting-accounts-of-kingston-landlord-3-year",
+      "published_at": "2026-06-04T19:30:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/ottawa/prithvipal-dadiala-kingston-landlord-fatal-fire-montreal-street-sentenced-9.7222302",
+      "headline": "Court hears conflicting accounts of Kingston landlord 3 years after fire that killed 2",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.219,
+      "severity": 0.405,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:02:27Z",
+      "dedup_key": "cbc|general|2026-06-04|court-hears-conflicting-accounts-of-kingston-landlord-3-years-after-fire-that-ki"
+    }
+  ]
+}

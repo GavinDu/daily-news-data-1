@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:31:32Z",
+    "collection_window_start": "2026-02-04T00:00:00Z",
+    "collection_window_end": "2026-02-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 385 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-02-04-man-dies-after-driveway-crash-involving-car-and-pedestrian-i",
+      "published_at": "2026-02-04T03:34:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/wellington/man-dies-after-driveway-crash-involving-car-and-pedestrian-in-miramar-wellington/2SBZW52ESZDC5KTGEQ5IBBFOFM/",
+      "headline": "Man dies after driveway crash involving car and pedestrian in Miramar, Wellington",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.68,
+      "severity": 0.52,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "nz-herald|general|2026-02-04|man-dies-after-driveway-crash-involving-car-and-pedestrian-in-miramar-wellington"
+    },
+    {
+      "id": "globe-and-mail-2026-02-04-saif-al-islam-gaddafi-son-of-former-leader-killed-in-libya-o",
+      "published_at": "2026-02-04T05:23:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-saif-al-islam-gaddafi-son-of-former-leader-killed-in-libya-officials/",
+      "headline": "Saif al-Islam Gaddafi, son of former leader, killed in Libya, officials say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "globe-and-mail|general|2026-02-04|saif-al-islam-gaddafi-son-of-former-leader-killed-in-libya-officials-say"
+    },
+    {
+      "id": "indian-express-2026-02-04-russia-launches-record-missile-barrage-on-ukraine-s-power-gr",
+      "published_at": "2026-02-04T05:40:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/russia-launches-record-missile-barrage-on-ukraines-power-grid-ahead-of-peace-talks-10512537/",
+      "headline": "Russia launches record missile barrage on Ukraine's power grid ahead of peace talks | World News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "indian-express|general|2026-02-04|russia-launches-record-missile-barrage-on-ukraine-s-power-grid-ahead-of-peace-ta"
+    },
+    {
+      "id": "bbc-2026-02-04-honour-for-kendal-blood-biker-who-died-while-volunteering",
+      "published_at": "2026-02-04T06:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2gvp414xyo",
+      "headline": "Honour for Kendal blood biker who died while volunteering",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "bbc|general|2026-02-04|honour-for-kendal-blood-biker-who-died-while-volunteering"
+    },
+    {
+      "id": "bbc-2026-02-04-man-dies-after-stabbing-near-de-montfort-university-in-leice",
+      "published_at": "2026-02-04T09:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/c17zkj7nwzjt",
+      "headline": "Man dies after stabbing near De Montfort University in Leicester as 18-year-old arrested",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.255,
+      "severity": 0.414,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "bbc|general|2026-02-04|man-dies-after-stabbing-near-de-montfort-university-in-leicester-as-18-year-old"
+    },
+    {
+      "id": "indian-express-2026-02-04-with-hugh-gantzer-s-death-the-end-of-the-road-for-old-fashio",
+      "published_at": "2026-02-04T11:42:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/columns/with-hugh-gantzer-death-travel-writing-colleen-kerala-doordarshan-10513527/",
+      "headline": "With Hugh Gantzer's death, the end of the road for old-fashioned travel writing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "indian-express|general|2026-02-04|with-hugh-gantzer-s-death-the-end-of-the-road-for-old-fashioned-travel-writing"
+    },
+    {
+      "id": "the-hindu-2026-02-04-almost-200-separatists-killed-after-attacks-in-pakistan-says",
+      "published_at": "2026-02-04T15:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/several-separatists-killed-after-attacks-in-pakistan-updates/article70592701.ece",
+      "headline": "Almost 200 separatists killed after attacks in Pakistan, says official",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "the-hindu|general|2026-02-04|almost-200-separatists-killed-after-attacks-in-pakistan-says-official"
+    },
+    {
+      "id": "cnn-2026-02-04-justice-department-plans-to-seek-death-penalty-for-man-accus",
+      "published_at": "2026-02-04T15:33:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/02/04/politics/death-penalty-accused-national-guard-shooter",
+      "headline": "Justice Department plans to seek death penalty for man accused of shooting National Guard members",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.31,
+      "severity": 0.427,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "cnn|general|2026-02-04|justice-department-plans-to-seek-death-penalty-for-man-accused-of-shooting-natio"
+    },
+    {
+      "id": "the-hindu-2026-02-04-woman-lawyer-killed-by-brother-over-property-dispute-in-moin",
+      "published_at": "2026-02-04T15:40:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/woman-lawyer-killed-by-brother-over-property-dispute-in-moinabad/article70592336.ece",
+      "headline": "Woman lawyer killed by brother over property dispute in Moinabad",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.353,
+      "severity": 0.438,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "the-hindu|general|2026-02-04|woman-lawyer-killed-by-brother-over-property-dispute-in-moinabad"
+    },
+    {
+      "id": "cnn-2026-02-04-skeletons-found-in-mysterious-pit-died-violent-deaths-in-ang",
+      "published_at": "2026-02-04T15:43:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/02/04/science/anglo-saxon-skeletons-pit-intl-scli",
+      "headline": "Skeletons found in mysterious pit died violent deaths in Anglo-Saxon-era England",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.186,
+      "severity": 0.396,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "cnn|general|2026-02-04|skeletons-found-in-mysterious-pit-died-violent-deaths-in-anglo-saxon-era-england"
+    },
+    {
+      "id": "bbc-2026-02-04-rogiet-fatal-xl-bully-dog-attack-investigation-sees-two-furt",
+      "published_at": "2026-02-04T16:05:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9wx9j9qqgjo",
+      "headline": "Rogiet fatal XL bully dog attack investigation sees two further arrests made",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "bbc|general|2026-02-04|rogiet-fatal-xl-bully-dog-attack-investigation-sees-two-further-arrests-made"
+    },
+    {
+      "id": "cnn-2026-02-04-nigeria-at-least-170-killed-as-gunmen-attack-village-officia",
+      "published_at": "2026-02-04T16:26:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/02/04/africa/gunmen-attack-kwara-village-nigeria-intl",
+      "headline": "Nigeria: At least 170 killed as gunmen attack village, official says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.361,
+      "severity": 0.44,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "cnn|general|2026-02-04|nigeria-at-least-170-killed-as-gunmen-attack-village-official-says"
+    },
+    {
+      "id": "nbc-news-2026-02-04-suspect-in-d-c-fatal-shooting-of-national-guard-members-plea",
+      "published_at": "2026-02-04T17:06:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/suspect-dc-shooting-national-guard-members-pleads-not-guilty-rcna257422",
+      "headline": "Suspect in D.C. fatal shooting of National Guard members pleads not guilty in federal court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "nbc-news|general|2026-02-04|suspect-in-d-c-fatal-shooting-of-national-guard-members-pleads-not-guilty-in-fed"
+    },
+    {
+      "id": "abc-australia-2026-02-04-in-zak-hilditch-s-horror-movie-we-bury-the-dead-the-zombie-a",
+      "published_at": "2026-02-04T19:20:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-05/we-bury-the-dead-movie-interview-zak-hilditch/106298866",
+      "headline": "In Zak Hilditch's horror movie We Bury the Dead, the zombie apocalypse devastates Tasmania",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.379,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "abc-australia|general|2026-02-04|in-zak-hilditch-s-horror-movie-we-bury-the-dead-the-zombie-apocalypse-devastates"
+    },
+    {
+      "id": "abc-australia-2026-02-04-man-allegedly-pretended-to-fire-on-people-near-bridge-where-",
+      "published_at": "2026-02-04T19:46:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-05/man-charged-over-alleged-offensive-acts-at-bondi-beach-bridge/106307032",
+      "headline": "Man allegedly pretended to fire on people near bridge where Bondi terror attack occurred",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:31:32Z",
+      "dedup_key": "abc-australia|general|2026-02-04|man-allegedly-pretended-to-fire-on-people-near-bridge-where-bondi-terror-attack"
+    }
+  ]
+}

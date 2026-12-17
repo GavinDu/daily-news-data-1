@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:06:01Z",
+    "collection_window_start": "2026-06-17T00:00:00Z",
+    "collection_window_end": "2026-06-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "scientific-american": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 279 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "dw-2026-06-17-5-charged-in-plot-to-attack-trump-s-ufc-event-doj-says",
+      "published_at": "2026-06-17T01:19:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/5-charged-in-plot-to-attack-trumps-ufc-event-doj-says/a-77583097",
+      "headline": "5 charged in plot to attack Trump's UFC event, DOJ says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.286,
+      "severity": 0.421,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "dw|general|2026-06-17|5-charged-in-plot-to-attack-trump-s-ufc-event-doj-says"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-17-hugh-jackman-interview-on-the-death-of-robin-hood-and-his-tu",
+      "published_at": "2026-06-17T01:32:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/culture/movies/i-have-a-lot-of-repressed-rage-hugh-jackman-on-playing-a-dark-robin-hood-20260610-p605eq.html",
+      "headline": "Hugh Jackman interview: On The Death of Robin Hood and his turn to a dark-hearted hero",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.038,
+      "severity": 0.359,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-17|hugh-jackman-interview-on-the-death-of-robin-hood-and-his-turn-to-a-dark-hearted"
+    },
+    {
+      "id": "nz-herald-2026-06-17-repeat-family-violence-offender-tane-mcgregor-tuirirangi-jai",
+      "published_at": "2026-06-17T05:33:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/repeat-family-violence-offender-tane-mcgregor-tuirirangi-jailed-given-three-strike-warning/NXND2HRVUBGSZNBSV3ZEO5VRHU/",
+      "headline": "Repeat family violence offender Tane McGregor-Tuirirangi jailed, given three-strike warning",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "nz-herald|general|2026-06-17|repeat-family-violence-offender-tane-mcgregor-tuirirangi-jailed-given-three-stri"
+    },
+    {
+      "id": "bbc-2026-06-17-cornwall-group-wants-ban-on-flying-rings-blamed-for-seal-dea",
+      "published_at": "2026-06-17T05:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqj1d51955ro",
+      "headline": "Cornwall group wants ban on flying rings blamed for seal deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "bbc|general|2026-06-17|cornwall-group-wants-ban-on-flying-rings-blamed-for-seal-deaths"
+    },
+    {
+      "id": "the-hindu-2026-06-17-former-spanish-pm-zapatero-faces-unprecedented-graft-probe-h",
+      "published_at": "2026-06-17T07:08:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/former-spanish-pm-zapatero-faces-unprecedented-graft-probe-hearing/article71112210.ece",
+      "headline": "Former Spanish PM Zapatero faces unprecedented graft probe hearing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.629,
+      "severity": 0.557,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "the-hindu|general|2026-06-17|former-spanish-pm-zapatero-faces-unprecedented-graft-probe-hearing"
+    },
+    {
+      "id": "the-hindu-2026-06-17-iran-pledges-no-bomb-u-s-promises-sanctions-relief-300-billi",
+      "published_at": "2026-06-17T07:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/iran-pledges-no-bomb-us-promises-sanctions-relief-300-billion-financing-leaked-mou/article71112403.ece",
+      "headline": "Iran pledges no bomb; U.S. promises sanctions relief, $300 billion financing; agreement's leaked text shows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "the-hindu|general|2026-06-17|iran-pledges-no-bomb-u-s-promises-sanctions-relief-300-billion-financing-agreeme"
+    },
+    {
+      "id": "cnn-2026-06-17-exclusive-west-coast-emergency-oil-reserve-sparks-pushback-f",
+      "published_at": "2026-06-17T09:00:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/06/17/business/spr-emergency-oil-west-coast-california",
+      "headline": "Exclusive: West Coast emergency oil reserve sparks pushback from Senate Democrats",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.19,
+      "severity": 0.397,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "cnn|general|2026-06-17|exclusive-west-coast-emergency-oil-reserve-sparks-pushback-from-senate-democrats"
+    },
+    {
+      "id": "the-independent-2026-06-17-asteroid-named-after-firefighter-who-died-in-hong-kong-infer",
+      "published_at": "2026-06-17T09:14:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/china/hong-kong-firefighter-star-asteroid-name-b2997311.html",
+      "headline": "Asteroid named after firefighter who died in Hong Kong inferno",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.334,
+      "severity": 0.433,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "the-independent|general|2026-06-17|asteroid-named-after-firefighter-who-died-in-hong-kong-inferno"
+    },
+    {
+      "id": "cnn-2026-06-17-read-the-14-point-draft-agreement-between-the-us-and-iran",
+      "published_at": "2026-06-17T10:30:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/06/17/middleeast/us-iran-war-mou-text-intl",
+      "headline": "Read the 14-point draft agreement between the US and Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.004,
+      "severity": 0.401,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "cnn|general|2026-06-17|read-the-14-point-draft-agreement-between-the-us-and-iran"
+    },
+    {
+      "id": "cnn-2026-06-17-senators-look-to-triple-noaa-s-aging-hurricane-hunter-fleet",
+      "published_at": "2026-06-17T14:40:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/06/17/weather/hurricane-hunter-fleet-noaa-congress",
+      "headline": "Senators look to triple NOAA's aging Hurricane Hunter fleet",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.182,
+      "severity": 0.395,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "cnn|general|2026-06-17|senators-look-to-triple-noaa-s-aging-hurricane-hunter-fleet"
+    },
+    {
+      "id": "scientific-american-2026-06-17-could-this-ancient-burial-site-be-the-oldest-lethal-plague-o",
+      "published_at": "2026-06-17T15:42:00Z",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/could-this-ancient-burial-site-be-the-oldest-lethal-plague-outbreak/",
+      "headline": "Could this ancient burial site be the oldest lethal plague outbreak?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.255,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "scientific-american|general|2026-06-17|could-this-ancient-burial-site-be-the-oldest-lethal-plague-outbreak"
+    },
+    {
+      "id": "the-conversation-2026-06-17-heat-waves-increase-wildfire-risk-a-new-study-explains-how-m",
+      "published_at": "2026-06-17T18:00:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/heat-waves-increase-wildfire-risk-a-new-study-explains-how-much-and-its-not-a-small-number-285128",
+      "headline": "Heat waves increase wildfire risk – a new study explains how much, and it's not a small number",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.489,
+      "severity": 0.472,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "the-conversation|general|2026-06-17|heat-waves-increase-wildfire-risk-a-new-study-explains-how-much-and-it-s-not-a-s"
+    },
+    {
+      "id": "the-independent-2026-06-17-trump-jokes-at-vance-s-expense-that-if-iran-deal-doesn-t-wor",
+      "published_at": "2026-06-17T18:06:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-vance-iran-deal-blame-b2997815.html",
+      "headline": "Trump jokes at Vance's expense that if Iran deal doesn't work out: 'I'm blaming JD'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.142,
+      "severity": 0.435,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "the-independent|general|2026-06-17|trump-jokes-at-vance-s-expense-that-if-iran-deal-doesn-t-work-out-i-m-blaming-jd"
+    },
+    {
+      "id": "indian-express-2026-06-17-more-trouble-for-former-bengal-minister-aroop-biswas-as-mess",
+      "published_at": "2026-06-17T19:30:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/kolkata/more-trouble-for-former-bengal-minister-aroop-biswas-as-messi-team-blames-him-for-chaos-10745040/",
+      "headline": "More trouble for former Bengal minister Aroop Biswas as Messi team blames him for chaos",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.208,
+      "severity": 0.452,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "indian-express|general|2026-06-17|more-trouble-for-former-bengal-minister-aroop-biswas-as-messi-team-blames-him-fo"
+    },
+    {
+      "id": "cbc-2026-06-17-more-than-1-000-palestinians-killed-since-israel-hamas-cease",
+      "published_at": "2026-06-17T21:19:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/palestinians-killed-gaza-ceasefire-9.7239188",
+      "headline": "More than 1,000 Palestinians killed since Israel-Hamas ceasefire, says Gaza Health Ministry",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.199,
+      "severity": 0.45,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:01Z",
+      "dedup_key": "cbc|general|2026-06-17|more-than-1-000-palestinians-killed-since-israel-hamas-ceasefire-says-gaza-healt"
+    }
+  ]
+}

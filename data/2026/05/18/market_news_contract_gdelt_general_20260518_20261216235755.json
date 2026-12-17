@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:57:55Z",
+    "collection_window_start": "2026-05-18T00:00:00Z",
+    "collection_window_end": "2026-05-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nature": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "military-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 305 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nature-2026-05-18-exclusive-race-begins-to-trial-ebola-drugs-amid-current-outb",
+      "published_at": "2026-05-18T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-01607-4",
+      "headline": "Exclusive: Race begins to trial Ebola drugs amid current outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "nature|general|2026-05-18|exclusive-race-begins-to-trial-ebola-drugs-amid-current-outbreak"
+    },
+    {
+      "id": "cnbc-2026-05-18-oil-jumps-as-trump-warns-clock-is-ticking-for-iran",
+      "published_at": "2026-05-18T00:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/05/18/oil-today-brent-wti-iran-trump-hormuz-iea-supply-crude-.html",
+      "headline": "Oil jumps as Trump warns 'Clock is Ticking' for Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.344,
+      "severity": 0.536,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "cnbc|general|2026-05-18|oil-jumps-as-trump-warns-clock-is-ticking-for-iran"
+    },
+    {
+      "id": "abc-australia-2026-05-18-bodies-of-four-missing-italian-divers-in-maldives-have-been-",
+      "published_at": "2026-05-18T11:10:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-18/italian-divers-bodies-found-maldives-sea-cave/106694498",
+      "headline": "Bodies of four missing Italian divers in Maldives have been located",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.119,
+      "severity": 0.43,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "abc-australia|general|2026-05-18|bodies-of-four-missing-italian-divers-in-maldives-have-been-located"
+    },
+    {
+      "id": "abc-australia-2026-05-18-man-arrested-after-woman-and-two-children-found-dead-in-a-ho",
+      "published_at": "2026-05-18T11:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-18/three-people-found-dead-in-south-west-sydney-man-arrested/106694502",
+      "headline": "Man arrested after woman and two children found dead in a home in south-west Sydney",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.212,
+      "severity": 0.403,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "abc-australia|general|2026-05-18|man-arrested-after-woman-and-two-children-found-dead-in-a-home-in-south-west-syd"
+    },
+    {
+      "id": "indian-express-2026-05-18-10-dead-as-truck-rams-into-vehicle-in-lakhimpur-pm-announced",
+      "published_at": "2026-05-18T13:07:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/lucknow/10-dead-truck-lakhimpur-pm-2-lakh-relief-victims-kin-10696125/",
+      "headline": "10 dead as truck rams into vehicle in Lakhimpur; PM announced Rs 2 lakh relief for victims' kin | Lucknow News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.452,
+      "severity": 0.463,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "indian-express|general|2026-05-18|10-dead-as-truck-rams-into-vehicle-in-lakhimpur-pm-announced-rs-2-lakh-relief-fo"
+    },
+    {
+      "id": "indian-express-2026-05-18-she-fought-for-10-years-after-her-son-was-killed-up-court-ha",
+      "published_at": "2026-05-18T13:32:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/bulandshahr-mother-suneeta-10-year-legal-battle-son-murder-verdict-10696109/",
+      "headline": "She fought for 10 years after her son was killed. UP court has now delivered its verdict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "indian-express|general|2026-05-18|she-fought-for-10-years-after-her-son-was-killed-up-court-has-now-delivered-its"
+    },
+    {
+      "id": "al-jazeera-2026-05-18-philippines-launches-vp-duterte-impeachment-trial-amid-polit",
+      "published_at": "2026-05-18T16:29:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/18/philippines-launches-vp-duterte-impeachment-trial-amid-political-division",
+      "headline": "Philippines launches VP Duterte impeachment trial amid political division",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.368,
+      "severity": 0.492,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "al-jazeera|general|2026-05-18|philippines-launches-vp-duterte-impeachment-trial-amid-political-division"
+    },
+    {
+      "id": "wired-2026-05-18-elon-musk-loses-landmark-lawsuit-against-openai",
+      "published_at": "2026-05-18T17:40:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/musk-v-altman-jury-verdict/",
+      "headline": "Elon Musk Loses Landmark Lawsuit Against OpenAI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.139,
+      "severity": 0.435,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "wired|general|2026-05-18|elon-musk-loses-landmark-lawsuit-against-openai"
+    },
+    {
+      "id": "al-jazeera-2026-05-18-belarus-dismisses-concerns-as-it-launches-joint-nuclear-dril",
+      "published_at": "2026-05-18T18:10:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/18/belarus-dismisses-concerns-as-it-launches-joint-nuclear-drills-with-russia",
+      "headline": "Belarus dismisses concerns as it launches joint nuclear drills with Russia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.287,
+      "severity": 0.422,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "al-jazeera|general|2026-05-18|belarus-dismisses-concerns-as-it-launches-joint-nuclear-drills-with-russia"
+    },
+    {
+      "id": "military-times-2026-05-18-ford-carrier-strike-group-receives-presidential-unit-citatio",
+      "published_at": "2026-05-18T18:26:00Z",
+      "source": "Military Times",
+      "url": "https://www.militarytimes.com/news/your-navy/2026/05/18/ford-carrier-strike-group-receives-presidential-unit-citation-after-historic-deployment/",
+      "headline": "Ford Carrier Strike Group receives Presidential Unit Citation after historic deployment",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "military-times|general|2026-05-18|ford-carrier-strike-group-receives-presidential-unit-citation-after-historic-dep"
+    },
+    {
+      "id": "al-jazeera-2026-05-18-iranian-nobel-laureate-narges-mohammadi-returns-home-after-h",
+      "published_at": "2026-05-18T19:14:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/18/iranian-nobel-laureate-narges-mohammadi-returns-home-after-hospital-release",
+      "headline": "Iranian Nobel laureate Narges Mohammadi returns home after hospital release",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.308,
+      "severity": 0.477,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "al-jazeera|general|2026-05-18|iranian-nobel-laureate-narges-mohammadi-returns-home-after-hospital-release"
+    },
+    {
+      "id": "bbc-2026-05-18-trump-says-he-called-off-new-iran-attack-at-request-of-gulf-",
+      "published_at": "2026-05-18T19:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c7079e55zjro",
+      "headline": "Trump says he called off new Iran attack at request of Gulf states",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.484,
+      "severity": 0.571,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "bbc|general|2026-05-18|trump-says-he-called-off-new-iran-attack-at-request-of-gulf-states"
+    },
+    {
+      "id": "sydney-morning-herald-2026-05-18-trump-anti-weaponisation-fund-us-president-drops-lawsuit-aga",
+      "published_at": "2026-05-18T19:35:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/corruption-on-steroids-trump-drops-tax-office-lawsuit-in-return-for-2-5b-slush-fund-20260519-p5zyix.html",
+      "headline": "Trump anti-weaponisation fund: US president drops lawsuit against IRS in return for $2.5b 'slush fund'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.231,
+      "severity": 0.458,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "sydney-morning-herald|general|2026-05-18|trump-anti-weaponisation-fund-us-president-drops-lawsuit-against-irs-in-return-f"
+    },
+    {
+      "id": "cbc-2026-05-18-3-killed-in-california-mosque-shooting-2-suspects-also-dead-",
+      "published_at": "2026-05-18T19:37:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/san-diego-mosque-shooting-9.7203421",
+      "headline": "3 killed in California mosque shooting, 2 suspects also dead: authorities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.122,
+      "severity": 0.38,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "cbc|general|2026-05-18|3-killed-in-california-mosque-shooting-2-suspects-also-dead-authorities"
+    },
+    {
+      "id": "the-hindu-2026-05-18-two-suspects-in-shooting-at-san-diego-mosque-dead-police-sou",
+      "published_at": "2026-05-18T21:20:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/shooting-at-san-diego-mosque-may-18-people-killed-suspects-dead/article70995584.ece",
+      "headline": "Two suspects in shooting at San Diego mosque dead, police source says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.018,
+      "severity": 0.354,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:57:55Z",
+      "dedup_key": "the-hindu|general|2026-05-18|two-suspects-in-shooting-at-san-diego-mosque-dead-police-source-says"
+    }
+  ]
+}

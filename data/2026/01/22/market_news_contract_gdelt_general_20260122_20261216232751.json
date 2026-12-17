@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:27:51Z",
+    "collection_window_start": "2026-01-22T00:00:00Z",
+    "collection_window_end": "2026-01-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "science-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 386 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-01-22-p-p-moa-family-evacuate-after-landslide-hits-neighbouring-ho",
+      "published_at": "2026-01-22T00:35:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/papamoa-family-evacuate-after-landslide-hits-neighbouring-homes/Q3MSETCPYNGJ7EJ2W2TCASJMLY/",
+      "headline": "Pāpāmoa family evacuate after landslide hits neighbouring homes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.06,
+      "severity": 0.365,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "nz-herald|general|2026-01-22|p-p-moa-family-evacuate-after-landslide-hits-neighbouring-homes"
+    },
+    {
+      "id": "nz-herald-2026-01-22-listen-to-the-country-online-emergency-management-minister-m",
+      "published_at": "2026-01-22T01:12:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/listen-to-the-country-online-emergency-management-minister-mark-mitchell-on-the-mount-maunganui-landslide/MCLREBJKRVGL7IMUXVET3QYPPI/",
+      "headline": "Listen to The Country online: Emergency Management Minister Mark Mitchell on the Mount Maunganui landslide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.129,
+      "severity": 0.382,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "nz-herald|general|2026-01-22|listen-to-the-country-online-emergency-management-minister-mark-mitchell-on-the"
+    },
+    {
+      "id": "japan-times-2026-01-22-australia-holds-day-of-mourning-for-bondi-beach-shooting-vic",
+      "published_at": "2026-01-22T01:36:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/01/22/asia-pacific/australia-mourning-bondi-shooting/",
+      "headline": "Australia holds day of mourning for Bondi Beach shooting victims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.301,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "japan-times|general|2026-01-22|australia-holds-day-of-mourning-for-bondi-beach-shooting-victims"
+    },
+    {
+      "id": "abc-australia-2026-01-22-donald-trump-flags-greenland-deal",
+      "published_at": "2026-01-22T07:16:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/pm/donald-trump-flags-greenland-deal/106258994",
+      "headline": "Donald Trump flags Greenland deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.009,
+      "severity": 0.602,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "abc-australia|general|2026-01-22|donald-trump-flags-greenland-deal"
+    },
+    {
+      "id": "bbc-2026-01-22-australia-three-dead-in-new-south-wales-shooting",
+      "published_at": "2026-01-22T07:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c4g00mv29j5o",
+      "headline": "Australia: Three dead in New South Wales shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.376,
+      "severity": 0.444,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "bbc|general|2026-01-22|australia-three-dead-in-new-south-wales-shooting"
+    },
+    {
+      "id": "abc-australia-2026-01-22-albanese-apologies-for-bondi-beach-terror-deaths",
+      "published_at": "2026-01-22T10:23:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-22/albanese-apologies-for-bondi-beach-terror-deaths/106259358",
+      "headline": "Albanese apologies for Bondi Beach terror deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.454,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "abc-australia|general|2026-01-22|albanese-apologies-for-bondi-beach-terror-deaths"
+    },
+    {
+      "id": "bbc-2026-01-22-guinea-bissau-election-coup-leaders-confirm-polls-for-6-dece",
+      "published_at": "2026-01-22T11:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2xxq0qpvgo",
+      "headline": "Guinea-Bissau election: Coup leaders confirm polls for 6 December",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.288,
+      "severity": 0.472,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "bbc|general|2026-01-22|guinea-bissau-election-coup-leaders-confirm-polls-for-6-december"
+    },
+    {
+      "id": "daily-mail-2026-01-22-peter-andre-insists-that-he-knows-how-hurt-beckhams-feel-and",
+      "published_at": "2026-01-22T11:21:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/tv/article-15487567/Peter-Andre-hurt-Beckhams-closed-doors-fallout-Brookyln.html",
+      "headline": "Peter Andre insists that he knows how 'hurt' Beckhams feel and says there is 'so much going on behind closed doors' in fallout from Brooklyn's attack - before issuing stern warning to all parents",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.279,
+      "severity": 0.42,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "daily-mail|general|2026-01-22|peter-andre-insists-that-he-knows-how-hurt-beckhams-feel-and-says-there-is-so-mu"
+    },
+    {
+      "id": "bbc-2026-01-22-two-charged-after-collapse-of-funeral-firm-safe-hands-affect",
+      "published_at": "2026-01-22T11:54:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cnvggm1l39mo",
+      "headline": "Two charged after collapse of funeral firm Safe Hands affected 46,000 people",
+      "summary": "out of pocket and uncertain about their funeral arrangements#3111|29||angry",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": -0.23,
+      "severity": 0.407,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "bbc|general|2026-01-22|two-charged-after-collapse-of-funeral-firm-safe-hands-affected-46-000-people"
+    },
+    {
+      "id": "cnbc-2026-01-22-who-is-on-trump-s-gaza-board-of-peace",
+      "published_at": "2026-01-22T12:45:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/22/who-is-on-trumps-gaza-board-of-peace.html",
+      "headline": "Who is on Trump's Gaza 'Board of Peace'?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.16,
+      "severity": 0.59,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "cnbc|general|2026-01-22|who-is-on-trump-s-gaza-board-of-peace"
+    },
+    {
+      "id": "indian-express-2026-01-22-husband-his-friend-arrested-for-bengaluru-woman-s-death-udr-",
+      "published_at": "2026-01-22T13:43:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/bangalore/husband-his-friend-arrested-in-bengaluru-womans-death-case-udr-altered-to-murder-10489136/",
+      "headline": "Husband, his friend arrested for Bengaluru woman's death, UDR altered to murder | Bangalore News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.439,
+      "severity": 0.46,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "indian-express|general|2026-01-22|husband-his-friend-arrested-for-bengaluru-woman-s-death-udr-altered-to-murder-ba"
+    },
+    {
+      "id": "bbc-2026-01-22-oscar-nominations-2026-vampire-film-sinners-breaks-record",
+      "published_at": "2026-01-22T15:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cz0ppdjmjy9o",
+      "headline": "Oscar nominations 2026: Vampire film Sinners breaks record",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.096,
+      "severity": 0.424,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "bbc|general|2026-01-22|oscar-nominations-2026-vampire-film-sinners-breaks-record"
+    },
+    {
+      "id": "bbc-2026-01-22-bristol-man-died-in-ladder-fall-tying-union-flags-to-lamppos",
+      "published_at": "2026-01-22T16:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c74ww90v9gyo",
+      "headline": "Bristol man died in ladder fall tying Union flags to lampposts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.537,
+      "severity": 0.484,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "bbc|general|2026-01-22|bristol-man-died-in-ladder-fall-tying-union-flags-to-lampposts"
+    },
+    {
+      "id": "cnbc-2026-01-22-trump-sues-jamie-dimon-jpmorgan-chase-over-debanking",
+      "published_at": "2026-01-22T17:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/22/trump-sues-jamie-dimon-jpmorgan-chase.html",
+      "headline": "Trump sues Jamie Dimon, JPMorgan Chase over debanking",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "JPM"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.061,
+      "severity": 0.615,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "cnbc|general|2026-01-22|trump-sues-jamie-dimon-jpmorgan-chase-over-debanking"
+    },
+    {
+      "id": "science-news-2026-01-22-seismometers-can-track-falling-space-junk",
+      "published_at": "2026-01-22T19:00:00Z",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/seismometer-track-space-junk-shock-wave",
+      "headline": "Seismometers can track falling space junk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.158,
+      "severity": 0.439,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:27:51Z",
+      "dedup_key": "science-news|general|2026-01-22|seismometers-can-track-falling-space-junk"
+    }
+  ]
+}

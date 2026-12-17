@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:38:45Z",
+    "collection_window_start": "2026-10-30T00:00:00Z",
+    "collection_window_end": "2026-10-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 216 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nbc-news-2026-10-30-israel-s-final-election-results-show-neither-netanyahu-nor-r",
+      "published_at": "2026-10-30T01:42:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/israel/israels-final-election-results-show-neither-netanyahu-rival-can-immedi-rcna606290",
+      "headline": "Israel's final election results show neither Netanyahu nor rival can immediately form government",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.05,
+      "severity": 0.412,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "nbc-news|general|2026-10-30|israel-s-final-election-results-show-neither-netanyahu-nor-rival-can-immediately"
+    },
+    {
+      "id": "nz-herald-2026-10-30-netanyahu-bloc-finishes-in-lead-but-without-a-majority-offic",
+      "published_at": "2026-10-30T02:11:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/netanyahu-bloc-finishes-in-lead-but-without-a-majority-official-israel-election-results-show/4LHAVTI7VJGIFHJHUGZKYTSHIU/",
+      "headline": "Netanyahu bloc finishes in lead but without a majority, official Israel election results show",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.267,
+      "severity": 0.467,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "nz-herald|general|2026-10-30|netanyahu-bloc-finishes-in-lead-but-without-a-majority-official-israel-election"
+    },
+    {
+      "id": "bbc-2026-10-30-three-dead-after-two-helicopters-collide-midair-near-oregon-",
+      "published_at": "2026-10-30T02:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cked3p81303yo",
+      "headline": "Three dead after two helicopters collide midair near Oregon airport",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "bbc|general|2026-10-30|three-dead-after-two-helicopters-collide-midair-near-oregon-airport"
+    },
+    {
+      "id": "fortune-2026-10-30-high-speed-train-crash-kills-at-least-68-in-spain-s-second-d",
+      "published_at": "2026-10-30T03:12:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/29/spain-high-speed-train-crash-68-dead-urda/",
+      "headline": "High-speed train crash kills at least 68 in Spain's second deadly rail collision this year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.469,
+      "severity": 0.467,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "fortune|general|2026-10-30|high-speed-train-crash-kills-at-least-68-in-spain-s-second-deadly-rail-collision"
+    },
+    {
+      "id": "the-hindu-2026-10-30-odisha-steps-up-rescue-and-relief-operations-four-helicopter",
+      "published_at": "2026-10-30T11:36:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/odisha/odisha-steps-up-rescue-and-relief-operations-four-helicopters-airdrop-food-packets-in-flood-hit-ganjam/article71644693.ece",
+      "headline": "Odisha steps up rescue-and-relief operations; four helicopters airdrop food packets in flood-hit Ganjam",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.199,
+      "severity": 0.4,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "the-hindu|general|2026-10-30|odisha-steps-up-rescue-and-relief-operations-four-helicopters-airdrop-food-packe"
+    },
+    {
+      "id": "the-conversation-2026-10-30-how-different-election-results-affect-bank-stability-global-",
+      "published_at": "2026-10-30T11:41:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/how-different-election-results-affect-bank-stability-global-study-295392",
+      "headline": "How different election results affect bank stability – global study",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.138,
+      "severity": 0.384,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "the-conversation|general|2026-10-30|how-different-election-results-affect-bank-stability-global-study"
+    },
+    {
+      "id": "cbc-2026-10-30-despite-flood-it-s-business-as-usual-for-iris-kirby-house-sa",
+      "published_at": "2026-10-30T12:58:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/iris-kirby-house-flood-9.7402473",
+      "headline": "Despite flood, 'it's business as usual' for Iris Kirby House, says chair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "cbc|general|2026-10-30|despite-flood-it-s-business-as-usual-for-iris-kirby-house-says-chair"
+    },
+    {
+      "id": "bbc-2026-10-30-alaska-senate-candidate-denies-knowing-about-alleged-plot-to",
+      "published_at": "2026-10-30T13:46:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cmwyq2gg1yzzo",
+      "headline": "Alaska Senate candidate denies knowing about alleged plot to put 2 Dan Sullivans on ballot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "bbc|general|2026-10-30|alaska-senate-candidate-denies-knowing-about-alleged-plot-to-put-2-dan-sullivans"
+    },
+    {
+      "id": "cbc-2026-10-30-man-23-shot-dead-in-northern-manitoba-community",
+      "published_at": "2026-10-30T14:02:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/shooting-death-manitoba-st-theresa-point-9.7402545",
+      "headline": "Man, 23, shot dead in northern Manitoba community",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.266,
+      "severity": 0.416,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "cbc|general|2026-10-30|man-23-shot-dead-in-northern-manitoba-community"
+    },
+    {
+      "id": "foreign-policy-2026-10-30-u-s-iran-war-j-d-vance-reaches-out-to-hard-liner-mohsen-reza",
+      "published_at": "2026-10-30T14:10:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/10/30/us-iran-war-peace-deal-jd-vance-mohsen-rezaei/?tpcc=recirc_trending062921",
+      "headline": "U.S.-Iran War: J.D. Vance Reaches Out to Hard-Liner Mohsen Rezaei",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.068,
+      "severity": 0.367,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "foreign-policy|general|2026-10-30|u-s-iran-war-j-d-vance-reaches-out-to-hard-liner-mohsen-rezaei"
+    },
+    {
+      "id": "bbc-2026-10-30-pope-leo-xiv-casts-historic-vote-in-us-midterm-election",
+      "published_at": "2026-10-30T14:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckwyq2509p7xo",
+      "headline": "Pope Leo XIV casts historic vote in US midterm election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.156,
+      "severity": 0.389,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "bbc|general|2026-10-30|pope-leo-xiv-casts-historic-vote-in-us-midterm-election"
+    },
+    {
+      "id": "nbc-news-2026-10-30-ice-officer-is-indicted-after-striking-injuring-immigrant-wi",
+      "published_at": "2026-10-30T15:09:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/ice-agent-indicted-striking-injuring-immigrant-vehicle-houston-rcna606370",
+      "headline": "ICE officer is indicted after striking, injuring immigrant with his vehicle in Houston",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.314,
+      "severity": 0.428,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "nbc-news|general|2026-10-30|ice-officer-is-indicted-after-striking-injuring-immigrant-with-his-vehicle-in-ho"
+    },
+    {
+      "id": "bbc-2026-10-30-fears-for-mature-scots-pines-burned-by-huge-cairngroms-wildf",
+      "published_at": "2026-10-30T15:12:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqd09pv4l3k0o",
+      "headline": "Fears for mature Scots Pines burned by huge Cairngroms wildfire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.088,
+      "severity": 0.372,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "bbc|general|2026-10-30|fears-for-mature-scots-pines-burned-by-huge-cairngroms-wildfire"
+    },
+    {
+      "id": "the-hindu-2026-10-30-bjp-slams-congress-over-delhi-chalo-terming-it-an-attack-on-",
+      "published_at": "2026-10-30T15:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/bjp-slams-congress-over-delhi-chalo-terming-it-an-attack-on-democracy/article71644891.ece",
+      "headline": "BJP slams Congress over Delhi Chalo terming it an attack on democracy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.137,
+      "severity": 0.384,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "the-hindu|general|2026-10-30|bjp-slams-congress-over-delhi-chalo-terming-it-an-attack-on-democracy"
+    },
+    {
+      "id": "haaretz-2026-10-30-at-shin-bet-s-request-mossad-to-assist-in-probe-into-suspect",
+      "published_at": "2026-10-30T16:41:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/elections/2026-10-30/ty-article/.premium/mossad-to-assist-shin-bet-in-probe-into-suspected-foreign-election-interference/000001a1-8d35-dd01-a9ed-afbff7a10000",
+      "headline": "At Shin Bet's Request, Mossad to Assist in Probe Into Suspected Foreign Election Interference",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:45Z",
+      "dedup_key": "haaretz|general|2026-10-30|at-shin-bet-s-request-mossad-to-assist-in-probe-into-suspected-foreign-election"
+    }
+  ]
+}

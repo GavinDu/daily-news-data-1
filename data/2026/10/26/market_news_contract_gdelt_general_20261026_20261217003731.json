@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:37:31Z",
+    "collection_window_start": "2026-10-26T00:00:00Z",
+    "collection_window_end": "2026-10-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 244 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-10-26-one-killed-as-off-road-vehicle-plunges-into-gorge-at-kakkada",
+      "published_at": "2026-10-26T01:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/one-killed-as-off-road-vehicle-plunges-into-gorge-at-kakkadampoyil-in-keralams-kozhikode/article71624454.ece",
+      "headline": "One killed as off-road vehicle plunges into gorge at Kakkadampoyil in Keralam's Kozhikode",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "the-hindu|general|2026-10-26|one-killed-as-off-road-vehicle-plunges-into-gorge-at-kakkadampoyil-in-keralam-s"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-26-brazil-election-results-luiz-in-cio-lula-da-silva-comes-from",
+      "published_at": "2026-10-26T02:50:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/south-america/trump-critic-lula-comes-from-behind-to-win-re-election-in-brazil-20261026-p618m9.html",
+      "headline": "Brazil election results: Luiz Inácio Lula da Silva comes from behind to win re-election despite Trump's widening influence in Latin America",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.082,
+      "severity": 0.42,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-26|brazil-election-results-luiz-in-cio-lula-da-silva-comes-from-behind-to-win-re-el"
+    },
+    {
+      "id": "arab-news-2026-10-26-arab-news-coalition-destroys-houthi-missile-launchers-in-san",
+      "published_at": "2026-10-26T03:24:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/saudi-arabia/coalition-destroys-houthi-missile-launchers-in-sanaa-after-foiled-attack-on-riyadh-3008280",
+      "headline": "Arab News | Coalition destroys Houthi missile launchers in Sanaa after foiled attack on Riyadh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.236,
+      "severity": 0.409,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "arab-news|general|2026-10-26|arab-news-coalition-destroys-houthi-missile-launchers-in-sanaa-after-foiled-atta"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-26-love-rat-raaf-pilot-loved-women-money-so-much-he-killed-his-",
+      "published_at": "2026-10-26T04:11:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/love-rat-raaf-pilot-loved-women-money-so-much-he-killed-his-wife-over-it-court-hears-20261026-p60lc7.html",
+      "headline": "'Love rat' RAAF pilot loved women, money so much he killed his wife over it, court hears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.151,
+      "severity": 0.388,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-26|love-rat-raaf-pilot-loved-women-money-so-much-he-killed-his-wife-over-it-court-h"
+    },
+    {
+      "id": "abc-australia-2026-10-26-tasmanian-health-system-in-crisis-after-two-deaths-linked-to",
+      "published_at": "2026-10-26T04:58:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-26/two-deaths-linked-to-tasmanian-ambulance-delays-investigated/107308182",
+      "headline": "Tasmanian health system in 'crisis' after two deaths linked to delayed ambulances",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.334,
+      "severity": 0.433,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "abc-australia|general|2026-10-26|tasmanian-health-system-in-crisis-after-two-deaths-linked-to-delayed-ambulances"
+    },
+    {
+      "id": "globe-and-mail-2026-10-26-north-american-stock-markets-open-higher-as-anthropic-s-ipo-",
+      "published_at": "2026-10-26T09:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/investing/markets/inside-the-market/market-news/article-premarket-stocks-bonds-cautious-ahead-of-formidable-week-for-risk/",
+      "headline": "North American stock markets open higher as Anthropic's IPO filing sharpens AI focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.076,
+      "severity": 0.419,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "globe-and-mail|general|2026-10-26|north-american-stock-markets-open-higher-as-anthropic-s-ipo-filing-sharpens-ai-f"
+    },
+    {
+      "id": "the-hindu-2026-10-26-nedumbassery-luxury-car-crash-audio-clip-of-an-accused-descr",
+      "published_at": "2026-10-26T09:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/nedumbassery-luxury-car-crash-audio-clip-of-an-accused-describing-incident-emerges-as-possible-key-evidence/article71626202.ece",
+      "headline": "Nedumbassery luxury car crash: Audio clip of an accused describing incident emerges as possible key evidence",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.677,
+      "severity": 0.519,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "the-hindu|general|2026-10-26|nedumbassery-luxury-car-crash-audio-clip-of-an-accused-describing-incident-emerg"
+    },
+    {
+      "id": "bbc-2026-10-26-jordan-arrests-three-men-suspected-of-deadly-attack-on-churc",
+      "published_at": "2026-10-26T11:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm4g17qq8wz4o",
+      "headline": "Jordan arrests three men suspected of deadly attack on church",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.388,
+      "severity": 0.547,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "bbc|general|2026-10-26|jordan-arrests-three-men-suspected-of-deadly-attack-on-church"
+    },
+    {
+      "id": "globe-and-mail-2026-10-26-israelis-head-to-the-polls-in-election-widely-seen-as-a-refe",
+      "published_at": "2026-10-26T11:33:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-israel-elections-netanyahu/",
+      "headline": "Israelis head to the polls in election widely seen as a referendum on Netanyahu's leadership",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.307,
+      "severity": 0.427,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "globe-and-mail|general|2026-10-26|israelis-head-to-the-polls-in-election-widely-seen-as-a-referendum-on-netanyahu"
+    },
+    {
+      "id": "bbc-2026-10-26-anglesey-campaigners-claim-wylfa-power-station-could-be-nucl",
+      "published_at": "2026-10-26T12:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6z7xpez1x7qo",
+      "headline": "Anglesey campaigners claim Wylfa power station could be nuclear attack target",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "bbc|general|2026-10-26|anglesey-campaigners-claim-wylfa-power-station-could-be-nuclear-attack-target"
+    },
+    {
+      "id": "the-independent-2026-10-26-murder-suspect-in-india-accused-of-using-ai-to-fake-his-own-",
+      "published_at": "2026-10-26T12:24:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/india/artificial-intelligence-uttar-pradesh-murder-b3073402.html",
+      "headline": "Murder suspect in India accused of using AI to fake his own death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.299,
+      "severity": 0.425,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "the-independent|general|2026-10-26|murder-suspect-in-india-accused-of-using-ai-to-fake-his-own-death"
+    },
+    {
+      "id": "the-independent-2026-10-26-jermaine-pennant-says-he-had-50-stitches-after-german-shephe",
+      "published_at": "2026-10-26T12:52:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/jermaine-pennant-german-shepherd-dog-attack-b3073465.html",
+      "headline": "Jermaine Pennant says he had 50 stitches after German Shepherd attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.053,
+      "severity": 0.363,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "the-independent|general|2026-10-26|jermaine-pennant-says-he-had-50-stitches-after-german-shepherd-attack"
+    },
+    {
+      "id": "bbc-2026-10-26-backlash-after-trump-invokes-9-11-in-attack-on-el-sayed",
+      "published_at": "2026-10-26T16:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3rryxlkq5qro",
+      "headline": "Backlash after Trump invokes 9/11 in attack on El-Sayed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.18,
+      "severity": 0.395,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "bbc|general|2026-10-26|backlash-after-trump-invokes-9-11-in-attack-on-el-sayed"
+    },
+    {
+      "id": "arab-news-2026-10-26-arab-news-french-shooting-suspect-denies-racist-motive-prose",
+      "published_at": "2026-10-26T18:23:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/french-shooting-suspect-denies-racist-motive-prosecutors-3008409",
+      "headline": "Arab News | French shooting suspect denies racist motive: prosecutors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.425,
+      "severity": 0.456,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "arab-news|general|2026-10-26|arab-news-french-shooting-suspect-denies-racist-motive-prosecutors"
+    },
+    {
+      "id": "foreign-policy-2026-10-26-brazil-election-lula-defeats-fl-vio-bolsonaro-in-historic-vi",
+      "published_at": "2026-10-26T19:20:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/10/26/brazil-election-lula-flavio-bolsonaro-far-right-trump/?tpcc=recirc_trending062921",
+      "headline": "Brazil Election: Lula Defeats Flávio Bolsonaro in Historic Victory",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.048,
+      "severity": 0.362,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:37:31Z",
+      "dedup_key": "foreign-policy|general|2026-10-26|brazil-election-lula-defeats-fl-vio-bolsonaro-in-historic-victory"
+    }
+  ]
+}

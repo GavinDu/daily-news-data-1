@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:36:22Z",
+    "collection_window_start": "2026-10-20T00:00:00Z",
+    "collection_window_end": "2026-10-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 186 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-10-20-whakat-ne-council-bomb-scare-judge-rejects-7600-reparation-c",
+      "published_at": "2026-10-20T01:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/whakatane-council-bomb-scare-judge-rejects-7600-reparation-claim/KX6P27OY2JGOFCGZZYM2YPNTLI/",
+      "headline": "Whakatāne council bomb scare: Judge rejects $7600 reparation claim",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.365,
+      "severity": 0.441,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "nz-herald|general|2026-10-20|whakat-ne-council-bomb-scare-judge-rejects-7600-reparation-claim"
+    },
+    {
+      "id": "the-hindu-2026-10-20-mbbs-student-found-dead-in-hostel-room-in-muzaffarnagar-medi",
+      "published_at": "2026-10-20T06:24:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/mbbs-student-found-dead-in-hostel-room-in-muzaffarnagar-medical-college/article71603398.ece",
+      "headline": "MBBS student found dead in hostel room in Muzaffarnagar medical college",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.117,
+      "severity": 0.379,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "the-hindu|general|2026-10-20|mbbs-student-found-dead-in-hostel-room-in-muzaffarnagar-medical-college"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-20-helen-haines-attack-hostility-to-our-mps-must-not-be-the-new",
+      "published_at": "2026-10-20T07:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/hostility-to-our-mps-must-not-be-the-new-normal-20261020-p616sb.html",
+      "headline": "Helen Haines attack: Hostility to our MPs must not be the new normal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.102,
+      "severity": 0.376,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-20|helen-haines-attack-hostility-to-our-mps-must-not-be-the-new-normal"
+    },
+    {
+      "id": "cbc-2026-10-20-accused-in-fatal-albany-y-crash-case-acquitted-of-all-charge",
+      "published_at": "2026-10-20T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-panackal-verdict-acquittal-9.7387633",
+      "headline": "Accused in fatal Albany Y crash case acquitted of all charges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.45,
+      "severity": 0.462,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "cbc|general|2026-10-20|accused-in-fatal-albany-y-crash-case-acquitted-of-all-charges"
+    },
+    {
+      "id": "foreign-policy-2026-10-20-democratic-sen-jeanne-shaheen-reflects-on-congress-and-u-s-f",
+      "published_at": "2026-10-20T10:00:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/10/20/the-conciliator/",
+      "headline": "Democratic Sen. Jeanne Shaheen Reflects on Congress and U.S. Foreign Policy Under Trump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.028,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "foreign-policy|general|2026-10-20|democratic-sen-jeanne-shaheen-reflects-on-congress-and-u-s-foreign-policy-under"
+    },
+    {
+      "id": "bbc-2026-10-20-bridgend-man-61-on-murder-arrest-after-woman-in-car-crash-di",
+      "published_at": "2026-10-20T10:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7lpygezdro",
+      "headline": "Bridgend man, 61, on murder arrest after woman in car crash dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.429,
+      "severity": 0.507,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "bbc|general|2026-10-20|bridgend-man-61-on-murder-arrest-after-woman-in-car-crash-dies"
+    },
+    {
+      "id": "cbc-2026-10-20-where-do-b-c-s-political-parties-stand-on-education-ahead-of",
+      "published_at": "2026-10-20T13:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/where-do-b-c-s-political-parties-stand-on-education-ahead-of-the-provincial-election-9.7384681",
+      "headline": "Where do B.C.'s political parties stand on education ahead of the provincial election?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.133,
+      "severity": 0.383,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "cbc|general|2026-10-20|where-do-b-c-s-political-parties-stand-on-education-ahead-of-the-provincial-elec"
+    },
+    {
+      "id": "the-hindu-2026-10-20-man-arrested-for-allegedly-beating-wife-to-death-in-erode",
+      "published_at": "2026-10-20T13:02:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/man-arrested-for-allegedly-beating-wife-to-death-in-erode/article71604081.ece",
+      "headline": "Man arrested for allegedly beating wife to death in Erode",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.493,
+      "severity": 0.473,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "the-hindu|general|2026-10-20|man-arrested-for-allegedly-beating-wife-to-death-in-erode"
+    },
+    {
+      "id": "arab-news-2026-10-20-arab-news-israel-s-war-on-olive-trees-an-attack-on-palestini",
+      "published_at": "2026-10-20T13:29:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/opinion/israels-war-on-olive-trees-an-attack-on-palestinian-survival-3007252",
+      "headline": "Arab News | Israel's war on olive trees an attack on Palestinian survival",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.32,
+      "severity": 0.43,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "arab-news|general|2026-10-20|arab-news-israel-s-war-on-olive-trees-an-attack-on-palestinian-survival"
+    },
+    {
+      "id": "cnbc-2026-10-20-salesforce-to-acquire-braze-in-5-66-billion-deal",
+      "published_at": "2026-10-20T13:34:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/20/salesforce-braze-acquisition-deal.html",
+      "headline": "Salesforce to acquire Braze in $5.66 billion deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.25,
+      "severity": 0.462,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "cnbc|general|2026-10-20|salesforce-to-acquire-braze-in-5-66-billion-deal"
+    },
+    {
+      "id": "bbc-2026-10-20-sir-paul-mccartney-and-ringo-starr-back-new-beatles-attracti",
+      "published_at": "2026-10-20T14:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr3wv555ew6lo",
+      "headline": "Sir Paul McCartney and Ringo Starr back new Beatles attraction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.096,
+      "severity": 0.424,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "bbc|general|2026-10-20|sir-paul-mccartney-and-ringo-starr-back-new-beatles-attraction"
+    },
+    {
+      "id": "globe-and-mail-2026-10-20-idea-of-partnering-with-u-s-is-under-attack-in-canada-hoekst",
+      "published_at": "2026-10-20T18:32:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/politics/article-partnering-us-canada-under-attack-ambassador-pete-hoekstra/",
+      "headline": "Idea of partnering with U.S. is 'under attack' in Canada, Hoekstra says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.006,
+      "severity": 0.351,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "globe-and-mail|general|2026-10-20|idea-of-partnering-with-u-s-is-under-attack-in-canada-hoekstra-says"
+    },
+    {
+      "id": "bbc-2026-10-20-jane-doe-says-embattled-cornell-head-kotlikoff-doubted-her-g",
+      "published_at": "2026-10-20T19:08:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwn73z5gnnrro",
+      "headline": "Jane Doe says embattled Cornell head Kotlikoff doubted her gang-rape claim",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.092,
+      "severity": 0.423,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "bbc|general|2026-10-20|jane-doe-says-embattled-cornell-head-kotlikoff-doubted-her-gang-rape-claim"
+    },
+    {
+      "id": "nz-herald-2026-10-20-tauranga-crash-emergency-services-attend-cameron-rd-scene",
+      "published_at": "2026-10-20T19:28:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/tauranga-crash-emergency-services-attend-cameron-rd-scene/WNWZZV5Q7RCDVHWF2LCAFCFQIM/",
+      "headline": "Tauranga crash: Emergency services attend Cameron Rd scene",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.576,
+      "severity": 0.494,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "nz-herald|general|2026-10-20|tauranga-crash-emergency-services-attend-cameron-rd-scene"
+    },
+    {
+      "id": "bbc-2026-10-20-openai-ceo-sam-altman-wins-dismissal-of-sister-s-lawsuit",
+      "published_at": "2026-10-20T19:42:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c94g1502el58o",
+      "headline": "OpenAI CEO Sam Altman wins dismissal of sister's lawsuit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.222,
+      "severity": 0.455,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:22Z",
+      "dedup_key": "bbc|general|2026-10-20|openai-ceo-sam-altman-wins-dismissal-of-sister-s-lawsuit"
+    }
+  ]
+}

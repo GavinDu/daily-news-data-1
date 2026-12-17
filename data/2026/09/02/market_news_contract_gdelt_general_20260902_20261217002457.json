@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:24:57Z",
+    "collection_window_start": "2026-09-02T00:00:00Z",
+    "collection_window_end": "2026-09-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-verge": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "ars-technica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 239 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-09-02-accused-in-charlie-kirk-shooting-pleads-not-guilty-to-murder",
+      "published_at": "2026-09-02T00:36:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/tyler-robinson-preliminary-trial-charlie-kirk-shooting-9.7328858",
+      "headline": "Accused in Charlie Kirk shooting pleads not guilty to murder charge that could carry death penalty",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "cbc|general|2026-09-02|accused-in-charlie-kirk-shooting-pleads-not-guilty-to-murder-charge-that-could-c"
+    },
+    {
+      "id": "abc-australia-2026-09-02-man-s-death-in-sydney-home-invasion-appears-to-be-case-of-mi",
+      "published_at": "2026-09-02T02:38:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-02/man-shot-dead-sydney-home-invasion-possible-mistaken-identity/107106194",
+      "headline": "Man's death in Sydney home invasion appears to be case of mistaken identity, police commissioner says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.365,
+      "severity": 0.441,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "abc-australia|general|2026-09-02|man-s-death-in-sydney-home-invasion-appears-to-be-case-of-mistaken-identity-poli"
+    },
+    {
+      "id": "bbc-2026-09-02-hong-kong-jailed-activist-joshua-wong-pleads-guilty-to-forei",
+      "published_at": "2026-09-02T02:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx2zmzg0408o",
+      "headline": "Hong Kong: Jailed activist Joshua Wong pleads guilty to foreign collusion under National Security Law",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.327,
+      "severity": 0.482,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "bbc|general|2026-09-02|hong-kong-jailed-activist-joshua-wong-pleads-guilty-to-foreign-collusion-under-n"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-02-perth-teenager-arrested-after-alleged-rock-attack-left-man-s",
+      "published_at": "2026-09-02T03:34:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/western-australia/perth-teenager-arrested-after-alleged-rock-attack-left-man-seizing-in-carpark-20260902-p60trq.html",
+      "headline": "Perth teenager arrested after alleged rock attack left man seizing in carpark",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.291,
+      "severity": 0.423,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-02|perth-teenager-arrested-after-alleged-rock-attack-left-man-seizing-in-carpark"
+    },
+    {
+      "id": "the-hindu-2026-09-02-woman-killed-in-times-square-stabbing-worked-for-bank-of-ame",
+      "published_at": "2026-09-02T05:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/woman-killed-in-times-square-stabbing-worked-for-bank-of-america/article71418158.ece",
+      "headline": "Woman killed in Times Square stabbing worked for Bank of America",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.257,
+      "severity": 0.514,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "the-hindu|general|2026-09-02|woman-killed-in-times-square-stabbing-worked-for-bank-of-america"
+    },
+    {
+      "id": "haaretz-2026-09-02-russia-secretly-helping-iran-develop-supersonic-cruise-missi",
+      "published_at": "2026-09-02T08:38:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/iran/2026-09-02/ty-article/russia-secretly-helping-iran-develop-supersonic-cruise-missiles-report-says/000001a0-60de-d822-a3b8-72dffafb0000",
+      "headline": "Russia Secretly Helping Iran Develop Supersonic Cruise Missiles, Report Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.109,
+      "severity": 0.427,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "haaretz|general|2026-09-02|russia-secretly-helping-iran-develop-supersonic-cruise-missiles-report-says"
+    },
+    {
+      "id": "bbc-2026-09-02-derry-fears-historic-building-on-pump-street-after-roof-coll",
+      "published_at": "2026-09-02T09:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8jd0p8nwwxo",
+      "headline": "Derry: Fears historic building on Pump Street after roof collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.139,
+      "severity": 0.385,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "bbc|general|2026-09-02|derry-fears-historic-building-on-pump-street-after-roof-collapse"
+    },
+    {
+      "id": "wired-2026-09-02-a-prop-65-crash-course-what-you-need-to-know-2026",
+      "published_at": "2026-09-02T09:32:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/why-does-everything-have-a-prop-65-warning/",
+      "headline": "A Prop 65 Crash Course: What You Need to Know (2026)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.486,
+      "severity": 0.471,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "wired|general|2026-09-02|a-prop-65-crash-course-what-you-need-to-know-2026"
+    },
+    {
+      "id": "cbc-2026-09-02-jury-selection-begins-for-month-long-2nd-degree-murder-trial",
+      "published_at": "2026-09-02T11:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/briana-hayes-murder-trial-9.7328188",
+      "headline": "Jury selection begins for month-long 2nd-degree murder trial in death of Sask. mother of 3",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.257,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "cbc|general|2026-09-02|jury-selection-begins-for-month-long-2nd-degree-murder-trial-in-death-of-sask-mo"
+    },
+    {
+      "id": "bbc-2026-09-02-man-pleads-guilty-to-charges-linked-to-simon-coveney-bomb-ho",
+      "published_at": "2026-09-02T11:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c20vdp67vvdo",
+      "headline": "Man pleads guilty to charges linked to Simon Coveney bomb hoax",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.291,
+      "severity": 0.423,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "bbc|general|2026-09-02|man-pleads-guilty-to-charges-linked-to-simon-coveney-bomb-hoax"
+    },
+    {
+      "id": "the-verge-2026-09-02-openai-accused-of-aiding-and-abetting-tumbler-ridge-mass-sho",
+      "published_at": "2026-09-02T14:35:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/988261/openai-tumbler-ridge-shooting-lawsuit-aiding-abetting",
+      "headline": "OpenAI accused of 'aiding and abetting' Tumbler Ridge mass shooting in dozens of new lawsuits",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.262,
+      "severity": 0.415,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "the-verge|general|2026-09-02|openai-accused-of-aiding-and-abetting-tumbler-ridge-mass-shooting-in-dozens-of-n"
+    },
+    {
+      "id": "ars-technica-2026-09-02-toyohiro-akiyama-first-japanese-citizen-and-journalist-in-sp",
+      "published_at": "2026-09-02T14:47:00Z",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/space/2026/09/toyohiro-akiyama-first-japanese-citizen-and-journalist-in-space-dies-at-84/",
+      "headline": "Toyohiro Akiyama, first Japanese citizen and journalist in space, dies at 84",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "ars-technica|general|2026-09-02|toyohiro-akiyama-first-japanese-citizen-and-journalist-in-space-dies-at-84"
+    },
+    {
+      "id": "abc-australia-2026-09-02-nepal-s-glacier-time-bomb-abc-listen",
+      "published_at": "2026-09-02T15:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/if-youre-listening/nepals-glacier-time-bomb/107108244",
+      "headline": "Nepal's glacier time bomb - ABC listen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.493,
+      "severity": 0.473,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "abc-australia|general|2026-09-02|nepal-s-glacier-time-bomb-abc-listen"
+    },
+    {
+      "id": "the-hindu-2026-09-02-taliban-govt-defends-ban-on-protest-citing-islamic-law",
+      "published_at": "2026-09-02T17:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/taliban-govt-defends-ban-on-protest-citing-islamic-law/article71421035.ece",
+      "headline": "Taliban govt. defends ban on protest, citing Islamic law",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.73,
+      "severity": 0.532,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "the-hindu|general|2026-09-02|taliban-govt-defends-ban-on-protest-citing-islamic-law"
+    },
+    {
+      "id": "nbc-news-2026-09-02-iran-says-u-s-strike-on-wedding-party-killed-at-least-4-and-",
+      "published_at": "2026-09-02T17:47:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/iran/iran-us-strike-wedding-party-rcna595661",
+      "headline": "Iran says U.S. strike on wedding party killed at least 4 and injured dozens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.323,
+      "severity": 0.431,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:24:57Z",
+      "dedup_key": "nbc-news|general|2026-09-02|iran-says-u-s-strike-on-wedding-party-killed-at-least-4-and-injured-dozens"
+    }
+  ]
+}

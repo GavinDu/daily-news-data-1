@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:53:24Z",
+    "collection_window_start": "2026-04-28T00:00:00Z",
+    "collection_window_end": "2026-04-28T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 277 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-04-28-white-house-correspondents-dinner-shooting-is-a-warning-and-",
+      "published_at": "2026-04-28T00:45:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/editorials/white-house-correspondents-dinner-shooting-is-a-warning-and-a-symptom-of-a-deeper-malaise-threatening-us-democracy-10659032/",
+      "headline": "White House Correspondents Dinner shooting is a warning and a symptom of a deeper malaise threatening US democracy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.725,
+      "severity": 0.531,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "indian-express|general|2026-04-28|white-house-correspondents-dinner-shooting-is-a-warning-and-a-symptom-of-a-deepe"
+    },
+    {
+      "id": "sydney-morning-herald-2026-04-28-cash-is-king-the-four-money-myths-holding-your-savings-hosta",
+      "published_at": "2026-04-28T03:02:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/money/investing/cash-is-king-the-four-money-myths-holding-your-savings-hostage-20260428-p5zrnm.html",
+      "headline": "'Cash is king': The four money myths holding your savings hostage",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.028,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "sydney-morning-herald|general|2026-04-28|cash-is-king-the-four-money-myths-holding-your-savings-hostage"
+    },
+    {
+      "id": "dw-2026-04-28-indonesia-many-killed-in-train-collision-near-jakarta",
+      "published_at": "2026-04-28T03:20:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/indonesia-many-killed-in-train-collision-near-jakarta/a-76959000",
+      "headline": "Indonesia: Many killed in train collision near Jakarta",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.171,
+      "severity": 0.393,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "dw|general|2026-04-28|indonesia-many-killed-in-train-collision-near-jakarta"
+    },
+    {
+      "id": "bbc-2026-04-28-ittai-gradel-antiquities-dealer-who-exposed-british-museum-t",
+      "published_at": "2026-04-28T07:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c1mk2pr39k7o",
+      "headline": "Ittai Gradel: Antiquities dealer who exposed British Museum thefts dies aged 60",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.405,
+      "severity": 0.451,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "bbc|general|2026-04-28|ittai-gradel-antiquities-dealer-who-exposed-british-museum-thefts-dies-aged-60"
+    },
+    {
+      "id": "the-hindu-2026-04-28-gunman-opens-fire-at-two-locations-in-the-greek-capital-leav",
+      "published_at": "2026-04-28T09:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/greece-athens-shooting-april-28-2026/article70915750.ece",
+      "headline": "Gunman opens fire at two locations in the Greek capital, leaving several people wounded",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.133,
+      "severity": 0.433,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "the-hindu|general|2026-04-28|gunman-opens-fire-at-two-locations-in-the-greek-capital-leaving-several-people-w"
+    },
+    {
+      "id": "bbc-2026-04-28-emergency-handbrake-needed-on-sickness-benefits-says-tony-bl",
+      "published_at": "2026-04-28T10:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c1krkdnwv1yo",
+      "headline": "'Emergency handbrake' needed on sickness benefits, says Tony Blair think tank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.476,
+      "severity": 0.519,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "bbc|general|2026-04-28|emergency-handbrake-needed-on-sickness-benefits-says-tony-blair-think-tank"
+    },
+    {
+      "id": "indian-express-2026-04-28-defying-the-war-why-india-s-industrial-growth-surprised-econ",
+      "published_at": "2026-04-28T11:23:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/business/india-industrial-growth-march-2026-iip-mospi-west-asia-war-impact-10660383/",
+      "headline": "Defying the war: Why India's industrial growth surprised economists in March despite a record fertilizer crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "indian-express|general|2026-04-28|defying-the-war-why-india-s-industrial-growth-surprised-economists-in-march-desp"
+    },
+    {
+      "id": "bbc-2026-04-28-third-ukraine-strike-on-tuapse-hits-russian-oil-refinery-and",
+      "published_at": "2026-04-28T14:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvgzd4qk7qgo",
+      "headline": "Third Ukraine strike on Tuapse hits Russian oil refinery and prompts evacuations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.405,
+      "severity": 0.451,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "bbc|general|2026-04-28|third-ukraine-strike-on-tuapse-hits-russian-oil-refinery-and-prompts-evacuations"
+    },
+    {
+      "id": "the-hindu-2026-04-28-head-constable-found-dead-in-virudhunagar-district",
+      "published_at": "2026-04-28T15:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/head-constable-found-dead-in-virudhunagar-district/article70917426.ece",
+      "headline": "Head constable found dead in Virudhunagar district",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.345,
+      "severity": 0.436,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "the-hindu|general|2026-04-28|head-constable-found-dead-in-virudhunagar-district"
+    },
+    {
+      "id": "the-independent-2026-04-28-indonesia-train-crash-death-toll-rises-to-15-as-rescuers-rec",
+      "published_at": "2026-04-28T16:37:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/southeast-asia/indonesia-train-crash-deaths-victims-b2966608.html",
+      "headline": "Indonesia train crash death toll rises to 15 as rescuers recover last victims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.527,
+      "severity": 0.482,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "the-independent|general|2026-04-28|indonesia-train-crash-death-toll-rises-to-15-as-rescuers-recover-last-victims"
+    },
+    {
+      "id": "the-independent-2026-04-28-89-year-old-athens-shooting-suspect-opened-fire-in-social-se",
+      "published_at": "2026-04-28T16:42:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/crime/athens-shooting-pensioner-arrest-greece-b2966472.html",
+      "headline": "89 year-old Athens shooting suspect 'opened fire in social security office after losing pension case'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.236,
+      "severity": 0.409,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "the-independent|general|2026-04-28|89-year-old-athens-shooting-suspect-opened-fire-in-social-security-office-after"
+    },
+    {
+      "id": "straits-times-2026-04-28-trump-approval-sinks-to-record-low-as-war-with-iran-drives-c",
+      "published_at": "2026-04-28T17:13:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/united-states/trump-approval-sinks-to-record-low-as-war-with-iran-drives-cost-of-living-concerns",
+      "headline": "Trump approval sinks to record low as war with Iran drives cost-of-living concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.146,
+      "severity": 0.386,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "straits-times|general|2026-04-28|trump-approval-sinks-to-record-low-as-war-with-iran-drives-cost-of-living-concer"
+    },
+    {
+      "id": "cbc-2026-04-28-2-accused-wanted-for-murder-in-death-of-ottawa-man-found-in-",
+      "published_at": "2026-04-28T17:29:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/ottawa/2-accused-wanted-for-murder-in-death-of-ottawa-man-found-in-perth-park-9.7180167",
+      "headline": "2 accused wanted for murder in death of Ottawa man found in Perth park",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.429,
+      "severity": 0.457,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "cbc|general|2026-04-28|2-accused-wanted-for-murder-in-death-of-ottawa-man-found-in-perth-park"
+    },
+    {
+      "id": "cnbc-2026-04-28-fcc-launches-review-of-disney-broadcast-licenses",
+      "published_at": "2026-04-28T19:16:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/28/fcc-begins-review-of-disney-broadcast-licenses-years-ahead-of-schedule.html",
+      "headline": "FCC launches review of Disney broadcast licenses",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.032,
+      "severity": 0.408,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "cnbc|general|2026-04-28|fcc-launches-review-of-disney-broadcast-licenses"
+    },
+    {
+      "id": "abc-australia-2026-04-28-king-charles-addresses-us-congress",
+      "published_at": "2026-04-28T21:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/am/king-charles-addresses-us-congress/106618890",
+      "headline": "King Charles addresses US Congress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:53:24Z",
+      "dedup_key": "abc-australia|general|2026-04-28|king-charles-addresses-us-congress"
+    }
+  ]
+}

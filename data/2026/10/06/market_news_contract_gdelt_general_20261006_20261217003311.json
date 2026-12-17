@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:33:11Z",
+    "collection_window_start": "2026-10-06T00:00:00Z",
+    "collection_window_end": "2026-10-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 206 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-10-06-family-of-manitoba-woman-who-died-after-dental-procedure-fil",
+      "published_at": "2026-10-06T01:20:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/dental-procedure-death-lawsuit-morden-9.7370241",
+      "headline": "Family of Manitoba woman who died after dental procedure files lawsuit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.305,
+      "severity": 0.426,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "cbc|general|2026-10-06|family-of-manitoba-woman-who-died-after-dental-procedure-files-lawsuit"
+    },
+    {
+      "id": "dw-2026-10-06-us-measles-outbreak-sees-record-cases-in-pennsylvania",
+      "published_at": "2026-10-06T01:35:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/measles-cases-are-spreading-in-the-us-this-year-with-over-1000-infections-reported-in-pennsylvania/a-79557286",
+      "headline": "US measles outbreak sees record cases in Pennsylvania",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.254,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "dw|general|2026-10-06|us-measles-outbreak-sees-record-cases-in-pennsylvania"
+    },
+    {
+      "id": "nbc-news-2026-10-06-nepal-ends-search-and-rescue-after-deadly-flood-with-more-th",
+      "published_at": "2026-10-06T03:23:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/asia/nepal-ends-search-rescue-deadly-flood-5200-still-missing-rcna601800",
+      "headline": "Nepal ends search and rescue after deadly flood, with more than 5,200 still missing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.144,
+      "severity": 0.386,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "nbc-news|general|2026-10-06|nepal-ends-search-and-rescue-after-deadly-flood-with-more-than-5-200-still-missi"
+    },
+    {
+      "id": "nbc-news-2026-10-06-jim-bakker-whose-globe-spanning-ptl-ministry-fell-to-scandal",
+      "published_at": "2026-10-06T04:15:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/jim-bakker-tv-pastor-served-time-defrauding-followers-dies-86-rcna601803",
+      "headline": "Jim Bakker, whose globe-spanning PTL ministry fell to scandal and fraud, dies at 86",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.34,
+      "severity": 0.435,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "nbc-news|general|2026-10-06|jim-bakker-whose-globe-spanning-ptl-ministry-fell-to-scandal-and-fraud-dies-at-8"
+    },
+    {
+      "id": "abc-australia-2026-10-06-police-investigating-canberra-man-s-suspicious-death-after-b",
+      "published_at": "2026-10-06T04:55:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-06/act-police-investigating-suspicious-death-70-year-old-man-watson/107234586",
+      "headline": "Police investigating Canberra man's 'suspicious death' after body found during welfare check",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.185,
+      "severity": 0.396,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "abc-australia|general|2026-10-06|police-investigating-canberra-man-s-suspicious-death-after-body-found-during-wel"
+    },
+    {
+      "id": "bbc-2026-10-06-car-park-safety-campaign-after-death-of-teenager-in-guildfor",
+      "published_at": "2026-10-06T05:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6pwg8r8r05eo",
+      "headline": "Car park safety campaign after death of teenager in Guildford",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.019,
+      "severity": 0.355,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "bbc|general|2026-10-06|car-park-safety-campaign-after-death-of-teenager-in-guildford"
+    },
+    {
+      "id": "abc-australia-2026-10-06-housing-protests-erupt-in-barcelona-after-spanish-pm-calls-e",
+      "published_at": "2026-10-06T05:05:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-06/barcelona-protests-spain-election-pedro-sanchez/107232696",
+      "headline": "Housing protests erupt in Barcelona after Spanish PM calls early election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.202,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "abc-australia|general|2026-10-06|housing-protests-erupt-in-barcelona-after-spanish-pm-calls-early-election"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-06-immigration-set-to-be-battleground-issue-in-next-federal-ele",
+      "published_at": "2026-10-06T06:28:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/immigration-set-to-be-battleground-issue-in-next-election-20261006-p61341.html",
+      "headline": "Immigration set to be battleground issue in next federal election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.212,
+      "severity": 0.403,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-06|immigration-set-to-be-battleground-issue-in-next-federal-election"
+    },
+    {
+      "id": "bbc-2026-10-06-gyanesh-kumar-police-detain-opposition-leaders-in-delhi-dema",
+      "published_at": "2026-10-06T10:05:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crpdgvx82831o",
+      "headline": "Gyanesh Kumar: Police detain opposition leaders in Delhi demanding election commission chief's resignation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.245,
+      "severity": 0.411,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "bbc|general|2026-10-06|gyanesh-kumar-police-detain-opposition-leaders-in-delhi-demanding-election-commi"
+    },
+    {
+      "id": "cbc-2026-10-06-what-u-s-supreme-court-judges-said-at-a-hearing-on-climate-d",
+      "published_at": "2026-10-06T12:03:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/science/us-climate-case-colorado-9.7370634",
+      "headline": "What U.S. Supreme Court judges said at a hearing on climate damages from oil and gas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.132,
+      "severity": 0.383,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "cbc|general|2026-10-06|what-u-s-supreme-court-judges-said-at-a-hearing-on-climate-damages-from-oil-and"
+    },
+    {
+      "id": "bbc-2026-10-06-paramount-takes-over-warner-bros-in-110bn-hollywood-merger",
+      "published_at": "2026-10-06T12:55:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxj0604d33qzo",
+      "headline": "Paramount takes over Warner Bros in $110bn Hollywood merger",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.034,
+      "severity": 0.458,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "bbc|general|2026-10-06|paramount-takes-over-warner-bros-in-110bn-hollywood-merger"
+    },
+    {
+      "id": "the-hindu-2026-10-06-targeting-of-commercial-shipping-must-end-india-condemns-lat",
+      "published_at": "2026-10-06T13:32:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/targeting-of-commercial-shipping-must-end-india-condemns-latest-attack-on-vessels/article71551531.ece",
+      "headline": "'Targeting of commercial shipping must end': India condemns latest attack on vessels",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.157,
+      "severity": 0.389,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "the-hindu|general|2026-10-06|targeting-of-commercial-shipping-must-end-india-condemns-latest-attack-on-vessel"
+    },
+    {
+      "id": "the-hindu-2026-10-06-four-arrested-for-attack-on-dcc-office",
+      "published_at": "2026-10-06T15:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/four-arrested-for-attack-on-dcc-office/article71552194.ece",
+      "headline": "Four arrested for attack on DCC office",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.256,
+      "severity": 0.414,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "the-hindu|general|2026-10-06|four-arrested-for-attack-on-dcc-office"
+    },
+    {
+      "id": "arab-news-2026-10-06-arab-news-kenya-confirms-first-ebola-case-imported-from-cong",
+      "published_at": "2026-10-06T15:41:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/kenya-confirms-first-ebola-case-imported-from-congo-after-man-dies-in-nairobi-3004912",
+      "headline": "Arab News | Kenya confirms first Ebola case imported from Congo after man dies in Nairobi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.209,
+      "severity": 0.402,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "arab-news|general|2026-10-06|arab-news-kenya-confirms-first-ebola-case-imported-from-congo-after-man-dies-in"
+    },
+    {
+      "id": "globe-and-mail-2026-10-06-u-s-police-arrest-suspect-from-washington-state-in-connectio",
+      "published_at": "2026-10-06T19:12:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-us-police-arrest-person-washington-tumbler-ridge-shooting/",
+      "headline": "U.S. police arrest suspect from Washington state in connection with Tumbler Ridge shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.361,
+      "severity": 0.44,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:11Z",
+      "dedup_key": "globe-and-mail|general|2026-10-06|u-s-police-arrest-suspect-from-washington-state-in-connection-with-tumbler-ridge"
+    }
+  ]
+}

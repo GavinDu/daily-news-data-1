@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:50:34Z",
+    "collection_window_start": "2026-04-17T00:00:00Z",
+    "collection_window_end": "2026-04-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nyt": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 421 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nbc-news-2026-04-17-democrat-analilia-mejia-wins-new-jersey-special-election-to-",
+      "published_at": "2026-04-17T00:25:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/2026-election/democrat-analilia-mejia-wins-new-jersey-special-house-election-rcna267426",
+      "headline": "Democrat Analilia Mejia wins New Jersey special election to fill Gov. Mikie Sherrill's House seat",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.021,
+      "severity": 0.405,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "nbc-news|general|2026-04-17|democrat-analilia-mejia-wins-new-jersey-special-election-to-fill-gov-mikie-sherr"
+    },
+    {
+      "id": "cnn-2026-04-17-acting-ice-director-todd-lyons-to-step-down-from-agency",
+      "published_at": "2026-04-17T00:46:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/04/16/politics/todd-lyons-acting-ice-director-stepping-down",
+      "headline": "Acting ICE Director Todd Lyons to step down from agency",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.257,
+      "severity": 0.514,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "cnn|general|2026-04-17|acting-ice-director-todd-lyons-to-step-down-from-agency"
+    },
+    {
+      "id": "dw-2026-04-17-imf-world-bank-restore-relations-with-venezuela",
+      "published_at": "2026-04-17T02:54:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/imf-world-bank-restore-relations-with-venezuela/a-76817169",
+      "headline": "IMF, World Bank restore relations with Venezuela",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.613,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "dw|general|2026-04-17|imf-world-bank-restore-relations-with-venezuela"
+    },
+    {
+      "id": "the-hindu-2026-04-17-kerala-dental-student-death-case-against-instapay-loan-app-o",
+      "published_at": "2026-04-17T05:32:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/kerala-dental-student-death-case-against-instapay-loan-app-for-alleged-harassment-and-intimidation/article70872360.ece",
+      "headline": "Kerala dental student death: Case against InstaPay loan app over alleged harassment",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.465,
+      "severity": 0.466,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "the-hindu|general|2026-04-17|kerala-dental-student-death-case-against-instapay-loan-app-over-alleged-harassme"
+    },
+    {
+      "id": "cnn-2026-04-17-severe-storm-outbreak-poised-to-clobber-central-us-during-re",
+      "published_at": "2026-04-17T06:59:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/04/17/weather/severe-thunderstorm-outbreak-hail-tornadoes-central-us-climate-hnk",
+      "headline": "Severe storm outbreak poised to clobber central US during relentless week of tornadoes, hail and floods",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.34,
+      "severity": 0.435,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "cnn|general|2026-04-17|severe-storm-outbreak-poised-to-clobber-central-us-during-relentless-week-of-tor"
+    },
+    {
+      "id": "indian-express-2026-04-17-must-finally-have-peace-trump-announces-10-day-israel-lebano",
+      "published_at": "2026-04-17T09:27:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/israel-lebanon-ceasefire-effect-trump-says-i-hope-hezbollah-acts-nicely-10641283/",
+      "headline": "\"Must finally have PEACE!\": Trump announces 10-day Israel-Lebanon ceasefire with a stern warning to Hezbollah",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "indian-express|general|2026-04-17|must-finally-have-peace-trump-announces-10-day-israel-lebanon-ceasefire-with-a-s"
+    },
+    {
+      "id": "globe-and-mail-2026-04-17-trump-says-iran-war-should-end-soon-urges-hezbollah-to-suppo",
+      "published_at": "2026-04-17T10:09:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-iran-us-war-ceasefire-lebanon-israel/",
+      "headline": "Trump says Iran war should end 'soon,' urges Hezbollah to support truce",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.153,
+      "severity": 0.438,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "globe-and-mail|general|2026-04-17|trump-says-iran-war-should-end-soon-urges-hezbollah-to-support-truce"
+    },
+    {
+      "id": "nikkei-2026-04-17-rohingya-sea-crossings-hit-record-death-toll-in-2025-unhcr-s",
+      "published_at": "2026-04-17T10:47:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/myanmar-crisis/rohingya-sea-crossings-hit-record-death-toll-in-2025-unhcr-says",
+      "headline": "Rohingya sea crossings hit record death toll in 2025, UNHCR says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.438,
+      "severity": 0.459,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "nikkei|general|2026-04-17|rohingya-sea-crossings-hit-record-death-toll-in-2025-unhcr-says"
+    },
+    {
+      "id": "bloomberg-2026-04-17-trump-says-iran-is-removing-sea-mines-from-strait-of-hormuz",
+      "published_at": "2026-04-17T14:34:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-04-17/trump-says-iran-is-removing-sea-mines-from-strait-of-hormuz",
+      "headline": "Trump Says Iran Is Removing Sea Mines From Strait of Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.06,
+      "severity": 0.515,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "bloomberg|general|2026-04-17|trump-says-iran-is-removing-sea-mines-from-strait-of-hormuz"
+    },
+    {
+      "id": "bbc-2026-04-17-running-champion-died-on-cape-wrath-trail-weeks-before-weddi",
+      "published_at": "2026-04-17T15:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c393ykz2w73o",
+      "headline": "Running champion died on Cape Wrath trail weeks before wedding",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.156,
+      "severity": 0.389,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "bbc|general|2026-04-17|running-champion-died-on-cape-wrath-trail-weeks-before-wedding"
+    },
+    {
+      "id": "indian-express-2026-04-17-strait-of-hormuz-open-for-commercial-vessels-during-ceasefir",
+      "published_at": "2026-04-17T15:42:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/shorts/world/strait-of-hormuz-open-for-commercial-vessels-during-ceasefire-says-iran-10642025/",
+      "headline": "Strait of Hormuz open for commercial vessels during ceasefire, says Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.25,
+      "severity": 0.612,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "indian-express|general|2026-04-17|strait-of-hormuz-open-for-commercial-vessels-during-ceasefire-says-iran"
+    },
+    {
+      "id": "cbc-2026-04-17-oil-settles-down-by-9-after-iran-declares-strait-of-hormuz-o",
+      "published_at": "2026-04-17T16:01:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/oil-decline-strait-of-hormuz-open-9.7168095",
+      "headline": "Oil settles down by 9% after Iran declares Strait of Hormuz open",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.105,
+      "severity": 0.426,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "cbc|general|2026-04-17|oil-settles-down-by-9-after-iran-declares-strait-of-hormuz-open"
+    },
+    {
+      "id": "nyt-2026-04-17-garret-anderson-angels-star-and-hometown-world-series-hero-i",
+      "published_at": "2026-04-17T16:10:00Z",
+      "source": "NYT",
+      "url": "https://www.nytimes.com/athletic/7205100/2026/04/17/garret-anderson-angels-dead-53/",
+      "headline": "Garret Anderson, Angels star and hometown World Series hero, is dead at 53",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.151,
+      "severity": 0.388,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "nyt|general|2026-04-17|garret-anderson-angels-star-and-hometown-world-series-hero-is-dead-at-53"
+    },
+    {
+      "id": "bbc-2026-04-17-salmon-dead-after-paint-spilled-into-river-carron",
+      "published_at": "2026-04-17T16:12:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cgqkp43zk11o",
+      "headline": "Salmon dead after paint spilled into River Carron",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.109,
+      "severity": 0.377,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "bbc|general|2026-04-17|salmon-dead-after-paint-spilled-into-river-carron"
+    },
+    {
+      "id": "cbc-2026-04-17-siu-investigating-orillia-school-bus-crash-where-youth-was-s",
+      "published_at": "2026-04-17T18:54:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/siu-orillia-crash-investigation-9.7168451",
+      "headline": "SIU investigating Orillia school bus crash where youth was seriously hurt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.465,
+      "severity": 0.466,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:50:34Z",
+      "dedup_key": "cbc|general|2026-04-17|siu-investigating-orillia-school-bus-crash-where-youth-was-seriously-hurt"
+    }
+  ]
+}

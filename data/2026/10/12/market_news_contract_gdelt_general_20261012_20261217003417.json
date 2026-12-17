@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:34:17Z",
+    "collection_window_start": "2026-10-12T00:00:00Z",
+    "collection_window_end": "2026-10-12T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 175 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-10-12-fierce-bidding-war-pushes-historic-queenslander-past-2-milli",
+      "published_at": "2026-10-12T00:51:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/property/news/fierce-bidding-war-pushes-historic-queenslander-past-2-million-20261012-p614o2.html",
+      "headline": "Fierce bidding war pushes historic Queenslander past $2 million",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-12|fierce-bidding-war-pushes-historic-queenslander-past-2-million"
+    },
+    {
+      "id": "arab-news-2026-10-12-arab-news-top-nato-commander-set-to-issue-warning-to-russia-",
+      "published_at": "2026-10-12T01:41:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/top-nato-commander-set-to-issue-warning-to-russia-over-any-attack-3005845",
+      "headline": "Arab News | Top NATO commander set to issue warning to Russia over any attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.443,
+      "severity": 0.461,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "arab-news|general|2026-10-12|arab-news-top-nato-commander-set-to-issue-warning-to-russia-over-any-attack"
+    },
+    {
+      "id": "abc-australia-2026-10-12-queensland-coroner-begins-probe-to-examine-whether-system-fa",
+      "published_at": "2026-10-12T05:19:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-12/queensland-elizabeth-struhs-inquest/107256792",
+      "headline": "Queensland coroner begins probe to examine whether system failures led to death of Elizabeth Struhs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.433,
+      "severity": 0.458,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "abc-australia|general|2026-10-12|queensland-coroner-begins-probe-to-examine-whether-system-failures-led-to-death"
+    },
+    {
+      "id": "abc-australia-2026-10-12-second-houthi-strike-on-saudi-airport",
+      "published_at": "2026-10-12T07:03:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/pm/second-houthi-strike-on-saudi-airport/107257504",
+      "headline": "Second Houthi strike on Saudi airport",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "abc-australia|general|2026-10-12|second-houthi-strike-on-saudi-airport"
+    },
+    {
+      "id": "the-hindu-2026-10-12-fear-grips-residents-as-carnivore-that-killed-man-remains-el",
+      "published_at": "2026-10-12T07:33:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/fear-grips-residents-as-carnivore-that-killed-man-remains-elusive-near-hasanur/article71574009.ece",
+      "headline": "Fear grips residents as carnivore that killed man remains elusive near Hasanur",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.56,
+      "severity": 0.49,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "the-hindu|general|2026-10-12|fear-grips-residents-as-carnivore-that-killed-man-remains-elusive-near-hasanur"
+    },
+    {
+      "id": "bbc-2026-10-12-yorkshire-wildlife-park-remains-closed-after-fatal-tiger-att",
+      "published_at": "2026-10-12T07:43:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv4g1d0wplz0o",
+      "headline": "Yorkshire Wildlife Park remains closed after fatal tiger attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.023,
+      "severity": 0.356,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "bbc|general|2026-10-12|yorkshire-wildlife-park-remains-closed-after-fatal-tiger-attack"
+    },
+    {
+      "id": "nbc-news-2026-10-12-russell-brand-arrives-at-a-london-court-for-his-trial-on-rap",
+      "published_at": "2026-10-12T10:34:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/united-kingdom/russell-brand-arrives-london-court-trial-rape-sexual-assault-charges-rcna602924",
+      "headline": "Russell Brand arrives at a London court for his trial on rape and sexual assault charges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.368,
+      "severity": 0.492,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "nbc-news|general|2026-10-12|russell-brand-arrives-at-a-london-court-for-his-trial-on-rape-and-sexual-assault"
+    },
+    {
+      "id": "nbc-news-2026-10-12-hurricane-simon-pounds-resorts-and-vulnerable-towns-along-me",
+      "published_at": "2026-10-12T11:29:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/weather/hurricanes/hurricane-simon-pounds-resorts-vulnerable-towns-mexicos-pacific-coast-rcna602936",
+      "headline": "Hurricane Simon pounds resorts and vulnerable towns along Mexico's Pacific coast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.227,
+      "severity": 0.407,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "nbc-news|general|2026-10-12|hurricane-simon-pounds-resorts-and-vulnerable-towns-along-mexico-s-pacific-coast"
+    },
+    {
+      "id": "cbc-2026-10-12-incumbent-faces-off-against-former-mayor-in-williams-lake-el",
+      "published_at": "2026-10-12T12:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/williams-lake-mayor-election-9.7372694",
+      "headline": "Incumbent faces off against former mayor in Williams Lake election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.088,
+      "severity": 0.372,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "cbc|general|2026-10-12|incumbent-faces-off-against-former-mayor-in-williams-lake-election"
+    },
+    {
+      "id": "morningstar-2026-10-12-oil-majors-ramp-up-production-after-hurricane-isaias-passes-",
+      "published_at": "2026-10-12T13:23:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202610123569/oil-majors-ramp-up-production-after-hurricane-isaias-passes-through-gulf-of-mexico",
+      "headline": "Oil Majors Ramp Up Production After Hurricane Isaias Passes Through Gulf of Mexico",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "morningstar|general|2026-10-12|oil-majors-ramp-up-production-after-hurricane-isaias-passes-through-gulf-of-mexi"
+    },
+    {
+      "id": "bbc-2026-10-12-scottish-showjumper-reported-to-be-involved-in-fatal-spanish",
+      "published_at": "2026-10-12T15:20:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg5zr111d5o",
+      "headline": "Scottish showjumper reported to be involved in fatal Spanish crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.59,
+      "severity": 0.497,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "bbc|general|2026-10-12|scottish-showjumper-reported-to-be-involved-in-fatal-spanish-crash"
+    },
+    {
+      "id": "nz-herald-2026-10-12-cynthia-bergersen-and-dog-freddy-traumatised-after-dog-attac",
+      "published_at": "2026-10-12T17:27:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/cynthia-bergersen-and-dog-freddy-traumatised-after-dog-attack-in-marton/6Z4EIUMFQNGK5IEVTZ4DKX22TI/",
+      "headline": "Cynthia Bergersen and dog Freddy 'traumatised' after dog attack in Marton",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.253,
+      "severity": 0.413,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "nz-herald|general|2026-10-12|cynthia-bergersen-and-dog-freddy-traumatised-after-dog-attack-in-marton"
+    },
+    {
+      "id": "bbc-2026-10-12-man-died-after-being-crushed-on-east-bridgford-housing-site",
+      "published_at": "2026-10-12T17:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6kg5zr44nkvo",
+      "headline": "Man died after being 'crushed' on East Bridgford housing site",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.198,
+      "severity": 0.399,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "bbc|general|2026-10-12|man-died-after-being-crushed-on-east-bridgford-housing-site"
+    },
+    {
+      "id": "nz-herald-2026-10-12-serious-crash-closes-sh26-near-morrinsville-in-waikato",
+      "published_at": "2026-10-12T17:39:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/auckland/car-vs-tree-serious-crash-closes-sh26-near-morrinsville-in-waikato/6SFY72OH3RHGVLZRJCJSZIOELU/",
+      "headline": "Serious crash closes SH26 near Morrinsville in Waikato",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.528,
+      "severity": 0.482,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "nz-herald|general|2026-10-12|serious-crash-closes-sh26-near-morrinsville-in-waikato"
+    },
+    {
+      "id": "the-conversation-2026-10-12-california-is-taking-a-beating-from-an-unusually-destructive",
+      "published_at": "2026-10-12T19:30:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/california-is-taking-a-beating-from-an-unusually-destructive-2026-pacific-hurricane-season-294207",
+      "headline": "California is taking a beating from an unusually destructive 2026 Pacific hurricane season",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.337,
+      "severity": 0.434,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:34:17Z",
+      "dedup_key": "the-conversation|general|2026-10-12|california-is-taking-a-beating-from-an-unusually-destructive-2026-pacific-hurric"
+    }
+  ]
+}

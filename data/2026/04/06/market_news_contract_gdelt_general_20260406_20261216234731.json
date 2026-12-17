@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:47:31Z",
+    "collection_window_start": "2026-04-06T00:00:00Z",
+    "collection_window_end": "2026-04-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "scientific-american": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 264 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-04-06-iran-warns-of-devastating-retaliation-after-trump-s-expletiv",
+      "published_at": "2026-04-06T03:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/c5yw4g3z7qgt",
+      "headline": "Iran warns of 'devastating' retaliation after Trump's expletive-filled threats",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.244,
+      "severity": 0.461,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "bbc|general|2026-04-06|iran-warns-of-devastating-retaliation-after-trump-s-expletive-filled-threats"
+    },
+    {
+      "id": "bbc-2026-04-06-nigerian-army-rescues-31-worshippers-held-hostage-in-easter-",
+      "published_at": "2026-04-06T09:08:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cgld111d9jpo",
+      "headline": "Nigerian army rescues 31 worshippers held hostage in Easter church attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.31,
+      "severity": 0.427,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "bbc|general|2026-04-06|nigerian-army-rescues-31-worshippers-held-hostage-in-easter-church-attack"
+    },
+    {
+      "id": "the-independent-2026-04-06-tributes-paid-to-father-killed-after-being-hit-by-car-as-pol",
+      "published_at": "2026-04-06T09:49:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/barnsley-car-crash-liam-green-murder-arrests-b2952343.html",
+      "headline": "Tributes paid to father killed after being hit by car as police arrest five on suspicion of murder",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.314,
+      "severity": 0.428,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "the-independent|general|2026-04-06|tributes-paid-to-father-killed-after-being-hit-by-car-as-police-arrest-five-on-s"
+    },
+    {
+      "id": "the-independent-2026-04-06-murder-investigation-launched-after-man-dies-following-assau",
+      "published_at": "2026-04-06T10:51:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/bournemouth-mybar-murder-death-police-b2952394.html",
+      "headline": "Murder investigation launched after man dies following 'assault' outside Bournemouth bar",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.161,
+      "severity": 0.39,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "the-independent|general|2026-04-06|murder-investigation-launched-after-man-dies-following-assault-outside-bournemou"
+    },
+    {
+      "id": "dw-2026-04-06-ukraine-3-killed-in-odesa-kyiv-targets-russian-oil-exports",
+      "published_at": "2026-04-06T11:14:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ukraine-3-killed-in-odesa-kyiv-targets-russian-oil-exports/a-76679304",
+      "headline": "Ukraine: 3 killed in Odesa, Kyiv targets Russian oil exports",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "dw|general|2026-04-06|ukraine-3-killed-in-odesa-kyiv-targets-russian-oil-exports"
+    },
+    {
+      "id": "daily-mail-2026-04-06-at-49-and-in-a-sexless-marriage-i-thought-my-libido-was-ston",
+      "published_at": "2026-04-06T11:14:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/lifestyle/love-sex/article-15709299/After-sexless-marriage-app-helped-finally-fulfil-long-held-desire.html",
+      "headline": "At 49, and in a sexless marriage, I thought my libido was stone-dead. Then one day, post-divorce, THIS encounter woke it with a vengeance. Ladies, here's why it's time to be less 'British in the bedroom'...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.037,
+      "severity": 0.359,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "daily-mail|general|2026-04-06|at-49-and-in-a-sexless-marriage-i-thought-my-libido-was-stone-dead-then-one-day"
+    },
+    {
+      "id": "bbc-2026-04-06-gray-whale-dies-days-after-swimming-up-washington-s-willapa-",
+      "published_at": "2026-04-06T11:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cew7n4glz54o",
+      "headline": "Gray whale dies days after swimming up Washington's Willapa River",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.074,
+      "severity": 0.368,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "bbc|general|2026-04-06|gray-whale-dies-days-after-swimming-up-washington-s-willapa-river"
+    },
+    {
+      "id": "washington-examiner-2026-04-06-iran-rejects-ceasefire-proposal-ahead-of-trump-s-strait-of-h",
+      "published_at": "2026-04-06T16:17:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/world/4517144/iran-rejects-ceasefire-proposal-trump-strait-of-hormuz-deadline/",
+      "headline": "Iran rejects ceasefire proposal ahead of Trump's Strait of Hormuz deadline",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.014,
+      "severity": 0.453,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "washington-examiner|general|2026-04-06|iran-rejects-ceasefire-proposal-ahead-of-trump-s-strait-of-hormuz-deadline"
+    },
+    {
+      "id": "nz-herald-2026-04-06-coward-punch-grieving-ex-detective-challenges-police-process",
+      "published_at": "2026-04-06T17:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/kahu/coward-punch-grieving-ex-detective-challenges-police-process-after-sons-death/ZZEB3NMDKNEPBPHMN3PGHWPD3A/",
+      "headline": "Coward punch: Grieving ex-detective challenges police process after son's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.413,
+      "severity": 0.453,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "nz-herald|general|2026-04-06|coward-punch-grieving-ex-detective-challenges-police-process-after-son-s-death"
+    },
+    {
+      "id": "scientific-american-2026-04-06-nasa-s-artemis-ii-astronauts-break-apollo-s-distance-record",
+      "published_at": "2026-04-06T18:49:00Z",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/nasas-artemis-ii-astronauts-break-apollos-distance-record/",
+      "headline": "NASA's Artemis II astronauts break Apollo's distance record",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.097,
+      "severity": 0.424,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "scientific-american|general|2026-04-06|nasa-s-artemis-ii-astronauts-break-apollo-s-distance-record"
+    },
+    {
+      "id": "bbc-2026-04-06-ten-killed-in-israeli-strikes-and-clashes-between-hamas-and-",
+      "published_at": "2026-04-06T19:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c77md512n71o",
+      "headline": "Ten killed in Israeli strikes and clashes between Hamas and militia in Gaza, local sources say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "bbc|general|2026-04-06|ten-killed-in-israeli-strikes-and-clashes-between-hamas-and-militia-in-gaza-loca"
+    },
+    {
+      "id": "business-insider-2026-04-06-us-surged-over-150-aircraft-into-iran-for-high-risk-f-15-cra",
+      "published_at": "2026-04-06T19:23:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/us-surged-over-numerous-aircraft-iran-risky-rescue-2026-4",
+      "headline": "US Surged Over 150 Aircraft Into Iran for High-Risk F-15 Crash Rescue",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.659,
+      "severity": 0.515,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "business-insider|general|2026-04-06|us-surged-over-150-aircraft-into-iran-for-high-risk-f-15-crash-rescue"
+    },
+    {
+      "id": "abc-australia-2026-04-06-aaco-spared-investigation-into-cattle-thirst-deaths-after-re",
+      "published_at": "2026-04-06T19:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-07/qld-government-rule-out-investigating-aaco-cattle-thirst-deaths/106516756",
+      "headline": "AACo spared investigation into cattle thirst deaths after reassuring regulators",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.266,
+      "severity": 0.416,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "abc-australia|general|2026-04-06|aaco-spared-investigation-into-cattle-thirst-deaths-after-reassuring-regulators"
+    },
+    {
+      "id": "haaretz-2026-04-06-idf-killed-head-of-iran-s-revolutionary-guards-intelligence-",
+      "published_at": "2026-04-06T19:53:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-04-06/ty-article/.premium/idf-killed-head-of-irgc-intelligence-israels-defense-minister-says/0000019d-6308-d759-ab9d-7b999d700000",
+      "headline": "IDF Killed Head of Iran's Revolutionary Guards Intelligence Agency, Israel's Defense Minister Says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "haaretz|general|2026-04-06|idf-killed-head-of-iran-s-revolutionary-guards-intelligence-agency-israel-s-defe"
+    },
+    {
+      "id": "haaretz-2026-04-06-4-7-magnitude-earthquake-off-coast-of-lebanon-felt-in-northe",
+      "published_at": "2026-04-06T20:41:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/science-and-health/nature-environment/2026-04-06/ty-article/.premium/4-7-magnitude-earthquake-off-coast-of-lebanon-felt-in-northern-israel/0000019d-637a-d759-ab9d-7bfb06430000",
+      "headline": "4.7 Magnitude Earthquake Off Coast of Lebanon Felt in Northern Israel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.196,
+      "severity": 0.399,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:47:31Z",
+      "dedup_key": "haaretz|general|2026-04-06|4-7-magnitude-earthquake-off-coast-of-lebanon-felt-in-northern-israel"
+    }
+  ]
+}

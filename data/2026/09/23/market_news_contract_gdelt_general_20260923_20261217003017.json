@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:30:17Z",
+    "collection_window_start": "2026-09-23T00:00:00Z",
+    "collection_window_end": "2026-09-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "new-scientist": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 265 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-09-23-extremely-dangerous-hurricane-polo-intensifies-to-rare-categ",
+      "published_at": "2026-09-23T02:54:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckddvlrlr5qeo",
+      "headline": "'Extremely dangerous' Hurricane Polo intensifies to rare category 5 storm",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.27,
+      "severity": 0.467,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "bbc|general|2026-09-23|extremely-dangerous-hurricane-polo-intensifies-to-rare-category-5-storm"
+    },
+    {
+      "id": "nz-herald-2026-09-23-manurewa-crash-one-motorist-taken-to-middlemore-hospital-aft",
+      "published_at": "2026-09-23T03:13:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/auckland/manurewa-crash-one-motorist-taken-to-middlemore-hospital-after-roscommon-rd-south-auckland-collision-lanes-blocked/OHFALKLBSRDEFICFEQVVODYZ5M/",
+      "headline": "Manurewa crash: One motorist taken to Middlemore Hospital after Roscommon Rd, South Auckland collision, lanes blocked",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.587,
+      "severity": 0.497,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "nz-herald|general|2026-09-23|manurewa-crash-one-motorist-taken-to-middlemore-hospital-after-roscommon-rd-sout"
+    },
+    {
+      "id": "abc-australia-2026-09-23-families-urge-australia-not-to-forget-nepal-flood-victims",
+      "published_at": "2026-09-23T03:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/families-urge-australia-not-to-forget-nepal-flood-victims/107171466",
+      "headline": "Families urge Australia not to forget Nepal flood victims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.217,
+      "severity": 0.404,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "abc-australia|general|2026-09-23|families-urge-australia-not-to-forget-nepal-flood-victims"
+    },
+    {
+      "id": "the-hindu-2026-09-23-52-year-old-woman-killed-in-elephant-attack-at-attappady-in-",
+      "published_at": "2026-09-23T05:15:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/52-year-old-woman-killed-in-elephant-attack-at-attappady-in-keralam/article71498378.ece",
+      "headline": "52-year-old woman killed in elephant attack at Attappady in Keralam",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.43,
+      "severity": 0.457,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "the-hindu|general|2026-09-23|52-year-old-woman-killed-in-elephant-attack-at-attappady-in-keralam"
+    },
+    {
+      "id": "bbc-2026-09-23-south-africa-mass-shooting-gunmen-kill-11-at-house-in-durban",
+      "published_at": "2026-09-23T06:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/crgjqxzl097eo",
+      "headline": "South Africa mass shooting: Gunmen kill 11 at house in Durban",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "bbc|general|2026-09-23|south-africa-mass-shooting-gunmen-kill-11-at-house-in-durban"
+    },
+    {
+      "id": "the-independent-2026-09-23-japan-s-typhoon-dujuan-leaves-10-dead-as-rescuers-continue-t",
+      "published_at": "2026-09-23T07:07:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/japan/japan-typhoon-dujuan-tracker-deaths-rain-flooding-b3054710.html",
+      "headline": "Japan's Typhoon Dujuan leaves 10 dead as rescuers continue to search for four missing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.242,
+      "severity": 0.41,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "the-independent|general|2026-09-23|japan-s-typhoon-dujuan-leaves-10-dead-as-rescuers-continue-to-search-for-four-mi"
+    },
+    {
+      "id": "bbc-2026-09-23-uk-to-review-chagos-islands-deal-after-trump-called-it-terri",
+      "published_at": "2026-09-23T07:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ck3wjy3pdwdno",
+      "headline": "UK to review Chagos Islands deal after Trump called it 'terrible'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.599,
+      "severity": 0.55,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "bbc|general|2026-09-23|uk-to-review-chagos-islands-deal-after-trump-called-it-terrible"
+    },
+    {
+      "id": "abc-australia-2026-09-23-children-s-illustrator-terry-denton-dies-76",
+      "published_at": "2026-09-23T07:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/children-s-illustrator-terry-denton-dies-76/107186262",
+      "headline": "Children's illustrator Terry Denton dies, 76",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.179,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "abc-australia|general|2026-09-23|children-s-illustrator-terry-denton-dies-76"
+    },
+    {
+      "id": "the-independent-2026-09-23-eleven-people-killed-including-pregnant-woman-in-mass-shooti",
+      "published_at": "2026-09-23T09:09:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/africa/south-africa-shooting-pregnant-woman-dead-b3054742.html",
+      "headline": "Eleven people killed including pregnant woman in mass shooting in South Africa",
+      "summary": "which have been launched#1771|63||the incident has left the community in profound shock and grief#2680|117||extremely high by international standards",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.254,
+      "severity": 0.413,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "the-independent|general|2026-09-23|eleven-people-killed-including-pregnant-woman-in-mass-shooting-in-south-africa"
+    },
+    {
+      "id": "dw-2026-09-23-how-el-nino-influences-hurricane-and-tropical-storm-activity",
+      "published_at": "2026-09-23T09:26:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/el-nino-explained-how-the-weather-pattern-affects-hurricanes-and-tropical-storms/a-79382511",
+      "headline": "How El Nino influences hurricane and tropical storm activity",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.267,
+      "severity": 0.417,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "dw|general|2026-09-23|how-el-nino-influences-hurricane-and-tropical-storm-activity"
+    },
+    {
+      "id": "cbc-2026-09-23-hurricane-polo-in-the-pacific-ocean-considered-one-of-the-st",
+      "published_at": "2026-09-23T11:07:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/nhc-polo-mexico-california-9.7354826",
+      "headline": "Hurricane Polo in the Pacific Ocean considered 'one of the strongest storms ever'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.239,
+      "severity": 0.41,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "cbc|general|2026-09-23|hurricane-polo-in-the-pacific-ocean-considered-one-of-the-strongest-storms-ever"
+    },
+    {
+      "id": "new-scientist-2026-09-23-severe-meningitis-outbreak-caused-by-bacteria-that-took-gene",
+      "published_at": "2026-09-23T11:31:00Z",
+      "source": "New Scientist",
+      "url": "https://www.newscientist.com/article/2590470-severe-meningitis-outbreak-caused-by-bacteria-that-took-genes-from-microbiome/",
+      "headline": "Severe meningitis outbreak caused by bacteria that took genes from microbiome",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.251,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "new-scientist|general|2026-09-23|severe-meningitis-outbreak-caused-by-bacteria-that-took-genes-from-microbiome"
+    },
+    {
+      "id": "bbc-2026-09-23-raf-valley-plane-crash-on-anglesey-as-two-pilots-eject",
+      "published_at": "2026-09-23T13:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq62k1947l7po",
+      "headline": "RAF Valley plane crash on Anglesey as two pilots eject",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.509,
+      "severity": 0.477,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "bbc|general|2026-09-23|raf-valley-plane-crash-on-anglesey-as-two-pilots-eject"
+    },
+    {
+      "id": "the-hindu-2026-09-23-global-summit-is-historic-occasion-to-take-telangana-s-futur",
+      "published_at": "2026-09-23T13:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/global-summit-is-historic-occasion-to-take-telanganas-future-to-new-heights-bhatti/article71500065.ece",
+      "headline": "Global summit is historic occasion to take Telangana's future to new heights: Bhatti",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.119,
+      "severity": 0.38,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "the-hindu|general|2026-09-23|global-summit-is-historic-occasion-to-take-telangana-s-future-to-new-heights-bha"
+    },
+    {
+      "id": "bbc-2026-09-23-trump-s-board-of-peace-unveils-2-45bn-plan-to-begin-gaza-s-r",
+      "published_at": "2026-09-23T20:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyke0mm0x3o",
+      "headline": "Trump's Board of Peace unveils $2.45bn plan to begin Gaza's reconstruction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.028,
+      "severity": 0.407,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:30:17Z",
+      "dedup_key": "bbc|general|2026-09-23|trump-s-board-of-peace-unveils-2-45bn-plan-to-begin-gaza-s-reconstruction"
+    }
+  ]
+}

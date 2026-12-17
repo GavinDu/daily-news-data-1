@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:38:02Z",
+    "collection_window_start": "2026-10-27T00:00:00Z",
+    "collection_window_end": "2026-10-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 198 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-10-27-two-midnight-crashes-four-deaths-in-ernakulam-mvd-police-cal",
+      "published_at": "2026-10-27T01:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/mvd-police-seek-speed-detection-cameras-more-personnel-for-night-patrol-to-curb-overspeeding/article71627274.ece",
+      "headline": "Two midnight crashes, four deaths in Ernakulam: MVD, police call for more speed cameras, night patrols",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.252,
+      "severity": 0.413,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "the-hindu|general|2026-10-27|two-midnight-crashes-four-deaths-in-ernakulam-mvd-police-call-for-more-speed-cam"
+    },
+    {
+      "id": "the-hindu-2026-10-27-rape-and-murder-accused-killed-in-encounter-in-west-bengal-s",
+      "published_at": "2026-10-27T04:25:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/west-bengal/rape-and-murder-accused-killed-in-encounter-in-west-bengals-bongaon/article71629772.ece",
+      "headline": "Rape and murder accused killed in encounter in West Bengal's Bongaon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.336,
+      "severity": 0.434,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "the-hindu|general|2026-10-27|rape-and-murder-accused-killed-in-encounter-in-west-bengal-s-bongaon"
+    },
+    {
+      "id": "bbc-2026-10-27-israel-heads-to-polls-for-pivotal-election-defined-by-securi",
+      "published_at": "2026-10-27T05:45:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c3j47l4kdez4o",
+      "headline": "Israel heads to polls for pivotal election defined by security and democracy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.282,
+      "severity": 0.42,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "bbc|general|2026-10-27|israel-heads-to-polls-for-pivotal-election-defined-by-security-and-democracy"
+    },
+    {
+      "id": "dw-2026-10-27-israel-election-anti-netanyahu-bloc-ahead-but-no-majority",
+      "published_at": "2026-10-27T05:58:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/israel-election-anti-netanyahu-bloc-ahead-but-no-majority/live-79713839",
+      "headline": "Israel election: Anti-Netanyahu bloc ahead, but no majority",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.016,
+      "severity": 0.354,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "dw|general|2026-10-27|israel-election-anti-netanyahu-bloc-ahead-but-no-majority"
+    },
+    {
+      "id": "cbc-2026-10-27-here-s-how-ottawa-s-2026-municipal-election-played-out",
+      "published_at": "2026-10-27T06:40:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/player/play/video/9.7397571",
+      "headline": "Here's how Ottawa's 2026 municipal election played out",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.278,
+      "severity": 0.419,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "cbc|general|2026-10-27|here-s-how-ottawa-s-2026-municipal-election-played-out"
+    },
+    {
+      "id": "bbc-2026-10-27-major-chinese-brands-drop-mbapp-as-backlash-grows-over-mao-j",
+      "published_at": "2026-10-27T07:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cv62yg0erp8zo",
+      "headline": "Major Chinese brands drop Mbappé as backlash grows over Mao joke",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.422,
+      "severity": 0.505,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "bbc|general|2026-10-27|major-chinese-brands-drop-mbapp-as-backlash-grows-over-mao-joke"
+    },
+    {
+      "id": "nz-herald-2026-10-27-sensible-sentencing-trust-removes-images-of-politicians-from",
+      "published_at": "2026-10-27T07:21:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/sensible-sentencing-trust-removes-images-of-politicians-from-attack-advertisement/SMQSHLZ7SNDE3NHM4G2QB6UKX4/",
+      "headline": "Sensible Sentencing Trust removes images of politicians from attack advertisement",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "nz-herald|general|2026-10-27|sensible-sentencing-trust-removes-images-of-politicians-from-attack-advertisemen"
+    },
+    {
+      "id": "abc-australia-2026-10-27-dementia-deaths-surpass-one-in-10-to-remain-australia-s-lead",
+      "published_at": "2026-10-27T08:02:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-27/one-in-10-deaths-dementia-australia-leading-cause-of-death/107313318",
+      "headline": "Dementia deaths surpass one in 10 to remain Australia's leading cause of death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.414,
+      "severity": 0.453,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "abc-australia|general|2026-10-27|dementia-deaths-surpass-one-in-10-to-remain-australia-s-leading-cause-of-death"
+    },
+    {
+      "id": "nbc-news-2026-10-27-flood-weary-u-s-southwest-eyes-forecast-for-more-rain",
+      "published_at": "2026-10-27T08:34:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/weather/floods/flood-weary-us-southwest-eyes-forecast-rain-rcna605879",
+      "headline": "Flood-weary U.S. Southwest eyes forecast for more rain",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.172,
+      "severity": 0.393,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "nbc-news|general|2026-10-27|flood-weary-u-s-southwest-eyes-forecast-for-more-rain"
+    },
+    {
+      "id": "arab-news-2026-10-27-arab-news-jordan-says-it-killed-more-than-20-daesh-militants",
+      "published_at": "2026-10-27T08:55:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/jordan-says-it-killed-more-than-20-daesh-militants-in-airstrikes-on-syria-3008480",
+      "headline": "Arab News | Jordan says it killed more than 20 Daesh militants in airstrikes on Syria",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.385,
+      "severity": 0.446,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "arab-news|general|2026-10-27|arab-news-jordan-says-it-killed-more-than-20-daesh-militants-in-airstrikes-on-sy"
+    },
+    {
+      "id": "nbc-news-2026-10-27-congo-s-ebola-outbreak-tops-10-000-cases-as-authorities-race",
+      "published_at": "2026-10-27T09:23:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/africa/congos-ebola-outbreak-tops-10000-cases-authorities-race-slow-spread-af-rcna605882",
+      "headline": "Congo's Ebola outbreak tops 10,000 cases as authorities race to slow the spread in African countries",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.437,
+      "severity": 0.509,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "nbc-news|general|2026-10-27|congo-s-ebola-outbreak-tops-10-000-cases-as-authorities-race-to-slow-the-spread"
+    },
+    {
+      "id": "nbc-news-2026-10-27-high-turnout-in-israel-s-election-and-trump-administration-s",
+      "published_at": "2026-10-27T11:20:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/israel-election-netanyahu-trump-noncitizen-votes-morning-rundown-rcna605877",
+      "headline": "High turnout in Israel's election and Trump administration seeks to block alleged noncitizen votes: Morning Rundown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.169,
+      "severity": 0.392,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "nbc-news|general|2026-10-27|high-turnout-in-israel-s-election-and-trump-administration-seeks-to-block-allege"
+    },
+    {
+      "id": "bbc-2026-10-27-derby-city-council-errors-led-to-collapse-of-major-fraud-tri",
+      "published_at": "2026-10-27T16:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0edndwe74o",
+      "headline": "Derby City Council errors led to collapse of major fraud trial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "bbc|general|2026-10-27|derby-city-council-errors-led-to-collapse-of-major-fraud-trial"
+    },
+    {
+      "id": "bbc-2026-10-27-police-failings-in-friends-death-on-yr-wyddfa-could-risk-liv",
+      "published_at": "2026-10-27T17:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw20348xyjg2o",
+      "headline": "Police failings in friends' death on Yr Wyddfa could risk lives, coroner warns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.47,
+      "severity": 0.467,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "bbc|general|2026-10-27|police-failings-in-friends-death-on-yr-wyddfa-could-risk-lives-coroner-warns"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-27-redland-city-council-mayor-resigns-jos-mitchell-quits-citing",
+      "published_at": "2026-10-27T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/mayor-resigns-citing-threats-accusations-and-harassment-20261028-p618zl.html",
+      "headline": "Redland City Council mayor resigns: Jos Mitchell quits citing culture of intimidation and harassment",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.153,
+      "severity": 0.388,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:02Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-27|redland-city-council-mayor-resigns-jos-mitchell-quits-citing-culture-of-intimida"
+    }
+  ]
+}

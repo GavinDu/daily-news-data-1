@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:23:38Z",
+    "collection_window_start": "2026-08-27T00:00:00Z",
+    "collection_window_end": "2026-08-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-verge": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 259 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-08-27-at-least-12-dead-as-wildfires-sweep-through-northern-algeria",
+      "published_at": "2026-08-27T02:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvgyd4x6nj4o",
+      "headline": "At least 12 dead as wildfires sweep through northern Algeria",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.342,
+      "severity": 0.435,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "bbc|general|2026-08-27|at-least-12-dead-as-wildfires-sweep-through-northern-algeria"
+    },
+    {
+      "id": "cnbc-2026-08-27-cia-chief-made-moscow-trip-to-warn-russia-not-to-attack-nato",
+      "published_at": "2026-08-27T07:27:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/27/ratcliffe-moscow-russia-nato-ukraine-iran.html",
+      "headline": "CIA chief made Moscow trip to warn Russia not to attack NATO: Reports",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.439,
+      "severity": 0.46,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "cnbc|general|2026-08-27|cia-chief-made-moscow-trip-to-warn-russia-not-to-attack-nato-reports"
+    },
+    {
+      "id": "abc-australia-2026-08-27-female-rider-dead-after-group-of-cyclists-hit-by-car-on-gung",
+      "published_at": "2026-08-27T08:08:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-27/cyclists-hit-by-car-on-gungahlin-drive-canberra/107083180",
+      "headline": "Female rider dead after group of cyclists hit by car on Gungahlin Drive",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.26,
+      "severity": 0.415,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "abc-australia|general|2026-08-27|female-rider-dead-after-group-of-cyclists-hit-by-car-on-gungahlin-drive"
+    },
+    {
+      "id": "globe-and-mail-2026-08-27-ottawa-removes-seafood-and-fish-products-from-counter-tariff",
+      "published_at": "2026-08-27T08:44:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-ottawa-removes-seafood-and-fish-products-from-counter-tariff-list/",
+      "headline": "Ottawa removes seafood and fish products from counter-tariff list",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.093,
+      "severity": 0.423,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "globe-and-mail|general|2026-08-27|ottawa-removes-seafood-and-fish-products-from-counter-tariff-list"
+    },
+    {
+      "id": "cbc-2026-08-27-yayoi-kusama-japanese-artist-who-splashed-polka-dots-across-",
+      "published_at": "2026-08-27T08:52:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/yayoi-kusama-japan-obit-9.7322292",
+      "headline": "Yayoi Kusama, Japanese artist who splashed polka dots across art world, dead at 97",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.108,
+      "severity": 0.427,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "cbc|general|2026-08-27|yayoi-kusama-japanese-artist-who-splashed-polka-dots-across-art-world-dead-at-97"
+    },
+    {
+      "id": "the-hindu-2026-08-27-four-naga-civilians-killed-in-manipur-ambush",
+      "published_at": "2026-08-27T11:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/manipur/four-naga-civilians-killed-in-manipur-ambush/article71395998.ece",
+      "headline": "Four Naga civilians killed in Manipur ambush",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.333,
+      "severity": 0.433,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "the-hindu|general|2026-08-27|four-naga-civilians-killed-in-manipur-ambush"
+    },
+    {
+      "id": "bbc-2026-08-27-hackers-steal-data-from-millions-of-uk-airport-customers",
+      "published_at": "2026-08-27T12:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c7v4353rry7o",
+      "headline": "Hackers steal data from millions of UK airport customers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.312,
+      "severity": 0.478,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "bbc|general|2026-08-27|hackers-steal-data-from-millions-of-uk-airport-customers"
+    },
+    {
+      "id": "bbc-2026-08-27-caroline-glachan-murderer-donna-brand-dies-in-hospital",
+      "published_at": "2026-08-27T12:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwyz1xd6gzlo",
+      "headline": "Caroline Glachan murderer Donna Brand dies in hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.312,
+      "severity": 0.428,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "bbc|general|2026-08-27|caroline-glachan-murderer-donna-brand-dies-in-hospital"
+    },
+    {
+      "id": "the-hindu-2026-08-27-robbery-case-accused-hacked-to-death-by-woman-in-sivakasi",
+      "published_at": "2026-08-27T13:28:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/robbery-case-accused-hacked-to-death-by-woman-in-sivakasi/article71395698.ece",
+      "headline": "Robbery case accused hacked to death by woman in Sivakasi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "the-hindu|general|2026-08-27|robbery-case-accused-hacked-to-death-by-woman-in-sivakasi"
+    },
+    {
+      "id": "the-independent-2026-08-27-how-i-learned-to-stop-worrying-and-love-the-anglo-german-nuc",
+      "published_at": "2026-08-27T13:38:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/voices/germany-nuclear-defence-trident-britain-b3040285.html",
+      "headline": "How I learned to stop worrying and love the Anglo-German nuclear bomb",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.046,
+      "severity": 0.361,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "the-independent|general|2026-08-27|how-i-learned-to-stop-worrying-and-love-the-anglo-german-nuclear-bomb"
+    },
+    {
+      "id": "the-independent-2026-08-27-holiday-tragedy-after-husband-dies-when-singapore-airlines-f",
+      "published_at": "2026-08-27T14:24:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/singapore-airlines-flight-geoff-linda-kitchen-b3039927.html",
+      "headline": "Holiday tragedy after husband dies when Singapore Airlines flight plunges 178ft in under five seconds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "the-independent|general|2026-08-27|holiday-tragedy-after-husband-dies-when-singapore-airlines-flight-plunges-178ft"
+    },
+    {
+      "id": "the-verge-2026-08-27-peter-cullen-voice-of-optimus-prime-has-died",
+      "published_at": "2026-08-27T15:04:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/entertainment/985574/peter-cullen-optimus-prime-died",
+      "headline": "Peter Cullen, voice of Optimus Prime, has died.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.426,
+      "severity": 0.456,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "the-verge|general|2026-08-27|peter-cullen-voice-of-optimus-prime-has-died"
+    },
+    {
+      "id": "cbc-2026-08-27-ratko-mladic-war-criminal-and-former-bosnian-serb-military-l",
+      "published_at": "2026-08-27T16:58:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/ratko-mladic-war-criminal-dead-9.7322761",
+      "headline": "Ratko Mladic, war criminal and former Bosnian Serb military leader, dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.334,
+      "severity": 0.433,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "cbc|general|2026-08-27|ratko-mladic-war-criminal-and-former-bosnian-serb-military-leader-dead"
+    },
+    {
+      "id": "cnbc-2026-08-27-trump-signs-order-to-rename-lake-ontario-lake-america-amid-c",
+      "published_at": "2026-08-27T17:31:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/27/trump-canada-lake-america-ontario.html",
+      "headline": "Trump signs order to rename Lake Ontario 'Lake America' amid Canada trade war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.089,
+      "severity": 0.622,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "cnbc|general|2026-08-27|trump-signs-order-to-rename-lake-ontario-lake-america-amid-canada-trade-war"
+    },
+    {
+      "id": "abc-australia-2026-08-27-authorities-warn-of-new-flood-risks-in-nepal-and-tibet-as-de",
+      "published_at": "2026-08-27T20:24:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-28/new-flood-warnings-issued-in-nepal-tibet-as-death-toll-rises/107087570",
+      "headline": "Authorities warn of new flood risks in Nepal and Tibet as death toll rises to 392",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.384,
+      "severity": 0.446,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:38Z",
+      "dedup_key": "abc-australia|general|2026-08-27|authorities-warn-of-new-flood-risks-in-nepal-and-tibet-as-death-toll-rises-to-39"
+    }
+  ]
+}

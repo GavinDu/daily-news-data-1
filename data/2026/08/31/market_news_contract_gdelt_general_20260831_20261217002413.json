@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:24:13Z",
+    "collection_window_start": "2026-08-31T00:00:00Z",
+    "collection_window_end": "2026-08-31T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "grist": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "propublica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 215 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-08-31-nepal-china-flash-flood-disaster-exposes-fragility-of-hindu-",
+      "published_at": "2026-08-31T01:03:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/nepal-china-flash-flood-disaster-exposes-fragility-of-hindu-kush-himalayas-un-climate-chief/article71409533.ece",
+      "headline": "Nepal-China flash flood disaster exposes fragility of Hindu Kush Himalayas: U.N. climate chief",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.355,
+      "severity": 0.439,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "the-hindu|general|2026-08-31|nepal-china-flash-flood-disaster-exposes-fragility-of-hindu-kush-himalayas-u-n-c"
+    },
+    {
+      "id": "globe-and-mail-2026-08-31-trump-flaunts-venezuela-oil-deal-as-warning-to-canada",
+      "published_at": "2026-08-31T01:52:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-trump-flaunts-venezuela-oil-deal-as-warning-to-canada/",
+      "headline": "Trump flaunts Venezuela oil deal as warning to Canada",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.079,
+      "severity": 0.42,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "globe-and-mail|general|2026-08-31|trump-flaunts-venezuela-oil-deal-as-warning-to-canada"
+    },
+    {
+      "id": "the-hindu-2026-08-31-ankit-balyan-murder-case-two-suspects-killed-in-encounter-wi",
+      "published_at": "2026-08-31T03:05:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/ankit-balyan-murder-case-two-suspects-killed-in-encounter-with-shamli-police/article71409580.ece",
+      "headline": "Ankit Balyan murder case: Two suspects killed in encounter with Shamli Police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.304,
+      "severity": 0.426,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "the-hindu|general|2026-08-31|ankit-balyan-murder-case-two-suspects-killed-in-encounter-with-shamli-police"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-31-bathla-collapse-thursday-deadline-before-liquidation-adminis",
+      "published_at": "2026-08-31T03:36:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/bathla-will-enter-liquidation-if-millions-in-funding-not-found-by-thursday-administrators-warn-20260831-p60sz7.html",
+      "headline": "Bathla collapse: Thursday deadline before liquidation, administrators warn",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.403,
+      "severity": 0.451,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-31|bathla-collapse-thursday-deadline-before-liquidation-administrators-warn"
+    },
+    {
+      "id": "nz-herald-2026-08-31-nz-man-missing-in-nepal-flash-flood-dreamed-of-pilgrimage-fo",
+      "published_at": "2026-08-31T03:39:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/nz-man-missing-in-nepal-flash-flood-dreamed-of-pilgrimage-for-years/NZU3WPQFJBDHVECMEBZV4NAPJA/",
+      "headline": "NZ man missing in Nepal flash flood 'dreamed of pilgrimage for years'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.063,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "nz-herald|general|2026-08-31|nz-man-missing-in-nepal-flash-flood-dreamed-of-pilgrimage-for-years"
+    },
+    {
+      "id": "dw-2026-08-31-us-deadly-flash-flood-hits-grand-canyon",
+      "published_at": "2026-08-31T05:28:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/us-deadly-flash-flood-hits-grand-canyon/a-78568246",
+      "headline": "US: Deadly flash flood hits Grand Canyon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.15,
+      "severity": 0.387,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "dw|general|2026-08-31|us-deadly-flash-flood-hits-grand-canyon"
+    },
+    {
+      "id": "grist-2026-08-31-manhattan-s-flood-walls-are-almost-done-what-will-mamdani-do",
+      "published_at": "2026-08-31T08:30:00Z",
+      "source": "Grist",
+      "url": "https://grist.org/politics/new-york-zohran-mamdani-sea-level-rise/",
+      "headline": "Manhattan's flood walls are almost done. What will Mamdani do next?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.148,
+      "severity": 0.387,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "grist|general|2026-08-31|manhattan-s-flood-walls-are-almost-done-what-will-mamdani-do-next"
+    },
+    {
+      "id": "propublica-2026-08-31-inside-a-wrongfully-convicted-death-row-prisoner-s-27-years-",
+      "published_at": "2026-08-31T09:00:00Z",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/louisiana-angola-death-row-wrongful-conviction-jimmie-duncan",
+      "headline": "Inside a Wrongfully Convicted Death Row Prisoner's 27 Years at Louisiana's Angola — ProPublica",
+      "summary": "how do you tell someone your nephew on death row for the rape and murder of a baby?#8284|32||appalling and extreme conditions#9017|129||Sometimes the louder you scream",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.209,
+      "severity": 0.402,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "propublica|general|2026-08-31|inside-a-wrongfully-convicted-death-row-prisoner-s-27-years-at-louisiana-s-angol"
+    },
+    {
+      "id": "globe-and-mail-2026-08-31-iran-dismisses-trump-post-of-attack-on-key-energy-hub",
+      "published_at": "2026-08-31T09:42:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-iran-trump-post-kharg-island-oil/",
+      "headline": "Iran dismisses Trump post of attack on key energy hub",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.249,
+      "severity": 0.412,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "globe-and-mail|general|2026-08-31|iran-dismisses-trump-post-of-attack-on-key-energy-hub"
+    },
+    {
+      "id": "bbc-2026-08-31-ceredigion-family-s-fear-for-hydropower-worker-missing-after",
+      "published_at": "2026-08-31T11:19:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c1kxmvm39nyo",
+      "headline": "Ceredigion family's fear for hydropower worker missing after Nepal flood",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.348,
+      "severity": 0.437,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "bbc|general|2026-08-31|ceredigion-family-s-fear-for-hydropower-worker-missing-after-nepal-flood"
+    },
+    {
+      "id": "the-independent-2026-08-31-mom-died-after-running-back-into-her-burning-home-to-rescue-",
+      "published_at": "2026-08-31T16:00:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/st-paul-deadly-fire-mother-saves-daughter-b3042198.html",
+      "headline": "Mom died after running back into her burning home to rescue her 3-year-old daughter from fire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.05,
+      "severity": 0.362,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "the-independent|general|2026-08-31|mom-died-after-running-back-into-her-burning-home-to-rescue-her-3-year-old-daugh"
+    },
+    {
+      "id": "nz-herald-2026-08-31-russell-thomson-recalls-scary-dog-attack-that-badly-injured-",
+      "published_at": "2026-08-31T17:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/whanganui-chronicle/news/russell-thomson-recalls-scary-dog-attack-that-badly-injured-him-and-dog-chiko/HHUD3EEMORCBNIPKHSK2JXAOEU/",
+      "headline": "Russell Thomson recalls 'scary' dog attack that badly injured him and dog Chiko",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.206,
+      "severity": 0.401,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "nz-herald|general|2026-08-31|russell-thomson-recalls-scary-dog-attack-that-badly-injured-him-and-dog-chiko"
+    },
+    {
+      "id": "cnbc-2026-08-31-trump-to-announce-new-drug-pricing-deals-with-drugmakers-rep",
+      "published_at": "2026-08-31T17:20:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/31/trump-drug-pricing-deals.html",
+      "headline": "Trump to announce new drug pricing deals with drugmakers: Report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.032,
+      "severity": 0.408,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "cnbc|general|2026-08-31|trump-to-announce-new-drug-pricing-deals-with-drugmakers-report"
+    },
+    {
+      "id": "cbc-2026-08-31-erratic-man-shot-with-taser-during-arrest-by-winnipeg-police",
+      "published_at": "2026-08-31T18:20:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/iiu-winnipeg-man-death-taser-arrest-9.7326907",
+      "headline": "'Erratic' man shot with Taser during arrest by Winnipeg police dies in hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.293,
+      "severity": 0.423,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "cbc|general|2026-08-31|erratic-man-shot-with-taser-during-arrest-by-winnipeg-police-dies-in-hospital"
+    },
+    {
+      "id": "cbc-2026-08-31-2-people-in-hospital-after-crash-in-southern-manitoba",
+      "published_at": "2026-08-31T18:27:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/crash-rm-roland-9.7326952",
+      "headline": "2 people in hospital after crash in southern Manitoba",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.453,
+      "severity": 0.463,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:24:13Z",
+      "dedup_key": "cbc|general|2026-08-31|2-people-in-hospital-after-crash-in-southern-manitoba"
+    }
+  ]
+}

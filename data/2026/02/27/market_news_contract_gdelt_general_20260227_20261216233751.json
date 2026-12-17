@@ -1,0 +1,311 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:37:51Z",
+    "collection_window_start": "2026-02-27T00:00:00Z",
+    "collection_window_end": "2026-02-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "ars-technica": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 412 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-02-27-mom-who-lost-3-kids-in-impaired-driving-crash-delivers-emoti",
+      "published_at": "2026-02-27T00:51:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/victim-impact-statement-etobicoke-crash-three-children-killed-9.7107615",
+      "headline": "Mom who lost 3 kids in impaired driving crash delivers emotional victim impact statement",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.476,
+      "severity": 0.469,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "cbc|general|2026-02-27|mom-who-lost-3-kids-in-impaired-driving-crash-delivers-emotional-victim-impact-s"
+    },
+    {
+      "id": "nz-herald-2026-02-27-four-injured-in-two-vehicle-crash-on-sh1-at-put-ruru-motoris",
+      "published_at": "2026-02-27T01:39:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/four-injured-in-two-vehicle-crash-on-sh1-at-putaruru-motorists-face-delays/U6XW73BSCJDMJIKON5MSWKKNZY/",
+      "headline": "Four injured in two-vehicle crash on SH1 at Putāruru, motorists face delays",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "nz-herald|general|2026-02-27|four-injured-in-two-vehicle-crash-on-sh1-at-put-ruru-motorists-face-delays"
+    },
+    {
+      "id": "straits-times-2026-02-27-couple-found-dead-in-punggol-hdb-flat-police-investigating",
+      "published_at": "2026-02-27T04:03:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/singapore/couple-found-dead-in-punggol-hdb-flat",
+      "headline": "Couple found dead in Punggol HDB flat; police investigating",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.082,
+      "severity": 0.37,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "straits-times|general|2026-02-27|couple-found-dead-in-punggol-hdb-flat-police-investigating"
+    },
+    {
+      "id": "abc-australia-2026-02-27-perth-mother-blames-wa-s-mental-health-systemic-failures-for",
+      "published_at": "2026-02-27T05:17:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-27/perth-mother-blames-systemic-failures-for-her-daughter-death/106396758",
+      "headline": "Perth mother blames WA's mental health systemic failures for her teen daughter's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.024,
+      "severity": 0.356,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "abc-australia|general|2026-02-27|perth-mother-blames-wa-s-mental-health-systemic-failures-for-her-teen-daughter-s"
+    },
+    {
+      "id": "abc-australia-2026-02-27-murder-accused-argues-self-defence-after-alleged-dubbo-drug-",
+      "published_at": "2026-02-27T05:25:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-27/murder-accused-argues-self-defence-alleged-dubbo-drug-hunt-death/106391568",
+      "headline": "Murder accused argues self-defence after alleged Dubbo drug hunt ends in death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.317,
+      "severity": 0.429,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "abc-australia|general|2026-02-27|murder-accused-argues-self-defence-after-alleged-dubbo-drug-hunt-ends-in-death"
+    },
+    {
+      "id": "the-hindu-2026-02-27-woman-hacked-to-death-on-suspicion-of-practising-witchcraft-",
+      "published_at": "2026-02-27T06:45:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jharkhand/woman-hacked-to-death-on-suspicion-of-practising-witchcraft-in-jharkhand-one-held/article70682921.ece",
+      "headline": "Woman hacked to death on suspicion of practising witchcraft in Jharkhand, one held",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "the-hindu|general|2026-02-27|woman-hacked-to-death-on-suspicion-of-practising-witchcraft-in-jharkhand-one-hel"
+    },
+    {
+      "id": "daily-mail-2026-02-27-revealed-brit-killed-with-a-karate-chop-to-the-neck-after-mo",
+      "published_at": "2026-02-27T08:57:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15597905/Brit-killed-karate-chop-neck-moped-road-rage-clash-Swedish-tourist-Thailand.html",
+      "headline": "Revealed: Brit killed with a karate chop to the neck after moped road rage clash with Swedish tourist in Thailand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.442,
+      "severity": 0.46,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "daily-mail|general|2026-02-27|revealed-brit-killed-with-a-karate-chop-to-the-neck-after-moped-road-rage-clash"
+    },
+    {
+      "id": "indian-express-2026-02-27-moral-death-sentence-for-bjp-samajwadi-party-chief-akhilesh-",
+      "published_at": "2026-02-27T09:31:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/lucknow/akhilesh-yadav-arvind-kejriwal-delhi-excise-policy-case-bjp-10555456/",
+      "headline": "'Moral death sentence for BJP': Samajwadi Party chief Akhilesh after Kejriwal's discharge in Delhi excise policy case | Lucknow News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.089,
+      "severity": 0.372,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "indian-express|general|2026-02-27|moral-death-sentence-for-bjp-samajwadi-party-chief-akhilesh-after-kejriwal-s-dis"
+    },
+    {
+      "id": "cnn-2026-02-27-the-us-has-surpassed-1-100-measles-cases-in-two-months-expec",
+      "published_at": "2026-02-27T15:17:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/02/27/health/measles-thousand-cases-deaths",
+      "headline": "The US has surpassed 1,100 measles cases in two months. Expect more deaths next",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "cnn|general|2026-02-27|the-us-has-surpassed-1-100-measles-cases-in-two-months-expect-more-deaths-next"
+    },
+    {
+      "id": "foreign-policy-2026-02-27-bomb-and-hope-is-not-a-strategy",
+      "published_at": "2026-02-27T16:04:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/02/27/iran-united-states-trump-bomb-war/",
+      "headline": "'Bomb and Hope' Is Not a Strategy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "foreign-policy|general|2026-02-27|bomb-and-hope-is-not-a-strategy"
+    },
+    {
+      "id": "nikkei-2026-02-27-openai-closes-record-110bn-funding-round-with-amazon-nvidia-",
+      "published_at": "2026-02-27T16:33:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/openai-closes-record-110bn-funding-round-with-amazon-nvidia-and-softbank",
+      "headline": "OpenAI closes record $110bn funding round with Amazon, Nvidia and SoftBank",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "AMZN"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.5,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "nikkei|general|2026-02-27|openai-closes-record-110bn-funding-round-with-amazon-nvidia-and-softbank"
+    },
+    {
+      "id": "ars-technica-2026-02-27-hyperion-author-dan-simmons-dies-from-stroke-at-77",
+      "published_at": "2026-02-27T18:36:00Z",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/culture/2026/02/hyperion-author-dan-simmons-dies-from-stroke-at-77/",
+      "headline": "Hyperion author Dan Simmons dies from stroke at 77",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "ars-technica|general|2026-02-27|hyperion-author-dan-simmons-dies-from-stroke-at-77"
+    },
+    {
+      "id": "ars-technica-2026-02-27-whoops-us-military-laser-strike-takes-down-cbp-drone-near-me",
+      "published_at": "2026-02-27T19:14:00Z",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/tech-policy/2026/02/whoops-us-military-laser-strike-takes-down-cbp-drone-near-mexican-border/",
+      "headline": "Whoops: US military laser strike takes down CBP drone near Mexican border",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.168,
+      "severity": 0.442,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "ars-technica|general|2026-02-27|whoops-us-military-laser-strike-takes-down-cbp-drone-near-mexican-border"
+    },
+    {
+      "id": "bbc-2026-02-27-four-teenagers-jailed-for-horrific-hemlington-machete-attack",
+      "published_at": "2026-02-27T19:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cgqglz12g2xo",
+      "headline": "Four teenagers jailed for 'horrific' Hemlington machete attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "bbc|general|2026-02-27|four-teenagers-jailed-for-horrific-hemlington-machete-attack"
+    },
+    {
+      "id": "the-hindu-2026-02-27-dmk-functionary-arrested-for-aggravated-sexual-assault-causi",
+      "published_at": "2026-02-27T20:46:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/dmk-functionary-arrested-for-aggravated-sexual-assault-causing-death-of-a-25-yr-old-girl-in-krishnagiri/article70683463.ece",
+      "headline": "DMK functionary arrested for aggravated sexual assault causing death of a 2.5 yr old girl in Krishnagiri",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:37:51Z",
+      "dedup_key": "the-hindu|general|2026-02-27|dmk-functionary-arrested-for-aggravated-sexual-assault-causing-death-of-a-2-5-yr"
+    }
+  ]
+}

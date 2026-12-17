@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:32:28Z",
+    "collection_window_start": "2026-10-02T00:00:00Z",
+    "collection_window_end": "2026-10-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 255 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-10-02-this-was-the-week-canada-stopped-shooting-its-oil-patch-in-t",
+      "published_at": "2026-10-02T00:31:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-canada-stopped-shooting-oil-patch-foot-pacific-link-pipeline/",
+      "headline": "This was the week Canada stopped shooting its oil patch in the foot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.03,
+      "severity": 0.357,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "globe-and-mail|general|2026-10-02|this-was-the-week-canada-stopped-shooting-its-oil-patch-in-the-foot"
+    },
+    {
+      "id": "nz-herald-2026-10-02-two-people-found-dead-near-reefton-in-buller-named-as-police",
+      "published_at": "2026-10-02T00:43:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/two-people-found-dead-near-reefton-in-buller-named-as-police-investigation-continues/ZSESR723CRDAFGKYJQXCIKV5OY/",
+      "headline": "Two people found dead near Reefton in Buller named as police investigation continues",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.275,
+      "severity": 0.419,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "nz-herald|general|2026-10-02|two-people-found-dead-near-reefton-in-buller-named-as-police-investigation-conti"
+    },
+    {
+      "id": "haaretz-2026-10-02-netanyahu-s-flydubai-problem-what-did-he-know-about-the-atta",
+      "published_at": "2026-10-02T03:05:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-10-02/ty-article/.premium/netanyahus-flydubai-problem-what-did-he-know-about-the-attack-and-when/000001a0-f8e3-dbb2-a9f8-fbebe8cf0000",
+      "headline": "Netanyahu's Flydubai Problem: What Did He Know About the Attack - and When?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.052,
+      "severity": 0.363,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "haaretz|general|2026-10-02|netanyahu-s-flydubai-problem-what-did-he-know-about-the-attack-and-when"
+    },
+    {
+      "id": "the-independent-2026-10-02-nepal-avalanche-rescuers-find-more-bodies-as-death-toll-rise",
+      "published_at": "2026-10-02T05:59:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/south-asia/nepal-mount-everest-avalanche-deaths-b3060190.html",
+      "headline": "Nepal avalanche rescuers find more bodies as death toll rises to 15",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "the-independent|general|2026-10-02|nepal-avalanche-rescuers-find-more-bodies-as-death-toll-rises-to-15"
+    },
+    {
+      "id": "the-hindu-2026-10-02-congo-s-ebola-outbreak-records-more-than-4-000-deaths",
+      "published_at": "2026-10-02T09:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/congos-ebola-outbreak-records-more-than-4000-deaths/article71536483.ece",
+      "headline": "Congo's Ebola outbreak records more than 4,000 deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.407,
+      "severity": 0.452,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "the-hindu|general|2026-10-02|congo-s-ebola-outbreak-records-more-than-4-000-deaths"
+    },
+    {
+      "id": "dw-2026-10-02-ukraine-kyiv-bridges-shut-after-fatal-russian-drone-assault",
+      "published_at": "2026-10-02T09:28:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ukraine-kyiv-bridges-shut-after-fatal-russian-drone-assault/a-79510950",
+      "headline": "Ukraine: Kyiv bridges shut after fatal Russian drone assault",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.239,
+      "severity": 0.46,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "dw|general|2026-10-02|ukraine-kyiv-bridges-shut-after-fatal-russian-drone-assault"
+    },
+    {
+      "id": "globe-and-mail-2026-10-02-indian-pilot-hailed-as-hero-recalls-flydubai-cockpit-attack",
+      "published_at": "2026-10-02T10:26:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-indian-pilot-flydubai-cockpit-attack/",
+      "headline": "Indian pilot hailed as hero recalls FlyDubai cockpit attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.122,
+      "severity": 0.43,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "globe-and-mail|general|2026-10-02|indian-pilot-hailed-as-hero-recalls-flydubai-cockpit-attack"
+    },
+    {
+      "id": "the-hindu-2026-10-02-iit-bombay-student-begin-hunger-strike-demanding-accountabil",
+      "published_at": "2026-10-02T11:23:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/mumbai/iit-bombay-student-begin-hunger-strike-demanding-accountability-over-student-sahil-wakodes-death/article71536738.ece",
+      "headline": "IIT Bombay student begin hunger strike demanding accountability over student Sahil Wakode's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "the-hindu|general|2026-10-02|iit-bombay-student-begin-hunger-strike-demanding-accountability-over-student-sah"
+    },
+    {
+      "id": "bbc-2026-10-02-black-metal-band-venom-s-frontman-cronos-dies-aged-63",
+      "published_at": "2026-10-02T12:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwr5ynnvpj2go",
+      "headline": "Black metal band Venom's frontman Cronos dies aged 63",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "bbc|general|2026-10-02|black-metal-band-venom-s-frontman-cronos-dies-aged-63"
+    },
+    {
+      "id": "bbc-2026-10-02-dolly-parton-sings-jolene-in-welsh-in-recording-released-aft",
+      "published_at": "2026-10-02T14:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cw8d3ddpz8dlo",
+      "headline": "Dolly Parton sings Jolene in Welsh in recording released after her death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.312,
+      "severity": 0.428,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "bbc|general|2026-10-02|dolly-parton-sings-jolene-in-welsh-in-recording-released-after-her-death"
+    },
+    {
+      "id": "bbc-2026-10-02-baby-death-probe-told-doctor-did-not-know-of-inherited-condi",
+      "published_at": "2026-10-02T14:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c680400mevd5o",
+      "headline": "Baby death probe told doctor did not know of inherited condition",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.598,
+      "severity": 0.499,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "bbc|general|2026-10-02|baby-death-probe-told-doctor-did-not-know-of-inherited-condition"
+    },
+    {
+      "id": "bbc-2026-10-02-intensified-russian-strikes-are-tearing-kyiv-apart-klitschko",
+      "published_at": "2026-10-02T15:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6wyv44y4ywjo",
+      "headline": "Intensified Russian strikes are tearing Kyiv apart, Klitschko warns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "bbc|general|2026-10-02|intensified-russian-strikes-are-tearing-kyiv-apart-klitschko-warns"
+    },
+    {
+      "id": "bbc-2026-10-02-residents-still-out-of-homes-nearly-three-years-after-babert",
+      "published_at": "2026-10-02T16:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c64gvggqqyl5o",
+      "headline": "Residents still out of homes nearly three years after Baberton explosion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "bbc|general|2026-10-02|residents-still-out-of-homes-nearly-three-years-after-baberton-explosion"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-02-australia-death-rates-why-mortality-numbers-are-rising-as-ba",
+      "published_at": "2026-10-02T18:59:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/death-rates-are-climbing-as-australia-s-baby-boomers-reach-their-80s-20261003-p612dc.html",
+      "headline": "Australia death rates: Why mortality numbers are rising as baby boomers reach their 80s",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-02|australia-death-rates-why-mortality-numbers-are-rising-as-baby-boomers-reach-the"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-02-police-commissioner-mal-lanyon-s-first-year-marked-by-bondi-",
+      "published_at": "2026-10-02T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/mal-lanyon-s-first-year-at-the-top-of-nsw-police-was-already-tough-then-mia-lay-was-killed-on-duty-20261003-p611g7.html",
+      "headline": "Police Commissioner Mal Lanyon's first year marked by Bondi Beach killings, Mia Lay death, Sydney's organised crime conflict",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.318,
+      "severity": 0.429,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:32:28Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-02|police-commissioner-mal-lanyon-s-first-year-marked-by-bondi-beach-killings-mia-l"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:23:11Z",
+    "collection_window_start": "2026-01-06T00:00:00Z",
+    "collection_window_end": "2026-01-06T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 373 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-01-06-cornwall-police-say-fatal-weekend-shooting-an-act-of-intimat",
+      "published_at": "2026-01-06T00:53:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/ottawa/cornwall-homicide-folo-9.7034450",
+      "headline": "Cornwall Police say fatal weekend shooting an act of intimate partner violence",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.399,
+      "severity": 0.45,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "cbc|general|2026-01-06|cornwall-police-say-fatal-weekend-shooting-an-act-of-intimate-partner-violence"
+    },
+    {
+      "id": "dw-2026-01-06-venezuela-many-cubans-died-in-maduro-raid-trump-claims-dw-01",
+      "published_at": "2026-01-06T01:06:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/venezuela-many-cubans-died-in-maduro-raid-trump-claims/live-75401237",
+      "headline": "Venezuela: 'Many' Cubans died in Maduro raid, Trump claims  – DW – 01/06/2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.191,
+      "severity": 0.398,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "dw|general|2026-01-06|venezuela-many-cubans-died-in-maduro-raid-trump-claims-dw-01-06-2026"
+    },
+    {
+      "id": "japan-times-2026-01-06-strong-earthquake-rattles-western-japan-followed-by-several-",
+      "published_at": "2026-01-06T02:55:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/01/06/japan/shimane-strong-earthquakes/",
+      "headline": "Strong earthquake rattles western Japan, followed by several more shakes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.02,
+      "severity": 0.355,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "japan-times|general|2026-01-06|strong-earthquake-rattles-western-japan-followed-by-several-more-shakes"
+    },
+    {
+      "id": "sydney-morning-herald-2026-01-06-ron-boswell-career-former-nationals-senator-who-fought-pauli",
+      "published_at": "2026-01-06T03:32:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/queensland/former-queensland-senator-and-nationals-stalwart-ron-boswell-dies-aged-85-20260106-p5nrzw.html",
+      "headline": "Ron Boswell career: Former Nationals senator who fought Pauline Hanson dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.012,
+      "severity": 0.353,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "sydney-morning-herald|general|2026-01-06|ron-boswell-career-former-nationals-senator-who-fought-pauline-hanson-dies"
+    },
+    {
+      "id": "sydney-morning-herald-2026-01-06-deaths-at-bondi-confirm-that-antisemitism-isn-t-like-other-f",
+      "published_at": "2026-01-06T07:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/antisemitism-is-the-most-lethal-form-of-prejudice-20260106-p5nry7.html",
+      "headline": "Deaths at Bondi confirm that antisemitism isn't like other forms of racism",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.132,
+      "severity": 0.383,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "sydney-morning-herald|general|2026-01-06|deaths-at-bondi-confirm-that-antisemitism-isn-t-like-other-forms-of-racism"
+    },
+    {
+      "id": "bbc-2026-01-06-ski-bar-not-checked-for-five-years-before-deadly-fire-swiss-",
+      "published_at": "2026-01-06T08:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/c7090r31jept",
+      "headline": "Ski bar not checked for five years before deadly fire, Swiss officials say, as they ban sparklers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.334,
+      "severity": 0.483,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "bbc|general|2026-01-06|ski-bar-not-checked-for-five-years-before-deadly-fire-swiss-officials-say-as-the"
+    },
+    {
+      "id": "cnn-2026-01-06-the-political-divide-over-january-6-is-only-deepening-five-y",
+      "published_at": "2026-01-06T10:00:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/01/06/politics/january-6-anniversary-congress-political-divide",
+      "headline": "The political divide over January 6 is only deepening five years after the deadly US Capitol attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.177,
+      "severity": 0.394,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "cnn|general|2026-01-06|the-political-divide-over-january-6-is-only-deepening-five-years-after-the-deadl"
+    },
+    {
+      "id": "cbc-2026-01-06-fredericton-man-recounts-city-bus-crash-during-ice-storm",
+      "published_at": "2026-01-06T11:30:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/new-brunswick/fredericton-bus-crash-ice-9.7034464",
+      "headline": "Fredericton man recounts city bus crash during ice storm",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.454,
+      "severity": 0.463,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "cbc|general|2026-01-06|fredericton-man-recounts-city-bus-crash-during-ice-storm"
+    },
+    {
+      "id": "haaretz-2026-01-06-at-least-35-killed-1-200-detained-in-iran-protests-as-threat",
+      "published_at": "2026-01-06T12:35:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/iran/2026-01-06/ty-article/at-least-35-killed-1-200-detained-in-iran-protests-as-threat-of-u-s-intervention-looms/0000019b-9326-d01b-a7db-973e856e0000",
+      "headline": "At Least 35 Killed, 1,200 Detained in Iran Protests as Threat of U.S. Intervention Looms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "haaretz|general|2026-01-06|at-least-35-killed-1-200-detained-in-iran-protests-as-threat-of-u-s-intervention"
+    },
+    {
+      "id": "abc-australia-2026-01-06-rising-tree-death-rates-in-all-types-of-australian-forest-ti",
+      "published_at": "2026-01-06T13:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/science/2026-01-07/australia-trees-dying-heat-climate-change-forests-mortality/106202532",
+      "headline": "Rising tree death rates in all types of Australian forest tied to climate change",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.118,
+      "severity": 0.379,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "abc-australia|general|2026-01-06|rising-tree-death-rates-in-all-types-of-australian-forest-tied-to-climate-change"
+    },
+    {
+      "id": "the-conversation-2026-01-06-virtual-national-science-foundation-internships-aren-t-just-",
+      "published_at": "2026-01-06T13:36:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/virtual-national-science-foundation-internships-arent-just-a-pandemic-stopgap-they-can-open-up-opportunities-for-more-stem-students-257853",
+      "headline": "Virtual National Science Foundation internships aren't just a pandemic stopgap – they can open up opportunities for more STEM students",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.095,
+      "severity": 0.374,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "the-conversation|general|2026-01-06|virtual-national-science-foundation-internships-aren-t-just-a-pandemic-stopgap-t"
+    },
+    {
+      "id": "abc-australia-2026-01-06-fire-safety-inspections-lapsed-for-years-at-swiss-bar-where-",
+      "published_at": "2026-01-06T14:55:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-07/fire-safety-inspections-lapsed-for-years-at-swiss-bar/106205302",
+      "headline": "Fire safety inspections lapsed for years at Swiss bar where 40 died in New Year's blaze",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.116,
+      "severity": 0.379,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "abc-australia|general|2026-01-06|fire-safety-inspections-lapsed-for-years-at-swiss-bar-where-40-died-in-new-year"
+    },
+    {
+      "id": "the-conversation-2026-01-06-how-a-ferocious-19th-century-hurricane-helped-irish-people-g",
+      "published_at": "2026-01-06T17:17:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/how-a-ferocious-19th-century-hurricane-helped-irish-people-get-their-british-pension-271653",
+      "headline": "How a ferocious 19th-century hurricane helped Irish people get their British pension",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.27,
+      "severity": 0.417,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "the-conversation|general|2026-01-06|how-a-ferocious-19th-century-hurricane-helped-irish-people-get-their-british-pen"
+    },
+    {
+      "id": "bbc-2026-01-06-learner-drivers-may-have-to-wait-six-months-before-taking-te",
+      "published_at": "2026-01-06T19:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/clym5jvgdepo",
+      "headline": "Learner drivers may have to wait six months before taking test",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.031,
+      "severity": 0.408,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "bbc|general|2026-01-06|learner-drivers-may-have-to-wait-six-months-before-taking-test"
+    },
+    {
+      "id": "bbc-2026-01-06-us-discussing-options-to-acquire-greenland-including-use-of-",
+      "published_at": "2026-01-06T21:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwyg1jg8xkmo",
+      "headline": "US discussing options to acquire Greenland, including use of military - White House",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.017,
+      "severity": 0.404,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:23:11Z",
+      "dedup_key": "bbc|general|2026-01-06|us-discussing-options-to-acquire-greenland-including-use-of-military-white-house"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:45:21Z",
+    "collection_window_start": "2026-03-27T00:00:00Z",
+    "collection_window_end": "2026-03-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 251 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-03-27-balen-shah-ex-rapper-to-be-sworn-in-as-nepal-s-prime-ministe",
+      "published_at": "2026-03-27T01:08:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c895v335xkgo",
+      "headline": "Balen Shah: Ex-rapper to be sworn in as Nepal's prime minister",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "bbc|general|2026-03-27|balen-shah-ex-rapper-to-be-sworn-in-as-nepal-s-prime-minister"
+    },
+    {
+      "id": "nz-herald-2026-03-27-serious-crash-waiuku-person-trapped-after-vehicle-rolls-into",
+      "published_at": "2026-03-27T03:20:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/serious-crash-waiuku-person-trapped-after-vehicle-rolls-into-ditch/SWBTLIGZMVDGVKOBQTKEFDGMX4/",
+      "headline": "Serious crash Waiuku: Person trapped after vehicle rolls into ditch",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "nz-herald|general|2026-03-27|serious-crash-waiuku-person-trapped-after-vehicle-rolls-into-ditch"
+    },
+    {
+      "id": "indian-express-2026-03-27-kauai-helicopter-crash-helicopter-crashes-at-kalalau-beach-o",
+      "published_at": "2026-03-27T04:39:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/5-injured-in-helicopter-crash-on-the-hawaiian-island-of-kauai-10603826/",
+      "headline": "Kauai helicopter crash: Helicopter crashes at Kalalau Beach on Kauai Hawaii latest news update",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.211,
+      "severity": 0.403,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "indian-express|general|2026-03-27|kauai-helicopter-crash-helicopter-crashes-at-kalalau-beach-on-kauai-hawaii-lates"
+    },
+    {
+      "id": "bbc-2026-03-27-birmingham-canal-boat-owners-angry-after-marina-firm-collaps",
+      "published_at": "2026-03-27T05:47:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2vy6zx565o",
+      "headline": "Birmingham canal boat owners angry after marina firm collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.135,
+      "severity": 0.384,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "bbc|general|2026-03-27|birmingham-canal-boat-owners-angry-after-marina-firm-collapse"
+    },
+    {
+      "id": "globe-and-mail-2026-03-27-israel-launches-strikes-on-iran-with-no-sign-of-diplomatic-b",
+      "published_at": "2026-03-27T09:35:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-iran-war-us-talks-israel/",
+      "headline": "Israel launches strikes on Iran with no sign of diplomatic breakthrough",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.244,
+      "severity": 0.461,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "globe-and-mail|general|2026-03-27|israel-launches-strikes-on-iran-with-no-sign-of-diplomatic-breakthrough"
+    },
+    {
+      "id": "bbc-2026-03-27-aria-thorpe-teenager-denies-murdering-nine-year-old-girl",
+      "published_at": "2026-03-27T10:51:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/czexpxzkx17o",
+      "headline": "Aria Thorpe: Teenager denies murdering nine-year-old girl",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "bbc|general|2026-03-27|aria-thorpe-teenager-denies-murdering-nine-year-old-girl"
+    },
+    {
+      "id": "cnbc-2026-03-27-senate-advances-dhs-funding-bill-tees-up-house-vote-to-end-s",
+      "published_at": "2026-03-27T11:13:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/03/27/dhs-tsa-shutdown-congress.html",
+      "headline": "Senate advances DHS funding bill, tees up House vote to end shutdown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.478,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "cnbc|general|2026-03-27|senate-advances-dhs-funding-bill-tees-up-house-vote-to-end-shutdown"
+    },
+    {
+      "id": "daily-mail-2026-03-27-woke-university-stages-mock-godzilla-attack-for-medical-stud",
+      "published_at": "2026-03-27T11:35:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15684525/Woke-university-stages-mock-godzilla-attack.html",
+      "headline": "Woke university stages mock GODZILLA attack for medical students training for a real-life disaster - because a fake terror atrocity or train crash would be too triggering",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.483,
+      "severity": 0.471,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "daily-mail|general|2026-03-27|woke-university-stages-mock-godzilla-attack-for-medical-students-training-for-a"
+    },
+    {
+      "id": "sydney-morning-herald-2026-03-27-crime-scene-declared-after-sudden-death-of-woman-north-of-br",
+      "published_at": "2026-03-27T11:38:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/crime-scene-declared-after-sudden-death-of-woman-north-of-brisbane-20260327-p5zjfs.html",
+      "headline": "Crime scene declared after sudden death of woman north of Brisbane",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.379,
+      "severity": 0.445,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "sydney-morning-herald|general|2026-03-27|crime-scene-declared-after-sudden-death-of-woman-north-of-brisbane"
+    },
+    {
+      "id": "the-hindu-2026-03-27-man-with-criminal-antecedents-hacked-to-death",
+      "published_at": "2026-03-27T13:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Mangalore/man-with-criminal-antecedents-hacked-to-death/article70792286.ece",
+      "headline": "Man with criminal antecedents hacked to death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.38,
+      "severity": 0.445,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "the-hindu|general|2026-03-27|man-with-criminal-antecedents-hacked-to-death"
+    },
+    {
+      "id": "the-hindu-2026-03-27-women-veterinarians-demand-thorough-investigation-into-death",
+      "published_at": "2026-03-27T13:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/women-veterinarians-demand-thorough-investigation-into-death-of-sameeksha-reddy/article70792253.ece",
+      "headline": "Women veterinarians demand thorough investigation into death of Sameeksha Reddy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "the-hindu|general|2026-03-27|women-veterinarians-demand-thorough-investigation-into-death-of-sameeksha-reddy"
+    },
+    {
+      "id": "cbc-2026-03-27-man-64-killed-after-snowmobile-hits-tree-on-trail-in-eastern",
+      "published_at": "2026-03-27T14:34:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/fatal-snowmobile-crash-manitoba-9.7144336",
+      "headline": "Man, 64, killed after snowmobile hits tree on trail in eastern Manitoba: RCMP",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.294,
+      "severity": 0.423,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "cbc|general|2026-03-27|man-64-killed-after-snowmobile-hits-tree-on-trail-in-eastern-manitoba-rcmp"
+    },
+    {
+      "id": "daily-mail-2026-03-27-man-arrested-after-devastating-arson-explosion-wipes-out-hom",
+      "published_at": "2026-03-27T14:59:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15685247/Man-arrested-arson-explosion-home-village-neighbours-evacuate.html",
+      "headline": "Man arrested after devastating 'arson' explosion wipes out home in village and forces neighbours to evacuate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.269,
+      "severity": 0.417,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "daily-mail|general|2026-03-27|man-arrested-after-devastating-arson-explosion-wipes-out-home-in-village-and-for"
+    },
+    {
+      "id": "daily-mail-2026-03-27-three-police-officers-probed-for-potential-misconduct-after-",
+      "published_at": "2026-03-27T15:19:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15685201/Three-police-officers-probed-potential-misconduct-man-shot-dead-Christmas-Eve-footage-captured-Ring-doorbell.html",
+      "headline": "Three police officers probed for potential misconduct after man was shot dead on Christmas Eve - with footage captured by Ring doorbell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.138,
+      "severity": 0.384,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "daily-mail|general|2026-03-27|three-police-officers-probed-for-potential-misconduct-after-man-was-shot-dead-on"
+    },
+    {
+      "id": "sydney-morning-herald-2026-03-27-tiger-woods-arrested-at-crash-scene-on-dui-charge-florida-po",
+      "published_at": "2026-03-27T21:34:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/tiger-woods-arrested-at-crash-scene-on-suspicion-of-dui-sheriff-says-20260328-p5zjh0.html",
+      "headline": "Tiger Woods arrested at crash scene on DUI charge, Florida police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.577,
+      "severity": 0.494,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:45:21Z",
+      "dedup_key": "sydney-morning-herald|general|2026-03-27|tiger-woods-arrested-at-crash-scene-on-dui-charge-florida-police"
+    }
+  ]
+}

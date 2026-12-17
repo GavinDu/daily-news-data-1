@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:17:32Z",
+    "collection_window_start": "2026-08-03T00:00:00Z",
+    "collection_window_end": "2026-08-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 233 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-independent-2026-08-03-trump-says-canceled-iran-attack-would-have-been-biggest-sinc",
+      "published_at": "2026-08-03T01:26:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-canceled-iran-attack-war-b3026149.html",
+      "headline": "Trump says canceled Iran attack would have been biggest 'since World War II'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.257,
+      "severity": 0.414,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "the-independent|general|2026-08-03|trump-says-canceled-iran-attack-would-have-been-biggest-since-world-war-ii"
+    },
+    {
+      "id": "the-hindu-2026-08-03-earthquake-of-magnitude-5-4-strikes-egypt",
+      "published_at": "2026-08-03T01:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/egypt-earthquake-toll-updates-damage-august-3-2026/article71299726.ece",
+      "headline": "Earthquake of magnitude 5.4 strikes Egypt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.259,
+      "severity": 0.415,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "the-hindu|general|2026-08-03|earthquake-of-magnitude-5-4-strikes-egypt"
+    },
+    {
+      "id": "bbc-2026-08-03-steve-rosenberg-outside-moscow-restaurant-after-bomb-kills-t",
+      "published_at": "2026-08-03T03:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cdx8qp451lko",
+      "headline": "Steve Rosenberg: Outside Moscow restaurant after bomb kills three",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.246,
+      "severity": 0.411,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "bbc|general|2026-08-03|steve-rosenberg-outside-moscow-restaurant-after-bomb-kills-three"
+    },
+    {
+      "id": "al-jazeera-2026-08-03-fires-in-spokane-washington-burn-600-structures-force-60-000",
+      "published_at": "2026-08-03T03:26:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/8/3/fires-in-spokane-washington-burn-600-structures-force-60000-evacuations",
+      "headline": "Fires in Spokane, Washington, burn 600 structures, force 60,000 evacuations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.363,
+      "severity": 0.491,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "al-jazeera|general|2026-08-03|fires-in-spokane-washington-burn-600-structures-force-60-000-evacuations"
+    },
+    {
+      "id": "nz-herald-2026-08-03-natasha-ward-remembered-after-australian-athlete-dies-aged-2",
+      "published_at": "2026-08-03T03:26:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/natasha-ward-remembered-after-australian-athlete-dies-aged-21/2MXEBQRWKZDN7F5TMKPJMJ7ESM/",
+      "headline": "Natasha Ward remembered after Australian athlete dies aged 21",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.296,
+      "severity": 0.424,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "nz-herald|general|2026-08-03|natasha-ward-remembered-after-australian-athlete-dies-aged-21"
+    },
+    {
+      "id": "arab-news-2026-08-03-fourteen-dead-thousands-displaced-as-rains-floods-strike-sou",
+      "published_at": "2026-08-03T05:43:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2653194/world",
+      "headline": "Fourteen dead, thousands displaced as rains, floods strike southern India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.233,
+      "severity": 0.408,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "arab-news|general|2026-08-03|fourteen-dead-thousands-displaced-as-rains-floods-strike-southern-india"
+    },
+    {
+      "id": "bbc-2026-08-03-japan-earthquake-two-workers-killed-in-aeon-mall-blast-after",
+      "published_at": "2026-08-03T08:40:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c24mr09r99eo",
+      "headline": "Japan earthquake: Two workers killed in Aeon Mall blast after re-entering on boss' order",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.077,
+      "severity": 0.369,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "bbc|general|2026-08-03|japan-earthquake-two-workers-killed-in-aeon-mall-blast-after-re-entering-on-boss"
+    },
+    {
+      "id": "the-hindu-2026-08-03-supreme-court-directs-mea-to-trace-indian-seafarer-missing-a",
+      "published_at": "2026-08-03T09:28:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/supreme-court-directs-mea-to-trace-indian-seafarer-missing-after-black-sea-drone-attack/article71300500.ece",
+      "headline": "Supreme Court directs MEA to trace Indian seafarer missing after Black Sea drone attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.083,
+      "severity": 0.371,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "the-hindu|general|2026-08-03|supreme-court-directs-mea-to-trace-indian-seafarer-missing-after-black-sea-drone"
+    },
+    {
+      "id": "cnn-2026-08-03-kay-granger-first-republican-woman-from-texas-to-serve-in-th",
+      "published_at": "2026-08-03T09:29:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/08/03/politics/kay-granger-texas-death-hnk",
+      "headline": "Kay Granger, first Republican woman from Texas to serve in the House, has died at age 83",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.062,
+      "severity": 0.365,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "cnn|general|2026-08-03|kay-granger-first-republican-woman-from-texas-to-serve-in-the-house-has-died-at"
+    },
+    {
+      "id": "the-independent-2026-08-03-man-arrested-after-death-of-girl-9-found-seriously-injured-a",
+      "published_at": "2026-08-03T10:07:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/abroath-girl-death-elliot-industrial-estate-b3026259.html",
+      "headline": "Man arrested after death of girl, 9, found seriously injured at industrial estate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.376,
+      "severity": 0.444,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "the-independent|general|2026-08-03|man-arrested-after-death-of-girl-9-found-seriously-injured-at-industrial-estate"
+    },
+    {
+      "id": "the-independent-2026-08-03-suspected-arson-attack-kills-200-000-bees-as-hives-torched-i",
+      "published_at": "2026-08-03T10:57:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/birstall-bee-man-fire-andrew-ddart-fundraiser-b3026403.html",
+      "headline": "Suspected arson attack kills 200,000 bees as hives torched in Birstall",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "the-independent|general|2026-08-03|suspected-arson-attack-kills-200-000-bees-as-hives-torched-in-birstall"
+    },
+    {
+      "id": "bbc-2026-08-03-christopher-phillips-kept-mum-s-body-in-dining-room-freezer-",
+      "published_at": "2026-08-03T11:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c0rd0r5zez9o",
+      "headline": "Christopher Phillips kept mum's body in dining room freezer in Porthcawl for years 'couldn't let her go'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.14,
+      "severity": 0.435,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "bbc|general|2026-08-03|christopher-phillips-kept-mum-s-body-in-dining-room-freezer-in-porthcawl-for-yea"
+    },
+    {
+      "id": "cbc-2026-08-03-minor-earthquake-felt-near-quebec-city-sunday-evening",
+      "published_at": "2026-08-03T11:14:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/minor-earthquake-quebec-city-9.7294799",
+      "headline": "Minor earthquake felt near Quebec City Sunday evening",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.043,
+      "severity": 0.361,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "cbc|general|2026-08-03|minor-earthquake-felt-near-quebec-city-sunday-evening"
+    },
+    {
+      "id": "time-2026-08-03-tehran-s-new-weapon-is-not-a-bomb-it-is-an-invoice",
+      "published_at": "2026-08-03T15:30:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/08/03/tehran-trump-strait-of-hormuz-toll-oman-/",
+      "headline": "Tehran's New Weapon Is Not a Bomb. It Is an Invoice.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.291,
+      "severity": 0.423,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "time|general|2026-08-03|tehran-s-new-weapon-is-not-a-bomb-it-is-an-invoice"
+    },
+    {
+      "id": "time-2026-08-03-two-people-have-died-in-the-cyclospora-outbreak",
+      "published_at": "2026-08-03T21:18:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/08/03/two-people-have-died-in-the-cyclospora-outbreak-michigan/",
+      "headline": "Two People Have Died in the Cyclospora Outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.221,
+      "severity": 0.405,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:17:32Z",
+      "dedup_key": "time|general|2026-08-03|two-people-have-died-in-the-cyclospora-outbreak"
+    }
+  ]
+}

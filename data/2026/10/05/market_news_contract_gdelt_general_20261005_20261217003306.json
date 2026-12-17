@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:33:06Z",
+    "collection_window_start": "2026-10-05T00:00:00Z",
+    "collection_window_end": "2026-10-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "grist": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 218 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-10-05-papatoetoe-triple-tragedy-two-children-identified-among-thre",
+      "published_at": "2026-10-05T00:17:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/auckland/papatoetoe-triple-tragedy-two-children-identified-among-three-found-dead/6X3LDOTN7VBSHHSLASK7TGCZTU/",
+      "headline": "Papatoetoe triple tragedy: Two children identified among three found dead at home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.152,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "nz-herald|general|2026-10-05|papatoetoe-triple-tragedy-two-children-identified-among-three-found-dead-at-home"
+    },
+    {
+      "id": "nz-herald-2026-10-05-russian-researcher-dies-of-plague-released-by-lab-accident",
+      "published_at": "2026-10-05T02:15:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/russian-researcher-dies-of-plague-released-by-lab-accident/CAPNKP7KOFCU5MJ7J2NNKHJNVU/",
+      "headline": "Russian researcher 'dies of plague released by lab accident'",
+      "summary": "including in the areas bordering Mongolia#1430|103||prompted by reports of a suspected case of a highly dangerous infectious disease in a regional resident#1808|94||most likely not the plague",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "nz-herald|general|2026-10-05|russian-researcher-dies-of-plague-released-by-lab-accident"
+    },
+    {
+      "id": "bbc-2026-10-05-all-passengers-presumed-dead-after-plane-went-missing-off-us",
+      "published_at": "2026-10-05T03:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cmze4g8r6nr9o",
+      "headline": "All passengers presumed dead after plane went missing off US coast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.233,
+      "severity": 0.408,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "bbc|general|2026-10-05|all-passengers-presumed-dead-after-plane-went-missing-off-us-coast"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-05-child-assaulted-hospitalised-in-alleged-racial-attack",
+      "published_at": "2026-10-05T04:25:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/child-assaulted-hospitalised-in-alleged-racial-attack-20261005-p612ys.html",
+      "headline": "Child assaulted, hospitalised in alleged racial attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.233,
+      "severity": 0.408,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-05|child-assaulted-hospitalised-in-alleged-racial-attack"
+    },
+    {
+      "id": "the-hindu-2026-10-05-spain-pm-to-make-public-address-after-housing-measures-rejec",
+      "published_at": "2026-10-05T07:22:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/spain-pm-to-make-public-address-after-housing-measures-rejected-office/article71546224.ece",
+      "headline": "Spain PM to make public address after housing measures rejected: office",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.225,
+      "severity": 0.456,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "the-hindu|general|2026-10-05|spain-pm-to-make-public-address-after-housing-measures-rejected-office"
+    },
+    {
+      "id": "grist-2026-10-05-two-years-after-hurricane-helene-survivors-are-taking-lesson",
+      "published_at": "2026-10-05T08:30:00Z",
+      "source": "Grist",
+      "url": "https://grist.org/extreme-weather/two-years-after-hurricane-helene-survivors-are-taking-lessons-for-the-future/",
+      "headline": "Two years after Hurricane Helene, survivors are taking lessons for the future",
+      "summary": "How do we get them all to work together proactively before something happens and build those networks so that when it does happen",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.025,
+      "severity": 0.356,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "grist|general|2026-10-05|two-years-after-hurricane-helene-survivors-are-taking-lessons-for-the-future"
+    },
+    {
+      "id": "fortune-2026-10-05-adam-neumann-says-a-car-ride-with-masayoshi-son-is-when-wewo",
+      "published_at": "2026-10-05T09:02:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/05/adam-neumann-car-ride-with-masayoshi-son-wework-collapse/",
+      "headline": "Adam Neumann says a car ride with Masayoshi Son is when WeWork's $47 billion collapse began",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.006,
+      "severity": 0.351,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "fortune|general|2026-10-05|adam-neumann-says-a-car-ride-with-masayoshi-son-is-when-wework-s-47-billion-coll"
+    },
+    {
+      "id": "arab-news-2026-10-05-arab-news-british-jewish-support-for-zionism-up-since-oct-7-",
+      "published_at": "2026-10-05T11:16:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/british-jewish-support-for-zionism-up-since-oct-7-attack-study-3004696",
+      "headline": "Arab News | British Jewish support for Zionism up since Oct. 7 attack: Study",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.101,
+      "severity": 0.375,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "arab-news|general|2026-10-05|arab-news-british-jewish-support-for-zionism-up-since-oct-7-attack-study"
+    },
+    {
+      "id": "the-hindu-2026-10-05-tusker-pallattu-brahmadathan-who-died-in-a-lightning-strike-",
+      "published_at": "2026-10-05T13:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/tusker-pallattu-brahmadathan-who-died-in-a-lightning-strike-cremated-in-keralam/article71547360.ece",
+      "headline": "Tusker Pallattu Brahmadathan, who died in a lightning strike, cremated in Keralam",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "the-hindu|general|2026-10-05|tusker-pallattu-brahmadathan-who-died-in-a-lightning-strike-cremated-in-keralam"
+    },
+    {
+      "id": "bbc-2026-10-05-england-s-jordan-pickford-almost-caused-crash-with-careless-",
+      "published_at": "2026-10-05T14:42:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cxvgd3j2qqnmo",
+      "headline": "England's Jordan Pickford 'almost caused crash' with careless driving",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.146,
+      "severity": 0.386,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "bbc|general|2026-10-05|england-s-jordan-pickford-almost-caused-crash-with-careless-driving"
+    },
+    {
+      "id": "bbc-2026-10-05-ho-chi-minh-city-twelve-arrested-for-allegedly-running-cat-t",
+      "published_at": "2026-10-05T15:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8x234k9epq5o",
+      "headline": "Ho Chi Minh city: Twelve arrested for allegedly running cat trafficking ring in Vietnam",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.394,
+      "severity": 0.449,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "bbc|general|2026-10-05|ho-chi-minh-city-twelve-arrested-for-allegedly-running-cat-trafficking-ring-in-v"
+    },
+    {
+      "id": "bbc-2026-10-05-cardiff-man-admits-cannabis-smuggling-plan-after-teenagers-a",
+      "published_at": "2026-10-05T15:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvlydz9ylz11o",
+      "headline": "Cardiff man admits cannabis smuggling plan after teenagers arrested in Thailand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "bbc|general|2026-10-05|cardiff-man-admits-cannabis-smuggling-plan-after-teenagers-arrested-in-thailand"
+    },
+    {
+      "id": "abc-australia-2026-10-05-us-removes-all-b-1-bombers-from-raf-fairford-after-air-base-",
+      "published_at": "2026-10-05T17:03:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-06/us-moves-bombers-from-uk-airbase-/107231312",
+      "headline": "US removes all B-1 bombers from RAF Fairford after air base incident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.181,
+      "severity": 0.445,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "abc-australia|general|2026-10-05|us-removes-all-b-1-bombers-from-raf-fairford-after-air-base-incident"
+    },
+    {
+      "id": "abc-australia-2026-10-05-overdose-death-involving-possible-synthetic-opioid-sparks-ta",
+      "published_at": "2026-10-05T18:35:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-06/synthetic-opioid-health-warning-tasmania/107230508",
+      "headline": "Overdose death involving possible synthetic opioid sparks Tasmanian health warning",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.421,
+      "severity": 0.455,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "abc-australia|general|2026-10-05|overdose-death-involving-possible-synthetic-opioid-sparks-tasmanian-health-warni"
+    },
+    {
+      "id": "bbc-2026-10-05-jeffrey-archer-best-selling-author-and-former-politician-die",
+      "published_at": "2026-10-05T20:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckj0l401dvpgo",
+      "headline": "Jeffrey Archer: Best-selling author and former politician dies aged 86",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:33:06Z",
+      "dedup_key": "bbc|general|2026-10-05|jeffrey-archer-best-selling-author-and-former-politician-dies-aged-86"
+    }
+  ]
+}

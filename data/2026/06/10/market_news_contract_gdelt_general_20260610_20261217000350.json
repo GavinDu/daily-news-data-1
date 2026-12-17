@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:03:50Z",
+    "collection_window_start": "2026-06-10T00:00:00Z",
+    "collection_window_end": "2026-06-10T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 284 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "morningstar-2026-06-10-sigma-healthcare-in-preliminary-talks-to-buy-u-k-s-boots",
+      "published_at": "2026-06-10T00:19:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202606098752/sigma-healthcare-in-preliminary-talks-to-buy-uks-boots",
+      "headline": "Sigma Healthcare in Preliminary Talks to Buy U.K.'s Boots",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.126,
+      "severity": 0.431,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "morningstar|general|2026-06-10|sigma-healthcare-in-preliminary-talks-to-buy-u-k-s-boots"
+    },
+    {
+      "id": "cnbc-2026-06-10-oil-price-u-s-completes-iran-strikes-after-apache-helicopter",
+      "published_at": "2026-06-10T01:39:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/10/oil-price-us-completes-iran-strikes-after-apache-helicopter-attack.html",
+      "headline": "Oil price: U.S. completes Iran strikes after Apache helicopter attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.207,
+      "severity": 0.402,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "cnbc|general|2026-06-10|oil-price-u-s-completes-iran-strikes-after-apache-helicopter-attack"
+    },
+    {
+      "id": "indian-express-2026-06-10-air-india-crash-a-year-later-two-men-and-a-phone-call-from-l",
+      "published_at": "2026-06-10T02:00:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/long-reads/air-india-crash-a-year-later-two-men-and-a-phone-call-from-london-kaise-ho-aap-10732087/",
+      "headline": "Air India crash, a year later — two men and a phone call from London: 'Kaise ho aap?' | Long Reads News",
+      "summary": "what does it look like?#4483|62||Two souls with a single thought",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.29,
+      "severity": 0.422,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "indian-express|general|2026-06-10|air-india-crash-a-year-later-two-men-and-a-phone-call-from-london-kaise-ho-aap-l"
+    },
+    {
+      "id": "indian-express-2026-06-10-2-army-soldiers-killed-in-accidental-blast-in-north-kashmir-",
+      "published_at": "2026-06-10T03:13:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/uri-accidental-explosion-two-indian-army-soldiers-killed-10732330/",
+      "headline": "2 Army soldiers killed in accidental blast in North Kashmir's Uri | India News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.431,
+      "severity": 0.458,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "indian-express|general|2026-06-10|2-army-soldiers-killed-in-accidental-blast-in-north-kashmir-s-uri-india-news"
+    },
+    {
+      "id": "bbc-2026-06-10-lauren-and-reece-james-s-dad-i-m-proud-my-children-play-for-",
+      "published_at": "2026-06-10T05:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2x5l2yyqpo",
+      "headline": "Lauren and Reece James's dad: 'I'm proud my children play for England'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.273,
+      "severity": 0.468,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "bbc|general|2026-06-10|lauren-and-reece-james-s-dad-i-m-proud-my-children-play-for-england"
+    },
+    {
+      "id": "the-hindu-2026-06-10-twelve-killed-nine-injured-in-johannesburg-shooting-south-af",
+      "published_at": "2026-06-10T07:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/many-killed-in-johannesburg-shooting-south-african-police/article71083711.ece",
+      "headline": "Twelve killed, nine injured in Johannesburg shooting: South African police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.455,
+      "severity": 0.464,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "the-hindu|general|2026-06-10|twelve-killed-nine-injured-in-johannesburg-shooting-south-african-police"
+    },
+    {
+      "id": "the-independent-2026-06-10-powerful-aftershocks-hamper-recovery-work-after-philippines-",
+      "published_at": "2026-06-10T07:49:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/southeast-asia/philippines-earthquake-tsunami-dead-displaced-b2992927.html",
+      "headline": "Powerful aftershocks hamper recovery work after Philippines earthquake kills 45",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.002,
+      "severity": 0.35,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "the-independent|general|2026-06-10|powerful-aftershocks-hamper-recovery-work-after-philippines-earthquake-kills-45"
+    },
+    {
+      "id": "forbes-2026-06-10-from-fryers-to-flight-american-and-google-strike-record-saf-",
+      "published_at": "2026-06-10T08:59:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/marisagarcia/2026/06/10/from-fryers-to-flight-american-and-google-strike-record-saf-deal/",
+      "headline": "From Fryers To Flight: American And Google Strike Record SAF Deal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.344,
+      "severity": 0.536,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "forbes|general|2026-06-10|from-fryers-to-flight-american-and-google-strike-record-saf-deal"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-10-air-canada-pilot-accused-of-flying-for-17-years-without-prop",
+      "published_at": "2026-06-10T09:23:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/air-canada-pilot-accused-of-flying-for-17-years-without-proper-license-20260610-p605ob.html",
+      "headline": "Air Canada pilot accused of flying for 17 years without proper licence",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.083,
+      "severity": 0.421,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-10|air-canada-pilot-accused-of-flying-for-17-years-without-proper-licence"
+    },
+    {
+      "id": "the-hindu-2026-06-10-wild-elephant-attack-claims-65-year-old-man-in-kerala-s-waya",
+      "published_at": "2026-06-10T09:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/wild-elephant-attack-claims-65-year-old-man-in-keralas-wayanad/article71084237.ece",
+      "headline": "Wild elephant attack claims 65-year-old man in Kerala's Wayanad",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.39,
+      "severity": 0.448,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "the-hindu|general|2026-06-10|wild-elephant-attack-claims-65-year-old-man-in-kerala-s-wayanad"
+    },
+    {
+      "id": "the-independent-2026-06-10-manhunt-underway-after-12-killed-in-mass-shooting-in-johanne",
+      "published_at": "2026-06-10T10:26:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/africa/johannesburg-shooting-south-africa-cleveland-b2992946.html",
+      "headline": "Manhunt underway after 12 killed in mass shooting in Johannesburg",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "the-independent|general|2026-06-10|manhunt-underway-after-12-killed-in-mass-shooting-in-johannesburg"
+    },
+    {
+      "id": "the-independent-2026-06-10-families-ask-to-hold-candlelight-vigil-at-air-india-crash-si",
+      "published_at": "2026-06-10T11:10:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/india/air-india-crash-ahmedabad-london-b2993086.html",
+      "headline": "Families ask to hold candlelight vigil at Air India crash site one year after disaster killed 260",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.449,
+      "severity": 0.462,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "the-independent|general|2026-06-10|families-ask-to-hold-candlelight-vigil-at-air-india-crash-site-one-year-after-di"
+    },
+    {
+      "id": "cbc-2026-06-10-hong-kong-charges-7-people-2-firms-over-deadly-fire-that-kil",
+      "published_at": "2026-06-10T11:13:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/hong-kong-apartment-fire-charges-wang-fuk-court-9.7229680",
+      "headline": "Hong Kong charges 7 people, 2 firms over deadly fire that killed 168 people",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.399,
+      "severity": 0.45,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "cbc|general|2026-06-10|hong-kong-charges-7-people-2-firms-over-deadly-fire-that-killed-168-people"
+    },
+    {
+      "id": "globe-and-mail-2026-06-10-anti-immigrant-protests-erupt-across-belfast-after-knife-att",
+      "published_at": "2026-06-10T12:13:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-belfast-anti-immigrant-violence-protests-knife-attack/",
+      "headline": "Anti-immigrant protests erupt across Belfast after knife attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.449,
+      "severity": 0.462,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "globe-and-mail|general|2026-06-10|anti-immigrant-protests-erupt-across-belfast-after-knife-attack"
+    },
+    {
+      "id": "cbc-2026-06-10-carney-says-gordie-howe-bridge-opening-could-be-delayed-but-",
+      "published_at": "2026-06-10T15:02:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/gordie-howe-bridge-carney-no-drama-9.7229891",
+      "headline": "Carney says Gordie Howe bridge opening could be delayed but 'there's no big drama'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.056,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:03:50Z",
+      "dedup_key": "cbc|general|2026-06-10|carney-says-gordie-howe-bridge-opening-could-be-delayed-but-there-s-no-big-drama"
+    }
+  ]
+}

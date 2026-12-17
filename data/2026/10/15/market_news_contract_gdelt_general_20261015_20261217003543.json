@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:35:43Z",
+    "collection_window_start": "2026-10-15T00:00:00Z",
+    "collection_window_end": "2026-10-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-verge": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 216 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-10-15-queensland-parliament-updates-labor-warns-of-newman-era-atta",
+      "published_at": "2026-10-15T00:33:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/queensland/queensland-parliament-updates-labor-warns-of-newman-era-attack-on-workers-20261015-p615r2.html",
+      "headline": "Queensland parliament updates: Labor warns of 'Newman-era attack on workers'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.314,
+      "severity": 0.428,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-15|queensland-parliament-updates-labor-warns-of-newman-era-attack-on-workers"
+    },
+    {
+      "id": "nz-herald-2026-10-15-truck-and-trailer-crash-near-paparoa-in-northland-blocks-sh1",
+      "published_at": "2026-10-15T01:32:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/northern-advocate/news/truck-and-trailer-crash-near-paparoa-in-northland-blocks-sh12/EFF3GJLIDVEVHG32AOAFRORGX4/",
+      "headline": "Truck and trailer crash near Paparoa in Northland blocks SH12",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.63,
+      "severity": 0.507,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "nz-herald|general|2026-10-15|truck-and-trailer-crash-near-paparoa-in-northland-blocks-sh12"
+    },
+    {
+      "id": "bbc-2026-10-15-north-korea-and-china-open-new-bridge-after-12-year-delay",
+      "published_at": "2026-10-15T02:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ck1exgw3j115o",
+      "headline": "North Korea and China open new bridge after 12-year delay",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.429,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "bbc|general|2026-10-15|north-korea-and-china-open-new-bridge-after-12-year-delay"
+    },
+    {
+      "id": "dw-2026-10-15-hamburg-court-jails-2-men-over-plot-to-attack-jewish-leaders",
+      "published_at": "2026-10-15T11:07:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/hamburg-court-jails-2-men-over-plot-to-attack-jewish-leaders-on-behalf-of-iran/a-79667895",
+      "headline": "Hamburg court jails 2 men over plot to attack Jewish leaders",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.331,
+      "severity": 0.433,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "dw|general|2026-10-15|hamburg-court-jails-2-men-over-plot-to-attack-jewish-leaders"
+    },
+    {
+      "id": "the-verge-2026-10-15-google-launches-its-universal-online-shopping-cart",
+      "published_at": "2026-10-15T13:00:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1011797/google-ai-universal-cart-shopping-tool-launch",
+      "headline": "Google launches its 'universal' online shopping cart",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.202,
+      "severity": 0.55,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "the-verge|general|2026-10-15|google-launches-its-universal-online-shopping-cart"
+    },
+    {
+      "id": "bbc-2026-10-15-sacked-grand-theft-auto-workers-protest-as-company-bosses-qu",
+      "published_at": "2026-10-15T13:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3x2wepn2znjo",
+      "headline": "Sacked Grand Theft Auto workers protest as company bosses quizzed at tribunal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.299,
+      "severity": 0.425,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "bbc|general|2026-10-15|sacked-grand-theft-auto-workers-protest-as-company-bosses-quizzed-at-tribunal"
+    },
+    {
+      "id": "cbc-2026-10-15-suspect-facing-murder-charge-in-2024-shooting",
+      "published_at": "2026-10-15T14:58:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/ottawa/2024-herongate-mall-shooting-arrest-suspect-9.7381792",
+      "headline": "Suspect facing murder charge in 2024 shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "cbc|general|2026-10-15|suspect-facing-murder-charge-in-2024-shooting"
+    },
+    {
+      "id": "arab-news-2026-10-15-arab-news-praise-for-saudi-airport-worker-who-guided-passeng",
+      "published_at": "2026-10-15T15:34:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/saudi-arabia/praise-for-saudi-airport-worker-who-guided-passengers-to-safety-during-riyadh-attack-3006508",
+      "headline": "Arab News | Praise for Saudi airport worker who guided passengers to safety during Riyadh attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.146,
+      "severity": 0.386,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "arab-news|general|2026-10-15|arab-news-praise-for-saudi-airport-worker-who-guided-passengers-to-safety-during"
+    },
+    {
+      "id": "bbc-2026-10-15-omagh-bombing-inquiry-fair-chance-bomb-may-have-been-prevent",
+      "published_at": "2026-10-15T16:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm20wq2e4n6eo",
+      "headline": "Omagh Bombing Inquiry: 'Fair chance' bomb may have been prevented, senior officer tells inquiry",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.177,
+      "severity": 0.394,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "bbc|general|2026-10-15|omagh-bombing-inquiry-fair-chance-bomb-may-have-been-prevented-senior-officer-te"
+    },
+    {
+      "id": "the-verge-2026-10-15-android-s-earthquake-alerts-have-expanded-to-over-200-region",
+      "published_at": "2026-10-15T17:53:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1012243/google-android-earthquake-alert-global-expansion",
+      "headline": "Android's earthquake alerts have expanded to over 200 regions.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "the-verge|general|2026-10-15|android-s-earthquake-alerts-have-expanded-to-over-200-regions"
+    },
+    {
+      "id": "abc-australia-2026-10-15-labor-will-need-yet-another-backtrack-to-resurrect-private-h",
+      "published_at": "2026-10-15T18:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-16/michelle-grattan-private-health-rebate-cuts/107269846",
+      "headline": "Labor will need yet another backtrack to resurrect private health rebate cut",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.319,
+      "severity": 0.48,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "abc-australia|general|2026-10-15|labor-will-need-yet-another-backtrack-to-resurrect-private-health-rebate-cut"
+    },
+    {
+      "id": "cbc-2026-10-15-greater-sudbury-residents-worry-they-won-t-get-financial-rel",
+      "published_at": "2026-10-15T18:31:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/sudbury/chelmsford-flooding-six-months-later-9.7380878",
+      "headline": "Greater Sudbury residents worry they won't get financial relief for flood damage",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.177,
+      "severity": 0.394,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "cbc|general|2026-10-15|greater-sudbury-residents-worry-they-won-t-get-financial-relief-for-flood-damage"
+    },
+    {
+      "id": "abc-australia-2026-10-15-homicide-detectives-investigate-suspicious-death-of-man-at-w",
+      "published_at": "2026-10-15T19:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-16/vic-suspicious-death-wollert/107273436",
+      "headline": "Homicide detectives investigate suspicious death of man at Wollert",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.451,
+      "severity": 0.463,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "abc-australia|general|2026-10-15|homicide-detectives-investigate-suspicious-death-of-man-at-wollert"
+    },
+    {
+      "id": "fortune-2026-10-15-ca-orders-banks-and-credit-unions-to-report-handling-of-insu",
+      "published_at": "2026-10-15T19:08:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/10/15/california-palisades-wildfires-insurance-payouts-victims/",
+      "headline": "CA orders banks and credit unions to report handling of insurance payouts to LA wildfire victims",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.112,
+      "severity": 0.378,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "fortune|general|2026-10-15|ca-orders-banks-and-credit-unions-to-report-handling-of-insurance-payouts-to-la"
+    },
+    {
+      "id": "the-verge-2026-10-15-two-workers-have-died-after-an-incident-at-intel-s-most-adva",
+      "published_at": "2026-10-15T19:24:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1012341/two-workers-have-died-after-an-incident-at-intels-most-advanced-chip-factory",
+      "headline": "Two workers have died after an incident at Intel's most advanced chip factory.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "INTC"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:35:43Z",
+      "dedup_key": "the-verge|general|2026-10-15|two-workers-have-died-after-an-incident-at-intel-s-most-advanced-chip-factory"
+    }
+  ]
+}

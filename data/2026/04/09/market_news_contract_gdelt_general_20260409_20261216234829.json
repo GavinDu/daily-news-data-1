@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:48:29Z",
+    "collection_window_start": "2026-04-09T00:00:00Z",
+    "collection_window_end": "2026-04-09T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "coindesk": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 412 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-04-09-for-india-a-nuclear-breakthrough-amid-energy-concerns",
+      "published_at": "2026-04-09T00:42:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/opinion/columns/for-india-a-nuclear-breakthrough-amid-energy-concerns-10626463/",
+      "headline": "For India, a nuclear breakthrough amid energy concerns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.037,
+      "severity": 0.359,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "indian-express|general|2026-04-09|for-india-a-nuclear-breakthrough-amid-energy-concerns"
+    },
+    {
+      "id": "bbc-2026-04-09-beijing-distressed-by-chinese-researcher-s-death-at-universi",
+      "published_at": "2026-04-09T03:07:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cge0xd4g21qo",
+      "headline": "Beijing 'distressed' by Chinese researcher's death at University of Michigan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.232,
+      "severity": 0.408,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "bbc|general|2026-04-09|beijing-distressed-by-chinese-researcher-s-death-at-university-of-michigan"
+    },
+    {
+      "id": "abc-australia-2026-04-09-man-in-custody-as-nt-police-continue-to-probe-woman-s-suspic",
+      "published_at": "2026-04-09T09:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-09/nt-police-autopsy-woman-suspicious-death-partner-kangaroo-strike/106548040",
+      "headline": "Man in custody as NT police continue to probe woman's suspicious 'kangaroo strike' death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.61,
+      "severity": 0.502,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "abc-australia|general|2026-04-09|man-in-custody-as-nt-police-continue-to-probe-woman-s-suspicious-kangaroo-strike"
+    },
+    {
+      "id": "cnn-2026-04-09-family-files-lawsuit-after-man-dies-in-care-of-telehealth-ic",
+      "published_at": "2026-04-09T10:00:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/04/09/health/telehealth-icu-conor-hylton",
+      "headline": "Family files lawsuit after man dies in care of telehealth ICU doctor",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.038,
+      "severity": 0.359,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "cnn|general|2026-04-09|family-files-lawsuit-after-man-dies-in-care-of-telehealth-icu-doctor"
+    },
+    {
+      "id": "coindesk-2026-04-09-a-145-million-fartcoin-bet-triggered-51-million-in-liquidati",
+      "published_at": "2026-04-09T11:30:00Z",
+      "source": "CoinDesk",
+      "url": "https://www.coindesk.com/markets/2026/04/09/someone-tried-to-manipulate-fartcoin-s-price-with-a-usd145-million-long-it-crashed-50",
+      "headline": "A $145 million FARTCOIN bet triggered $51 million in liquidations and a 50% token crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.411,
+      "severity": 0.453,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "coindesk|general|2026-04-09|a-145-million-fartcoin-bet-triggered-51-million-in-liquidations-and-a-50-token-c"
+    },
+    {
+      "id": "bbc-2026-04-09-girl-who-died-in-doncaster-pond-got-away-through-fence",
+      "published_at": "2026-04-09T11:44:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqj8gde94ggo",
+      "headline": "Girl who died in Doncaster pond \"got away through fence\"",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.179,
+      "severity": 0.395,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "bbc|general|2026-04-09|girl-who-died-in-doncaster-pond-got-away-through-fence"
+    },
+    {
+      "id": "bbc-2026-04-09-woman-killed-sister-at-camden-flat-and-took-rolex-court-told",
+      "published_at": "2026-04-09T11:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c3v61920gneo",
+      "headline": "Woman killed sister at Camden flat and took Rolex, court told",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.213,
+      "severity": 0.403,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "bbc|general|2026-04-09|woman-killed-sister-at-camden-flat-and-took-rolex-court-told"
+    },
+    {
+      "id": "the-independent-2026-04-09-one-dead-and-two-missing-after-parking-garage-collapses-in-p",
+      "published_at": "2026-04-09T12:43:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/parking-garage-collapse-philadelphia-b2954507.html",
+      "headline": "One dead and two missing after parking garage collapses in Philadelphia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.106,
+      "severity": 0.377,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "the-independent|general|2026-04-09|one-dead-and-two-missing-after-parking-garage-collapses-in-philadelphia"
+    },
+    {
+      "id": "daily-mail-2026-04-09-researchers-claim-36-high-street-cholesterol-test-is-better-",
+      "published_at": "2026-04-09T13:22:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/health/article-15718183/Researchers-claim-36-high-street-cholesterol-test-better-predictor-heart-attack-stroke-risk-standard-GP-tests.html",
+      "headline": "Researchers claim £36 high street cholesterol test is better predictor of heart attack and stroke risk than standard GP tests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.422,
+      "severity": 0.455,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "daily-mail|general|2026-04-09|researchers-claim-36-high-street-cholesterol-test-is-better-predictor-of-heart-a"
+    },
+    {
+      "id": "dw-2026-04-09-fact-check-orban-points-to-ukraine-over-pipeline-bomb",
+      "published_at": "2026-04-09T14:04:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/fact-check-orban-points-to-ukraine-over-pipeline-bomb/a-76690990",
+      "headline": "Fact check: Orban points to Ukraine over pipeline bomb",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.292,
+      "severity": 0.423,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "dw|general|2026-04-09|fact-check-orban-points-to-ukraine-over-pipeline-bomb"
+    },
+    {
+      "id": "bbc-2026-04-09-police-driver-charged-with-causing-woman-s-death-in-aylesbur",
+      "published_at": "2026-04-09T14:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9vljg7x32vo",
+      "headline": "Police driver charged with causing woman's death in Aylesbury",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.312,
+      "severity": 0.428,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "bbc|general|2026-04-09|police-driver-charged-with-causing-woman-s-death-in-aylesbury"
+    },
+    {
+      "id": "indian-express-2026-04-09-two-tanker-deaths-spark-protest-in-undri-residents-blame-civ",
+      "published_at": "2026-04-09T18:51:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/pune/two-tanker-deaths-spark-protest-in-undri-residents-blame-civic-neglect-demand-water-pipeline-10628454/",
+      "headline": "Two tanker deaths spark protest in Undri; residents blame civic neglect, demand water pipeline",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.345,
+      "severity": 0.436,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "indian-express|general|2026-04-09|two-tanker-deaths-spark-protest-in-undri-residents-blame-civic-neglect-demand-wa"
+    },
+    {
+      "id": "daily-mail-2026-04-09-tributes-to-nun-87-who-died-after-being-hit-by-car-in-wales",
+      "published_at": "2026-04-09T18:59:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15719769/Tributes-nun-87-died-hit-car-Wales.html",
+      "headline": "Tributes to nun, 87, who died after being hit by car in Wales",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.072,
+      "severity": 0.368,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "daily-mail|general|2026-04-09|tributes-to-nun-87-who-died-after-being-hit-by-car-in-wales"
+    },
+    {
+      "id": "forbes-2026-04-09-melania-trump-s-statement-on-epstein",
+      "published_at": "2026-04-09T20:19:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/saradorn/2026/04/09/melania-trump-denies-epstein-ties-attacks-false-smears/",
+      "headline": "Melania Trump's Statement On Epstein",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.178,
+      "severity": 0.544,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "forbes|general|2026-04-09|melania-trump-s-statement-on-epstein"
+    },
+    {
+      "id": "nz-herald-2026-04-09-putin-announces-orthodox-easter-ceasefire-with-ukraine",
+      "published_at": "2026-04-09T21:29:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/putin-announces-orthodox-easter-ceasefire-with-ukraine/7JAGI5HPAJH3PAUG3353T77MGU/",
+      "headline": "Putin announces Orthodox Easter ceasefire with Ukraine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.156,
+      "severity": 0.439,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:48:29Z",
+      "dedup_key": "nz-herald|general|2026-04-09|putin-announces-orthodox-easter-ceasefire-with-ukraine"
+    }
+  ]
+}

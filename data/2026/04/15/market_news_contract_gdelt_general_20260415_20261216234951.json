@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:49:51Z",
+    "collection_window_start": "2026-04-15T00:00:00Z",
+    "collection_window_end": "2026-04-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 429 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-04-15-newmont-s-cadia-gold-mine-suspends-underground-operations-af",
+      "published_at": "2026-04-15T01:31:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-15/cadia-gold-mine-suspends-operations-after-orange-earthquake/106566178",
+      "headline": "Newmont's Cadia gold mine suspends underground operations after earthquake in Orange",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "geopolitical",
+      "sentiment": -0.035,
+      "severity": 0.459,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "abc-australia|general|2026-04-15|newmont-s-cadia-gold-mine-suspends-underground-operations-after-earthquake-in-or"
+    },
+    {
+      "id": "bbc-2026-04-15-trump-says-talks-could-resume-this-week-as-vance-says-us-wan",
+      "published_at": "2026-04-15T03:57:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/live/c20dd5ynxz9t",
+      "headline": "Trump says talks could resume this week as Vance says US wants 'grand bargain' with Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.156,
+      "severity": 0.439,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "bbc|general|2026-04-15|trump-says-talks-could-resume-this-week-as-vance-says-us-wants-grand-bargain-wit"
+    },
+    {
+      "id": "bbc-2026-04-15-xl-bully-dogs-euthanised-after-fatal-park-attack-in-derby",
+      "published_at": "2026-04-15T04:43:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cly9973v4v1o",
+      "headline": "XL bully dogs euthanised after fatal park attack in Derby",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "bbc|general|2026-04-15|xl-bully-dogs-euthanised-after-fatal-park-attack-in-derby"
+    },
+    {
+      "id": "bbc-2026-04-15-sussex-police-expand-nhs-death-and-injury-inquiry-to-heart-p",
+      "published_at": "2026-04-15T05:19:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c624dx10nq4o",
+      "headline": "Sussex Police expand NHS death and injury inquiry to heart patients",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "bbc|general|2026-04-15|sussex-police-expand-nhs-death-and-injury-inquiry-to-heart-patients"
+    },
+    {
+      "id": "the-independent-2026-04-15-boiler-explosion-like-a-missile-landing-kills-14-workers-at-",
+      "published_at": "2026-04-15T07:12:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/asia/india/boiler-explosion-vedanta-power-plant-chhattisgarh-b2957879.html",
+      "headline": "Boiler explosion 'like a missile landing' kills 14 workers at Vedanta power plant in India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.373,
+      "severity": 0.443,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "the-independent|general|2026-04-15|boiler-explosion-like-a-missile-landing-kills-14-workers-at-vedanta-power-plant"
+    },
+    {
+      "id": "abc-australia-2026-04-15-coroner-recommends-overhaul-of-prescription-drug-use-inside-",
+      "published_at": "2026-04-15T07:30:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-15/coroner-finds-sex-offender-death-at-corella-place-preventable/106567032",
+      "headline": "Coroner recommends overhaul of prescription drug use inside Corella Place after 'preventable death'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.139,
+      "severity": 0.385,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "abc-australia|general|2026-04-15|coroner-recommends-overhaul-of-prescription-drug-use-inside-corella-place-after"
+    },
+    {
+      "id": "daily-mail-2026-04-15-inspirational-ultra-marathon-runner-35-dies-while-trying-to-",
+      "published_at": "2026-04-15T11:20:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15734995/Inspirational-ultra-marathon-runner-35-dies-trying-beat-world-record-Highlands-trail.html",
+      "headline": "'Inspirational' ultra-marathon runner, 35, dies while trying to beat world record on Highlands trail in honour of friend",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.193,
+      "severity": 0.398,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "daily-mail|general|2026-04-15|inspirational-ultra-marathon-runner-35-dies-while-trying-to-beat-world-record-on"
+    },
+    {
+      "id": "bbc-2026-04-15-finchley-synagogue-target-of-antisemitic-arson-attack",
+      "published_at": "2026-04-15T13:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cew77rwrevdo",
+      "headline": "Finchley synagogue target of antisemitic arson attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.102,
+      "severity": 0.376,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "bbc|general|2026-04-15|finchley-synagogue-target-of-antisemitic-arson-attack"
+    },
+    {
+      "id": "bbc-2026-04-15-shabana-mahmood-promises-action-against-sham-lawyers-abusing",
+      "published_at": "2026-04-15T14:49:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj944dgwvm8o",
+      "headline": "Shabana Mahmood promises action against 'sham lawyers' abusing asylum system",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "bbc|general|2026-04-15|shabana-mahmood-promises-action-against-sham-lawyers-abusing-asylum-system"
+    },
+    {
+      "id": "bbc-2026-04-15-snapchat-owner-cuts-1-000-jobs-as-says-ai-will-reduce-repeti",
+      "published_at": "2026-04-15T15:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cdxdd0z2w11o",
+      "headline": "Snapchat owner cuts 1,000 jobs as says AI will reduce repetitive work",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.161,
+      "severity": 0.44,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "bbc|general|2026-04-15|snapchat-owner-cuts-1-000-jobs-as-says-ai-will-reduce-repetitive-work"
+    },
+    {
+      "id": "cbc-2026-04-15-state-of-emergency-continues-for-parts-of-manitoulin-flood-w",
+      "published_at": "2026-04-15T15:32:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/sudbury/flood-warnings-continue-9.7164501",
+      "headline": "State of Emergency continues for parts of Manitoulin, flood warnings, watches around northeastern Ontario",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.239,
+      "severity": 0.41,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "cbc|general|2026-04-15|state-of-emergency-continues-for-parts-of-manitoulin-flood-warnings-watches-arou"
+    },
+    {
+      "id": "cbc-2026-04-15-2-charged-in-halifax-harbour-incident-that-led-to-navy-sailo",
+      "published_at": "2026-04-15T17:12:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/nova-scotia/2-charged-gregory-applin-death-9.7164764",
+      "headline": "2 charged in Halifax harbour incident that led to navy sailor's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.368,
+      "severity": 0.492,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "cbc|general|2026-04-15|2-charged-in-halifax-harbour-incident-that-led-to-navy-sailor-s-death"
+    },
+    {
+      "id": "foreign-policy-2026-04-15-sudan-s-forgotten-war-enters-its-fourth-year",
+      "published_at": "2026-04-15T18:35:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/04/15/sudan-civil-war-fourth-year-regional-conflict/",
+      "headline": "Sudan's Forgotten War Enters Its Fourth Year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.145,
+      "severity": 0.486,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "foreign-policy|general|2026-04-15|sudan-s-forgotten-war-enters-its-fourth-year"
+    },
+    {
+      "id": "globe-and-mail-2026-04-15-ottawa-very-seriously-considering-social-media-ban-for-child",
+      "published_at": "2026-04-15T19:01:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-social-media-ban-children-under-16/",
+      "headline": "Ottawa 'very seriously' considering social media ban for children under 16, minister says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.329,
+      "severity": 0.482,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "globe-and-mail|general|2026-04-15|ottawa-very-seriously-considering-social-media-ban-for-children-under-16-ministe"
+    },
+    {
+      "id": "al-jazeera-2026-04-15-us-jury-finds-ticketmaster-and-live-nation-had-anticompetiti",
+      "published_at": "2026-04-15T21:28:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/4/15/us-jury-finds-ticketmaster-and-live-nation-had-anticompetitive-monopoly",
+      "headline": "US jury finds Ticketmaster and Live Nation had anticompetitive monopoly",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.174,
+      "severity": 0.593,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:49:51Z",
+      "dedup_key": "al-jazeera|general|2026-04-15|us-jury-finds-ticketmaster-and-live-nation-had-anticompetitive-monopoly"
+    }
+  ]
+}

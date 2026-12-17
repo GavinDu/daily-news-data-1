@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:18:07Z",
+    "collection_window_start": "2026-08-04T00:00:00Z",
+    "collection_window_end": "2026-08-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 269 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnn-2026-08-04-three-lions-die-in-tokyo-as-record-breaking-temperatures-hit",
+      "published_at": "2026-08-04T04:44:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/08/04/asia/japan-lions-die-heat-wave-korea-intl-hnk",
+      "headline": "Three lions die in Tokyo as record-breaking temperatures hit East Asia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.229,
+      "severity": 0.457,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "cnn|general|2026-08-04|three-lions-die-in-tokyo-as-record-breaking-temperatures-hit-east-asia"
+    },
+    {
+      "id": "abc-australia-2026-08-04-farmer-died-of-injuries-after-being-headbutted-by-dairy-cow-",
+      "published_at": "2026-08-04T05:31:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-04/farmer-dies-of-injuries-after-being-headbutted-by-dairy-cow/106994954",
+      "headline": "Farmer died of injuries after being headbutted by dairy cow in Tasmania's north-west",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.202,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "abc-australia|general|2026-08-04|farmer-died-of-injuries-after-being-headbutted-by-dairy-cow-in-tasmania-s-north"
+    },
+    {
+      "id": "bbc-2026-08-04-peterborough-man-abandoned-as-a-baby-finds-birth-family",
+      "published_at": "2026-08-04T05:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c3r0jd5j289o",
+      "headline": "Peterborough man abandoned as a baby finds birth family",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "bbc|general|2026-08-04|peterborough-man-abandoned-as-a-baby-finds-birth-family"
+    },
+    {
+      "id": "bbc-2026-08-04-charity-cyclist-82-dies-a-day-after-3-300-mile-ride-across-a",
+      "published_at": "2026-08-04T07:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c4gkpwj2je9o",
+      "headline": "Charity cyclist, 82, dies a day after 3,300 mile ride across Australia",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "bbc|general|2026-08-04|charity-cyclist-82-dies-a-day-after-3-300-mile-ride-across-australia"
+    },
+    {
+      "id": "bbc-2026-08-04-meath-and-louth-drugs-worth-8-5m-seized-during-garda-operati",
+      "published_at": "2026-08-04T07:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckgv4qkq5zzo",
+      "headline": "Meath and Louth: Drugs worth €8.5m seized during garda operation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.312,
+      "severity": 0.478,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "bbc|general|2026-08-04|meath-and-louth-drugs-worth-8-5m-seized-during-garda-operation"
+    },
+    {
+      "id": "bbc-2026-08-04-prashant-kishor-how-india-s-best-known-poll-strategist-final",
+      "published_at": "2026-08-04T08:52:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cz05x8vk71zo",
+      "headline": "Prashant Kishor: How India's best-known poll strategist finally became a lawmaker",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.179,
+      "severity": 0.445,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "bbc|general|2026-08-04|prashant-kishor-how-india-s-best-known-poll-strategist-finally-became-a-lawmaker"
+    },
+    {
+      "id": "globe-and-mail-2026-08-04-russian-ukrainian-drone-strikes-kill-at-least-five-in-each-c",
+      "published_at": "2026-08-04T09:38:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-drone-strikes/",
+      "headline": "Russian, Ukrainian drone strikes kill at least five in each country, local officials say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.354,
+      "severity": 0.489,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "globe-and-mail|general|2026-08-04|russian-ukrainian-drone-strikes-kill-at-least-five-in-each-country-local-officia"
+    },
+    {
+      "id": "cbc-2026-08-04-after-7-fire-related-deaths-in-the-city-guelph-firefighters-",
+      "published_at": "2026-08-04T10:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/kitchener-waterloo/guelph-firefighters-door-knocking-education-campaign-9.7292591",
+      "headline": "After 7 fire-related deaths in the city, Guelph firefighters will knock on doors as part of education campaign",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.123,
+      "severity": 0.381,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "cbc|general|2026-08-04|after-7-fire-related-deaths-in-the-city-guelph-firefighters-will-knock-on-doors"
+    },
+    {
+      "id": "nbc-news-2026-08-04-lindsay-clancy-s-diary-chronicled-desperation-and-brain-fog-",
+      "published_at": "2026-08-04T13:36:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/lindsay-clancys-diary-chronicled-desperation-brain-fog-killed-3-kids-rcna590738",
+      "headline": "Lindsay Clancy's diary chronicled desperation and 'brain fog' before she killed her 3 kids",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.379,
+      "severity": 0.445,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "nbc-news|general|2026-08-04|lindsay-clancy-s-diary-chronicled-desperation-and-brain-fog-before-she-killed-he"
+    },
+    {
+      "id": "bbc-2026-08-04-video-shows-russian-drone-chasing-ukrainian-street-vendor-in",
+      "published_at": "2026-08-04T16:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cn4n03xg981o",
+      "headline": "Video shows Russian drone chasing Ukrainian street vendor in 'human safari' attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.282,
+      "severity": 0.42,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "bbc|general|2026-08-04|video-shows-russian-drone-chasing-ukrainian-street-vendor-in-human-safari-attack"
+    },
+    {
+      "id": "nbc-news-2026-08-04-online-rumors-sparked-rush-by-migrants-to-spanish-territory",
+      "published_at": "2026-08-04T16:23:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/spain/morocco-spain-online-rumors-rush-migrants-ceuta-rcna590766",
+      "headline": "Online rumors sparked rush by migrants to Spanish territory",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.274,
+      "severity": 0.468,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "nbc-news|general|2026-08-04|online-rumors-sparked-rush-by-migrants-to-spanish-territory"
+    },
+    {
+      "id": "nbc-news-2026-08-04-so-you-think-you-ate-bad-lettuce-here-s-what-to-do-as-cyclos",
+      "published_at": "2026-08-04T17:00:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/health/health-news/cyclospora-outbreak-lettuce-what-do-symptoms-test-treatment-parasite-rcna590300",
+      "headline": "So you think you ate bad lettuce. Here's what to do as cyclospora outbreak persists",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "nbc-news|general|2026-08-04|so-you-think-you-ate-bad-lettuce-here-s-what-to-do-as-cyclospora-outbreak-persis"
+    },
+    {
+      "id": "cbc-2026-08-04-man-wanted-in-deadly-2024-shooting-of-winnipeg-soccer-player",
+      "published_at": "2026-08-04T18:21:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/tresor-horimbe-arrest-9.7295962",
+      "headline": "Man wanted in deadly 2024 shooting of Winnipeg soccer player arrested in B.C.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.379,
+      "severity": 0.445,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "cbc|general|2026-08-04|man-wanted-in-deadly-2024-shooting-of-winnipeg-soccer-player-arrested-in-b-c"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-04-lovitt-technologies-firebombing-terrorism-police-investigate",
+      "published_at": "2026-08-04T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/victoria/far-left-extremists-likely-behind-terror-attack-on-melbourne-defence-manufacturer-police-20260804-p60lai.html",
+      "headline": "Lovitt Technologies firebombing: Terrorism police investigate anarchist extremists over Melbourne attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.42,
+      "severity": 0.455,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-04|lovitt-technologies-firebombing-terrorism-police-investigate-anarchist-extremist"
+    },
+    {
+      "id": "cnn-2026-08-04-paramount-wbd-judge-sets-march-2027-trial-date-for-antitrust",
+      "published_at": "2026-08-04T19:50:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/08/04/media/paramount-wbd-merger-trial-march-2027",
+      "headline": "Paramount–WBD judge sets March 2027 trial date for antitrust fight",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.312,
+      "severity": 0.478,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:07Z",
+      "dedup_key": "cnn|general|2026-08-04|paramount-wbd-judge-sets-march-2027-trial-date-for-antitrust-fight"
+    }
+  ]
+}

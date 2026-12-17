@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:38:35Z",
+    "collection_window_start": "2026-10-29T00:00:00Z",
+    "collection_window_end": "2026-10-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "toronto-star": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 235 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-10-29-teen-girl-dies-after-logan-drive-by-shooting-abc-news-top-st",
+      "published_at": "2026-10-29T05:15:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-top-stories/logan-shooting-homicide-nazi-charges-madrid-train-disaster/107324464",
+      "headline": "Teen girl dies after Logan drive-by shooting | ABC News Top Stories",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "abc-australia|general|2026-10-29|teen-girl-dies-after-logan-drive-by-shooting-abc-news-top-stories"
+    },
+    {
+      "id": "business-insider-2026-10-29-stock-market-flashing-a-bubble-warning-seen-prior-to-dot-com",
+      "published_at": "2026-10-29T09:20:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/stock-market-bubble-warning-dot-com-defenisve-stocks-2026-10",
+      "headline": "Stock Market Flashing a Bubble Warning Seen Prior to Dot-Com Crash: BofA",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.706,
+      "severity": 0.526,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "business-insider|general|2026-10-29|stock-market-flashing-a-bubble-warning-seen-prior-to-dot-com-crash-bofa"
+    },
+    {
+      "id": "the-hindu-2026-10-29-spain-train-crash-what-happened-likely-cause-india-embassy-h",
+      "published_at": "2026-10-29T09:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/spain-train-crash-indian-embassy-madrid-emergency-helpline/article71639009.ece",
+      "headline": "Spain train crash: What happened, likely cause, India Embassy helpline number and more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.677,
+      "severity": 0.519,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "the-hindu|general|2026-10-29|spain-train-crash-what-happened-likely-cause-india-embassy-helpline-number-and-m"
+    },
+    {
+      "id": "the-hindu-2026-10-29-day-after-spain-train-accident-rescuers-search-crash-site-fo",
+      "published_at": "2026-10-29T09:43:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/spain-train-crash-toledo-rescue-survivors-deaths-accident-octobe-29-2026/article71639865.ece",
+      "headline": "Day after Spain train accident, rescuers search crash site for survivors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.512,
+      "severity": 0.478,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "the-hindu|general|2026-10-29|day-after-spain-train-accident-rescuers-search-crash-site-for-survivors"
+    },
+    {
+      "id": "toronto-star-2026-10-29-four-injured-two-in-life-threatening-condition-after-shootin",
+      "published_at": "2026-10-29T11:30:00Z",
+      "source": "Toronto Star",
+      "url": "https://www.thestar.com/news/gta/four-injured-two-in-life-threatening-condition-after-shooting-inside-toronto-home/article_4b582dcb-2222-4933-9d31-a93c7a53f864.html",
+      "headline": "Four injured, two in life-threatening condition after shooting inside Bridle Path home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.425,
+      "severity": 0.456,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "toronto-star|general|2026-10-29|four-injured-two-in-life-threatening-condition-after-shooting-inside-bridle-path"
+    },
+    {
+      "id": "bbc-2026-10-29-spain-urda-train-crash-shock-of-tragedy-gives-way-to-sorrow-",
+      "published_at": "2026-10-29T14:08:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckn9rq8204l0o",
+      "headline": "Spain Urda train crash: Shock of tragedy gives way to sorrow and outrage in politically divided Spain",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "bbc|general|2026-10-29|spain-urda-train-crash-shock-of-tragedy-gives-way-to-sorrow-and-outrage-in-polit"
+    },
+    {
+      "id": "bbc-2026-10-29-offshore-workers-turn-to-weight-loss-jabs-to-meet-new-helico",
+      "published_at": "2026-10-29T14:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqgx8w0537o",
+      "headline": "Offshore workers turn to weight-loss jabs to meet new helicopter weight limits",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.188,
+      "severity": 0.447,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "bbc|general|2026-10-29|offshore-workers-turn-to-weight-loss-jabs-to-meet-new-helicopter-weight-limits"
+    },
+    {
+      "id": "bbc-2026-10-29-fl-vio-bolsonaro-calls-himself-leader-of-brazil-after-electi",
+      "published_at": "2026-10-29T14:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c3x2w4109pj8o",
+      "headline": "Flávio Bolsonaro calls himself 'leader of Brazil' after election loss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "bbc|general|2026-10-29|fl-vio-bolsonaro-calls-himself-leader-of-brazil-after-election-loss"
+    },
+    {
+      "id": "cbc-2026-10-29-2-more-suspects-face-1st-degree-murder-charge-in-2022-montr-",
+      "published_at": "2026-10-29T15:29:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/2-more-suspects-to-be-charged-in-fatal-montreal-shooting-9.7401025",
+      "headline": "2 more suspects face 1st-degree murder charge in 2022 Montréal-Nord shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.338,
+      "severity": 0.434,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "cbc|general|2026-10-29|2-more-suspects-face-1st-degree-murder-charge-in-2022-montr-al-nord-shooting"
+    },
+    {
+      "id": "nz-herald-2026-10-29-i-thought-motherhood-had-killed-my-sex-drive-but-i-just-need",
+      "published_at": "2026-10-29T17:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/lifestyle/i-thought-motherhood-had-killed-my-sex-drive-but-i-just-needed-a-divorce-aine-rock/premium/G5FG6U3RKRA5BFAK4ISS3J7DR4/",
+      "headline": "I thought motherhood had killed my sex drive, but I just needed a divorce",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.015,
+      "severity": 0.354,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "nz-herald|general|2026-10-29|i-thought-motherhood-had-killed-my-sex-drive-but-i-just-needed-a-divorce"
+    },
+    {
+      "id": "nz-herald-2026-10-29-hero-flydubai-pilot-smit-machchhar-reveals-scars-from-cockpi",
+      "published_at": "2026-10-29T17:19:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/hero-flydubai-pilot-smit-machchhar-reveals-scars-from-cockpit-axe-attack/AKCLLUYQ3FHB5IKD46XF24XBAI/",
+      "headline": "Hero flydubai pilot Smit Machchhar reveals scars from cockpit axe attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.012,
+      "severity": 0.353,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "nz-herald|general|2026-10-29|hero-flydubai-pilot-smit-machchhar-reveals-scars-from-cockpit-axe-attack"
+    },
+    {
+      "id": "the-independent-2026-10-29-some-california-airports-could-flood-this-holiday-season-tha",
+      "published_at": "2026-10-29T17:47:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/california-airports-flood-el-nino-holiday-travel-b3075723.html",
+      "headline": "Some California airports could flood this holiday season thanks to El Nino, scientists warn",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.384,
+      "severity": 0.446,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "the-independent|general|2026-10-29|some-california-airports-could-flood-this-holiday-season-thanks-to-el-nino-scien"
+    },
+    {
+      "id": "cbc-2026-10-29-new-details-emerge-in-death-of-4-year-old-inuk-girl-in-care-",
+      "published_at": "2026-10-29T18:03:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/quebec-investigation-batshaw-9.7401010",
+      "headline": "New details emerge in death of 4-year-old Inuk girl in care of Montreal youth protection",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.099,
+      "severity": 0.375,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "cbc|general|2026-10-29|new-details-emerge-in-death-of-4-year-old-inuk-girl-in-care-of-montreal-youth-pr"
+    },
+    {
+      "id": "globe-and-mail-2026-10-29-alaska-s-governor-orders-probe-into-democratic-senate-campai",
+      "published_at": "2026-10-29T18:49:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/us-politics/article-alaska-midterm-election-senate-peltola/",
+      "headline": "Alaska's governor orders probe into Democratic Senate campaign over spoiler candidate controversy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.371,
+      "severity": 0.543,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "globe-and-mail|general|2026-10-29|alaska-s-governor-orders-probe-into-democratic-senate-campaign-over-spoiler-cand"
+    },
+    {
+      "id": "abc-australia-2026-10-29-patrick-stewart-star-trek-and-x-men-actor-dies-at-86",
+      "published_at": "2026-10-29T21:26:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-30/actor-sir-patrick-stewart-dies-aged-86/107326458",
+      "headline": "Patrick Stewart, Star Trek and X-Men actor, dies at 86",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.206,
+      "severity": 0.401,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:35Z",
+      "dedup_key": "abc-australia|general|2026-10-29|patrick-stewart-star-trek-and-x-men-actor-dies-at-86"
+    }
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:51:56Z",
+    "collection_window_start": "2026-04-22T00:00:00Z",
+    "collection_window_end": "2026-04-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 375 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-04-22-world-s-biggest-condom-maker-karex-to-raise-prices-due-to-ir",
+      "published_at": "2026-04-22T03:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cy71zj1381po",
+      "headline": "World's biggest condom maker Karex to raise prices due to Iran war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.187,
+      "severity": 0.397,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "bbc|general|2026-04-22|world-s-biggest-condom-maker-karex-to-raise-prices-due-to-iran-war"
+    },
+    {
+      "id": "abc-australia-2026-04-22-ballarat-man-bailed-for-dozens-of-offences-including-culpabl",
+      "published_at": "2026-04-22T05:01:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-22/man-on-bail-for-60-charges-remanded-in-ballarat/106593228",
+      "headline": "Ballarat man bailed for dozens of offences including culpable driving arrested at the wheel in Canadian",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "abc-australia|general|2026-04-22|ballarat-man-bailed-for-dozens-of-offences-including-culpable-driving-arrested-a"
+    },
+    {
+      "id": "bbc-2026-04-22-woman-at-downing-street-breast-cancer-protest-fears-for-daug",
+      "published_at": "2026-04-22T05:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5yjlgm2gejo",
+      "headline": "Woman at Downing Street breast cancer protest fears for daughters",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "bbc|general|2026-04-22|woman-at-downing-street-breast-cancer-protest-fears-for-daughters"
+    },
+    {
+      "id": "nbc-news-2026-04-22-man-sentenced-to-20-years-in-prison-in-oregon-for-death-of-h",
+      "published_at": "2026-04-22T09:11:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/man-sentenced-20-years-prison-oregon-death-girlfriend-1980s-cold-case-rcna341372",
+      "headline": "Man sentenced to 20 years in prison in Oregon for death of his then-girlfriend in 1980s cold case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.186,
+      "severity": 0.446,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "nbc-news|general|2026-04-22|man-sentenced-to-20-years-in-prison-in-oregon-for-death-of-his-then-girlfriend-i"
+    },
+    {
+      "id": "dw-2026-04-22-germany-news-lufthansa-scraps-20-000-flights",
+      "published_at": "2026-04-22T09:29:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-news-lufthansa-scraps-20000-flights/live-76891766",
+      "headline": "Germany news: Lufthansa scraps 20,000 flights",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.042,
+      "severity": 0.41,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "dw|general|2026-04-22|germany-news-lufthansa-scraps-20-000-flights"
+    },
+    {
+      "id": "indian-express-2026-04-22-how-a-powerful-chemical-blast-at-an-illegal-palghar-firecrac",
+      "published_at": "2026-04-22T09:40:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/mumbai/palghar-firecracker-factory-blast-death-toll-arrest-10649986/",
+      "headline": "How a Powerful Chemical Blast at an Illegal Palghar Firecracker Unit Killed Two and Exposed a Rural Manufacturing Racket",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.295,
+      "severity": 0.424,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "indian-express|general|2026-04-22|how-a-powerful-chemical-blast-at-an-illegal-palghar-firecracker-unit-killed-two"
+    },
+    {
+      "id": "cbc-2026-04-22-we-re-really-worried-4-grey-whales-found-dead-off-b-c-coast-",
+      "published_at": "2026-04-22T13:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/four-grey-whales-have-died-in-10-days-in-b-c-9.7172678",
+      "headline": "'We're really worried': 4 grey whales found dead off B.C. coast in 10 days",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.199,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "cbc|general|2026-04-22|we-re-really-worried-4-grey-whales-found-dead-off-b-c-coast-in-10-days"
+    },
+    {
+      "id": "the-hindu-2026-04-22-hearing-on-anticipatory-bail-pleas-of-accused-teachers-in-ni",
+      "published_at": "2026-04-22T13:32:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/hearing-on-anticipatory-bail-pleas-of-accused-teachers-in-nithin-raj-death-case-posted-to-april-23/article70892702.ece",
+      "headline": "Hearing on anticipatory bail pleas of accused teachers in Nithin Raj death case posted to April 23",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "the-hindu|general|2026-04-22|hearing-on-anticipatory-bail-pleas-of-accused-teachers-in-nithin-raj-death-case"
+    },
+    {
+      "id": "the-hindu-2026-04-22-woman-dies-after-falling-from-auto",
+      "published_at": "2026-04-22T13:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/woman-dies-after-falling-from-auto/article70892847.ece",
+      "headline": "Woman dies after falling from auto",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.308,
+      "severity": 0.427,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "the-hindu|general|2026-04-22|woman-dies-after-falling-from-auto"
+    },
+    {
+      "id": "al-jazeera-2026-04-22-what-is-uranium-enrichment-and-how-quickly-could-iran-build-",
+      "published_at": "2026-04-22T13:52:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/4/22/what-is-uranium-enrichment-and-how-quickly-could-iran-build-a-nuclear-bomb",
+      "headline": "What is uranium enrichment and how quickly could Iran build a nuclear bomb?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.007,
+      "severity": 0.352,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "al-jazeera|general|2026-04-22|what-is-uranium-enrichment-and-how-quickly-could-iran-build-a-nuclear-bomb"
+    },
+    {
+      "id": "bbc-2026-04-22-family-tribute-to-man-killed-in-hull-city-centre-attack",
+      "published_at": "2026-04-22T14:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cz0ezkxgmyyo",
+      "headline": "Family tribute to man killed in Hull city centre attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "bbc|general|2026-04-22|family-tribute-to-man-killed-in-hull-city-centre-attack"
+    },
+    {
+      "id": "cbc-2026-04-22-gunman-seen-behind-b-c-tourists-in-photo-taken-moments-befor",
+      "published_at": "2026-04-22T16:54:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/mexico-tourist-shooting-photo-9.7173166",
+      "headline": "Gunman seen behind B.C. tourists in photo taken moments before shooting at Mexican pyramids",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "cbc|general|2026-04-22|gunman-seen-behind-b-c-tourists-in-photo-taken-moments-before-shooting-at-mexica"
+    },
+    {
+      "id": "nbc-news-2026-04-22-rep-david-scott-a-georgia-democrat-dies-at-80",
+      "published_at": "2026-04-22T17:07:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/congress/georgia-rep-david-scott-dies-80-rcna341463",
+      "headline": "Rep. David Scott, a Georgia Democrat, dies at 80",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.021,
+      "severity": 0.555,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "nbc-news|general|2026-04-22|rep-david-scott-a-georgia-democrat-dies-at-80"
+    },
+    {
+      "id": "indian-express-2026-04-22-nine-charred-to-death-after-bolero-crashes-into-truck-in-up-",
+      "published_at": "2026-04-22T19:16:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/lucknow/nine-charred-to-death-after-bolero-crashes-into-truck-in-ups-mirzapur-10650918/",
+      "headline": "Nine charred to death after Bolero crashes into truck in UP's Mirzapur | Lucknow News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "indian-express|general|2026-04-22|nine-charred-to-death-after-bolero-crashes-into-truck-in-up-s-mirzapur-lucknow-n"
+    },
+    {
+      "id": "bbc-2026-04-22-cause-of-death-released-for-teen-found-dead-in-singer-d4vd-s",
+      "published_at": "2026-04-22T20:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr41yx7pxglo",
+      "headline": "Cause of death released for teen found dead in singer D4vd's car",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.116,
+      "severity": 0.429,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:51:56Z",
+      "dedup_key": "bbc|general|2026-04-22|cause-of-death-released-for-teen-found-dead-in-singer-d4vd-s-car"
+    }
+  ]
+}

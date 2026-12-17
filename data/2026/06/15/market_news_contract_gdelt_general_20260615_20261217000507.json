@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:05:07Z",
+    "collection_window_start": "2026-06-15T00:00:00Z",
+    "collection_window_end": "2026-06-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 219 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnn-2026-06-15-kyiv-pechersk-lavra-monastery-on-fire-following-major-russia",
+      "published_at": "2026-06-15T01:33:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/06/14/europe/kyiv-pechersk-lavra-monastery-fire-russian-attack-intl-hnk",
+      "headline": "Kyiv Pechersk Lavra monastery on fire following major Russian attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.34,
+      "severity": 0.435,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "cnn|general|2026-06-15|kyiv-pechersk-lavra-monastery-on-fire-following-major-russian-attack"
+    },
+    {
+      "id": "indian-express-2026-06-15-sushant-singh-rajput-s-sister-remembers-him-on-death-anniver",
+      "published_at": "2026-06-15T04:58:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/entertainment/bollywood/sushant-singh-rajputs-sister-shweta-remembers-him-sixth-death-anniversary-love-doesnt-obey-time-10739878/",
+      "headline": "Sushant Singh Rajput's sister remembers him on death anniversary: 'Love doesn't obey time' | Bollywood News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.124,
+      "severity": 0.381,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "indian-express|general|2026-06-15|sushant-singh-rajput-s-sister-remembers-him-on-death-anniversary-love-doesn-t-ob"
+    },
+    {
+      "id": "indian-express-2026-06-15-stanford-students-stage-walkout-during-sundar-pichai-s-speec",
+      "published_at": "2026-06-15T05:06:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/trending/trending-globally/stanford-students-walkout-sundar-pichai-speech-10739941/",
+      "headline": "Stanford students stage walkout during Sundar Pichai's speech",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.166,
+      "severity": 0.491,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "indian-express|general|2026-06-15|stanford-students-stage-walkout-during-sundar-pichai-s-speech"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-15-stepson-of-norway-s-crown-prince-gets-four-years-jail-for-ra",
+      "published_at": "2026-06-15T07:13:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/europe/stepson-of-norway-s-crown-prince-gets-four-years-jail-for-rape-20260615-p6070x.html",
+      "headline": "Stepson of Norway's crown prince gets four years' jail for rape",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.182,
+      "severity": 0.445,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-15|stepson-of-norway-s-crown-prince-gets-four-years-jail-for-rape"
+    },
+    {
+      "id": "bbc-2026-06-15-panther-and-leopard-among-reported-big-cat-sightings-in-wale",
+      "published_at": "2026-06-15T09:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2kjz2drkpo",
+      "headline": "Panther and leopard among reported big cat sightings in Wales",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.082,
+      "severity": 0.42,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "bbc|general|2026-06-15|panther-and-leopard-among-reported-big-cat-sightings-in-wales"
+    },
+    {
+      "id": "bbc-2026-06-15-award-winning-investigative-journalist-roger-cook-dies-aged-",
+      "published_at": "2026-06-15T09:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckg48qqwkd2o",
+      "headline": "Award-winning investigative Journalist Roger Cook dies aged 83",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.016,
+      "severity": 0.404,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "bbc|general|2026-06-15|award-winning-investigative-journalist-roger-cook-dies-aged-83"
+    },
+    {
+      "id": "cnn-2026-06-15-uk-s-ban-on-palestine-action-under-terror-legislation-was-la",
+      "published_at": "2026-06-15T10:54:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/06/15/uk/ban-palestine-action-uk-appeal-ruling-intl",
+      "headline": "UK's ban on Palestine Action under terror legislation was lawful, Court of Appeal says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.683,
+      "severity": 0.621,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "cnn|general|2026-06-15|uk-s-ban-on-palestine-action-under-terror-legislation-was-lawful-court-of-appeal"
+    },
+    {
+      "id": "cnn-2026-06-15-fox-is-buying-roku-for-22-billion",
+      "published_at": "2026-06-15T11:31:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/06/15/business/fox-roku",
+      "headline": "Fox is buying Roku for $22 billion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.25,
+      "severity": 0.462,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "cnn|general|2026-06-15|fox-is-buying-roku-for-22-billion"
+    },
+    {
+      "id": "bbc-2026-06-15-two-men-found-guilty-over-starmer-linked-arson-attacks",
+      "published_at": "2026-06-15T11:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9v2yd8vk04o",
+      "headline": "Two men found guilty over Starmer-linked arson attacks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.114,
+      "severity": 0.429,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "bbc|general|2026-06-15|two-men-found-guilty-over-starmer-linked-arson-attacks"
+    },
+    {
+      "id": "the-hindu-2026-06-15-corporation-plans-canal-strengthening-and-flood-protection-w",
+      "published_at": "2026-06-15T13:36:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/corporation-plans-canal-strengthening-and-flood-protection-works-across-tiruchi/article71105042.ece",
+      "headline": "Corporation plans canal strengthening and flood protection works across Tiruchi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.072,
+      "severity": 0.368,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "the-hindu|general|2026-06-15|corporation-plans-canal-strengthening-and-flood-protection-works-across-tiruchi"
+    },
+    {
+      "id": "the-hindu-2026-06-15-two-killed-five-others-injured-in-fire-at-restobar-in-mysuru",
+      "published_at": "2026-06-15T13:36:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/two-killed-five-others-injured-in-fire-at-restobar-in-mysuru/article71105145.ece",
+      "headline": "Two killed, five others injured in fire at restobar in Mysuru",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.272,
+      "severity": 0.418,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "the-hindu|general|2026-06-15|two-killed-five-others-injured-in-fire-at-restobar-in-mysuru"
+    },
+    {
+      "id": "bbc-2026-06-15-bonnie-tyler-out-of-coma-but-remains-very-unwell-in-portugal",
+      "published_at": "2026-06-15T16:46:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cn4d80de712o",
+      "headline": "Bonnie Tyler out of coma but remains 'very unwell' in Portugal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.255,
+      "severity": 0.464,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "bbc|general|2026-06-15|bonnie-tyler-out-of-coma-but-remains-very-unwell-in-portugal"
+    },
+    {
+      "id": "bbc-2026-06-15-starmer-announces-social-media-ban-for-under-16s",
+      "published_at": "2026-06-15T17:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c2kydl0zqeko",
+      "headline": "Starmer announces social media ban for under-16s",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.573,
+      "severity": 0.643,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "bbc|general|2026-06-15|starmer-announces-social-media-ban-for-under-16s"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-15-australia-drug-overdose-deaths-middle-aged-australians-are-n",
+      "published_at": "2026-06-15T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/the-australians-most-likely-to-die-from-accidental-drug-overdoses-20260615-p606wg.html",
+      "headline": "Australia drug overdose deaths: Middle-aged Australians are now the most at-risk group for accidental fatalities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.536,
+      "severity": 0.484,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-15|australia-drug-overdose-deaths-middle-aged-australians-are-now-the-most-at-risk"
+    },
+    {
+      "id": "nz-herald-2026-06-15-boy-racers-pour-diesel-over-central-hawke-s-bay-roads-someon",
+      "published_at": "2026-06-15T20:46:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/boy-racers-pour-diesel-over-central-hawkes-bay-roads-someone-is-going-to-be-seriously-hurt-or-killed/45352MZB5NEPPF7T3J7XPQ6KIM/",
+      "headline": "Boy racers pour diesel over Central Hawke's Bay roads: 'Someone is going to be seriously hurt or killed'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.207,
+      "severity": 0.402,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:05:07Z",
+      "dedup_key": "nz-herald|general|2026-06-15|boy-racers-pour-diesel-over-central-hawke-s-bay-roads-someone-is-going-to-be-ser"
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:06:44Z",
+    "collection_window_start": "2026-06-19T00:00:00Z",
+    "collection_window_end": "2026-06-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 279 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-06-19-the-recent-shark-attack-at-coogee-beach-may-stop-me-swimming",
+      "published_at": "2026-06-19T01:40:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/i-ve-swum-most-days-at-coogee-for-years-one-shark-might-stop-me-but-not-for-long-20260618-p607zh.html",
+      "headline": "The recent shark attack at Coogee Beach may stop me swimming there but not for long",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.067,
+      "severity": 0.367,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-19|the-recent-shark-attack-at-coogee-beach-may-stop-me-swimming-there-but-not-for-l"
+    },
+    {
+      "id": "abc-australia-2026-06-19-cyclist-urska-igart-breaks-her-jaw-in-horror-crash-at-tour-d",
+      "published_at": "2026-06-19T02:51:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-19/tour-de-suisse-femmes-crash-urska-zigart-breaks-jaw/106818476",
+      "headline": "Cyclist Urska Žigart breaks her jaw in horror crash at Tour de Suisse Femmes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "abc-australia|general|2026-06-19|cyclist-urska-igart-breaks-her-jaw-in-horror-crash-at-tour-de-suisse-femmes"
+    },
+    {
+      "id": "dw-2026-06-19-iran-war-switzerland-talks-called-off-vance-stays-in-us",
+      "published_at": "2026-06-19T04:20:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/iran-war-switzerland-talks-called-off-vance-stays-in-us/live-77620493",
+      "headline": "Iran war: Switzerland talks called off, Vance stays in US",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.053,
+      "severity": 0.463,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "dw|general|2026-06-19|iran-war-switzerland-talks-called-off-vance-stays-in-us"
+    },
+    {
+      "id": "bbc-2026-06-19-traitors-star-sam-little-i-lost-my-40k-life-savings-to-a-sca",
+      "published_at": "2026-06-19T05:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cpd34e5g1nyo",
+      "headline": "Traitors star Sam Little: 'I lost my £40k life savings to a scam'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.256,
+      "severity": 0.464,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "bbc|general|2026-06-19|traitors-star-sam-little-i-lost-my-40k-life-savings-to-a-scam"
+    },
+    {
+      "id": "bbc-2026-06-19-thousands-killed-in-us-israeli-war-on-iran-but-experts-say-t",
+      "published_at": "2026-06-19T05:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cy735xlv50ko",
+      "headline": "Thousands killed in US-Israeli war on Iran - but experts say true total may never be known",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.41,
+      "severity": 0.452,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "bbc|general|2026-06-19|thousands-killed-in-us-israeli-war-on-iran-but-experts-say-true-total-may-never"
+    },
+    {
+      "id": "the-hindu-2026-06-19-telegram-ban-verdict-delhi-hc-rejects-telegram-s-appeal-agai",
+      "published_at": "2026-06-19T05:33:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/delhi-hc-upholds-temporary-ban-on-telegram-amid-neet-ug-re-exam/article71120875.ece",
+      "headline": "Telegram ban verdict: Delhi HC rejects Telegram's appeal against temporary ban",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.734,
+      "severity": 0.533,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "the-hindu|general|2026-06-19|telegram-ban-verdict-delhi-hc-rejects-telegram-s-appeal-against-temporary-ban"
+    },
+    {
+      "id": "cnn-2026-06-19-thousands-of-baby-seals-died-on-two-remote-sub-antarctic-isl",
+      "published_at": "2026-06-19T05:40:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/06/19/australia/bird-flu-seal-pups-dead-heard-and-mcdonald-islands-intl-hnk",
+      "headline": "Thousands of baby seals died on two remote sub-Antarctic islands. Scientists now think they know why",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "cnn|general|2026-06-19|thousands-of-baby-seals-died-on-two-remote-sub-antarctic-islands-scientists-now"
+    },
+    {
+      "id": "the-independent-2026-06-19-andy-burnham-s-speech-in-full-after-landslide-victory-in-mak",
+      "published_at": "2026-06-19T07:26:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-by-election-speech-b2998940.html",
+      "headline": "Andy Burnham's speech in full after landslide victory in Makerfield by-election",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.119,
+      "severity": 0.38,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "the-independent|general|2026-06-19|andy-burnham-s-speech-in-full-after-landslide-victory-in-makerfield-by-election"
+    },
+    {
+      "id": "bbc-2026-06-19-west-belfast-man-dies-following-punch-outside-pub",
+      "published_at": "2026-06-19T08:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c20yqj0wv61o",
+      "headline": "West Belfast: Man dies following punch outside pub",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.296,
+      "severity": 0.424,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "bbc|general|2026-06-19|west-belfast-man-dies-following-punch-outside-pub"
+    },
+    {
+      "id": "bbc-2026-06-19-lebanon-says-israeli-strikes-kill-18-as-israel-says-four-sol",
+      "published_at": "2026-06-19T09:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c23ymz1n9rmo",
+      "headline": "Lebanon says Israeli strikes kill 18 as Israel says four soldiers killed by Hezbollah",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.308,
+      "severity": 0.427,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "bbc|general|2026-06-19|lebanon-says-israeli-strikes-kill-18-as-israel-says-four-soldiers-killed-by-hezb"
+    },
+    {
+      "id": "bbc-2026-06-19-uk-weather-amber-extreme-heat-warning-issued-as-35c-heatwave",
+      "published_at": "2026-06-19T09:50:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/weather/articles/cz0jde5xkjvo",
+      "headline": "UK weather: Amber extreme heat warning issued as 35C heatwave approaches",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.521,
+      "severity": 0.53,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "bbc|general|2026-06-19|uk-weather-amber-extreme-heat-warning-issued-as-35c-heatwave-approaches"
+    },
+    {
+      "id": "al-jazeera-2026-06-19-could-the-hpv-vaccine-eliminate-cervical-cancer-deaths",
+      "published_at": "2026-06-19T11:41:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/6/19/could-the-hpv-vaccine-eliminate-cervical-cancer-deaths",
+      "headline": "Could the HPV vaccine eliminate cervical cancer deaths?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.349,
+      "severity": 0.437,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "al-jazeera|general|2026-06-19|could-the-hpv-vaccine-eliminate-cervical-cancer-deaths"
+    },
+    {
+      "id": "washington-examiner-2026-06-19-giorgia-meloni-claps-back-after-trump-says-she-begged-for-ph",
+      "published_at": "2026-06-19T12:37:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/world/4616177/meloni-claps-back-her-deputy-minister-cancels-trip-us-after-trump-begged-photo/",
+      "headline": "Giorgia Meloni claps back after Trump says she 'begged' for photo",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.24,
+      "severity": 0.51,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "washington-examiner|general|2026-06-19|giorgia-meloni-claps-back-after-trump-says-she-begged-for-photo"
+    },
+    {
+      "id": "cbc-2026-06-19-inmate-27-dies-in-atlantic-institution",
+      "published_at": "2026-06-19T18:42:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/new-brunswick/27-year-old-inmate-dies-atlantic-institution-9.7242097",
+      "headline": "Inmate, 27, dies in Atlantic Institution",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.407,
+      "severity": 0.452,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "cbc|general|2026-06-19|inmate-27-dies-in-atlantic-institution"
+    },
+    {
+      "id": "bbc-2026-06-19-bedford-train-crash-what-we-we-know-so-far-as-police-confirm",
+      "published_at": "2026-06-19T19:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cn75z3nl048o",
+      "headline": "Bedford train crash: What we we know so far as police confirm at least one dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:44Z",
+      "dedup_key": "bbc|general|2026-06-19|bedford-train-crash-what-we-we-know-so-far-as-police-confirm-at-least-one-dead"
+    }
+  ]
+}

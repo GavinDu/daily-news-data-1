@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:36:20Z",
+    "collection_window_start": "2026-10-19T00:00:00Z",
+    "collection_window_end": "2026-10-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 193 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-10-19-france-protests-macron-vows-to-hold-accountable-those-who-so",
+      "published_at": "2026-10-19T01:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/france-protests-macron-vows-to-hold-accountable-those-who-sought-to-bring-down-the-republic/article71601972.ece",
+      "headline": "France protests: Macron vows to hold accountable those who 'sought to bring down the Republic'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.458,
+      "severity": 0.464,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "the-hindu|general|2026-10-19|france-protests-macron-vows-to-hold-accountable-those-who-sought-to-bring-down-t"
+    },
+    {
+      "id": "abc-australia-2026-10-19-police-charge-13-year-old-boy-over-drive-by-shooting-at-gosn",
+      "published_at": "2026-10-19T05:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-19/gosnells-house-shooting-boy-charged-/107283624",
+      "headline": "Police charge 13-year-old boy over drive-by shooting at Gosnells house",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.425,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "abc-australia|general|2026-10-19|police-charge-13-year-old-boy-over-drive-by-shooting-at-gosnells-house"
+    },
+    {
+      "id": "nbc-news-2026-10-19-cindy-crawford-breaks-silence-on-death-of-son-presley-gerber",
+      "published_at": "2026-10-19T08:08:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/cindy-crawford-breaks-silence-death-son-presley-gerber-til-meet-sweet-rcna604293",
+      "headline": "Cindy Crawford breaks silence on death of son Presley Gerber: 'Til we meet again our sweet boy'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.107,
+      "severity": 0.377,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "nbc-news|general|2026-10-19|cindy-crawford-breaks-silence-on-death-of-son-presley-gerber-til-we-meet-again-o"
+    },
+    {
+      "id": "nbc-news-2026-10-19-measles-outbreak-in-bangladesh-is-a-real-warning-to-other-na",
+      "published_at": "2026-10-19T08:17:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/asia/measles-outbreak-bangladesh-real-warning-other-nations-rcna604295",
+      "headline": "Measles outbreak in Bangladesh is a 'real warning' to other nations, experts say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.535,
+      "severity": 0.484,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "nbc-news|general|2026-10-19|measles-outbreak-in-bangladesh-is-a-real-warning-to-other-nations-experts-say"
+    },
+    {
+      "id": "cbc-2026-10-19-australian-mp-helen-haines-in-critical-condition-after-delib",
+      "published_at": "2026-10-19T10:16:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/helen-haines-car-attack-9.7386359",
+      "headline": "Australian MP Helen Haines in critical condition after deliberate vehicle attack, prime minister says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.138,
+      "severity": 0.484,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "cbc|general|2026-10-19|australian-mp-helen-haines-in-critical-condition-after-deliberate-vehicle-attack"
+    },
+    {
+      "id": "bbc-2026-10-19-the-simpsons-apu-returns-with-new-voice-after-race-row",
+      "published_at": "2026-10-19T13:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cw33x6gzgdm0o",
+      "headline": "The Simpsons: Apu returns with new voice after race row",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.132,
+      "severity": 0.433,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "bbc|general|2026-10-19|the-simpsons-apu-returns-with-new-voice-after-race-row"
+    },
+    {
+      "id": "bbc-2026-10-19-liam-payne-fans-flock-to-wolverhampton-two-years-after-his-d",
+      "published_at": "2026-10-19T13:42:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmx2d925dx14o",
+      "headline": "Liam Payne fans flock to Wolverhampton two years after his death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.316,
+      "severity": 0.429,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "bbc|general|2026-10-19|liam-payne-fans-flock-to-wolverhampton-two-years-after-his-death"
+    },
+    {
+      "id": "dw-2026-10-19-can-diplomacy-stop-another-ethiopia-eritrea-war",
+      "published_at": "2026-10-19T15:02:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/can-diplomacy-stop-another-ethiopia-eritrea-war/a-79705435",
+      "headline": "Can diplomacy stop another Ethiopia-Eritrea war?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.258,
+      "severity": 0.414,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "dw|general|2026-10-19|can-diplomacy-stop-another-ethiopia-eritrea-war"
+    },
+    {
+      "id": "bbc-2026-10-19-vinted-blocks-french-looters-listing-stolen-goods-for-sale",
+      "published_at": "2026-10-19T15:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm8xzrljv72ro",
+      "headline": "Vinted blocks French looters listing stolen goods for sale",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.392,
+      "severity": 0.498,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "bbc|general|2026-10-19|vinted-blocks-french-looters-listing-stolen-goods-for-sale"
+    },
+    {
+      "id": "abc-australia-2026-10-19-ukraine-receives-no-early-warning-as-missile-barrage-pounds-",
+      "published_at": "2026-10-19T16:11:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-20/ukraine-russia-early-warning-us-intelligence/107285706",
+      "headline": "Ukraine receives 'no early warning' as missile barrage pounds Kyiv",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.459,
+      "severity": 0.465,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "abc-australia|general|2026-10-19|ukraine-receives-no-early-warning-as-missile-barrage-pounds-kyiv"
+    },
+    {
+      "id": "bbc-2026-10-19-christiane-amanpour-cnn-reporter-and-anchor-to-leave-network",
+      "published_at": "2026-10-19T16:48:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c83vqzkrr9zeo",
+      "headline": "Christiane Amanpour: CNN reporter and anchor to leave network after 43 years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.109,
+      "severity": 0.427,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "bbc|general|2026-10-19|christiane-amanpour-cnn-reporter-and-anchor-to-leave-network-after-43-years"
+    },
+    {
+      "id": "cbc-2026-10-19-no-lockdown-at-whitehorse-long-term-care-facility-during-ill",
+      "published_at": "2026-10-19T18:19:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/north/no-lockdown-at-whitehorse-long-term-care-facility-during-illness-outbreak-9.7387105",
+      "headline": "No lockdown at Whitehorse long-term care facility during illness outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.146,
+      "severity": 0.386,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "cbc|general|2026-10-19|no-lockdown-at-whitehorse-long-term-care-facility-during-illness-outbreak"
+    },
+    {
+      "id": "nz-herald-2026-10-19-priest-killed-by-falling-crucifix-during-sermon-on-fragility",
+      "published_at": "2026-10-19T19:17:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/priest-killed-by-falling-crucifix-during-sermon-on-fragility-of-life/ZYPL6POBA5GRTJNJ4IKFCAFL5U/",
+      "headline": "Priest killed by falling crucifix during sermon on fragility of life",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.114,
+      "severity": 0.379,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "nz-herald|general|2026-10-19|priest-killed-by-falling-crucifix-during-sermon-on-fragility-of-life"
+    },
+    {
+      "id": "nz-herald-2026-10-19-rotorua-emergency-housing-drops-to-one-motel-as-crisis-era-n",
+      "published_at": "2026-10-19T19:28:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/rotorua-emergency-housing-drops-to-one-motel-as-crisis-era-numbers-collapse/XB3JWGMPRFEW7JDMO2XHICE4UU/",
+      "headline": "Rotorua emergency housing drops to one motel as crisis-era numbers collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.34,
+      "severity": 0.435,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "nz-herald|general|2026-10-19|rotorua-emergency-housing-drops-to-one-motel-as-crisis-era-numbers-collapse"
+    },
+    {
+      "id": "the-hindu-2026-10-19-west-bank-on-verge-of-explosion-senior-palestinian-official",
+      "published_at": "2026-10-19T19:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/west-bank-on-verge-of-explosion-senior-palestinian-official/article71603078.ece",
+      "headline": "West Bank on verge of 'explosion': senior Palestinian official",
+      "summary": "nonviolent struggle is a necessity and a strategic choice for all Palestinians#1053|75||peaceful confrontation with the occupation",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.329,
+      "severity": 0.482,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:36:20Z",
+      "dedup_key": "the-hindu|general|2026-10-19|west-bank-on-verge-of-explosion-senior-palestinian-official"
+    }
+  ]
+}

@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:04:21Z",
+    "collection_window_start": "2026-06-11T00:00:00Z",
+    "collection_window_end": "2026-06-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 276 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-independent-2026-06-11-sole-air-india-crash-survivor-struggling-financially-after-r",
+      "published_at": "2026-06-11T03:32:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/air-india-plane-crash-sole-survivor-vishwash-kumar-ramesh-b2993682.html",
+      "headline": "Sole Air India crash survivor 'struggling financially' after receiving just £21k to support young family",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.386,
+      "severity": 0.447,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "the-independent|general|2026-06-11|sole-air-india-crash-survivor-struggling-financially-after-receiving-just-21k-to"
+    },
+    {
+      "id": "bbc-2026-06-11-four-days-of-extreme-rain-killed-7-of-world-s-rarest-orangut",
+      "published_at": "2026-06-11T03:50:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ce8jde20v83o",
+      "headline": "Four days of extreme rain killed 7% of world's rarest orangutans, study says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.337,
+      "severity": 0.434,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "bbc|general|2026-06-11|four-days-of-extreme-rain-killed-7-of-world-s-rarest-orangutans-study-says"
+    },
+    {
+      "id": "the-independent-2026-06-11-america-s-emergency-oil-reserve-is-about-to-hit-lowest-level",
+      "published_at": "2026-06-11T05:48:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-oil-iran-us-war-crude-oil-reserves-b2993726.html",
+      "headline": "America's emergency oil reserve is about to hit lowest level since Reagan era as Trump's Iran war burns through 66M barrels",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "the-independent|general|2026-06-11|america-s-emergency-oil-reserve-is-about-to-hit-lowest-level-since-reagan-era-as"
+    },
+    {
+      "id": "nikkei-2026-06-11-thai-court-sentences-two-uyghur-men-to-death-for-2015-bangko",
+      "published_at": "2026-06-11T07:14:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/society/crime/thai-court-sentences-two-uyghur-men-to-death-for-2015-bangkok-bombing",
+      "headline": "Thai court sentences two Uyghur men to death for 2015 Bangkok bombing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "nikkei|general|2026-06-11|thai-court-sentences-two-uyghur-men-to-death-for-2015-bangkok-bombing"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-11-exxon-ceo-lee-raymond-the-darth-vader-of-global-warming-dies",
+      "published_at": "2026-06-11T07:20:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/business/companies/exxon-ceo-lee-raymond-the-darth-vader-of-global-warming-dies-at-87-20260611-p605tn.html",
+      "headline": "Exxon CEO Lee Raymond, the 'Darth Vader of global warming', dies at 87",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "XOM"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.066,
+      "severity": 0.466,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-11|exxon-ceo-lee-raymond-the-darth-vader-of-global-warming-dies-at-87"
+    },
+    {
+      "id": "the-independent-2026-06-11-man-and-teen-charged-with-murder-after-death-of-boy-12-who-w",
+      "published_at": "2026-06-11T07:39:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/pilgrims-hatch-essex-police-boy-death-b2993767.html",
+      "headline": "Man and teen charged with murder after death of boy, 12, who was hit by vehicle",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.28,
+      "severity": 0.42,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "the-independent|general|2026-06-11|man-and-teen-charged-with-murder-after-death-of-boy-12-who-was-hit-by-vehicle"
+    },
+    {
+      "id": "bbc-2026-06-11-three-indian-sailors-killed-by-us-missile-near-oman-as-us-an",
+      "published_at": "2026-06-11T08:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/live/cly7nr3jzv5t",
+      "headline": "Three Indian sailors killed by US missile near Oman, as US and Iran exchange strikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.234,
+      "severity": 0.408,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "bbc|general|2026-06-11|three-indian-sailors-killed-by-us-missile-near-oman-as-us-and-iran-exchange-stri"
+    },
+    {
+      "id": "the-hindu-2026-06-11-contract-worker-s-death-triggers-protest-in-chennai",
+      "published_at": "2026-06-11T11:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/contract-workers-death-triggers-protest-in-chennai/article71088351.ece",
+      "headline": "Contract worker's death triggers protest in Chennai",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.316,
+      "severity": 0.429,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "the-hindu|general|2026-06-11|contract-worker-s-death-triggers-protest-in-chennai"
+    },
+    {
+      "id": "the-hindu-2026-06-11-husband-arrested-hours-after-malkajgiri-woman-shot-dead-fire",
+      "published_at": "2026-06-11T13:28:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Hyderabad/husband-arrested-hours-after-malkajgiri-woman-shot-dead-firearm-ammunition-seized/article71089023.ece",
+      "headline": "Husband arrested hours after Malkajgiri woman shot dead; firearm, ammunition seized",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.423,
+      "severity": 0.456,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "the-hindu|general|2026-06-11|husband-arrested-hours-after-malkajgiri-woman-shot-dead-firearm-ammunition-seize"
+    },
+    {
+      "id": "indian-express-2026-06-11-marine-engineer-who-loved-his-job-andhra-man-among-3-killed-",
+      "published_at": "2026-06-11T15:27:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/hyderabad/vizag-marine-engineer-suresh-patnala-killed-us-strike-mt-settebello-oman-10735265/",
+      "headline": "Marine engineer who loved his job, Andhra man among 3 killed in US strike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.034,
+      "severity": 0.358,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "indian-express|general|2026-06-11|marine-engineer-who-loved-his-job-andhra-man-among-3-killed-in-us-strike"
+    },
+    {
+      "id": "haaretz-2026-06-11-trump-threatens-to-hit-iran-very-hard-tonight-hints-at-kharg",
+      "published_at": "2026-06-11T15:28:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/us-news/2026-06-11/ty-article/.premium/trump-threatens-to-hit-iran-very-hard-tonight-hints-at-kharg-island-operation/0000019e-b6c4-da29-a79e-fff540a00000",
+      "headline": "Trump Threatens to Hit Iran 'Very Hard Tonight,' Hints at Kharg Island Operation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.227,
+      "severity": 0.507,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "haaretz|general|2026-06-11|trump-threatens-to-hit-iran-very-hard-tonight-hints-at-kharg-island-operation"
+    },
+    {
+      "id": "arab-news-2026-06-11-fire-officials-report-hazardous-materials-incident-at-pentag",
+      "published_at": "2026-06-11T15:30:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2646798/world",
+      "headline": "Fire officials report hazardous materials incident at Pentagon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.028,
+      "severity": 0.407,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "arab-news|general|2026-06-11|fire-officials-report-hazardous-materials-incident-at-pentagon"
+    },
+    {
+      "id": "globe-and-mail-2026-06-11-north-american-free-trade-is-gone-dead-and-buried",
+      "published_at": "2026-06-11T18:56:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/commentary/article-north-american-free-trade-usmca-trump-maga/",
+      "headline": "North American free trade is gone, dead and buried",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "globe-and-mail|general|2026-06-11|north-american-free-trade-is-gone-dead-and-buried"
+    },
+    {
+      "id": "indian-express-2026-06-11-trump-cancels-iran-strikes-says-final-points-of-peace-deal-a",
+      "published_at": "2026-06-11T19:11:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/donald-trump-cancels-iran-strikes-strait-of-hormuz-blockade-remains-deal-sign-10735425/",
+      "headline": "Trump cancels Iran strikes, says 'final points' of peace deal approved | World News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.289,
+      "severity": 0.422,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "indian-express|general|2026-06-11|trump-cancels-iran-strikes-says-final-points-of-peace-deal-approved-world-news"
+    },
+    {
+      "id": "abc-australia-2026-06-11-black-hawk-helicopter-crash-thirty-years-ago-australia-had-i",
+      "published_at": "2026-06-11T21:02:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-12/black-hawk-tragedy-thirty-year-anniversary/106781524",
+      "headline": "Black Hawk helicopter crash: Thirty years ago, Australia had its worst peacetime military aviation disaster",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.37,
+      "severity": 0.443,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:04:21Z",
+      "dedup_key": "abc-australia|general|2026-06-11|black-hawk-helicopter-crash-thirty-years-ago-australia-had-its-worst-peacetime-m"
+    }
+  ]
+}

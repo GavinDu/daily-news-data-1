@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:58:56Z",
+    "collection_window_start": "2026-05-21T00:00:00Z",
+    "collection_window_end": "2026-05-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 345 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-05-21-people-s-conference-chief-sajad-lone-put-under-house-arrest-",
+      "published_at": "2026-05-21T03:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/peoples-conference-chief-sajad-lone-put-under-house-arrest-on-fathers-death-anniversary/article71004772.ece",
+      "headline": "People's Conference chief Sajad Lone put under house arrest on father's death anniversary",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.231,
+      "severity": 0.408,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "the-hindu|general|2026-05-21|people-s-conference-chief-sajad-lone-put-under-house-arrest-on-father-s-death-an"
+    },
+    {
+      "id": "dw-2026-05-21-philippines-orders-senator-s-arrest-over-icc-charges",
+      "published_at": "2026-05-21T06:56:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/philippines-icc-warrant-ronald-dela-rosa-war-on-drugs/a-77236603",
+      "headline": "Philippines orders senator's arrest over ICC charges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "dw|general|2026-05-21|philippines-orders-senator-s-arrest-over-icc-charges"
+    },
+    {
+      "id": "indian-express-2026-05-21-discipline-at-the-death-zone-how-a-pune-veteran-inspired-you",
+      "published_at": "2026-05-21T07:38:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/pune/giripremi-everest-expedition-2026-umesh-zirpe-team-summit-10700948/",
+      "headline": "'Discipline at the death zone': How a Pune veteran inspired youth to summit Mount Everest | Pune News",
+      "summary": "there was 6-8% jump in medicine sales#3126|78||They didn't let cancer",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.12,
+      "severity": 0.38,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "indian-express|general|2026-05-21|discipline-at-the-death-zone-how-a-pune-veteran-inspired-youth-to-summit-mount-e"
+    },
+    {
+      "id": "cbc-2026-05-21-family-of-emily-bailey-missing-since-2022-hope-police-search",
+      "published_at": "2026-05-21T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/hamilton/emily-bailey-family-home-search-9.7206348",
+      "headline": "Family of Emily Bailey, missing since 2022, hope police search of Hamilton home isn't 'another dead end'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.072,
+      "severity": 0.368,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "cbc|general|2026-05-21|family-of-emily-bailey-missing-since-2022-hope-police-search-of-hamilton-home-is"
+    },
+    {
+      "id": "al-jazeera-2026-05-21-ebola-outbreak-when-will-a-vaccine-be-developed-for-the-new-",
+      "published_at": "2026-05-21T09:35:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/21/ebola-outbreak-when-will-a-vaccine-be-developed-for-the-new-strain",
+      "headline": "Ebola outbreak: When will a vaccine be developed for the new strain?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.312,
+      "severity": 0.428,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "al-jazeera|general|2026-05-21|ebola-outbreak-when-will-a-vaccine-be-developed-for-the-new-strain"
+    },
+    {
+      "id": "indian-express-2026-05-21-warkari-remarks-ncp-sp-leader-vikas-lawande-arrested-days-af",
+      "published_at": "2026-05-21T11:16:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/pune/vikas-lawande-arrested-over-warkari-sect-remarks-in-pune-10701406/",
+      "headline": "Warkari remarks: NCP (SP) leader Vikas Lawande arrested days after black ink attack on him",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.354,
+      "severity": 0.439,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "indian-express|general|2026-05-21|warkari-remarks-ncp-sp-leader-vikas-lawande-arrested-days-after-black-ink-attack"
+    },
+    {
+      "id": "bbc-2026-05-21-china-says-us-should-stop-threats-against-cuba-after-ex-lead",
+      "published_at": "2026-05-21T11:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/clype0x7pkgo",
+      "headline": "China says US should stop 'threats' against Cuba after ex-leader charged",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "bbc|general|2026-05-21|china-says-us-should-stop-threats-against-cuba-after-ex-leader-charged"
+    },
+    {
+      "id": "al-jazeera-2026-05-21-israel-begins-deporting-gaza-aid-flotilla-activists-amid-glo",
+      "published_at": "2026-05-21T12:12:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/5/21/israel-begins-deporting-gaza-aid-flotilla-activists-amid-global-outcry",
+      "headline": "Israel begins deporting Gaza aid flotilla activists amid global outcry",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.276,
+      "severity": 0.469,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "al-jazeera|general|2026-05-21|israel-begins-deporting-gaza-aid-flotilla-activists-amid-global-outcry"
+    },
+    {
+      "id": "the-hindu-2026-05-21-student-groups-demand-independent-probe-into-death-of-univer",
+      "published_at": "2026-05-21T13:27:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/student-groups-demand-independent-probe-into-death-of-university-of-hyderabad-student/article71006122.ece",
+      "headline": "Student groups demand independent probe into death of University of Hyderabad student",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "the-hindu|general|2026-05-21|student-groups-demand-independent-probe-into-death-of-university-of-hyderabad-st"
+    },
+    {
+      "id": "the-independent-2026-05-21-gregory-bovino-launches-attack-at-trump-s-border-czar-for-po",
+      "published_at": "2026-05-21T14:52:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/gregory-bovino-tom-homan-immigration-deportations-b2981237.html",
+      "headline": "Gregory Bovino launches attack at Trump's border czar for 'political theater' and not deporting enough migrants",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.428,
+      "severity": 0.457,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "the-independent|general|2026-05-21|gregory-bovino-launches-attack-at-trump-s-border-czar-for-political-theater-and"
+    },
+    {
+      "id": "washington-examiner-2026-05-21-read-in-full-dnc-releases-2024-campaign-autopsy",
+      "published_at": "2026-05-21T15:13:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/campaigns/presidential/4577914/read-full-dnc-release-2024-campaign-autopsy/",
+      "headline": "READ IN FULL: DNC releases 2024 campaign autopsy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.133,
+      "severity": 0.483,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "washington-examiner|general|2026-05-21|read-in-full-dnc-releases-2024-campaign-autopsy"
+    },
+    {
+      "id": "the-independent-2026-05-21-experts-detail-new-theory-behind-mystery-deaths-of-italian-s",
+      "published_at": "2026-05-21T16:33:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/rescue-divers-maldives-italians-killed-scuba-accident-b2981157.html",
+      "headline": "Experts detail new theory behind mystery deaths of Italian scuba divers in Maldives",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.163,
+      "severity": 0.391,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "the-independent|general|2026-05-21|experts-detail-new-theory-behind-mystery-deaths-of-italian-scuba-divers-in-maldi"
+    },
+    {
+      "id": "the-independent-2026-05-21-ebola-outbreak-treatment-centre-set-on-fire-in-congo-amid-an",
+      "published_at": "2026-05-21T16:47:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/health/ebola-outbreak-conga-virus-rwampara-b2981384.html",
+      "headline": "Ebola outbreak: Treatment centre set on fire in Congo amid anger over burial row",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.419,
+      "severity": 0.455,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "the-independent|general|2026-05-21|ebola-outbreak-treatment-centre-set-on-fire-in-congo-amid-anger-over-burial-row"
+    },
+    {
+      "id": "bbc-2026-05-21-below-average-atlantic-hurricane-season-forecast-as-el-ni-o-",
+      "published_at": "2026-05-21T17:08:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/weather/articles/cg5pg9prp3go",
+      "headline": "Below-average Atlantic hurricane season forecast as El Niño strengthens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.101,
+      "severity": 0.425,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "bbc|general|2026-05-21|below-average-atlantic-hurricane-season-forecast-as-el-ni-o-strengthens"
+    },
+    {
+      "id": "nbc-news-2026-05-21-trump-scraps-signing-of-landmark-executive-order-regulating-",
+      "published_at": "2026-05-21T17:27:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/tech/tech-news/trump-scraps-signing-landmark-executive-order-regulating-ai-rcna346288",
+      "headline": "Trump scraps signing of landmark executive order regulating AI",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.029,
+      "severity": 0.407,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:58:56Z",
+      "dedup_key": "nbc-news|general|2026-05-21|trump-scraps-signing-of-landmark-executive-order-regulating-ai"
+    }
+  ]
+}

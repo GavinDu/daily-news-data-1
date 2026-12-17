@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:06:02Z",
+    "collection_window_start": "2026-06-18T00:00:00Z",
+    "collection_window_end": "2026-06-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "science-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 329 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-06-18-drink-driver-who-killed-nine-year-old-boy-in-gold-coast-cras",
+      "published_at": "2026-06-18T01:36:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-18/qld-drink-driver-keith-chambers-sentenced-to-14-years-jail/106812976",
+      "headline": "Drink driver who killed nine-year-old boy in Gold Coast crash sentenced to 14 years in jail",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.669,
+      "severity": 0.617,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "abc-australia|general|2026-06-18|drink-driver-who-killed-nine-year-old-boy-in-gold-coast-crash-sentenced-to-14-ye"
+    },
+    {
+      "id": "bbc-2026-06-18-teenager-dies-in-horse-drawn-carriage-accident-in-new-york",
+      "published_at": "2026-06-18T02:39:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c20yxwjn873o",
+      "headline": "Teenager dies in horse-drawn carriage accident in New York",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.141,
+      "severity": 0.435,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "bbc|general|2026-06-18|teenager-dies-in-horse-drawn-carriage-accident-in-new-york"
+    },
+    {
+      "id": "bbc-2026-06-18-bird-flu-kills-more-than-75-of-baby-seals-on-remote-australi",
+      "published_at": "2026-06-18T03:20:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr5jdy92gyeo",
+      "headline": "Bird flu kills more than 75% of baby seals on remote Australian island, study finds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.193,
+      "severity": 0.448,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "bbc|general|2026-06-18|bird-flu-kills-more-than-75-of-baby-seals-on-remote-australian-island-study-find"
+    },
+    {
+      "id": "indian-express-2026-06-18-us-iran-deal-when-will-the-strait-of-hormuz-return-to-normal",
+      "published_at": "2026-06-18T03:23:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/us-iran-deal-when-will-the-strait-of-hormuz-return-to-normalcy-10745384/",
+      "headline": "US-Iran deal: When will the Strait of Hormuz return to normalcy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.289,
+      "severity": 0.472,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "indian-express|general|2026-06-18|us-iran-deal-when-will-the-strait-of-hormuz-return-to-normalcy"
+    },
+    {
+      "id": "cnbc-2026-06-18-yann-lecun-blasts-musk-s-xai-says-labs-are-risking-bubble-ex",
+      "published_at": "2026-06-18T11:11:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/06/18/yann-lecun-elon-musk-xai-failure-ai-labs-bubble-risk.html",
+      "headline": "Yann LeCun blasts Musk's xAI, says labs are risking 'bubble explosion'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.247,
+      "severity": 0.412,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "cnbc|general|2026-06-18|yann-lecun-blasts-musk-s-xai-says-labs-are-risking-bubble-explosion"
+    },
+    {
+      "id": "bbc-2026-06-18-pitsea-e-scooter-deaths-of-siblings-bring-essex-coroner-to-t",
+      "published_at": "2026-06-18T12:52:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c862j5ywdl6o",
+      "headline": "Pitsea e-scooter deaths of siblings bring Essex coroner to tears",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "bbc|general|2026-06-18|pitsea-e-scooter-deaths-of-siblings-bring-essex-coroner-to-tears"
+    },
+    {
+      "id": "globe-and-mail-2026-06-18-increased-flood-risk-expected-on-thursday-toronto-conservati",
+      "published_at": "2026-06-18T14:38:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/toronto/article-increased-flood-risk-toronto-thursday-don-valley-parkway-rain-storms/",
+      "headline": "Increased flood risk expected on Thursday, Toronto Conservation Authority warns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.491,
+      "severity": 0.473,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "globe-and-mail|general|2026-06-18|increased-flood-risk-expected-on-thursday-toronto-conservation-authority-warns"
+    },
+    {
+      "id": "bbc-2026-06-18-second-north-york-moors-wildfire-caused-by-smoker-watching-f",
+      "published_at": "2026-06-18T15:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c2ey3gd37dyo",
+      "headline": "Second North York Moors wildfire \"caused by smoker watching first\"",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.116,
+      "severity": 0.379,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "bbc|general|2026-06-18|second-north-york-moors-wildfire-caused-by-smoker-watching-first"
+    },
+    {
+      "id": "washington-examiner-2026-06-18-senate-democrats-pressure-rfk-jr-for-federal-vaccine-policy-",
+      "published_at": "2026-06-18T16:06:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/policy/healthcare/4614366/senate-democrats-pressure-rfk-jr-vaccine-policy-records/",
+      "headline": "Senate Democrats pressure RFK Jr. for federal vaccine policy records",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.042,
+      "severity": 0.36,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "washington-examiner|general|2026-06-18|senate-democrats-pressure-rfk-jr-for-federal-vaccine-policy-records"
+    },
+    {
+      "id": "cbc-2026-06-18-man-21-found-dead-outside-in-northern-manitoba-community",
+      "published_at": "2026-06-18T17:08:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/suspicious-death-leaf-rapids-9.7240288",
+      "headline": "Man, 21, found dead outside in northern Manitoba community",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.268,
+      "severity": 0.417,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "cbc|general|2026-06-18|man-21-found-dead-outside-in-northern-manitoba-community"
+    },
+    {
+      "id": "bbc-2026-06-18-tributes-to-boxer-who-died-in-thailand-in-tuk-tuk-incident",
+      "published_at": "2026-06-18T17:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c0lynp1npg6o",
+      "headline": "Tributes to boxer who died in Thailand in tuk-tuk incident",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.128,
+      "severity": 0.382,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "bbc|general|2026-06-18|tributes-to-boxer-who-died-in-thailand-in-tuk-tuk-incident"
+    },
+    {
+      "id": "science-news-2026-06-18-a-2011-earthquake-bounced-a-seismic-wave-off-earth-s-core-nu",
+      "published_at": "2026-06-18T18:00:00Z",
+      "source": "Science News",
+      "url": "https://www.sciencenews.org/article/japan-earthquake-seismic-wave-core",
+      "headline": "A 2011 earthquake bounced a seismic wave off Earth's core, nudging Japan east",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.147,
+      "severity": 0.387,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "science-news|general|2026-06-18|a-2011-earthquake-bounced-a-seismic-wave-off-earth-s-core-nudging-japan-east"
+    },
+    {
+      "id": "globe-and-mail-2026-06-18-canadian-killed-in-accidental-shooting-at-south-african-wild",
+      "published_at": "2026-06-18T19:23:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-canadian-shot-south-africa-kruger-wildlife-park/",
+      "headline": "Canadian killed in 'accidental' shooting at South African wildlife park, authorities say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.279,
+      "severity": 0.42,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "globe-and-mail|general|2026-06-18|canadian-killed-in-accidental-shooting-at-south-african-wildlife-park-authoritie"
+    },
+    {
+      "id": "arab-news-2026-06-18-three-killed-in-israeli-drone-strike-on-gaza-city-s-al-rimal",
+      "published_at": "2026-06-18T20:13:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2647756/middle-east",
+      "headline": "Three killed in Israeli drone strike on Gaza City's Al-Rimal neighborhood",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.32,
+      "severity": 0.43,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "arab-news|general|2026-06-18|three-killed-in-israeli-drone-strike-on-gaza-city-s-al-rimal-neighborhood"
+    },
+    {
+      "id": "indian-express-2026-06-18-delhi-high-court-questions-centre-s-telegram-ban-reserves-ve",
+      "published_at": "2026-06-18T20:14:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/delhi-high-court-questions-centres-telegram-ban-reserves-verdict-10746887/",
+      "headline": "Delhi High Court questions Centre's Telegram ban; reserves verdict | Legal News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.541,
+      "severity": 0.485,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:06:02Z",
+      "dedup_key": "indian-express|general|2026-06-18|delhi-high-court-questions-centre-s-telegram-ban-reserves-verdict-legal-news"
+    }
+  ]
+}

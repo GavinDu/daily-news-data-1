@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:38:04Z",
+    "collection_window_start": "2026-10-28T00:00:00Z",
+    "collection_window_end": "2026-10-28T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nature": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 211 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nature-2026-10-28-how-the-pandemic-changed-trust-in-science-in-four-charts",
+      "published_at": "2026-10-28T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-03248-z",
+      "headline": "How the pandemic changed trust in science — in four charts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.176,
+      "severity": 0.394,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "nature|general|2026-10-28|how-the-pandemic-changed-trust-in-science-in-four-charts"
+    },
+    {
+      "id": "nz-herald-2026-10-28-ruakituri-crash-pedestrian-dies-another-person-seriously-inj",
+      "published_at": "2026-10-28T03:14:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/gisborne-herald/news/ruakituri-crash-pedestrian-dies-another-person-seriously-injured-on-rural-property-near-wairoa/IV5AUV4JORD73ABN5D7KBXQFVY/",
+      "headline": "Ruakituri crash: Pedestrian dies, another person seriously injured on rural property near Wairoa",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.672,
+      "severity": 0.518,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "nz-herald|general|2026-10-28|ruakituri-crash-pedestrian-dies-another-person-seriously-injured-on-rural-proper"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-28-lynd-road-death-investigation-police-appeal-for-information-",
+      "published_at": "2026-10-28T03:33:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/infant-girl-s-death-from-serious-injuries-prompts-investigation-20261028-p619ei.html",
+      "headline": "Lynd Road death investigation: Police appeal for information two years after infant's passing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-28|lynd-road-death-investigation-police-appeal-for-information-two-years-after-infa"
+    },
+    {
+      "id": "bbc-2026-10-28-israel-elections-arab-parties-could-hold-key-as-netanyahu-an",
+      "published_at": "2026-10-28T06:52:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cjy561y4pl56o",
+      "headline": "Israel elections: Arab parties could hold key as Netanyahu and Eisenkot set to fall short of victory",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.607,
+      "severity": 0.552,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "bbc|general|2026-10-28|israel-elections-arab-parties-could-hold-key-as-netanyahu-and-eisenkot-set-to-fa"
+    },
+    {
+      "id": "cbc-2026-10-28-deaths-associated-with-wildfire-smoke-up-about-275-in-canada",
+      "published_at": "2026-10-28T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/health/canada-wildfire-smoke-deaths-climate-change-9.7398902",
+      "headline": "Deaths associated with wildfire smoke up about 275% in Canada, new report says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.03,
+      "severity": 0.357,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "cbc|general|2026-10-28|deaths-associated-with-wildfire-smoke-up-about-275-in-canada-new-report-says"
+    },
+    {
+      "id": "the-hindu-2026-10-28-m-p-govt-transfers-officers-amid-deaths-linked-to-illicit-li",
+      "published_at": "2026-10-28T09:45:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/madhya-pradesh/mp-govt-transfers-officers-amid-deaths-linked-to-illicit-liquor/article71631588.ece",
+      "headline": "M.P. govt. transfers officers amid 'deaths' linked to illicit liquor",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.355,
+      "severity": 0.439,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "the-hindu|general|2026-10-28|m-p-govt-transfers-officers-amid-deaths-linked-to-illicit-liquor"
+    },
+    {
+      "id": "dw-2026-10-28-spain-train-crash-68-killed-3-days-of-mourning-declared",
+      "published_at": "2026-10-28T10:47:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/spanish-train-crash-leaves-68-dead-pm-sanchez-declares-3-days-of-mourning/live-79785087",
+      "headline": "Spain train crash: 68 killed, 3 days of mourning declared",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.596,
+      "severity": 0.499,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "dw|general|2026-10-28|spain-train-crash-68-killed-3-days-of-mourning-declared"
+    },
+    {
+      "id": "abc-australia-2026-10-28-at-least-three-killed-thousands-evacuated-as-cyclone-hits-in",
+      "published_at": "2026-10-28T15:35:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-29/cyclone-arnab-hits-india-east-coast/107321328",
+      "headline": "At least three killed, thousands evacuated as cyclone hits India's eastern coast",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.304,
+      "severity": 0.426,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "abc-australia|general|2026-10-28|at-least-three-killed-thousands-evacuated-as-cyclone-hits-india-s-eastern-coast"
+    },
+    {
+      "id": "bbc-2026-10-28-netanyahu-s-bloc-leading-israel-election-but-short-of-majori",
+      "published_at": "2026-10-28T16:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmdx3knq1xexo",
+      "headline": "Netanyahu's bloc leading Israel election but short of majority, partial results show",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.049,
+      "severity": 0.362,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "bbc|general|2026-10-28|netanyahu-s-bloc-leading-israel-election-but-short-of-majority-partial-results-s"
+    },
+    {
+      "id": "cnbc-2026-10-28-macbook-pro-apple-brings-touch-to-the-mac",
+      "published_at": "2026-10-28T17:08:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/10/28/apple-mac-touchscreen-launch.html",
+      "headline": "MacBook Pro: Apple brings touch to the Mac",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "AAPL"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.017,
+      "severity": 0.504,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "cnbc|general|2026-10-28|macbook-pro-apple-brings-touch-to-the-mac"
+    },
+    {
+      "id": "bbc-2026-10-28-spanish-rail-crash-bloodied-dazed-and-angry-how-passengers-r",
+      "published_at": "2026-10-28T17:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm9qzd47ng98o",
+      "headline": "Spanish rail crash: Bloodied, dazed and angry - how passengers' rail journey turned to disaster",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.575,
+      "severity": 0.494,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "bbc|general|2026-10-28|spanish-rail-crash-bloodied-dazed-and-angry-how-passengers-rail-journey-turned-t"
+    },
+    {
+      "id": "the-hindu-2026-10-28-news-analysis-what-has-driven-the-high-arab-turnout-in-israe",
+      "published_at": "2026-10-28T17:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/news-analysis-what-has-driven-the-high-arab-turnout-in-israels-elections/article71637664.ece",
+      "headline": "News Analysis | What has driven the high Arab turnout in Israel's elections?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.071,
+      "severity": 0.418,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "the-hindu|general|2026-10-28|news-analysis-what-has-driven-the-high-arab-turnout-in-israel-s-elections"
+    },
+    {
+      "id": "abc-australia-2026-10-28-man-arrested-after-woman-dies-from-stab-wounds-at-armidale-u",
+      "published_at": "2026-10-28T21:06:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-10-29/man-arrested-over-fatal-satbbing-armidale/107321580",
+      "headline": "Man arrested after woman dies from stab wounds at Armidale unit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.472,
+      "severity": 0.468,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "abc-australia|general|2026-10-28|man-arrested-after-woman-dies-from-stab-wounds-at-armidale-unit"
+    },
+    {
+      "id": "nbc-news-2026-10-28-hayden-panettiere-s-death-is-ruled-accidental-and-police-inv",
+      "published_at": "2026-10-28T21:08:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/hayden-panettieres-death-ruled-accidental-police-investigation-closed-rcna606223",
+      "headline": "Hayden Panettiere's death is ruled accidental, and police investigation is closed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "nbc-news|general|2026-10-28|hayden-panettiere-s-death-is-ruled-accidental-and-police-investigation-is-closed"
+    },
+    {
+      "id": "bbc-2026-10-28-high-speed-train-crash-kills-at-least-68-people-in-spain",
+      "published_at": "2026-10-28T21:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6p3g84kjqjlo",
+      "headline": "High-speed train crash kills at least 68 people in Spain",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.699,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:38:04Z",
+      "dedup_key": "bbc|general|2026-10-28|high-speed-train-crash-kills-at-least-68-people-in-spain"
+    }
+  ]
+}

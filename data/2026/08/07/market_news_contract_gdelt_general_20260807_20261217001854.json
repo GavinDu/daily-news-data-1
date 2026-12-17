@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:18:54Z",
+    "collection_window_start": "2026-08-07T00:00:00Z",
+    "collection_window_end": "2026-08-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 154 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-independent-2026-08-07-trump-2028-president-poses-as-decorated-general-and-threaten",
+      "published_at": "2026-08-07T02:02:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-2028-general-patton-post-b3029042.html",
+      "headline": "'Trump 2028': President poses as decorated general and threatens to run again in bizarre series of AI posts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.042,
+      "severity": 0.36,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "the-independent|general|2026-08-07|trump-2028-president-poses-as-decorated-general-and-threatens-to-run-again-in-bi"
+    },
+    {
+      "id": "abc-australia-2026-08-07-ndis-senate-inquiry-hears-concerns-of-carer-burnout-slashing",
+      "published_at": "2026-08-07T02:36:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-07/ndis-senate-inquiry-main-takeaways/107002938",
+      "headline": "NDIS Senate inquiry hears concerns of carer burnout, slashing of social supports and 'dangerous' ministerial powers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.186,
+      "severity": 0.396,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "abc-australia|general|2026-08-07|ndis-senate-inquiry-hears-concerns-of-carer-burnout-slashing-of-social-supports"
+    },
+    {
+      "id": "cbc-2026-08-07-wildfire-that-broke-out-in-metro-vancouver-s-belcarra-region",
+      "published_at": "2026-08-07T02:52:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/metro-vancouver-wildfire-being-held-belcarra-park-anmore-9.7299194",
+      "headline": "Wildfire that broke out in Metro Vancouver's Belcarra Regional Park now being held",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "cbc|general|2026-08-07|wildfire-that-broke-out-in-metro-vancouver-s-belcarra-regional-park-now-being-he"
+    },
+    {
+      "id": "nikkei-2026-08-07-seven-dead-including-gunman-at-thailand-school-shooting",
+      "published_at": "2026-08-07T06:50:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/society/crime/seven-dead-including-gunman-at-thailand-school-shooting",
+      "headline": "Seven dead, including gunman, at Thailand school shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.361,
+      "severity": 0.44,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "nikkei|general|2026-08-07|seven-dead-including-gunman-at-thailand-school-shooting"
+    },
+    {
+      "id": "the-hindu-2026-08-07-four-year-old-boy-killed-as-speeding-car-knocks-down-two-whe",
+      "published_at": "2026-08-07T09:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/four-year-old-boy-killed-as-speeding-car-knocks-down-two-wheeler-near-mambakkam/article71316534.ece",
+      "headline": "Four-year-old boy killed as speeding car knocks down two-wheeler near Mambakkam",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.357,
+      "severity": 0.439,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "the-hindu|general|2026-08-07|four-year-old-boy-killed-as-speeding-car-knocks-down-two-wheeler-near-mambakkam"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-07-more-laughingstocks-than-legends-the-collapse-of-border-forc",
+      "published_at": "2026-08-07T09:40:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/more-laughingstocks-than-legends-the-collapse-of-border-force-s-secret-spy-unit-20260610-p605ge.html",
+      "headline": "More laughingstocks than legends: The collapse of Border Force's secret spy unit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.174,
+      "severity": 0.393,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-07|more-laughingstocks-than-legends-the-collapse-of-border-force-s-secret-spy-unit"
+    },
+    {
+      "id": "bbc-2026-08-07-major-restoration-work-to-begin-on-historic-war-memorials",
+      "published_at": "2026-08-07T12:47:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ce85gzd2g9eo",
+      "headline": "Major restoration work to begin on historic war memorials",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.162,
+      "severity": 0.39,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "bbc|general|2026-08-07|major-restoration-work-to-begin-on-historic-war-memorials"
+    },
+    {
+      "id": "cbc-2026-08-07-wildfire-smoke-hot-weather-putting-vancouver-s-unhoused-peop",
+      "published_at": "2026-08-07T13:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/wildfire-smoke-hot-weather-vancouver-unhoused-9.7299030",
+      "headline": "Wildfire smoke, hot weather putting Vancouver's unhoused people at risk",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.256,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "cbc|general|2026-08-07|wildfire-smoke-hot-weather-putting-vancouver-s-unhoused-people-at-risk"
+    },
+    {
+      "id": "the-hindu-2026-08-07-three-inmates-killed-over-20-injured-in-fresh-prison-clashes",
+      "published_at": "2026-08-07T15:38:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/three-inmates-killed-over-20-injured-in-fresh-prison-clashes-in-sri-lanka/article71318809.ece",
+      "headline": "Three inmates killed, over 20 injured in fresh prison clashes in Sri Lanka",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "the-hindu|general|2026-08-07|three-inmates-killed-over-20-injured-in-fresh-prison-clashes-in-sri-lanka"
+    },
+    {
+      "id": "nz-herald-2026-08-07-election-2026-national-party-to-reveal-its-list-for-november",
+      "published_at": "2026-08-07T17:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/politics/election-2026-national-party-to-reveal-its-list-for-november-7-vote/7VOKZIKA6ZDF7EODWHBKFBMMUI/",
+      "headline": "Election 2026: National Party to reveal its list for November 7 vote",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.054,
+      "severity": 0.363,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "nz-herald|general|2026-08-07|election-2026-national-party-to-reveal-its-list-for-november-7-vote"
+    },
+    {
+      "id": "bbc-2026-08-07-scottish-football-summit-critically-important-meeting-called",
+      "published_at": "2026-08-07T17:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cglj813z9rro",
+      "headline": "Scottish football summit: 'Critically important' meeting called on future",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.098,
+      "severity": 0.374,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "bbc|general|2026-08-07|scottish-football-summit-critically-important-meeting-called-on-future"
+    },
+    {
+      "id": "nbc-news-2026-08-07-senate-passes-sanctions-bill-on-russia-and-iran-named-for-la",
+      "published_at": "2026-08-07T17:24:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/congress/senate-passes-sanctions-bill-russia-iran-named-late-sen-lindsey-graham-rcna589949",
+      "headline": "Senate passes sanctions bill on Russia and Iran named for late Sen. Lindsey Graham",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.158,
+      "severity": 0.439,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "nbc-news|general|2026-08-07|senate-passes-sanctions-bill-on-russia-and-iran-named-for-late-sen-lindsey-graha"
+    },
+    {
+      "id": "abc-australia-2026-08-07-grieving-mother-of-afl-star-adam-hunter-who-died-with-cte-sl",
+      "published_at": "2026-08-07T18:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-08/adam-hunter-mother-accuses-afl-of-cover-up-on-brain-injury-cte/107008390",
+      "headline": "Grieving mother of AFL star Adam Hunter, who died with CTE, slams the league",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.186,
+      "severity": 0.396,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "abc-australia|general|2026-08-07|grieving-mother-of-afl-star-adam-hunter-who-died-with-cte-slams-the-league"
+    },
+    {
+      "id": "haaretz-2026-08-07-lebanon-israel-agree-shortlist-of-countries-that-could-send-",
+      "published_at": "2026-08-07T20:00:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/2026-08-07/ty-article/.premium/lebanon-israel-agree-on-countries-that-could-verify-hezbollah-disarmament/0000019f-dd90-d86b-a59f-ddb647af0000",
+      "headline": "Lebanon, Israel Agree Shortlist of Countries That Could Send Troops to Verify Hezbollah Disarmament",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "haaretz|general|2026-08-07|lebanon-israel-agree-shortlist-of-countries-that-could-send-troops-to-verify-hez"
+    },
+    {
+      "id": "haaretz-2026-08-07-four-killed-in-houthi-attacks-in-yemen-and-saudi-arabia-sour",
+      "published_at": "2026-08-07T21:00:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-08-08/ty-article-live/four-killed-in-houthi-attacks-in-yemen-and-saudi-arabia-sources-say/0000019f-ddff-d86b-a59f-ddff5b7b0004",
+      "headline": "Four Killed in Houthi Attacks in Yemen and Saudi Arabia, Sources Say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:18:54Z",
+      "dedup_key": "haaretz|general|2026-08-07|four-killed-in-houthi-attacks-in-yemen-and-saudi-arabia-sources-say"
+    }
+  ]
+}

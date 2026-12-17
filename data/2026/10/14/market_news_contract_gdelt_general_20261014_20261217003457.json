@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:34:57Z",
+    "collection_window_start": "2026-10-14T00:00:00Z",
+    "collection_window_end": "2026-10-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 201 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-10-14-anti-cec-protest-live-cjp-s-legal-head-ratna-singh-alleges-d",
+      "published_at": "2026-10-14T01:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/anti-cec-protests-cjp-arrest-rahul-gandhi-india-bloc-gyanesh-kumar-resignation-saurav-das-ashutosh-ranka-live-updates/article71582057.ece",
+      "headline": "Anti-CEC protest LIVE | CJP's legal head Ratna Singh alleges Delhi Police arrested Saurav Das, Ashutosh Ranka and Ajinkya Shinde in Jantar Mantar case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.046,
+      "severity": 0.361,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "the-hindu|general|2026-10-14|anti-cec-protest-live-cjp-s-legal-head-ratna-singh-alleges-delhi-police-arrested"
+    },
+    {
+      "id": "nz-herald-2026-10-14-teen-arrested-after-man-seriously-injured-on-new-plymouth-co",
+      "published_at": "2026-10-14T04:59:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/crime/teen-arrested-after-man-seriously-injured-on-new-plymouth-coastal-walkway/OHEW2C5NNRFXDB36PXDVNX4PVQ/",
+      "headline": "Teen arrested after man seriously injured on New Plymouth Coastal Walkway",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "nz-herald|general|2026-10-14|teen-arrested-after-man-seriously-injured-on-new-plymouth-coastal-walkway"
+    },
+    {
+      "id": "bbc-2026-10-14-republic-of-ireland-public-sector-strike-begins",
+      "published_at": "2026-10-14T05:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjn5vxlrgqn4o",
+      "headline": "Republic of Ireland: Public sector strike begins",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.205,
+      "severity": 0.401,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "bbc|general|2026-10-14|republic-of-ireland-public-sector-strike-begins"
+    },
+    {
+      "id": "haaretz-2026-10-14-attack-on-saudi-aramco-building-causes-fire-as-saudi-houthi-",
+      "published_at": "2026-10-14T05:43:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/2026-10-14/ty-article/attack-on-saudi-aramco-building-causes-fire-as-saudi-houthi-fighting-grows/000001a1-38b5-d599-a9a3-7afd9ab60000",
+      "headline": "Attack on Saudi Aramco Building Causes Fire as Saudi-Houthi Fighting Grows",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.098,
+      "severity": 0.374,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "haaretz|general|2026-10-14|attack-on-saudi-aramco-building-causes-fire-as-saudi-houthi-fighting-grows"
+    },
+    {
+      "id": "bbc-2026-10-14-swimmer-archie-goodburn-to-meet-prime-minister-over-cancer-f",
+      "published_at": "2026-10-14T07:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm74pn052j2vo",
+      "headline": "Swimmer Archie Goodburn to meet prime minister over cancer funding",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.38,
+      "severity": 0.445,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "bbc|general|2026-10-14|swimmer-archie-goodburn-to-meet-prime-minister-over-cancer-funding"
+    },
+    {
+      "id": "cbc-2026-10-14-another-needless-death-fatal-house-fire-under-investigation-",
+      "published_at": "2026-10-14T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/thunder-bay/poplar-hill-fatal-house-fire-9.7379512",
+      "headline": "'Another needless death': Fatal house fire under investigation in Poplar Hill First Nation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.124,
+      "severity": 0.381,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "cbc|general|2026-10-14|another-needless-death-fatal-house-fire-under-investigation-in-poplar-hill-first"
+    },
+    {
+      "id": "foreign-policy-2026-10-14-iran-war-shows-u-s-military-needs-a-new-basing-strategy",
+      "published_at": "2026-10-14T09:00:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/10/14/iran-war-us-military-base-strategy-allies-defense/",
+      "headline": "Iran War Shows U.S. Military Needs a New Basing Strategy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.235,
+      "severity": 0.409,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "foreign-policy|general|2026-10-14|iran-war-shows-u-s-military-needs-a-new-basing-strategy"
+    },
+    {
+      "id": "sydney-morning-herald-2026-10-14-pilot-who-survived-muchea-plane-crash-tells-of-moment-he-kne",
+      "published_at": "2026-10-14T09:26:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/western-australia/pilot-who-survived-muchea-plane-crash-tells-of-moment-he-knew-he-was-in-trouble-20261014-p615n1.html",
+      "headline": "Pilot who survived Muchea plane crash tells of moment he knew he was in trouble",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.435,
+      "severity": 0.459,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "sydney-morning-herald|general|2026-10-14|pilot-who-survived-muchea-plane-crash-tells-of-moment-he-knew-he-was-in-trouble"
+    },
+    {
+      "id": "globe-and-mail-2026-10-14-roller-coaster-rider-s-death-puts-spotlight-on-safety-and-re",
+      "published_at": "2026-10-14T12:22:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-roller-coaster-death-six-flags-amusement-park-safety/",
+      "headline": "Roller coaster rider's death puts spotlight on safety and regulation of amusement park rides",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.01,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "globe-and-mail|general|2026-10-14|roller-coaster-rider-s-death-puts-spotlight-on-safety-and-regulation-of-amusemen"
+    },
+    {
+      "id": "globe-and-mail-2026-10-14-russia-continues-strikes-on-ukraine-s-energy-sites-despite-t",
+      "published_at": "2026-10-14T12:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-russia-ukraine-trump-energy-ceasefire-strikes/",
+      "headline": "Russia continues strikes on Ukraine's energy sites despite Trump's ceasefire, Zelensky says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.013,
+      "severity": 0.353,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "globe-and-mail|general|2026-10-14|russia-continues-strikes-on-ukraine-s-energy-sites-despite-trump-s-ceasefire-zel"
+    },
+    {
+      "id": "globe-and-mail-2026-10-14-irene-mathyssen-longtime-london-ndp-mp-dies-at-75",
+      "published_at": "2026-10-14T15:49:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-irene-mathyssen-ndp-mp-dies/",
+      "headline": "Irene Mathyssen, longtime London NDP MP,  dies at 75",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "globe-and-mail|general|2026-10-14|irene-mathyssen-longtime-london-ndp-mp-dies-at-75"
+    },
+    {
+      "id": "bbc-2026-10-14-cancer-death-exposes-eye-care-follow-up-failures-coroner-war",
+      "published_at": "2026-10-14T16:17:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm0e0q1jg388o",
+      "headline": "Cancer death exposes eye care follow-up failures, coroner warns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.303,
+      "severity": 0.426,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "bbc|general|2026-10-14|cancer-death-exposes-eye-care-follow-up-failures-coroner-warns"
+    },
+    {
+      "id": "nikkei-2026-10-14-japan-weighs-considering-nuclear-powered-subs-in-updated-sec",
+      "published_at": "2026-10-14T16:22:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/politics/defense/japan-weighs-considering-nuclear-powered-subs-in-updated-security-policies",
+      "headline": "Japan weighs considering nuclear-powered subs in updated security policies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.167,
+      "severity": 0.392,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "nikkei|general|2026-10-14|japan-weighs-considering-nuclear-powered-subs-in-updated-security-policies"
+    },
+    {
+      "id": "the-hindu-2026-10-14-sometimes-to-give-peace-to-the-living-the-dead-would-have-to",
+      "published_at": "2026-10-14T19:04:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/sometimes-to-give-peace-to-the-living-the-dead-would-have-to-be-disturbed-says-madras-high-court/article71584560.ece",
+      "headline": "Sometimes, to give peace to the living, the dead would have to be disturbed, says Madras High Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.19,
+      "severity": 0.397,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "the-hindu|general|2026-10-14|sometimes-to-give-peace-to-the-living-the-dead-would-have-to-be-disturbed-says-m"
+    },
+    {
+      "id": "cbc-2026-10-14-katie-zacharia-fails-to-impress-in-brief-debut-as-white-hous",
+      "published_at": "2026-10-14T20:22:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/white-house-press-secretary-zacharia-debut-9.7380732",
+      "headline": "Katie Zacharia fails to impress in brief debut as White House press secretary",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.018,
+      "severity": 0.404,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:34:57Z",
+      "dedup_key": "cbc|general|2026-10-14|katie-zacharia-fails-to-impress-in-brief-debut-as-white-house-press-secretary"
+    }
+  ]
+}

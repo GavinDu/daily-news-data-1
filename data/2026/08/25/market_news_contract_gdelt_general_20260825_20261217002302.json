@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:23:02Z",
+    "collection_window_start": "2026-08-25T00:00:00Z",
+    "collection_window_end": "2026-08-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 265 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-08-25-after-e-scooter-death-kamloops-resident-wants-city-to-withdr",
+      "published_at": "2026-08-25T01:17:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/e-scooter-death-kamloops-petition-9.7319139",
+      "headline": "After e-scooter death, Kamloops resident wants city to withdraw from B.C. pilot program",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.228,
+      "severity": 0.407,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "cbc|general|2026-08-25|after-e-scooter-death-kamloops-resident-wants-city-to-withdraw-from-b-c-pilot-pr"
+    },
+    {
+      "id": "straits-times-2026-08-25-russia-s-afipsky-oil-refinery-on-fire-after-drone-attack-two",
+      "published_at": "2026-08-25T05:28:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/russias-afipsky-oil-refinery-on-fire-after-drone-attack-two-dead-governor-says",
+      "headline": "Russia's Afipsky oil refinery on fire after drone attack, two dead, governor says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.288,
+      "severity": 0.422,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "straits-times|general|2026-08-25|russia-s-afipsky-oil-refinery-on-fire-after-drone-attack-two-dead-governor-says"
+    },
+    {
+      "id": "straits-times-2026-08-25-german-investigators-find-third-drone-explosives-after-faile",
+      "published_at": "2026-08-25T05:33:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/europe/german-investigators-find-third-drone-explosives-after-failed-airport-attack-media-say",
+      "headline": "German investigators find third drone, explosives after failed airport attack, media say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.343,
+      "severity": 0.436,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "straits-times|general|2026-08-25|german-investigators-find-third-drone-explosives-after-failed-airport-attack-med"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-25-st-andrew-s-cathedral-school-how-the-school-is-tackling-gend",
+      "published_at": "2026-08-25T09:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/nsw/how-this-sydney-private-school-asked-students-to-help-solve-the-consent-crisis-20260824-p60r06.html",
+      "headline": "St Andrew's Cathedral School: How the school is tackling gender-based violence and coercive control following the death of Lilie James",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.142,
+      "severity": 0.385,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-25|st-andrew-s-cathedral-school-how-the-school-is-tackling-gender-based-violence-an"
+    },
+    {
+      "id": "the-independent-2026-08-25-badenoch-plotted-to-take-out-sunak-as-prime-minister-before-",
+      "published_at": "2026-08-25T10:39:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/politics/kemi-badenoch-rishi-sunak-anthony-seldon-book-b3037222.html",
+      "headline": "Badenoch plotted to 'take out' Sunak as prime minister before Labour's landslide election victory, new book claims",
+      "summary": "constructing imaginary cabinets and offering jobs#4187|137||They probably want me to tell them to f*** off so they can pontificate",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.274,
+      "severity": 0.418,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "the-independent|general|2026-08-25|badenoch-plotted-to-take-out-sunak-as-prime-minister-before-labour-s-landslide-e"
+    },
+    {
+      "id": "the-independent-2026-08-25-two-arrested-after-baby-s-unexplained-death-at-somerset-home",
+      "published_at": "2026-08-25T11:20:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/crewkerne-baby-death-police-arrests-b3038820.html",
+      "headline": "Two arrested after baby's unexplained death at Somerset home",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "the-independent|general|2026-08-25|two-arrested-after-baby-s-unexplained-death-at-somerset-home"
+    },
+    {
+      "id": "fortune-2026-08-25-current-price-of-silver-as-of-tuesday-aug-25-2026",
+      "published_at": "2026-08-25T12:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-price-of-silver-8-25-2026/",
+      "headline": "Current price of silver as of Tuesday, Aug. 25, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.067,
+      "severity": 0.417,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "fortune|general|2026-08-25|current-price-of-silver-as-of-tuesday-aug-25-2026"
+    },
+    {
+      "id": "the-independent-2026-08-25-five-more-people-arrested-over-fatal-a66-crash-that-killed-t",
+      "published_at": "2026-08-25T12:42:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/a66-crash-arrests-teesside-middlesbrough-b3038869.html",
+      "headline": "Five more people arrested over fatal A66 crash that killed two police officers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.491,
+      "severity": 0.473,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "the-independent|general|2026-08-25|five-more-people-arrested-over-fatal-a66-crash-that-killed-two-police-officers"
+    },
+    {
+      "id": "fortune-2026-08-25-jeff-bezos-ordered-to-reinstate-fired-black-opinion-writer-a",
+      "published_at": "2026-08-25T12:50:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/25/karen-attiah-washington-post-arbitrator-reinstatement/",
+      "headline": "Jeff Bezos ordered to reinstate fired Black opinion writer at Washington Post over Charlie Kirk reaction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.475,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "fortune|general|2026-08-25|jeff-bezos-ordered-to-reinstate-fired-black-opinion-writer-at-washington-post-ov"
+    },
+    {
+      "id": "cbc-2026-08-25-supreme-court-rejects-challenge-to-trump-order-on-mail-in-ba",
+      "published_at": "2026-08-25T13:28:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/us-supreme-court-trump-mail-in-ballots-9.7319285",
+      "headline": "Supreme Court rejects challenge to Trump order on mail-in ballots, but more legal battles are expected",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.169,
+      "severity": 0.442,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "cbc|general|2026-08-25|supreme-court-rejects-challenge-to-trump-order-on-mail-in-ballots-but-more-legal"
+    },
+    {
+      "id": "bbc-2026-08-25-who-does-iran-trade-with-and-what-could-trump-s-economic-d-d",
+      "published_at": "2026-08-25T15:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqxvj1zd4qjo",
+      "headline": "Who does Iran trade with and what could Trump's 'economic D-Day' mean?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.254,
+      "severity": 0.463,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "bbc|general|2026-08-25|who-does-iran-trade-with-and-what-could-trump-s-economic-d-day-mean"
+    },
+    {
+      "id": "cnn-2026-08-25-exclusive-justice-department-considers-bringing-charges-agai",
+      "published_at": "2026-08-25T15:36:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/08/25/politics/ice-officer-charges-justice-department",
+      "headline": "Exclusive: Justice Department considers bringing charges against ICE officer in Minneapolis shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.347,
+      "severity": 0.437,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "cnn|general|2026-08-25|exclusive-justice-department-considers-bringing-charges-against-ice-officer-in-m"
+    },
+    {
+      "id": "the-hindu-2026-08-25-epstein-accomplice-maxwell-loses-bid-to-overturn-u-s-convict",
+      "published_at": "2026-08-25T15:41:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/epstein-accomplice-maxwell-loses-bid-to-overturn-us-conviction/article71389939.ece",
+      "headline": "Epstein accomplice Maxwell loses bid to overturn U.S. conviction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "the-hindu|general|2026-08-25|epstein-accomplice-maxwell-loses-bid-to-overturn-u-s-conviction"
+    },
+    {
+      "id": "cnn-2026-08-25-dolly-parton-queen-of-country-music-and-humanitarian-hero-de",
+      "published_at": "2026-08-25T18:03:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/08/25/entertainment/dolly-parton-death",
+      "headline": "Dolly Parton, queen of country music and humanitarian hero, dead at 80",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.155,
+      "severity": 0.389,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "cnn|general|2026-08-25|dolly-parton-queen-of-country-music-and-humanitarian-hero-dead-at-80"
+    },
+    {
+      "id": "time-2026-08-25-two-people-have-died-of-measles-in-pennsylvania",
+      "published_at": "2026-08-25T19:27:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/08/25/two-people-have-died-of-measles-in-pennsylvania/",
+      "headline": "Two People Have Died of Measles in Pennsylvania",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.088,
+      "severity": 0.422,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:02Z",
+      "dedup_key": "time|general|2026-08-25|two-people-have-died-of-measles-in-pennsylvania"
+    }
+  ]
+}

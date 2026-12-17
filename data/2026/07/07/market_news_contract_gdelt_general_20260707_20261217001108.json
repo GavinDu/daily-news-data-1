@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:11:08Z",
+    "collection_window_start": "2026-07-07T00:00:00Z",
+    "collection_window_end": "2026-07-07T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 315 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-07-07-china-official-who-received-325m-worth-of-bribes-sentenced-t",
+      "published_at": "2026-07-07T03:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c33y0n1v1xjo",
+      "headline": "China official who received $325m worth of bribes sentenced to death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.488,
+      "severity": 0.472,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "bbc|general|2026-07-07|china-official-who-received-325m-worth-of-bribes-sentenced-to-death"
+    },
+    {
+      "id": "the-hindu-2026-07-07-at-least-15-killed-9-missing-as-storm-batters-china",
+      "published_at": "2026-07-07T05:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/china-storm-rains-updates/article71192255.ece",
+      "headline": "At least 15 killed, 9 missing as storm batters China",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.324,
+      "severity": 0.431,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "the-hindu|general|2026-07-07|at-least-15-killed-9-missing-as-storm-batters-china"
+    },
+    {
+      "id": "the-hindu-2026-07-07-2008-ahmedabad-serial-blasts-gujarat-high-court-upholds-deat",
+      "published_at": "2026-07-07T07:35:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/gujarat/2008-ahmedabad-serial-blasts-gujarat-hc-upholds-death-sentence-for-38-life-term-for-11-convicts/article71192493.ece",
+      "headline": "2008 Ahmedabad serial blasts: Gujarat High Court upholds death sentence for 38, life term for 11 convicts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.466,
+      "severity": 0.466,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "the-hindu|general|2026-07-07|2008-ahmedabad-serial-blasts-gujarat-high-court-upholds-death-sentence-for-38-li"
+    },
+    {
+      "id": "cnn-2026-07-07-explosion-near-macron-s-damascus-hotel-as-french-president-m",
+      "published_at": "2026-07-07T09:25:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/07/07/middleeast/explosion-damascus-macron-hotel-syria-intl",
+      "headline": "Explosion near Macron's Damascus hotel as French president meets Syrian counterpart",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.189,
+      "severity": 0.397,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "cnn|general|2026-07-07|explosion-near-macron-s-damascus-hotel-as-french-president-meets-syrian-counterp"
+    },
+    {
+      "id": "globe-and-mail-2026-07-07-funeral-for-officer-killed-in-montreal-shooting-set-for-toda",
+      "published_at": "2026-07-07T10:14:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-funeral-police-montreal-mohamed-lamine-benredouane-shooting/",
+      "headline": "Funeral for officer killed in Montreal shooting set for today",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.171,
+      "severity": 0.393,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "globe-and-mail|general|2026-07-07|funeral-for-officer-killed-in-montreal-shooting-set-for-today"
+    },
+    {
+      "id": "bbc-2026-07-07-shapoor-zadran-former-afghanistan-fast-bowler-dies-aged-38",
+      "published_at": "2026-07-07T11:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/sport/cricket/articles/cdx78nwxkjno",
+      "headline": "Shapoor Zadran: Former Afghanistan fast bowler dies, aged 38",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.145,
+      "severity": 0.386,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "bbc|general|2026-07-07|shapoor-zadran-former-afghanistan-fast-bowler-dies-aged-38"
+    },
+    {
+      "id": "bbc-2026-07-07-brave-newcastle-boy-died-trying-to-save-friend-in-river-tyne",
+      "published_at": "2026-07-07T11:43:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cpd37eqqx3zo",
+      "headline": "'Brave' Newcastle boy died trying to save friend in River Tyne",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.154,
+      "severity": 0.388,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "bbc|general|2026-07-07|brave-newcastle-boy-died-trying-to-save-friend-in-river-tyne"
+    },
+    {
+      "id": "globe-and-mail-2026-07-07-b-c-to-pursue-legal-action-against-openai-over-tumbler-ridge",
+      "published_at": "2026-07-07T17:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-bc-tumbler-ridge-shooting-openai/",
+      "headline": "B.C. to pursue legal action against OpenAI over Tumbler Ridge shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.219,
+      "severity": 0.405,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "globe-and-mail|general|2026-07-07|b-c-to-pursue-legal-action-against-openai-over-tumbler-ridge-shooting"
+    },
+    {
+      "id": "bbc-2026-07-07-new-footage-shown-at-charlie-kirk-hearing-shows-man-on-rooft",
+      "published_at": "2026-07-07T17:44:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr5j983p046o",
+      "headline": "New footage shown at Charlie Kirk hearing shows man on rooftop near shooting scene",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.152,
+      "severity": 0.388,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "bbc|general|2026-07-07|new-footage-shown-at-charlie-kirk-hearing-shows-man-on-rooftop-near-shooting-sce"
+    },
+    {
+      "id": "cbc-2026-07-07-trump-revives-argument-that-u-s-should-control-greenland-as-",
+      "published_at": "2026-07-07T19:02:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/trump-greenland-nato-denmark-9.7261603",
+      "headline": "Trump revives argument that U.S. should control Greenland as NATO leaders gather",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.017,
+      "severity": 0.404,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "cbc|general|2026-07-07|trump-revives-argument-that-u-s-should-control-greenland-as-nato-leaders-gather"
+    },
+    {
+      "id": "dw-2026-07-07-nyc-high-rise-s-possible-collapse-prompts-evacuations",
+      "published_at": "2026-07-07T19:36:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/new-york-nyc-skyscaper-building-collapse/a-77868907",
+      "headline": "NYC high-rise's possible collapse prompts evacuations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.006,
+      "severity": 0.351,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "dw|general|2026-07-07|nyc-high-rise-s-possible-collapse-prompts-evacuations"
+    },
+    {
+      "id": "abc-australia-2026-07-07-teammates-of-melbourne-footballer-nathan-fitzgerald-to-sit-o",
+      "published_at": "2026-07-07T20:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-08/epping-footy-club-nathan-fitzgerald-match-service/106889536",
+      "headline": "Teammates of Melbourne footballer Nathan Fitzgerald to sit out match after death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.029,
+      "severity": 0.357,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "abc-australia|general|2026-07-07|teammates-of-melbourne-footballer-nathan-fitzgerald-to-sit-out-match-after-death"
+    },
+    {
+      "id": "abc-australia-2026-07-07-seventeen-dead-hundreds-injured-as-china-braces-for-more-wil",
+      "published_at": "2026-07-07T20:49:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-08/17-dead-hundreds-injured-in-china-storms/106890858",
+      "headline": "Seventeen dead, hundreds injured as China braces for more wild weather",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.274,
+      "severity": 0.418,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "abc-australia|general|2026-07-07|seventeen-dead-hundreds-injured-as-china-braces-for-more-wild-weather"
+    },
+    {
+      "id": "bbc-2026-07-07-dallas-cowboys-player-marshawn-kneeland-who-died-by-suicide-",
+      "published_at": "2026-07-07T21:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5yz6kllg1jo",
+      "headline": "Dallas Cowboys player Marshawn Kneeland who died by suicide diagnosed with CTE brain disease",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.288,
+      "severity": 0.422,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "bbc|general|2026-07-07|dallas-cowboys-player-marshawn-kneeland-who-died-by-suicide-diagnosed-with-cte-b"
+    },
+    {
+      "id": "bbc-2026-07-07-us-launches-strikes-on-iran-after-tankers-hit-in-strait-of-h",
+      "published_at": "2026-07-07T21:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwykq59jwpvo",
+      "headline": "US launches strikes on Iran after tankers hit in Strait of Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:11:08Z",
+      "dedup_key": "bbc|general|2026-07-07|us-launches-strikes-on-iran-after-tankers-hit-in-strait-of-hormuz"
+    }
+  ]
+}

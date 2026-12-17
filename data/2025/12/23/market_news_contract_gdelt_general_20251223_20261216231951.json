@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:19:51Z",
+    "collection_window_start": "2025-12-23T00:00:00Z",
+    "collection_window_end": "2025-12-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nyt": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 301 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2025-12-23-wegovy-pill-approved-by-us-fda-for-weight-loss",
+      "published_at": "2025-12-23T00:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ce86le5dyxyo",
+      "headline": "Wegovy pill approved by US FDA for weight loss",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.445,
+      "severity": 0.511,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "bbc|general|2025-12-23|wegovy-pill-approved-by-us-fda-for-weight-loss"
+    },
+    {
+      "id": "abc-australia-2025-12-23-pm-calls-for-unity-regrets-politicisation-of-bondi-attack",
+      "published_at": "2025-12-23T02:29:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/aca-on-demand/naus_bondilawsjaod_2312/106174442",
+      "headline": "PM calls for unity, regrets politicisation of Bondi attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "abc-australia|general|2025-12-23|pm-calls-for-unity-regrets-politicisation-of-bondi-attack"
+    },
+    {
+      "id": "nyt-2025-12-23-thomas-tuchel-has-a-wealth-of-options-for-england-s-attack-i",
+      "published_at": "2025-12-23T05:06:00Z",
+      "source": "NYT",
+      "url": "https://www.nytimes.com/athletic/6910951/2025/12/23/thomas-tuchel-england-pickford-henderson-trafford-pope-ramsdale-rushworth/",
+      "headline": "Thomas Tuchel has a wealth of options for England's attack. It's a different story in goal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.052,
+      "severity": 0.363,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "nyt|general|2025-12-23|thomas-tuchel-has-a-wealth-of-options-for-england-s-attack-it-s-a-different-stor"
+    },
+    {
+      "id": "bbc-2025-12-23-boaters-stranded-at-christmas-after-whitchurch-collapse-on-l",
+      "published_at": "2025-12-23T06:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj013m3q0mlo",
+      "headline": "Boaters stranded at Christmas after Whitchurch collapse on Llangollen Canal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.068,
+      "severity": 0.367,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "bbc|general|2025-12-23|boaters-stranded-at-christmas-after-whitchurch-collapse-on-llangollen-canal"
+    },
+    {
+      "id": "bbc-2025-12-23-two-killed-in-russian-missile-and-drone-attacks-on-ukraine-w",
+      "published_at": "2025-12-23T07:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/c157w754kqnt",
+      "headline": "Two killed in Russian missile and drone attacks on Ukraine, with power cuts across country",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.103,
+      "severity": 0.376,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "bbc|general|2025-12-23|two-killed-in-russian-missile-and-drone-attacks-on-ukraine-with-power-cuts-acros"
+    },
+    {
+      "id": "sydney-morning-herald-2025-12-23-christmas-messages-2024-albanese-and-ley-call-for-healing-af",
+      "published_at": "2025-12-23T09:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/christmas-will-feel-different-this-year-pm-ley-share-holiday-messages-20251223-p5npte.html",
+      "headline": "Christmas messages 2024: Albanese and Ley call for healing after Bondi terror attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.379,
+      "severity": 0.445,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-23|christmas-messages-2024-albanese-and-ley-call-for-healing-after-bondi-terror-att"
+    },
+    {
+      "id": "sydney-morning-herald-2025-12-23-israeli-president-isaac-herzog-invited-to-visit-australia-af",
+      "published_at": "2025-12-23T09:27:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/israeli-president-invited-to-visit-australia-after-bondi-shooting-20251223-p5npuq.html",
+      "headline": "Israeli president Isaac Herzog invited to visit Australia after Bondi shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-23|israeli-president-isaac-herzog-invited-to-visit-australia-after-bondi-shooting"
+    },
+    {
+      "id": "bbc-2025-12-23-death-of-thrill-seeker-in-spain-ruled-accidental",
+      "published_at": "2025-12-23T13:56:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cy0p7z8pw02o",
+      "headline": "Death of 'thrill-seeker' in Spain ruled accidental",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.025,
+      "severity": 0.356,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "bbc|general|2025-12-23|death-of-thrill-seeker-in-spain-ruled-accidental"
+    },
+    {
+      "id": "the-conversation-2025-12-23-rain-on-wildfire-burn-scars-can-trigger-dangerous-mudflows-a",
+      "published_at": "2025-12-23T14:37:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/rain-on-wildfire-burn-scars-can-trigger-dangerous-mudflows-a-geologist-explains-how-247770",
+      "headline": "Rain on wildfire burn scars can trigger dangerous mudflows − a geologist explains how",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.322,
+      "severity": 0.43,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "the-conversation|general|2025-12-23|rain-on-wildfire-burn-scars-can-trigger-dangerous-mudflows-a-geologist-explains"
+    },
+    {
+      "id": "nbc-news-2025-12-23-gop-rep-harriet-hageman-launches-senate-run-in-wyoming",
+      "published_at": "2025-12-23T15:26:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/2026-election/gop-rep-harriet-hageman-launches-senate-run-wyoming-rcna250655",
+      "headline": "GOP Rep. Harriet Hageman launches Senate run in Wyoming",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "nbc-news|general|2025-12-23|gop-rep-harriet-hageman-launches-senate-run-in-wyoming"
+    },
+    {
+      "id": "cnn-2025-12-23-massive-russian-attack-on-ukraine-kills-four-year-old-child-",
+      "published_at": "2025-12-23T15:58:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2025/12/23/europe/russian-attack-zelensky-ukraine-talks-intl",
+      "headline": "'Massive' Russian attack on Ukraine kills four-year-old child, as Zelensky briefed on peace talks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.078,
+      "severity": 0.369,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "cnn|general|2025-12-23|massive-russian-attack-on-ukraine-kills-four-year-old-child-as-zelensky-briefed"
+    },
+    {
+      "id": "bbc-2025-12-23-hay-on-wye-biker-dies-in-crash-returning-from-teenager-s-fun",
+      "published_at": "2025-12-23T17:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/clyk57lg1wko",
+      "headline": "Hay-on-Wye biker dies in crash returning from teenager's funeral",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.372,
+      "severity": 0.443,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "bbc|general|2025-12-23|hay-on-wye-biker-dies-in-crash-returning-from-teenager-s-funeral"
+    },
+    {
+      "id": "abc-australia-2025-12-23-nsw-parliament-passes-tougher-laws-on-guns-and-protests-afte",
+      "published_at": "2025-12-23T17:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2025-12-24/nsw-parliament-passes-gun-reforms-after-bondi-beach-attack/106176054",
+      "headline": "NSW parliament passes tougher laws on guns and protests after Bondi Beach attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.387,
+      "severity": 0.447,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "abc-australia|general|2025-12-23|nsw-parliament-passes-tougher-laws-on-guns-and-protests-after-bondi-beach-attack"
+    },
+    {
+      "id": "nz-herald-2025-12-23-greta-thunberg-arrested-at-pro-palestinian-protest-in-london",
+      "published_at": "2025-12-23T19:23:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/greta-thunberg-arrested-at-pro-palestinian-protest-in-london-in-support-of-hunger-strikers/SRZTZEVWP5AGZMDS64YJ44XLQ4/",
+      "headline": "Greta Thunberg arrested at pro-Palestinian protest in London",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "nz-herald|general|2025-12-23|greta-thunberg-arrested-at-pro-palestinian-protest-in-london"
+    },
+    {
+      "id": "nz-herald-2025-12-23-five-killed-after-plane-for-burn-victims-crashes-in-texas",
+      "published_at": "2025-12-23T20:20:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/five-killed-after-plane-for-burn-victims-crashes-in-texas/S5HPZUVYIRG4ZPI5JRCIFW3ULA/",
+      "headline": "Five killed after plane for burn victims crashes in Texas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.292,
+      "severity": 0.473,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:19:51Z",
+      "dedup_key": "nz-herald|general|2025-12-23|five-killed-after-plane-for-burn-victims-crashes-in-texas"
+    }
+  ]
+}

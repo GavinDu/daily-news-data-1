@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:28:58Z",
+    "collection_window_start": "2026-09-17T00:00:00Z",
+    "collection_window_end": "2026-09-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 226 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-09-17-nepal-floods-climate-change-likely-contributed-to-glacier-co",
+      "published_at": "2026-09-17T05:18:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cmlyrzve5pwzo",
+      "headline": "Nepal floods: Climate change likely contributed to glacier collapse, study finds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-17|nepal-floods-climate-change-likely-contributed-to-glacier-collapse-study-finds"
+    },
+    {
+      "id": "nz-herald-2026-09-17-parliament-s-privileges-committee-chair-calls-urgent-meeting",
+      "published_at": "2026-09-17T05:21:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/parliaments-privileges-committee-chair-calls-urgent-meeting-over-leaked-fire-and-emergency-new-zealand-report/PIJHZW7DBVCRVE4B3BYAQY4ZHQ/",
+      "headline": "Parliament's privileges committee chair calls urgent meeting over leaked Fire and Emergency New Zealand report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "nz-herald|general|2026-09-17|parliament-s-privileges-committee-chair-calls-urgent-meeting-over-leaked-fire-an"
+    },
+    {
+      "id": "bbc-2026-09-17-owen-ndlovu-abducted-south-african-journalist-found-dead-wit",
+      "published_at": "2026-09-17T06:46:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c52e047wpw7po",
+      "headline": "Owen Ndlovu: Abducted South African journalist found dead with gunshot wounds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-17|owen-ndlovu-abducted-south-african-journalist-found-dead-with-gunshot-wounds"
+    },
+    {
+      "id": "bbc-2026-09-17-lorry-driver-killed-in-crash-on-a716-near-drummore",
+      "published_at": "2026-09-17T07:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cj1dlk976gdno",
+      "headline": "Lorry driver killed in crash on A716 near Drummore",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.453,
+      "severity": 0.463,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-17|lorry-driver-killed-in-crash-on-a716-near-drummore"
+    },
+    {
+      "id": "nbc-news-2026-09-17-texas-puts-to-death-a-man-in-killing-of-3-people-the-state-s",
+      "published_at": "2026-09-17T07:43:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/texas-puts-death-man-killing-3-people-states-fifth-execution-year-rcna598275",
+      "headline": "Texas puts to death a man in killing of 3 people, the state's fifth execution this year",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.315,
+      "severity": 0.429,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "nbc-news|general|2026-09-17|texas-puts-to-death-a-man-in-killing-of-3-people-the-state-s-fifth-execution-thi"
+    },
+    {
+      "id": "the-hindu-2026-09-17-supreme-court-expresses-shock-over-deaths-in-relief-camps-in",
+      "published_at": "2026-09-17T09:16:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/manipur/supreme-court-expresses-shock-over-deaths-in-relief-camps-in-manipur-asks-chief-secretary-to-respond/article71475957.ece",
+      "headline": "Supreme Court expresses shock over deaths in relief camps in Manipur, asks Chief Secretary to respond",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.183,
+      "severity": 0.396,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "the-hindu|general|2026-09-17|supreme-court-expresses-shock-over-deaths-in-relief-camps-in-manipur-asks-chief"
+    },
+    {
+      "id": "dw-2026-09-17-king-charles-earl-spencer-clash-over-diana-death-once-again",
+      "published_at": "2026-09-17T11:06:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/king-charles-earl-spencer-clash-over-diana-death-once-again/a-79305876",
+      "headline": "King Charles, Earl Spencer clash over Diana death once again",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.134,
+      "severity": 0.383,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "dw|general|2026-09-17|king-charles-earl-spencer-clash-over-diana-death-once-again"
+    },
+    {
+      "id": "bbc-2026-09-17-family-claims-dead-man-was-not-putney-pusher",
+      "published_at": "2026-09-17T11:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckg59nq6y990o",
+      "headline": "Family claims dead man was not 'Putney pusher'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.123,
+      "severity": 0.381,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-17|family-claims-dead-man-was-not-putney-pusher"
+    },
+    {
+      "id": "cbc-2026-09-17-ireland-will-boycott-2027-eurovision-song-contest-for-2nd-ye",
+      "published_at": "2026-09-17T12:12:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/ireland-national-broadcaster-eurovision-boycott-9.7347639",
+      "headline": "Ireland will boycott 2027 Eurovision Song Contest for 2nd year over Israel's participation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.192,
+      "severity": 0.548,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "cbc|general|2026-09-17|ireland-will-boycott-2027-eurovision-song-contest-for-2nd-year-over-israel-s-par"
+    },
+    {
+      "id": "cnn-2026-09-17-the-body-of-the-last-victim-of-hurricane-helene-in-tennessee",
+      "published_at": "2026-09-17T12:17:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/09/17/us/hurricane-helene-last-tennessee-victim",
+      "headline": "The body of the last victim of Hurricane Helene in Tennessee has been found, 2 years later",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.128,
+      "severity": 0.382,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "cnn|general|2026-09-17|the-body-of-the-last-victim-of-hurricane-helene-in-tennessee-has-been-found-2-ye"
+    },
+    {
+      "id": "bbc-2026-09-17-canada-welcomes-eu-proposal-to-become-associate-member",
+      "published_at": "2026-09-17T12:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwly7vkke4jxo",
+      "headline": "Canada welcomes EU proposal to become 'associate member'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.161,
+      "severity": 0.49,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-17|canada-welcomes-eu-proposal-to-become-associate-member"
+    },
+    {
+      "id": "cnn-2026-09-17-eugene-horsch-five-women-feared-dead-in-connection-to-philad",
+      "published_at": "2026-09-17T12:58:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/09/17/us/philadelphia-eugene-horsch-missing-women-investigation",
+      "headline": "Eugene Horsch: Five women feared dead in connection to Philadelphia home where disturbing images were recovered",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.253,
+      "severity": 0.413,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "cnn|general|2026-09-17|eugene-horsch-five-women-feared-dead-in-connection-to-philadelphia-home-where-di"
+    },
+    {
+      "id": "cnn-2026-09-17-family-sues-ken-paxton-and-doctors-claiming-texas-abortion-b",
+      "published_at": "2026-09-17T13:00:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/09/17/health/texas-abortion-ban-death-lawsuit",
+      "headline": "Family sues Ken Paxton and doctors, claiming Texas abortion ban led to pregnant woman's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.686,
+      "severity": 0.521,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "cnn|general|2026-09-17|family-sues-ken-paxton-and-doctors-claiming-texas-abortion-ban-led-to-pregnant-w"
+    },
+    {
+      "id": "bbc-2026-09-17-carmarthenshire-businessman-owain-davies-killed-in-swiss-alp",
+      "published_at": "2026-09-17T13:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm62kg759gewo",
+      "headline": "Carmarthenshire businessman Owain Davies killed in Swiss Alps plane crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.113,
+      "severity": 0.378,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "bbc|general|2026-09-17|carmarthenshire-businessman-owain-davies-killed-in-swiss-alps-plane-crash"
+    },
+    {
+      "id": "cbc-2026-09-17-company-fined-217k-in-death-of-worker-at-east-edmonton-machi",
+      "published_at": "2026-09-17T16:59:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/edmonton/edmonton-ohs-charge-9.7348151",
+      "headline": "Company fined $217K in death of worker at east Edmonton machine shop",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.105,
+      "severity": 0.376,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:58Z",
+      "dedup_key": "cbc|general|2026-09-17|company-fined-217k-in-death-of-worker-at-east-edmonton-machine-shop"
+    }
+  ]
+}

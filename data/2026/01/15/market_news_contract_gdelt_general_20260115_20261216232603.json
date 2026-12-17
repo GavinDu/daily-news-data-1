@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:26:03Z",
+    "collection_window_start": "2026-01-15T00:00:00Z",
+    "collection_window_end": "2026-01-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "propublica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 437 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-01-15-invasion-day-david-dungay-protest-nsw-police-warn-protesters",
+      "published_at": "2026-01-15T01:29:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/police-warn-protesters-not-to-march-as-ban-extension-looms-20260115-p5nu72.html",
+      "headline": "Invasion Day, David Dungay protest: NSW Police warn protesters not to march, consider ban extension",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.817,
+      "severity": 0.554,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "sydney-morning-herald|general|2026-01-15|invasion-day-david-dungay-protest-nsw-police-warn-protesters-not-to-march-consid"
+    },
+    {
+      "id": "sydney-morning-herald-2026-01-15-sydenham-fire-arrest-warrant-issued-for-shania-lee-mother-ch",
+      "published_at": "2026-01-15T01:36:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/victoria/arrest-warrant-for-mother-charged-over-house-fire-that-killed-two-children-20260115-p5nu8r.html",
+      "headline": "Sydenham fire: Arrest warrant issued for Shania Lee, mother charged over house fire that killed two children",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.296,
+      "severity": 0.424,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "sydney-morning-herald|general|2026-01-15|sydenham-fire-arrest-warrant-issued-for-shania-lee-mother-charged-over-house-fir"
+    },
+    {
+      "id": "nz-herald-2026-01-15-northland-sh1-crash-seven-hurt-as-helicopters-airlift-injure",
+      "published_at": "2026-01-15T04:58:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/northland-sh1-crash-seven-hurt-as-helicopters-airlift-injured-to-hospital/FYLTMAJLYBHVDMCQEKQ6S4P2EE/",
+      "headline": "Northland SH1 crash: Seven hurt as helicopters airlift injured to hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.51,
+      "severity": 0.477,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "nz-herald|general|2026-01-15|northland-sh1-crash-seven-hurt-as-helicopters-airlift-injured-to-hospital"
+    },
+    {
+      "id": "bbc-2026-01-15-uk-economy-grew-by-0-3-in-november-beating-forecasts",
+      "published_at": "2026-01-15T07:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8d041pp85mo",
+      "headline": "UK economy grew by 0.3% in November, beating forecasts",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.085,
+      "severity": 0.421,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "bbc|general|2026-01-15|uk-economy-grew-by-0-3-in-november-beating-forecasts"
+    },
+    {
+      "id": "indian-express-2026-01-15-deadly-strings-4-killed-over-150-injured-in-kite-accidents-i",
+      "published_at": "2026-01-15T07:31:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/ahmedabad/4-killed-over-150-injured-in-kite-accidents-in-central-gujarat-on-uttarayan-10474723/",
+      "headline": "Deadly strings: 4 killed, over 150 injured in kite accidents in central Gujarat on Uttarayan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.188,
+      "severity": 0.397,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "indian-express|general|2026-01-15|deadly-strings-4-killed-over-150-injured-in-kite-accidents-in-central-gujarat-on"
+    },
+    {
+      "id": "cnn-2026-01-15-trump-is-threatening-to-attack-a-country-that-produces-three",
+      "published_at": "2026-01-15T10:00:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/01/15/business/oil-reserves-trump-iran",
+      "headline": "Trump is threatening to attack a country that produces three times more oil than Venezuela",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.258,
+      "severity": 0.414,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "cnn|general|2026-01-15|trump-is-threatening-to-attack-a-country-that-produces-three-times-more-oil-than"
+    },
+    {
+      "id": "indian-express-2026-01-15-kk-never-used-to-smoke-or-drink-claims-shaan-says-he-was-the",
+      "published_at": "2026-01-15T11:41:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/entertainment/music/kk-didnt-smoke-or-drink-so-his-heart-attack-came-as-a-shock-shaan-10474851/",
+      "headline": "KK never used to smoke or drink, claims Shaan; says he was the last person they expected to get a heart attack: 'I got a MRI done after it happened' | Music News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.064,
+      "severity": 0.366,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "indian-express|general|2026-01-15|kk-never-used-to-smoke-or-drink-claims-shaan-says-he-was-the-last-person-they-ex"
+    },
+    {
+      "id": "wired-2026-01-15-what-is-vo2-max-here-s-what-you-need-to-know-about-the-longe",
+      "published_at": "2026-01-15T12:30:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/what-is-vo2-max/",
+      "headline": "What Is VO2 Max? Here's What You Need to Know About the Longevity Metric (2026)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.051,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "wired|general|2026-01-15|what-is-vo2-max-here-s-what-you-need-to-know-about-the-longevity-metric-2026"
+    },
+    {
+      "id": "cbc-2026-01-15-u-s-seizes-venezuela-linked-tanker-in-caribbean-ahead-of-tru",
+      "published_at": "2026-01-15T15:14:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/venezuela-tanker-machado-trump-meeting-9.7046396",
+      "headline": "U.S. seizes Venezuela-linked tanker in Caribbean ahead of Trump-Machado meeting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.264,
+      "severity": 0.466,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "cbc|general|2026-01-15|u-s-seizes-venezuela-linked-tanker-in-caribbean-ahead-of-trump-machado-meeting"
+    },
+    {
+      "id": "fortune-2026-01-15-trump-s-department-of-war-rebrand-could-cost-125-million-say",
+      "published_at": "2026-01-15T15:20:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/01/15/trump-department-of-war-rebrand-cost-cbo/",
+      "headline": "Trump's 'Department of War' rebrand could cost $125 million, says the CBO",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.049,
+      "severity": 0.462,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "fortune|general|2026-01-15|trump-s-department-of-war-rebrand-could-cost-125-million-says-the-cbo"
+    },
+    {
+      "id": "cbc-2026-01-15-canadian-citizen-has-died-at-the-hands-of-the-iranian-author",
+      "published_at": "2026-01-15T15:34:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/canadian-citizen-has-died-at-the-hands-of-the-iranian-authorities-anand-9.7046425",
+      "headline": "Canadian citizen has died 'at the hands of the Iranian authorities:' Anand",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.298,
+      "severity": 0.474,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "cbc|general|2026-01-15|canadian-citizen-has-died-at-the-hands-of-the-iranian-authorities-anand"
+    },
+    {
+      "id": "the-independent-2026-01-15-florida-wedding-venue-refuses-to-refund-heartbroken-woman-af",
+      "published_at": "2026-01-15T16:53:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/florida-crystal-ballroom-wedding-denies-refund-b2901296.html",
+      "headline": "Florida wedding venue refuses to refund heartbroken woman after fiancé suddenly dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.173,
+      "severity": 0.393,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "the-independent|general|2026-01-15|florida-wedding-venue-refuses-to-refund-heartbroken-woman-after-fianc-suddenly-d"
+    },
+    {
+      "id": "globe-and-mail-2026-01-15-astronauts-return-to-earth-in-nasa-s-first-medical-evacuatio",
+      "published_at": "2026-01-15T17:32:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/technology/science/article-astronauts-return-to-earth-in-nasas-first-medical-evacuation/",
+      "headline": "Astronauts return to Earth in NASA's first medical evacuation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.023,
+      "severity": 0.406,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "globe-and-mail|general|2026-01-15|astronauts-return-to-earth-in-nasa-s-first-medical-evacuation"
+    },
+    {
+      "id": "daily-mail-2026-01-15-australian-man-dies-after-being-hit-by-police-vehicle-racing",
+      "published_at": "2026-01-15T17:49:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15467587/Australian-man-dies-hit-police-vehicle-racing-emergency-call-London-street.html",
+      "headline": "Australian man dies after being hit by police vehicle racing to emergency call on London street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "daily-mail|general|2026-01-15|australian-man-dies-after-being-hit-by-police-vehicle-racing-to-emergency-call-o"
+    },
+    {
+      "id": "propublica-2026-01-15-her-daughter-died-after-taking-tacrolimus-this-is-what-she-w",
+      "published_at": "2026-01-15T20:30:00Z",
+      "source": "ProPublica",
+      "url": "https://www.propublica.org/article/tacrolimus-fda-death-mothers-story",
+      "headline": "Her Daughter Died After Taking Tacrolimus. This Is What She Wants You to Know. — ProPublica",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.051,
+      "severity": 0.363,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:26:03Z",
+      "dedup_key": "propublica|general|2026-01-15|her-daughter-died-after-taking-tacrolimus-this-is-what-she-wants-you-to-know-pro"
+    }
+  ]
+}

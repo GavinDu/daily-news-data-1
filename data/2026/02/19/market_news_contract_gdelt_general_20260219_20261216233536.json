@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:35:36Z",
+    "collection_window_start": "2026-02-19T00:00:00Z",
+    "collection_window_end": "2026-02-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "el-pais": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 355 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-02-19-albanese-slams-hanson-pm-links-one-nation-leader-s-anti-musl",
+      "published_at": "2026-02-19T00:42:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/federal/albanese-slams-hanson-for-anti-muslim-comments-links-remarks-to-violence-20260219-p5o3l1.html",
+      "headline": "Albanese slams Hanson: PM links One Nation leader's anti-Muslim comments to violence",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.185,
+      "severity": 0.446,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "sydney-morning-herald|general|2026-02-19|albanese-slams-hanson-pm-links-one-nation-leader-s-anti-muslim-comments-to-viole"
+    },
+    {
+      "id": "japan-times-2026-02-19-in-new-flip-trump-attacks-u-k-on-base-deal-as-u-s-mulls-iran",
+      "published_at": "2026-02-19T02:40:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/02/19/world/politics/trump-flip-uk-base-iran/",
+      "headline": "In new flip, Trump attacks U.K. on base deal as U.S. mulls Iran attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.302,
+      "severity": 0.425,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "japan-times|general|2026-02-19|in-new-flip-trump-attacks-u-k-on-base-deal-as-u-s-mulls-iran-attack"
+    },
+    {
+      "id": "bbc-2026-02-19-yoon-suk-yeol-south-korea-s-ex-president-faces-death-penalty",
+      "published_at": "2026-02-19T04:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/live/cq8gy8nexvdt",
+      "headline": "Yoon Suk Yeol: South Korea's ex-president faces death penalty in insurrection trial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.575,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "bbc|general|2026-02-19|yoon-suk-yeol-south-korea-s-ex-president-faces-death-penalty-in-insurrection-tri"
+    },
+    {
+      "id": "el-pais-2026-02-19-us-military-is-preparing-for-a-possible-attack-on-iran-altho",
+      "published_at": "2026-02-19T09:23:00Z",
+      "source": "El Pais",
+      "url": "https://english.elpais.com/usa/2026-02-19/us-military-is-preparing-for-a-possible-attack-on-iran-although-trump-has-not-yet-made-a-decision.html",
+      "headline": "US military is preparing for a possible attack on Iran, although Trump has not yet made a decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.142,
+      "severity": 0.385,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "el-pais|general|2026-02-19|us-military-is-preparing-for-a-possible-attack-on-iran-although-trump-has-not-ye"
+    },
+    {
+      "id": "al-jazeera-2026-02-19-un-mission-finds-rsf-destruction-in-el-fasher-bears-hallmark",
+      "published_at": "2026-02-19T09:26:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/2/19/un-mission-finds-rsf-destruction-in-el-fasher-bears-hallmarks-of-genocide",
+      "headline": "UN mission finds RSF destruction in el-Fasher bears 'hallmarks of genocide' | Sudan war News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.427,
+      "severity": 0.507,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "al-jazeera|general|2026-02-19|un-mission-finds-rsf-destruction-in-el-fasher-bears-hallmarks-of-genocide-sudan"
+    },
+    {
+      "id": "time-2026-02-19-who-s-joining-trump-s-board-of-peace-and-who-s-not",
+      "published_at": "2026-02-19T09:30:00Z",
+      "source": "TIME",
+      "url": "https://time.com/7379643/trump-board-peace-countries-joining-rejected-invitations-membership/",
+      "headline": "Who's Joining Trump's Board of Peace—and Who's Not",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.1,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "time|general|2026-02-19|who-s-joining-trump-s-board-of-peace-and-who-s-not"
+    },
+    {
+      "id": "sydney-morning-herald-2026-02-19-andrew-mountbatten-windsor-arrested-epstein-files-laid-bare-",
+      "published_at": "2026-02-19T11:18:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/europe/andrew-s-actions-as-a-uk-trade-envoy-have-been-revealed-in-the-epstein-files-20260219-p5o3wk.html",
+      "headline": "Andrew Mountbatten-Windsor arrested: Epstein files laid bare former prince's actions as UK trade envoy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.059,
+      "severity": 0.465,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "sydney-morning-herald|general|2026-02-19|andrew-mountbatten-windsor-arrested-epstein-files-laid-bare-former-prince-s-acti"
+    },
+    {
+      "id": "bbc-2026-02-19-robert-mugabe-s-son-bellarmine-questioned-in-south-africa-af",
+      "published_at": "2026-02-19T12:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c1jkx2pkyyro",
+      "headline": "Robert Mugabe's son Bellarmine questioned in South Africa after reported shooting in Johannesburg",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.167,
+      "severity": 0.392,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "bbc|general|2026-02-19|robert-mugabe-s-son-bellarmine-questioned-in-south-africa-after-reported-shootin"
+    },
+    {
+      "id": "bbc-2026-02-19-drug-dealers-who-killed-elderly-st-helens-couple-in-fire-jai",
+      "published_at": "2026-02-19T12:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c23z02nege4o",
+      "headline": "Drug dealers who killed elderly St Helens couple in fire jailed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "bbc|general|2026-02-19|drug-dealers-who-killed-elderly-st-helens-couple-in-fire-jailed"
+    },
+    {
+      "id": "bbc-2026-02-19-arrest-after-two-teenagers-found-dead-at-bridlington-holiday",
+      "published_at": "2026-02-19T14:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/czx41qqgzlko",
+      "headline": "Arrest after two teenagers found dead at Bridlington holiday park",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.256,
+      "severity": 0.414,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "bbc|general|2026-02-19|arrest-after-two-teenagers-found-dead-at-bridlington-holiday-park"
+    },
+    {
+      "id": "cbc-2026-02-19-homicide-unit-investigating-after-man-killed-by-vehicle-on-y",
+      "published_at": "2026-02-19T16:43:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/hamilton/fatal-pedestrian-collision-9.7097371",
+      "headline": "Homicide unit investigating after man killed by vehicle on York Boulevard, say Hamilton police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "cbc|general|2026-02-19|homicide-unit-investigating-after-man-killed-by-vehicle-on-york-boulevard-say-ha"
+    },
+    {
+      "id": "cbc-2026-02-19-pedestrian-killed-after-being-hit-by-a-car-on-the-linc",
+      "published_at": "2026-02-19T16:50:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/hamilton/linc-death-pedestrian-9.7097472",
+      "headline": "Pedestrian killed after being hit by a car on the LINC",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.15,
+      "severity": 0.387,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "cbc|general|2026-02-19|pedestrian-killed-after-being-hit-by-a-car-on-the-linc"
+    },
+    {
+      "id": "cnbc-2026-02-19-trump-to-decide-whether-to-attack-iran-in-next-10-days-oil-p",
+      "published_at": "2026-02-19T17:23:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/19/trump-to-decide-whether-to-attack-iran-in-next-10-days-oil-prices-jump.html",
+      "headline": "Trump to decide whether to attack Iran in next 10 days — oil prices jump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.28,
+      "severity": 0.52,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "cnbc|general|2026-02-19|trump-to-decide-whether-to-attack-iran-in-next-10-days-oil-prices-jump"
+    },
+    {
+      "id": "nbc-news-2026-02-19-virginia-gov-abigail-spanberger-to-deliver-the-democratic-re",
+      "published_at": "2026-02-19T19:13:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/congress/virginia-abigail-spanberger-democratic-response-trump-sotu-rcna259614",
+      "headline": "Virginia Gov. Abigail Spanberger to deliver the Democratic response to Trump's State of the Union",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.043,
+      "severity": 0.411,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "nbc-news|general|2026-02-19|virginia-gov-abigail-spanberger-to-deliver-the-democratic-response-to-trump-s-st"
+    },
+    {
+      "id": "abc-australia-2026-02-19-father-plans-surf-lifesaving-gala-for-bribie-island-shark-at",
+      "published_at": "2026-02-19T20:54:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-20/surf-lifesaving-gala-for-charlize-zmuda-after-shark-attack/106363340",
+      "headline": "Father plans surf lifesaving gala for Bribie Island shark attack victim Charlize Zmuda",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.08,
+      "severity": 0.37,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:35:36Z",
+      "dedup_key": "abc-australia|general|2026-02-19|father-plans-surf-lifesaving-gala-for-bribie-island-shark-attack-victim-charlize"
+    }
+  ]
+}

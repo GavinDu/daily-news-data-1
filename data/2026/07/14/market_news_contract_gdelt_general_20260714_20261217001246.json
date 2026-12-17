@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:12:46Z",
+    "collection_window_start": "2026-07-14T00:00:00Z",
+    "collection_window_end": "2026-07-14T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nature": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 297 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nature-2026-07-14-africa-s-response-to-this-ebola-outbreak-shows-how-to-shape-",
+      "published_at": "2026-07-14T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-02148-6",
+      "headline": "Africa's response to this Ebola outbreak shows how to shape global health",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.118,
+      "severity": 0.379,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "nature|general|2026-07-14|africa-s-response-to-this-ebola-outbreak-shows-how-to-shape-global-health"
+    },
+    {
+      "id": "abc-australia-2026-07-14-academic-reveals-masked-intruder-attack-at-antisemitism-inqu",
+      "published_at": "2026-07-14T04:41:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/-academic-reveals-masked-intruder-attack-at-antisemitism-inquiry/106913596",
+      "headline": "Academic reveals masked intruder attack at Antisemitism inquiry",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.476,
+      "severity": 0.469,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "abc-australia|general|2026-07-14|academic-reveals-masked-intruder-attack-at-antisemitism-inquiry"
+    },
+    {
+      "id": "the-independent-2026-07-14-what-happened-to-ann-widdecombe-as-suspect-investigated-by-c",
+      "published_at": "2026-07-14T07:10:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/ann-widdecombe-death-what-happened-murder-suspect-counterterror-investigation-b3014337.html",
+      "headline": "What happened to Ann Widdecombe as suspect investigated by counter-terror police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.203,
+      "severity": 0.451,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "the-independent|general|2026-07-14|what-happened-to-ann-widdecombe-as-suspect-investigated-by-counter-terror-police"
+    },
+    {
+      "id": "dw-2026-07-14-building-back-better-after-germany-s-deadly-ahr-valley-flood",
+      "published_at": "2026-07-14T07:24:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ahr-valley-flood-protection-rebuild-2021/a-77810916",
+      "headline": "Building back better after Germany's deadly Ahr Valley flood",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.137,
+      "severity": 0.384,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "dw|general|2026-07-14|building-back-better-after-germany-s-deadly-ahr-valley-flood"
+    },
+    {
+      "id": "indian-express-2026-07-14-ensure-no-harm-is-caused-supreme-court-seeks-delhi-police-re",
+      "published_at": "2026-07-14T07:39:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/supreme-court-delhi-advocate-assault-security-police-report-10785641/",
+      "headline": "'Ensure no harm is caused': Supreme Court seeks Delhi Police report on 'attack' on lawyer | Legal News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "indian-express|general|2026-07-14|ensure-no-harm-is-caused-supreme-court-seeks-delhi-police-report-on-attack-on-la"
+    },
+    {
+      "id": "bbc-2026-07-14-south-east-water-to-pay-30-5m-over-repeated-failures",
+      "published_at": "2026-07-14T08:43:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cevlvxgggxyo",
+      "headline": "South East Water to pay £30.5m over repeated failures",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.284,
+      "severity": 0.471,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "bbc|general|2026-07-14|south-east-water-to-pay-30-5m-over-repeated-failures"
+    },
+    {
+      "id": "bbc-2026-07-14-bedford-train-crash-driver-died-from-brain-and-chest-injurie",
+      "published_at": "2026-07-14T09:00:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9323k52n67o",
+      "headline": "Bedford train crash driver died from brain and chest injuries",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.458,
+      "severity": 0.464,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "bbc|general|2026-07-14|bedford-train-crash-driver-died-from-brain-and-chest-injuries"
+    },
+    {
+      "id": "bbc-2026-07-14-seaton-carew-sea-death-father-named-locally-as-wayne-taylor",
+      "published_at": "2026-07-14T09:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8626jpp0ewo",
+      "headline": "Seaton Carew sea death father named locally as Wayne Taylor",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.117,
+      "severity": 0.379,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "bbc|general|2026-07-14|seaton-carew-sea-death-father-named-locally-as-wayne-taylor"
+    },
+    {
+      "id": "bbc-2026-07-14-irish-government-to-apologise-to-victims-of-bill-kenneally",
+      "published_at": "2026-07-14T10:27:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cy7370ej333o",
+      "headline": "Irish government to apologise to victims of Bill Kenneally",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.417,
+      "severity": 0.504,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "bbc|general|2026-07-14|irish-government-to-apologise-to-victims-of-bill-kenneally"
+    },
+    {
+      "id": "the-independent-2026-07-14-ann-widdecombe-murder-probe-how-police-broke-golden-rule-by-",
+      "published_at": "2026-07-14T10:54:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/ann-widdecombe-murder-probe-police-counter-terror-b3014497.html",
+      "headline": "Ann Widdecombe murder probe: How police broke 'golden rule' by dismissing terror link too soon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.569,
+      "severity": 0.542,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "the-independent|general|2026-07-14|ann-widdecombe-murder-probe-how-police-broke-golden-rule-by-dismissing-terror-li"
+    },
+    {
+      "id": "nbc-news-2026-07-14-lindsey-graham-s-successor-to-be-sworn-in-and-maine-ice-shoo",
+      "published_at": "2026-07-14T10:59:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/lindsey-graham-sister-maine-ice-shooting-morning-rundown-rcna587412",
+      "headline": "Lindsey Graham's successor to be sworn in and Maine ICE shooting sparks outcry: Morning Rundown",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.155,
+      "severity": 0.389,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "nbc-news|general|2026-07-14|lindsey-graham-s-successor-to-be-sworn-in-and-maine-ice-shooting-sparks-outcry-m"
+    },
+    {
+      "id": "cnbc-2026-07-14-the-price-of-gold-today-july-14-2026-and-the-best-places-to-",
+      "published_at": "2026-07-14T13:03:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-july-14-2026/",
+      "headline": "The price of gold today, July 14, 2026 — and the best places to buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.25,
+      "severity": 0.562,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "cnbc|general|2026-07-14|the-price-of-gold-today-july-14-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "dw-2026-07-14-t-rex-gus-sells-for-record-breaking-50-1-million",
+      "published_at": "2026-07-14T17:24:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/t-rex-gus-sells-for-record-breaking-501-million/a-77959141",
+      "headline": "T. rex 'Gus' sells for record-breaking $50.1 million",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.045,
+      "severity": 0.411,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "dw|general|2026-07-14|t-rex-gus-sells-for-record-breaking-50-1-million"
+    },
+    {
+      "id": "cbc-2026-07-14-salsa-on-st-clair-organizers-call-for-accountability-in-shoo",
+      "published_at": "2026-07-14T17:39:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/salsa-on-st-clair-organizers-threaten-to-cancel-event-want-accountability-9.7269753",
+      "headline": "Salsa on St. Clair organizers call for accountability in shooting, threaten to pull plug on event",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.33,
+      "severity": 0.432,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "cbc|general|2026-07-14|salsa-on-st-clair-organizers-call-for-accountability-in-shooting-threaten-to-pul"
+    },
+    {
+      "id": "abc-australia-2026-07-14-miners-killed-decades-ago-still-waiting-for-recognition",
+      "published_at": "2026-07-14T21:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-15/mount-isa-calls-for-miners-memorial-funding/106897170",
+      "headline": "Miners killed decades ago still waiting for recognition",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:12:46Z",
+      "dedup_key": "abc-australia|general|2026-07-14|miners-killed-decades-ago-still-waiting-for-recognition"
+    }
+  ]
+}

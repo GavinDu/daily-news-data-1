@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:25:33Z",
+    "collection_window_start": "2026-09-04T00:00:00Z",
+    "collection_window_end": "2026-09-04T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 228 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-09-04-search-continues-for-nepal-tibet-flood-survivors",
+      "published_at": "2026-09-04T02:57:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/search-continues-for-nepal-tibet-flood-survivors/107116524",
+      "headline": "Search continues for Nepal-Tibet flood survivors",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.339,
+      "severity": 0.435,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "abc-australia|general|2026-09-04|search-continues-for-nepal-tibet-flood-survivors"
+    },
+    {
+      "id": "cnn-2026-09-04-two-men-rescued-from-flood-stricken-nepali-power-plant-where",
+      "published_at": "2026-09-04T03:28:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/09/03/asia/nepal-floods-hydropower-plant-rescue-intl-hnk",
+      "headline": "Two men rescued from flood-stricken Nepali power plant where scores trapped",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.081,
+      "severity": 0.37,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "cnn|general|2026-09-04|two-men-rescued-from-flood-stricken-nepali-power-plant-where-scores-trapped"
+    },
+    {
+      "id": "bbc-2026-09-04-steve-irwin-s-family-celebrates-superhero-dad-20-years-after",
+      "published_at": "2026-09-04T04:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjrx75ldydwo",
+      "headline": "Steve Irwin's family celebrates 'superhero' dad, 20 years after shock death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.151,
+      "severity": 0.438,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "bbc|general|2026-09-04|steve-irwin-s-family-celebrates-superhero-dad-20-years-after-shock-death"
+    },
+    {
+      "id": "globe-and-mail-2026-09-04-two-trapped-workers-rescued-alive-from-nepal-tunnel-nine-day",
+      "published_at": "2026-09-04T04:21:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-two-trapped-workers-rescued-alive-from-nepal-tunnel-nine-days-after/",
+      "headline": "Two trapped workers rescued alive from Nepal tunnel nine days after floods",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.217,
+      "severity": 0.504,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "globe-and-mail|general|2026-09-04|two-trapped-workers-rescued-alive-from-nepal-tunnel-nine-days-after-floods"
+    },
+    {
+      "id": "bbc-2026-09-04-russell-howard-devestated-after-his-baby-son-died-hours-afte",
+      "published_at": "2026-09-04T11:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cg491g7rnqqo",
+      "headline": "Russell Howard 'devestated' after his baby son died hours after birth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.043,
+      "severity": 0.411,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "bbc|general|2026-09-04|russell-howard-devestated-after-his-baby-son-died-hours-after-birth"
+    },
+    {
+      "id": "the-hindu-2026-09-04-five-undertrials-attack-jail-warder-booked-for-murder-attemp",
+      "published_at": "2026-09-04T13:19:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/bangalore/five-undertrials-attack-jail-warder-booked-for-murder-attempt/article71428128.ece",
+      "headline": "Five undertrials attack jail warder, booked for murder attempt",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "the-hindu|general|2026-09-04|five-undertrials-attack-jail-warder-booked-for-murder-attempt"
+    },
+    {
+      "id": "the-hindu-2026-09-04-munnar-plantation-worker-narrowly-escapes-wild-elephant-atta",
+      "published_at": "2026-09-04T13:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/munnar-plantation-worker-narrowly-escapes-wild-elephant-attack/article71428579.ece",
+      "headline": "Munnar plantation worker narrowly escapes wild elephant attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.176,
+      "severity": 0.394,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "the-hindu|general|2026-09-04|munnar-plantation-worker-narrowly-escapes-wild-elephant-attack"
+    },
+    {
+      "id": "cbc-2026-09-04-what-s-closed-this-labour-day-in-niagara",
+      "published_at": "2026-09-04T15:09:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/hamilton/2026-labour-day-niagara-9.7331504",
+      "headline": "What's closed this Labour Day in Niagara",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.087,
+      "severity": 0.422,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "cbc|general|2026-09-04|what-s-closed-this-labour-day-in-niagara"
+    },
+    {
+      "id": "abc-australia-2026-09-04-russian-drone-attack-hits-ukraine-s-sbu-headquarters-in-kyiv",
+      "published_at": "2026-09-04T15:13:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-09-05/brk-ukraine-sbu-strike/107119104",
+      "headline": "Russian drone attack hits Ukraine's SBU headquarters in Kyiv",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.297,
+      "severity": 0.424,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "abc-australia|general|2026-09-04|russian-drone-attack-hits-ukraine-s-sbu-headquarters-in-kyiv"
+    },
+    {
+      "id": "dw-2026-09-04-nigeria-suspected-oil-thieves-dead-after-inhaling-fumes",
+      "published_at": "2026-09-04T15:35:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/nigeria-oil-theft-dozens-dead/a-79001997",
+      "headline": "Nigeria: Suspected oil thieves dead after inhaling fumes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.461,
+      "severity": 0.465,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "dw|general|2026-09-04|nigeria-suspected-oil-thieves-dead-after-inhaling-fumes"
+    },
+    {
+      "id": "nz-herald-2026-09-04-tauranga-city-council-needs-independent-oversight-to-impleme",
+      "published_at": "2026-09-04T17:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/tauranga-city-council-needs-independent-oversight-to-implement-landslide-recommendations-editorial/premium/Y4ZPERESZ5AXZD6RQQFI72R5AI/",
+      "headline": "Tauranga City Council needs independent oversight to implement landslide recommendations — Editorial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.154,
+      "severity": 0.388,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "nz-herald|general|2026-09-04|tauranga-city-council-needs-independent-oversight-to-implement-landslide-recomme"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-04-lindsay-clancy-murder-trial-judge-declares-mistrial-for-moth",
+      "published_at": "2026-09-04T18:56:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/judge-declares-mistrial-in-lindsay-clancy-murder-case-that-gripped-america-20260902-p60tki.html",
+      "headline": "Lindsay Clancy murder trial: Judge declares mistrial for mother who killed three children, argues defence of postpartum psychosis",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.295,
+      "severity": 0.524,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-04|lindsay-clancy-murder-trial-judge-declares-mistrial-for-mother-who-killed-three"
+    },
+    {
+      "id": "sydney-morning-herald-2026-09-04-bathla-collapse-inside-story-the-downfall-of-bhart-bhushan-t",
+      "published_at": "2026-09-04T19:01:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/he-was-the-baron-of-blacktown-then-his-empire-fell-apart-20260901-p60tbz.html",
+      "headline": "Bathla Collapse inside story: The downfall of Bhart Bhushan, the once-heralded 'Baron of Blacktown'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.022,
+      "severity": 0.355,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-04|bathla-collapse-inside-story-the-downfall-of-bhart-bhushan-the-once-heralded-bar"
+    },
+    {
+      "id": "cnn-2026-09-04-trump-says-iran-conflict-which-has-killed-18-us-service-memb",
+      "published_at": "2026-09-04T19:07:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/09/04/politics/small-potatoes-trump-iran",
+      "headline": "Trump says Iran conflict, which has killed 18 US service members and injured hundreds more, is 'small potatoes'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.244,
+      "severity": 0.411,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "cnn|general|2026-09-04|trump-says-iran-conflict-which-has-killed-18-us-service-members-and-injured-hund"
+    },
+    {
+      "id": "cnn-2026-09-04-6-week-old-infant-died-of-measles-pennsylvania-county-corone",
+      "published_at": "2026-09-04T20:26:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/09/04/health/measles-death-pennsylvania",
+      "headline": "6-week-old infant died of measles, Pennsylvania county coroner says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.252,
+      "severity": 0.413,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:25:33Z",
+      "dedup_key": "cnn|general|2026-09-04|6-week-old-infant-died-of-measles-pennsylvania-county-coroner-says"
+    }
+  ]
+}

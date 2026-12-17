@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:54:18Z",
+    "collection_window_start": "2026-05-01T00:00:00Z",
+    "collection_window_end": "2026-05-01T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 260 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-05-01-trump-administration-says-war-in-iran-terminated-due-to-ceas",
+      "published_at": "2026-05-01T01:15:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-trump-iran-war-ceasefire-congress/",
+      "headline": "Trump administration says war in Iran 'terminated' due to ceasefire, in bid to dodge Congress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.101,
+      "severity": 0.375,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "globe-and-mail|general|2026-05-01|trump-administration-says-war-in-iran-terminated-due-to-ceasefire-in-bid-to-dodg"
+    },
+    {
+      "id": "abc-australia-2026-05-01-mastermyne-crinum-operations-fined-7m-after-2021-on-site-dea",
+      "published_at": "2026-05-01T03:16:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-01/mastermyne-crinum-operations-sentenced-industrial-manslaughter/106629458",
+      "headline": "Mastermyne Crinum Operations fined $7m after 2021 on-site death of Graham Dawson",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.257,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "abc-australia|general|2026-05-01|mastermyne-crinum-operations-fined-7m-after-2021-on-site-death-of-graham-dawson"
+    },
+    {
+      "id": "cnn-2026-05-01-kentucky-bank-shooting-leaves-2-workers-dead-as-suspect-sear",
+      "published_at": "2026-05-01T10:28:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/05/01/us/kentucky-fatal-bank-shooting",
+      "headline": "Kentucky bank shooting leaves 2 workers dead as suspect search continues",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.217,
+      "severity": 0.404,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "cnn|general|2026-05-01|kentucky-bank-shooting-leaves-2-workers-dead-as-suspect-search-continues"
+    },
+    {
+      "id": "cnn-2026-05-01-death-cafes-take-the-sting-out-of-the-inevitable-end",
+      "published_at": "2026-05-01T11:30:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/05/01/health/death-cafe-wellness",
+      "headline": "Death Cafes take the sting out of the inevitable end",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.14,
+      "severity": 0.385,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "cnn|general|2026-05-01|death-cafes-take-the-sting-out-of-the-inevitable-end"
+    },
+    {
+      "id": "the-conversation-2026-05-01-syphilis-cases-in-expectant-mothers-have-dramatically-risen-",
+      "published_at": "2026-05-01T12:21:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/syphilis-cases-in-expectant-mothers-have-dramatically-risen-since-the-pandemic-heres-whats-driving-the-trend-275646",
+      "headline": "Syphilis cases in expectant mothers have dramatically risen since the pandemic – here's what's driving the trend",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.241,
+      "severity": 0.41,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "the-conversation|general|2026-05-01|syphilis-cases-in-expectant-mothers-have-dramatically-risen-since-the-pandemic-h"
+    },
+    {
+      "id": "time-2026-05-01-trump-threatens-to-withdraw-u-s-troops-from-italy-and-spain-",
+      "published_at": "2026-05-01T13:58:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/05/01/trump-threatens-to-withdraw-us-troops-italy-spain-europe-iran-war/",
+      "headline": "Trump Threatens to Withdraw U.S. Troops From Italy and Spain as Europe Rift Widens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "time|general|2026-05-01|trump-threatens-to-withdraw-u-s-troops-from-italy-and-spain-as-europe-rift-widen"
+    },
+    {
+      "id": "bbc-2026-05-01-the-real-greek-restaurant-chain-on-brink-of-collapse",
+      "published_at": "2026-05-01T15:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c93xqnlq33qo",
+      "headline": "The Real Greek restaurant chain on brink of collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.1,
+      "severity": 0.375,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "bbc|general|2026-05-01|the-real-greek-restaurant-chain-on-brink-of-collapse"
+    },
+    {
+      "id": "nz-herald-2026-05-01-last-kiwi-world-war-ii-fighter-pilot-john-keesing-dies-aged-",
+      "published_at": "2026-05-01T17:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/whanganui-chronicle/news/last-kiwi-world-war-ii-fighter-pilot-john-keesing-dies-aged-102-in-whanganui/PDD4FHD6N5GHTEB2TZH6RUGZAQ/",
+      "headline": "Last Kiwi World War II fighter pilot John Keesing dies aged 102 in Whanganui",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.04,
+      "severity": 0.36,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "nz-herald|general|2026-05-01|last-kiwi-world-war-ii-fighter-pilot-john-keesing-dies-aged-102-in-whanganui"
+    },
+    {
+      "id": "indian-express-2026-05-01-imprisoned-iranian-nobel-laureate-narges-mohammadi-transferr",
+      "published_at": "2026-05-01T17:36:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/imprisoned-iranian-nobel-laureate-narges-mohammadi-transferred-to-hospital-10666663/",
+      "headline": "Imprisoned Iranian Nobel laureate Narges Mohammadi transferred to hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.344,
+      "severity": 0.486,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "indian-express|general|2026-05-01|imprisoned-iranian-nobel-laureate-narges-mohammadi-transferred-to-hospital"
+    },
+    {
+      "id": "cbc-2026-05-01-supreme-court-affirms-law-that-curbs-spy-watchdog-members-pa",
+      "published_at": "2026-05-01T18:11:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/supreme-court-affirms-law-that-curbs-spy-watchdog-members-parliamentary-privilege-9.7184598",
+      "headline": "Supreme Court affirms law that curbs spy watchdog members' parliamentary privilege",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "cbc|general|2026-05-01|supreme-court-affirms-law-that-curbs-spy-watchdog-members-parliamentary-privileg"
+    },
+    {
+      "id": "arab-news-2026-05-01-northern-irish-police-charge-man-with-attempted-murder-after",
+      "published_at": "2026-05-01T18:19:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2642007/world",
+      "headline": "Northern Irish police charge man with attempted murder after car bomb attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.389,
+      "severity": 0.447,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "arab-news|general|2026-05-01|northern-irish-police-charge-man-with-attempted-murder-after-car-bomb-attack"
+    },
+    {
+      "id": "haaretz-2026-05-01-he-survived-the-holocaust-and-october-7-he-lived-and-died-de",
+      "published_at": "2026-05-01T18:53:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/culture/2026-05-01/ty-article-magazine/.highlight/he-survived-the-holocaust-and-october-7-he-lived-and-died-defiantly/0000019d-cde1-d69c-a9df-dffb08ac0000",
+      "headline": "He Survived the Holocaust and October 7. He Lived, and Died, Defiantly",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.076,
+      "severity": 0.369,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "haaretz|general|2026-05-01|he-survived-the-holocaust-and-october-7-he-lived-and-died-defiantly"
+    },
+    {
+      "id": "sydney-morning-herald-2026-05-01-bondi-beach-attack-response-chris-minns-government-less-like",
+      "published_at": "2026-05-01T19:00:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/nsw/the-premier-said-he-wanted-to-arm-a-jewish-security-group-after-bondi-massacre-it-may-not-happen-20260501-p5zsxp.html",
+      "headline": "Bondi Beach attack response: Chris Minns government less likely to allow Jewish Community Security Group to carry guns at public events",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.086,
+      "severity": 0.371,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "sydney-morning-herald|general|2026-05-01|bondi-beach-attack-response-chris-minns-government-less-likely-to-allow-jewish-c"
+    },
+    {
+      "id": "sydney-morning-herald-2026-05-01-london-terror-attack-uk-greens-leader-zack-polanski-apologis",
+      "published_at": "2026-05-01T19:06:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/europe/uk-greens-leader-retreats-in-row-over-police-after-antisemitic-attack-20260502-p5zt2q.html",
+      "headline": "London terror attack: UK Greens leader Zack Polanski apologises for sharing social media post critical of police tactics in Golders Green arrest",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.336,
+      "severity": 0.434,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "sydney-morning-herald|general|2026-05-01|london-terror-attack-uk-greens-leader-zack-polanski-apologises-for-sharing-socia"
+    },
+    {
+      "id": "abc-australia-2026-05-01-australian-cows-help-rebuild-indonesian-dairy-herds-after-fo",
+      "published_at": "2026-05-01T21:31:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-02/australia-helps-rebuild-indonesian-dairy-herds-fmd-outbreak/105845324",
+      "headline": "Australian cows help rebuild Indonesian dairy herds after foot-and-mouth outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.072,
+      "severity": 0.368,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:54:18Z",
+      "dedup_key": "abc-australia|general|2026-05-01|australian-cows-help-rebuild-indonesian-dairy-herds-after-foot-and-mouth-outbrea"
+    }
+  ]
+}

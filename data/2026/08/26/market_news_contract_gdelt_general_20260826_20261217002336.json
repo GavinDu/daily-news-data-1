@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:23:36Z",
+    "collection_window_start": "2026-08-26T00:00:00Z",
+    "collection_window_end": "2026-08-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 286 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "dw-2026-08-26-haiti-un-chief-condemns-haiti-attack-that-killed-47",
+      "published_at": "2026-08-26T01:09:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/haiti-un-chief-condemns-haiti-attack-that-killed-47/a-78502635",
+      "headline": "Haiti: UN chief condemns Haiti attack that killed 47",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.341,
+      "severity": 0.435,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "dw|general|2026-08-26|haiti-un-chief-condemns-haiti-attack-that-killed-47"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-26-dolly-parton-death-us-singer-songwriter-was-nation-s-great-u",
+      "published_at": "2026-08-26T01:39:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/culture/music/the-political-genius-of-dolly-parton-the-great-unifier-20260826-p60rov.html",
+      "headline": "Dolly Parton death: US singer-songwriter was nation's great unifier",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.056,
+      "severity": 0.364,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-26|dolly-parton-death-us-singer-songwriter-was-nation-s-great-unifier"
+    },
+    {
+      "id": "nbc-news-2026-08-26-u-s-military-says-it-killed-four-in-strike-on-alleged-drug-s",
+      "published_at": "2026-08-26T02:00:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/caribbean/us-military-says-killed-four-strike-alleged-drug-smuggling-boat-caribb-rcna594453",
+      "headline": "U.S. military says it killed four in strike on alleged drug-smuggling boat in the Caribbean",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.372,
+      "severity": 0.493,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "nbc-news|general|2026-08-26|u-s-military-says-it-killed-four-in-strike-on-alleged-drug-smuggling-boat-in-the"
+    },
+    {
+      "id": "time-2026-08-26-darline-graham-nordone-wins-runoff-in-south-carolina-s-speci",
+      "published_at": "2026-08-26T02:42:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/08/26/darline-graham-nordone-runoff-south-carolina-special-gop-senate-primary/",
+      "headline": "Darline Graham Nordone Wins Runoff in South Carolina's Special GOP Senate Primary",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.231,
+      "severity": 0.508,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "time|general|2026-08-26|darline-graham-nordone-wins-runoff-in-south-carolina-s-special-gop-senate-primar"
+    },
+    {
+      "id": "sydney-morning-herald-2026-08-26-girl-airlifted-from-elanora-heights-home-dies-in-hospital-sp",
+      "published_at": "2026-08-26T05:16:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/politics/nsw/girl-airlifted-from-northern-beaches-home-dies-in-hospital-20260826-p60rsj.html",
+      "headline": "Girl airlifted from Elanora Heights home dies in hospital, sparking police investigation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.448,
+      "severity": 0.462,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "sydney-morning-herald|general|2026-08-26|girl-airlifted-from-elanora-heights-home-dies-in-hospital-sparking-police-invest"
+    },
+    {
+      "id": "abc-australia-2026-08-26-at-least-14-babies-killed-as-fire-burns-through-islamabad-ho",
+      "published_at": "2026-08-26T05:28:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-26/pakistan-fire-kills-babies-islamabad-hospital/107081404",
+      "headline": "At least 14 babies killed as fire burns through Islamabad hospital",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "abc-australia|general|2026-08-26|at-least-14-babies-killed-as-fire-burns-through-islamabad-hospital"
+    },
+    {
+      "id": "cnn-2026-08-26-california-couple-confront-their-surrogate-in-a-texas-court-",
+      "published_at": "2026-08-26T11:10:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/08/26/us/california-couple-surrogate-texas-baby-dispute",
+      "headline": "California couple confront their surrogate in a Texas court as dispute over newborn escalates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.251,
+      "severity": 0.463,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "cnn|general|2026-08-26|california-couple-confront-their-surrogate-in-a-texas-court-as-dispute-over-newb"
+    },
+    {
+      "id": "bbc-2026-08-26-tom-byabagamba-ex-head-of-rwandan-president-paul-kagame-s-pr",
+      "published_at": "2026-08-26T11:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqlwv0vy0x0o",
+      "headline": "Tom Byabagamba: Ex-head of Rwandan President Paul Kagame's presidential guard dies in jail 12 years after his arrest",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.496,
+      "severity": 0.474,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "bbc|general|2026-08-26|tom-byabagamba-ex-head-of-rwandan-president-paul-kagame-s-presidential-guard-die"
+    },
+    {
+      "id": "abc-australia-2026-08-26-at-least-one-australian-missing-after-deadly-flash-flood-in-",
+      "published_at": "2026-08-26T11:33:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-26/australian-missing-in-nepal-flood/107082672",
+      "headline": "At least one Australian missing after deadly flash flood in Nepal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.357,
+      "severity": 0.489,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "abc-australia|general|2026-08-26|at-least-one-australian-missing-after-deadly-flash-flood-in-nepal"
+    },
+    {
+      "id": "time-2026-08-26-hundreds-feared-dead-including-foreign-tourists-after-flash-",
+      "published_at": "2026-08-26T15:14:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/08/26/hundreds-feared-dead-including-foreign-tourists-after-flash-floods-in-nepal/",
+      "headline": "Hundreds Feared Dead, Including Foreign Tourists, After Flash Floods in Nepal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.132,
+      "severity": 0.483,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "time|general|2026-08-26|hundreds-feared-dead-including-foreign-tourists-after-flash-floods-in-nepal"
+    },
+    {
+      "id": "time-2026-08-26-dolly-parton-s-death-prompts-rare-bipartisan-outpouring-from",
+      "published_at": "2026-08-26T15:27:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/08/26/dolly-parton-death-prompts-rare-bipartisan-outpouring/",
+      "headline": "Dolly Parton's Death Prompts Rare Bipartisan Outpouring From U.S. Political Leaders",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.102,
+      "severity": 0.376,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "time|general|2026-08-26|dolly-parton-s-death-prompts-rare-bipartisan-outpouring-from-u-s-political-leade"
+    },
+    {
+      "id": "cnn-2026-08-26-tim-curry-star-of-rocky-horror-picture-show-and-clue-dead-at",
+      "published_at": "2026-08-26T16:16:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/tim-curry-death",
+      "headline": "Tim Curry, star of 'Rocky Horror Picture Show' and 'Clue,' dead at 80",
+      "summary": "Los Angeles#7986|30||A Series of Unfortunate Events#9002|87||Eric Idle and I have this greeting. We shake hands and say",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.016,
+      "severity": 0.404,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "cnn|general|2026-08-26|tim-curry-star-of-rocky-horror-picture-show-and-clue-dead-at-80"
+    },
+    {
+      "id": "the-independent-2026-08-26-grangetown-child-among-two-dead-in-house-fire-near-middlesbr",
+      "published_at": "2026-08-26T17:03:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/crime/grangetown-fire-middlesbrough-two-dead-arrests-b3039842.html",
+      "headline": "Grangetown: Child among two dead in house fire near Middlesbrough as two men arrested on suspicion of murder",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.246,
+      "severity": 0.411,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "the-independent|general|2026-08-26|grangetown-child-among-two-dead-in-house-fire-near-middlesbrough-as-two-men-arre"
+    },
+    {
+      "id": "cbc-2026-08-26-suspect-charged-with-1st-degree-murder-in-2023-death-of-otta",
+      "published_at": "2026-08-26T17:34:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/ottawa/ottawa-man-charged-murder-2023-killing-9.7321473",
+      "headline": "Suspect charged with 1st-degree murder in 2023 death of Ottawa man",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.373,
+      "severity": 0.443,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "cbc|general|2026-08-26|suspect-charged-with-1st-degree-murder-in-2023-death-of-ottawa-man"
+    },
+    {
+      "id": "bbc-2026-08-26-luke-evans-says-there-will-only-be-one-tim-curry-following-a",
+      "published_at": "2026-08-26T20:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c046p1n4zr4o",
+      "headline": "Luke Evans says 'there will only be one Tim Curry', following actor's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.488,
+      "severity": 0.472,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:23:36Z",
+      "dedup_key": "bbc|general|2026-08-26|luke-evans-says-there-will-only-be-one-tim-curry-following-actor-s-death"
+    }
+  ]
+}

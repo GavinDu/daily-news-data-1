@@ -1,0 +1,288 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:40:22Z",
+    "collection_window_start": "2026-11-26T00:00:00Z",
+    "collection_window_end": "2026-11-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 227 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "dw-2026-11-26-eu-summit-long-term-budget-ukraine-top-the-agenda",
+      "published_at": "2026-11-26T07:31:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/eu-leaders-seek-agreement-on-long-term-budget-and-ukraine-at-summit/live-80056415",
+      "headline": "EU summit: Long-term budget, Ukraine top the agenda",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.088,
+      "severity": 0.372,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "dw|general|2026-11-26|eu-summit-long-term-budget-ukraine-top-the-agenda"
+    },
+    {
+      "id": "the-hindu-2026-11-26-addanda-cariappa-protests-over-denial-of-permission-for-stag",
+      "published_at": "2026-11-26T07:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/addanda-cariappa-protests-over-denial-of-permission-for-staging-play/article71745399.ece",
+      "headline": "Addanda Cariappa protests over denial of permission for staging play",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.069,
+      "severity": 0.367,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "the-hindu|general|2026-11-26|addanda-cariappa-protests-over-denial-of-permission-for-staging-play"
+    },
+    {
+      "id": "arab-news-2026-11-26-arab-news-rescuers-battle-dark-flooded-indonesian-mine-as-10",
+      "published_at": "2026-11-26T07:40:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/rescuers-battle-dark-flooded-indonesian-mine-as-10-remain-missing-and-16-dead-3014096",
+      "headline": "Arab News | Rescuers battle dark, flooded Indonesian mine as 10 remain missing and 16 dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.103,
+      "severity": 0.376,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "arab-news|general|2026-11-26|arab-news-rescuers-battle-dark-flooded-indonesian-mine-as-10-remain-missing-and"
+    },
+    {
+      "id": "bbc-2026-11-26-hamas-political-official-and-wife-among-eight-palestinians-k",
+      "published_at": "2026-11-26T10:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2n4mzl1jo",
+      "headline": "Hamas political official and wife among eight Palestinians killed in Israeli strikes on Gaza",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.262,
+      "severity": 0.415,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "bbc|general|2026-11-26|hamas-political-official-and-wife-among-eight-palestinians-killed-in-israeli-str"
+    },
+    {
+      "id": "globe-and-mail-2026-11-26-china-other-u-s-trading-partners-oppose-trump-s-new-tariffs-",
+      "published_at": "2026-11-26T11:24:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-china-us-trading-partners-oppose-donald-trump-new-tariffs/",
+      "headline": "China, other U.S. trading partners oppose Trump's new tariffs plans",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.171,
+      "severity": 0.443,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "globe-and-mail|general|2026-11-26|china-other-u-s-trading-partners-oppose-trump-s-new-tariffs-plans"
+    },
+    {
+      "id": "bbc-2026-11-26-norse-atlantic-suspends-all-flights-as-it-faces-potential-co",
+      "published_at": "2026-11-26T11:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c9kgmd0ldy0lo",
+      "headline": "Norse Atlantic suspends all flights as it faces potential collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.312,
+      "severity": 0.428,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "bbc|general|2026-11-26|norse-atlantic-suspends-all-flights-as-it-faces-potential-collapse"
+    },
+    {
+      "id": "the-hindu-2026-11-26-toddler-crushed-to-death-after-being-run-over-by-water-tanke",
+      "published_at": "2026-11-26T13:27:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/toddler-crushed-to-death-after-being-run-over-by-water-tanker-in-bengaluru/article71746693.ece",
+      "headline": "Toddler crushed to death after being run over by water tanker in Bengaluru",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.369,
+      "severity": 0.442,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "the-hindu|general|2026-11-26|toddler-crushed-to-death-after-being-run-over-by-water-tanker-in-bengaluru"
+    },
+    {
+      "id": "arab-news-2026-11-26-arab-news-seven-killed-in-mexico-in-shootout-with-gunmen",
+      "published_at": "2026-11-26T13:40:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/seven-killed-in-mexico-in-shootout-with-gunmen-3014143",
+      "headline": "Arab News | Seven killed in Mexico in shootout with gunmen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "arab-news|general|2026-11-26|arab-news-seven-killed-in-mexico-in-shootout-with-gunmen"
+    },
+    {
+      "id": "dw-2026-11-26-iranian-drone-attack-kills-2-italians-in-kuwait",
+      "published_at": "2026-11-26T15:11:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/iranian-drone-attack-kills-2-italians-in-kuwait/a-80064974",
+      "headline": "Iranian drone attack kills 2 Italians in Kuwait",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.306,
+      "severity": 0.426,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "dw|general|2026-11-26|iranian-drone-attack-kills-2-italians-in-kuwait"
+    },
+    {
+      "id": "arab-news-2026-11-26-arab-news-germany-arrests-two-iraqis-over-synagogue-attack-p",
+      "published_at": "2026-11-26T17:22:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/germany-arrests-two-iraqis-over-synagogue-attack-plot-3014173",
+      "headline": "Arab News | Germany arrests two Iraqis over synagogue attack plot",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.44,
+      "severity": 0.46,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "arab-news|general|2026-11-26|arab-news-germany-arrests-two-iraqis-over-synagogue-attack-plot"
+    },
+    {
+      "id": "cbc-2026-11-26-this-law-goes-too-far-montreal-students-strike-against-quebe",
+      "published_at": "2026-11-26T17:45:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/montreal/montreal-students-strike-against-latest-quebec-secularism-law-9.7437147",
+      "headline": "'This law goes too far': Montreal students strike against Quebec's latest secularism rules",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.145,
+      "severity": 0.386,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "cbc|general|2026-11-26|this-law-goes-too-far-montreal-students-strike-against-quebec-s-latest-secularis"
+    },
+    {
+      "id": "cbc-2026-11-26-premiers-meeting-will-be-very-heated-if-supreme-court-rules-",
+      "published_at": "2026-11-26T18:30:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/player/play/video/9.7437385",
+      "headline": "Premiers' meeting will be 'very heated' if Supreme Court rules against Bill 21: Quebec premier",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "cbc|general|2026-11-26|premiers-meeting-will-be-very-heated-if-supreme-court-rules-against-bill-21-queb"
+    },
+    {
+      "id": "nbc-news-2026-11-26-attack-on-saudi-aramco-s-jazan-refinery-kills-worker-halts-s",
+      "published_at": "2026-11-26T20:44:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/saudi-arabia/attack-saudi-aramcos-jazan-refinery-kills-worker-halts-operations-rcna611484",
+      "headline": "Attack on Saudi Aramco's Jazan refinery kills worker, halts some operations",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.355,
+      "severity": 0.439,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "nbc-news|general|2026-11-26|attack-on-saudi-aramco-s-jazan-refinery-kills-worker-halts-some-operations"
+    },
+    {
+      "id": "nbc-news-2026-11-26-thousands-protest-in-irbil-as-baghdad-moves-to-seize-kurdish",
+      "published_at": "2026-11-26T21:19:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/middle-east/thousands-protest-irbil-baghdad-moves-seize-kurdish-oil-border-control-rcna611489",
+      "headline": "Thousands protest in Irbil as Baghdad moves to seize Kurdish oil and border control",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.214,
+      "severity": 0.403,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "nbc-news|general|2026-11-26|thousands-protest-in-irbil-as-baghdad-moves-to-seize-kurdish-oil-and-border-cont"
+    },
+    {
+      "id": "globe-and-mail-2026-11-26-guitarist-killed-in-home-invasion-mourned-by-toronto-music-s",
+      "published_at": "2026-11-26T21:36:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-guitarist-michael-eckert-home-invasion/",
+      "headline": "Guitarist killed in home invasion mourned by Toronto music scene",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.096,
+      "severity": 0.374,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:40:22Z",
+      "dedup_key": "globe-and-mail|general|2026-11-26|guitarist-killed-in-home-invasion-mourned-by-toronto-music-scene"
+    }
+  ]
+}

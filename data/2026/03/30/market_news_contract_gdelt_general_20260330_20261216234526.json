@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:45:26Z",
+    "collection_window_start": "2026-03-30T00:00:00Z",
+    "collection_window_end": "2026-03-30T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nyt": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "al-jazeera": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 362 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-03-30-man-19-dies-after-suffering-serious-stab-wound-in-katherine-",
+      "published_at": "2026-03-30T01:39:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-03-30/nt-police-confirm-19-year-old-dead-katherine-stabbing/106510882",
+      "headline": "Man, 19, dies after suffering 'serious stab wound' in Katherine overnight",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.318,
+      "severity": 0.429,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "abc-australia|general|2026-03-30|man-19-dies-after-suffering-serious-stab-wound-in-katherine-overnight"
+    },
+    {
+      "id": "morningstar-2026-03-30-dow-jones-top-company-headlines-at-1-am-et-eli-lilly-insilic",
+      "published_at": "2026-03-30T05:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20260330315/dow-jones-top-company-headlines-at-1-am-et-eli-lilly-insilico-strike-ai-drug-discovery-deal-the",
+      "headline": "Dow Jones Top Company Headlines at 1 AM ET: Eli Lilly, InSilico Strike AI Drug Discovery Deal | The ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.126,
+      "severity": 0.481,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "morningstar|general|2026-03-30|dow-jones-top-company-headlines-at-1-am-et-eli-lilly-insilico-strike-ai-drug-dis"
+    },
+    {
+      "id": "abc-australia-2026-03-30-iran-warns-us-against-ground-invasion",
+      "published_at": "2026-03-30T08:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/pm/-iran-warns-us-against-ground-invasion/106513622",
+      "headline": "Iran warns US against ground invasion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.213,
+      "severity": 0.453,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "abc-australia|general|2026-03-30|iran-warns-us-against-ground-invasion"
+    },
+    {
+      "id": "nyt-2026-03-30-ollie-bearman-s-japan-crash-what-went-wrong-and-why-f1-drive",
+      "published_at": "2026-03-30T09:00:00Z",
+      "source": "NYT",
+      "url": "https://www.nytimes.com/athletic/7155986/2026/03/30/ollie-bearman-crash-f1-japan-drivers-warning/",
+      "headline": "Ollie Bearman's Japan crash: What went wrong, and why F1 drivers are calling for change",
+      "summary": "'We will sort out qualifying ( with the super clipping rule change ) and leave the racing alone",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.316,
+      "severity": 0.429,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "nyt|general|2026-03-30|ollie-bearman-s-japan-crash-what-went-wrong-and-why-f1-drivers-are-calling-for-c"
+    },
+    {
+      "id": "the-independent-2026-03-30-trump-allows-sanctioned-russian-oil-tanker-to-enter-cuba-des",
+      "published_at": "2026-03-30T09:17:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/trump-cuba-russia-oil-anatoly-kolodkin-b2948217.html",
+      "headline": "Trump allows sanctioned Russian oil tanker to enter Cuba despite US blockade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.419,
+      "severity": 0.505,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "the-independent|general|2026-03-30|trump-allows-sanctioned-russian-oil-tanker-to-enter-cuba-despite-us-blockade"
+    },
+    {
+      "id": "bbc-2026-03-30-keir-starmer-launches-labour-election-campaign-with-focus-on",
+      "published_at": "2026-03-30T11:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8r4gp71l5mo",
+      "headline": "Keir Starmer launches Labour election campaign with focus on cost of living",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.476,
+      "severity": 0.469,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "bbc|general|2026-03-30|keir-starmer-launches-labour-election-campaign-with-focus-on-cost-of-living"
+    },
+    {
+      "id": "bbc-2026-03-30-man-20-dead-and-three-seriously-injured-in-a499-car-crash",
+      "published_at": "2026-03-30T12:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cd0r273dyy7o",
+      "headline": "Man, 20, dead and three seriously injured in A499 car crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.378,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "bbc|general|2026-03-30|man-20-dead-and-three-seriously-injured-in-a499-car-crash"
+    },
+    {
+      "id": "the-hindu-2026-03-30-telangana-assembly-adopts-resolutions-condemning-west-asia-w",
+      "published_at": "2026-03-30T13:36:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-assembly-adopts-resolutions-condemning-west-asia-war-seeking-ban-on-herbicide/article70803125.ece",
+      "headline": "Telangana Assembly adopts resolutions condemning West Asia war, seeking ban on herbicide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.613,
+      "severity": 0.503,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "the-hindu|general|2026-03-30|telangana-assembly-adopts-resolutions-condemning-west-asia-war-seeking-ban-on-he"
+    },
+    {
+      "id": "al-jazeera-2026-03-30-trump-wants-to-take-iran-s-oil-can-he-and-what-would-that-me",
+      "published_at": "2026-03-30T14:20:00Z",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/economy/2026/3/30/trump-wants-to-take-irans-oil-can-he-and-what-would-that-mean",
+      "headline": "Trump wants to 'take Iran's oil': Can he, and what would that mean? | US-Israel war on Iran News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.155,
+      "severity": 0.439,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "al-jazeera|general|2026-03-30|trump-wants-to-take-iran-s-oil-can-he-and-what-would-that-mean-us-israel-war-on"
+    },
+    {
+      "id": "foreign-policy-2026-03-30-trump-s-attack-on-iran-has-revealed-putin-s-impotence",
+      "published_at": "2026-03-30T14:31:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/03/30/trump-putin-iran-war-hormuz-oil-israel-sanctions/?tpcc=recirc_trending062921",
+      "headline": "Trump's Attack on Iran Has Revealed Putin's Impotence",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.204,
+      "severity": 0.401,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "foreign-policy|general|2026-03-30|trump-s-attack-on-iran-has-revealed-putin-s-impotence"
+    },
+    {
+      "id": "bbc-2026-03-30-teen-admits-140k-boots-and-holland-barrett-shoplifting-spree",
+      "published_at": "2026-03-30T15:42:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cy41v77qd4xo",
+      "headline": "Teen admits £140k Boots and Holland & Barrett shoplifting spree",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.175,
+      "severity": 0.444,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "bbc|general|2026-03-30|teen-admits-140k-boots-and-holland-barrett-shoplifting-spree"
+    },
+    {
+      "id": "bbc-2026-03-30-tiger-woods-will-crash-shake-golf-from-its-dependency-on-the",
+      "published_at": "2026-03-30T16:16:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/sport/golf/articles/cvg0p8yzemyo",
+      "headline": "Tiger Woods: Will crash shake golf from its dependency on the star?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.438,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "bbc|general|2026-03-30|tiger-woods-will-crash-shake-golf-from-its-dependency-on-the-star"
+    },
+    {
+      "id": "bbc-2026-03-30-princesses-beatrice-and-eugenie-will-not-attend-easter-churc",
+      "published_at": "2026-03-30T17:15:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx247087ejko",
+      "headline": "Princesses Beatrice and Eugenie will not attend Easter church service",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.259,
+      "severity": 0.465,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "bbc|general|2026-03-30|princesses-beatrice-and-eugenie-will-not-attend-easter-church-service"
+    },
+    {
+      "id": "dw-2026-03-30-nigeria-curfew-in-jos-area-after-attack-near-university",
+      "published_at": "2026-03-30T17:37:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/nigeria-curfew-in-jos-area-after-attack-near-university/a-76598006",
+      "headline": "Nigeria: Curfew in Jos area after attack near university",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.342,
+      "severity": 0.435,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "dw|general|2026-03-30|nigeria-curfew-in-jos-area-after-attack-near-university"
+    },
+    {
+      "id": "globe-and-mail-2026-03-30-un-peacekeeper-killed-in-southern-lebanon-amid-israeli-strik",
+      "published_at": "2026-03-30T17:41:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-un-peacekeeper-killed-lebanon-israel-strikes/",
+      "headline": "UN peacekeeper killed in southern Lebanon amid Israeli strikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.265,
+      "severity": 0.416,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:45:26Z",
+      "dedup_key": "globe-and-mail|general|2026-03-30|un-peacekeeper-killed-in-southern-lebanon-amid-israeli-strikes"
+    }
+  ]
+}

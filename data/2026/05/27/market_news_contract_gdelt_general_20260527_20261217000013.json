@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:00:13Z",
+    "collection_window_start": "2026-05-27T00:00:00Z",
+    "collection_window_end": "2026-05-27T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 287 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "forbes-2026-05-27-paxton-beats-sen-john-cornyn-in-texas-senate-primary-latest-",
+      "published_at": "2026-05-27T01:04:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/saradorn/2026/05/26/ken-paxton-beats-sen-john-cornyn-in-texas-gop-primary-after-trumps-last-minute-endorsement/",
+      "headline": "Paxton Beats Sen. John Cornyn In Texas Senate Primary--Latest Midterm Win For Trump",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.158,
+      "severity": 0.439,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "forbes|general|2026-05-27|paxton-beats-sen-john-cornyn-in-texas-senate-primary-latest-midterm-win-for-trum"
+    },
+    {
+      "id": "abc-australia-2026-05-27-scholarship-to-be-created-in-memory-of-farmer-callum-smail-a",
+      "published_at": "2026-05-27T01:33:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-27/agriculture-scholarship-in-memory-of-farmer-callum-smail/106725736",
+      "headline": "Scholarship to be created in memory of farmer Callum Smail after death at 26",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.217,
+      "severity": 0.404,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "abc-australia|general|2026-05-27|scholarship-to-be-created-in-memory-of-farmer-callum-smail-after-death-at-26"
+    },
+    {
+      "id": "cbc-2026-05-27-body-of-u-s-tourist-who-died-in-suspected-drowning-accident-",
+      "published_at": "2026-05-27T02:33:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/calgary/johnston-canyon-suspected-drowning-9.7213279",
+      "headline": "Body of U.S. tourist who died in suspected drowning accident at Johnston Canyon recovered",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.125,
+      "severity": 0.381,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "cbc|general|2026-05-27|body-of-u-s-tourist-who-died-in-suspected-drowning-accident-at-johnston-canyon-r"
+    },
+    {
+      "id": "nbc-news-2026-05-27-all-evacuation-orders-lifted-after-explosion-at-california-c",
+      "published_at": "2026-05-27T03:20:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/evacuation-orders-lifted-california-garden-grove-chemical-tank-rcna347044",
+      "headline": "All evacuation orders lifted after explosion at California chemical tank is averted",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.271,
+      "severity": 0.418,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "nbc-news|general|2026-05-27|all-evacuation-orders-lifted-after-explosion-at-california-chemical-tank-is-aver"
+    },
+    {
+      "id": "the-hindu-2026-05-27-three-dead-in-latest-strike-israel-claims-hamas-military-chi",
+      "published_at": "2026-05-27T05:32:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/three-dead-in-latest-strike-israel-claims-hamas-military-chief-was-targetted/article71027701.ece",
+      "headline": "Three dead in latest strike, Israel claims Hamas military chief was targetted",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.449,
+      "severity": 0.462,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "the-hindu|general|2026-05-27|three-dead-in-latest-strike-israel-claims-hamas-military-chief-was-targetted"
+    },
+    {
+      "id": "abc-australia-2026-05-27-antisemitism-victims-abused-online-after-giving-evidence-at-",
+      "published_at": "2026-05-27T07:28:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-05-27/antisemitism-royal-commission-witnesses-abused-online/106728400",
+      "headline": "Antisemitism victims abused online after giving evidence at royal commission into Bondi terror attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.285,
+      "severity": 0.421,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "abc-australia|general|2026-05-27|antisemitism-victims-abused-online-after-giving-evidence-at-royal-commission-int"
+    },
+    {
+      "id": "bbc-2026-05-27-german-ex-red-army-faction-militant-gets-13-years-in-jail-fo",
+      "published_at": "2026-05-27T09:21:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx21dr3lekpo",
+      "headline": "German ex-Red Army Faction militant gets 13 years in jail for armed robberies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "bbc|general|2026-05-27|german-ex-red-army-faction-militant-gets-13-years-in-jail-for-armed-robberies"
+    },
+    {
+      "id": "indian-express-2026-05-27-supreme-court-rejects-anticipatory-bail-plea-of-shooting-coa",
+      "published_at": "2026-05-27T09:24:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/sc-rejects-ankush-bhardwaj-pocso-bail-plea-10710489/",
+      "headline": "Supreme Court rejects anticipatory bail plea of shooting coach Ankush Bhardwaj in Pocso case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "indian-express|general|2026-05-27|supreme-court-rejects-anticipatory-bail-plea-of-shooting-coach-ankush-bhardwaj-i"
+    },
+    {
+      "id": "bbc-2026-05-27-woman-admits-being-in-charge-of-xl-bully-that-killed-cousin",
+      "published_at": "2026-05-27T10:10:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c0k2yxx1l6do",
+      "headline": "Woman admits being in charge of XL bully that killed cousin",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.172,
+      "severity": 0.393,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "bbc|general|2026-05-27|woman-admits-being-in-charge-of-xl-bully-that-killed-cousin"
+    },
+    {
+      "id": "bbc-2026-05-27-dead-sharks-and-fish-found-washed-up-on-welsh-beaches",
+      "published_at": "2026-05-27T11:02:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cgkpplz4lxvo",
+      "headline": "Dead sharks and fish found washed up on Welsh beaches",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.149,
+      "severity": 0.387,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "bbc|general|2026-05-27|dead-sharks-and-fish-found-washed-up-on-welsh-beaches"
+    },
+    {
+      "id": "the-independent-2026-05-27-trump-moves-forward-with-plan-to-turn-cold-war-nuclear-bomb-",
+      "published_at": "2026-05-27T12:55:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-plutonium-cold-war-nuclear-weapon-b2984449.html",
+      "headline": "Trump moves forward with plan to turn Cold War nuclear bomb material into reactor fuel",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "the-independent|general|2026-05-27|trump-moves-forward-with-plan-to-turn-cold-war-nuclear-bomb-material-into-reacto"
+    },
+    {
+      "id": "bbc-2026-05-27-bedford-man-shot-dead-in-police-stand-off-named",
+      "published_at": "2026-05-27T13:19:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cgepvg93qdno",
+      "headline": "Bedford man shot dead in police stand-off named",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "bbc|general|2026-05-27|bedford-man-shot-dead-in-police-stand-off-named"
+    },
+    {
+      "id": "cbc-2026-05-27-1-dead-in-langley-after-shots-fired-homicide-investigators-d",
+      "published_at": "2026-05-27T13:37:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/langley-shooting-homicide-9.7213471",
+      "headline": "1 dead in Langley after shots fired, homicide investigators deployed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.196,
+      "severity": 0.399,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "cbc|general|2026-05-27|1-dead-in-langley-after-shots-fired-homicide-investigators-deployed"
+    },
+    {
+      "id": "nbc-news-2026-05-27-u-s-plans-to-send-americans-exposed-to-ebola-to-facility-in-",
+      "published_at": "2026-05-27T19:02:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/health/health-news/us-plans-send-americans-exposed-ebola-facility-kenya-rcna347151",
+      "headline": "U.S. plans to send Americans exposed to Ebola to facility in Kenya",
+      "summary": "especially brave health and humanitarian workers who have cared for Ebola patients. It is impossible to give high quality care to Ebola patients in Kenya",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "nbc-news|general|2026-05-27|u-s-plans-to-send-americans-exposed-to-ebola-to-facility-in-kenya"
+    },
+    {
+      "id": "bbc-2026-05-27-jill-biden-says-she-thought-husband-was-having-a-stroke-duri",
+      "published_at": "2026-05-27T20:37:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c99l270vy3no",
+      "headline": "Jill Biden says she thought husband was 'having a stroke' during 2024 debate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.111,
+      "severity": 0.428,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:00:13Z",
+      "dedup_key": "bbc|general|2026-05-27|jill-biden-says-she-thought-husband-was-having-a-stroke-during-2024-debate"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:22:53Z",
+    "collection_window_start": "2026-01-05T00:00:00Z",
+    "collection_window_end": "2026-01-05T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 358 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "japan-times-2026-01-05-rights-groups-say-at-least-16-dead-in-iran-during-week-of-pr",
+      "published_at": "2026-01-05T01:17:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/01/05/world/rights-groups-dead-iran-protests/",
+      "headline": "Rights groups say at least 16 dead in Iran during week of protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "japan-times|general|2026-01-05|rights-groups-say-at-least-16-dead-in-iran-during-week-of-protests"
+    },
+    {
+      "id": "indian-express-2026-01-05-china-slams-us-after-capture-of-venezuela-s-maduro",
+      "published_at": "2026-01-05T05:21:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/chinas-criticises-capture-venezuelas-president-maduro-world-judge-10455777/",
+      "headline": "China Slams US After Capture of Venezuela's Maduro,",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.117,
+      "severity": 0.579,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "indian-express|general|2026-01-05|china-slams-us-after-capture-of-venezuela-s-maduro"
+    },
+    {
+      "id": "the-independent-2026-01-05-ukraine-russia-war-latest-trump-denies-attack-on-putin-resid",
+      "published_at": "2026-01-05T05:33:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-kyiv-drones-map-b2894383.html",
+      "headline": "Ukraine-Russia war latest: Trump denies attack on Putin residence after Moscow says Kyiv's drone warfare escalating",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.351,
+      "severity": 0.438,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "the-independent|general|2026-01-05|ukraine-russia-war-latest-trump-denies-attack-on-putin-residence-after-moscow-sa"
+    },
+    {
+      "id": "japan-times-2026-01-05-as-trump-focuses-on-u-s-backyard-venezuela-attack-emboldens-",
+      "published_at": "2026-01-05T05:39:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2026/01/05/asia-pacific/politics/us-china-venezuela-analysis/",
+      "headline": "As Trump focuses on U.S. backyard, Venezuela attack emboldens China",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.278,
+      "severity": 0.419,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "japan-times|general|2026-01-05|as-trump-focuses-on-u-s-backyard-venezuela-attack-emboldens-china"
+    },
+    {
+      "id": "abc-australia-2026-01-05-is-trump-s-capture-of-venezuela-s-president-legal",
+      "published_at": "2026-01-05T06:47:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-daily/is-trump-s-capture-of-venezuela-s-president-legal-/106199468",
+      "headline": "Is Trump's capture of Venezuela's president legal?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.273,
+      "severity": 0.618,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "abc-australia|general|2026-01-05|is-trump-s-capture-of-venezuela-s-president-legal"
+    },
+    {
+      "id": "the-hindu-2026-01-05-delhi-riots-case-supreme-court-denies-bail-to-umar-khalid-sh",
+      "published_at": "2026-01-05T07:01:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/delhi-riots-case-supreme-court-denies-bail-to-umar-khalid-sharjeel-imam-grants-relief-to-five-co-accused/article70471723.ece",
+      "headline": "Delhi riots case: Supreme Court denies bail to Umar Khalid, Sharjeel Imam, grants relief to five co-accused",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.421,
+      "severity": 0.505,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "the-hindu|general|2026-01-05|delhi-riots-case-supreme-court-denies-bail-to-umar-khalid-sharjeel-imam-grants-r"
+    },
+    {
+      "id": "the-hindu-2026-01-05-pm-modi-to-visit-somnath-temple-on-january-11",
+      "published_at": "2026-01-05T07:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/gujarat/pm-modi-to-visit-somnath-temple-on-january-11/article70473297.ece",
+      "headline": "PM Modi to visit Somnath Temple on January 11",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.155,
+      "severity": 0.439,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "the-hindu|general|2026-01-05|pm-modi-to-visit-somnath-temple-on-january-11"
+    },
+    {
+      "id": "abc-australia-2026-01-05-bondi-beach-gunman-naveed-akram-moved-to-goulburn-supermax-p",
+      "published_at": "2026-01-05T07:51:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-05/bondi-beach-gunman-naveed-akram-moved-goulburn-supermax-prison/106201450",
+      "headline": "Bondi Beach gunman Naveed Akram moved to Goulburn Supermax prison",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.364,
+      "severity": 0.441,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "abc-australia|general|2026-01-05|bondi-beach-gunman-naveed-akram-moved-to-goulburn-supermax-prison"
+    },
+    {
+      "id": "bbc-2026-01-05-donegal-arrest-after-man-in-his-60s-dies-after-alleged-assau",
+      "published_at": "2026-01-05T10:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cn82g6072p4o",
+      "headline": "Donegal: Arrest after man in his 60s dies after alleged assault",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.297,
+      "severity": 0.424,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "bbc|general|2026-01-05|donegal-arrest-after-man-in-his-60s-dies-after-alleged-assault"
+    },
+    {
+      "id": "globe-and-mail-2026-01-05-morning-update-u-s-to-leave-venezuelan-regime-in-place-after",
+      "published_at": "2026-01-05T11:27:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-morning-update-us-to-leave-venezuelan-regime-in-place-after-attack/",
+      "headline": "Morning Update: U.S. to leave Venezuelan regime in place after attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.146,
+      "severity": 0.386,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "globe-and-mail|general|2026-01-05|morning-update-u-s-to-leave-venezuelan-regime-in-place-after-attack"
+    },
+    {
+      "id": "globe-and-mail-2026-01-05-pressure-builds-for-answers-from-probe-into-swiss-bar-fire-a",
+      "published_at": "2026-01-05T11:36:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-swiss-bar-fire-investigation-pressure-builds/",
+      "headline": "Pressure builds for answers from probe into Swiss bar fire after victims identified",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.427,
+      "severity": 0.507,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "globe-and-mail|general|2026-01-05|pressure-builds-for-answers-from-probe-into-swiss-bar-fire-after-victims-identif"
+    },
+    {
+      "id": "globe-and-mail-2026-01-05-maduro-taken-to-u-s-courthouse-for-his-first-appearance-on-d",
+      "published_at": "2026-01-05T13:32:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-maduro-us-courthouse-appearance-venezuela-president/",
+      "headline": "Maduro taken to U.S. courthouse for his first appearance on drug trafficking charges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.252,
+      "severity": 0.463,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "globe-and-mail|general|2026-01-05|maduro-taken-to-u-s-courthouse-for-his-first-appearance-on-drug-trafficking-char"
+    },
+    {
+      "id": "sydney-morning-herald-2026-01-05-us-venezuela-maduro-and-wife-arrive-at-new-york-court",
+      "published_at": "2026-01-05T13:44:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/north-america/ousted-venezuean-leader-maduro-arrives-at-federal-courthouse-in-new-york-20260106-p5nrv9.html",
+      "headline": "US-Venezuela: Maduro and wife arrive at New York court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.19,
+      "severity": 0.447,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "sydney-morning-herald|general|2026-01-05|us-venezuela-maduro-and-wife-arrive-at-new-york-court"
+    },
+    {
+      "id": "indian-express-2026-01-05-bomb-threat-e-mail-turns-out-to-be-hoax-triggers-high-alert-",
+      "published_at": "2026-01-05T17:30:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/chandigarh/bomb-threat-e-mail-hoax-high-alert-chandigarh-district-court-10457168/",
+      "headline": "Bomb threat e-mail turns out to be hoax, triggers high alert at Chandigarh District Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "indian-express|general|2026-01-05|bomb-threat-e-mail-turns-out-to-be-hoax-triggers-high-alert-at-chandigarh-distri"
+    },
+    {
+      "id": "cbc-2026-01-05-rare-prosecution-of-a-police-officer-gets-underway-in-connec",
+      "published_at": "2026-01-05T21:20:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/uvalde-school-shooting-police-officer-9.7034116",
+      "headline": "Rare prosecution of a police officer gets underway in connection to Uvalde, Texas, school shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.468,
+      "severity": 0.467,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:22:53Z",
+      "dedup_key": "cbc|general|2026-01-05|rare-prosecution-of-a-police-officer-gets-underway-in-connection-to-uvalde-texas"
+    }
+  ]
+}

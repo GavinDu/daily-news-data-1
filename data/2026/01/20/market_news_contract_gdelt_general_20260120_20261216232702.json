@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:27:02Z",
+    "collection_window_start": "2026-01-20T00:00:00Z",
+    "collection_window_end": "2026-01-20T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bloomberg": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 616 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cnbc-2026-01-20-japan-s-40-year-bond-yield-hits-4-record-on-fiscal-jitters-f",
+      "published_at": "2026-01-20T02:20:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/20/japan-40-year-jgb-government-bond-yield-record-fiscal-jitters-snap-election-call-takaichi.html",
+      "headline": "Japan's 40-year bond yield hits 4% record on fiscal jitters following election call",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.164,
+      "severity": 0.391,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "cnbc|general|2026-01-20|japan-s-40-year-bond-yield-hits-4-record-on-fiscal-jitters-following-election-ca"
+    },
+    {
+      "id": "abc-australia-2026-01-20-hate-speech-gun-laws-pass-lower-house",
+      "published_at": "2026-01-20T03:50:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/aca-on-demand/naus_lawsupdlmod_2001/106249402",
+      "headline": "Hate speech, gun laws pass lower house",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.37,
+      "severity": 0.543,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "abc-australia|general|2026-01-20|hate-speech-gun-laws-pass-lower-house"
+    },
+    {
+      "id": "indian-express-2026-01-20-delhi-woman-s-murder-prime-accused-bharat-yadav-arrested-day",
+      "published_at": "2026-01-20T04:59:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/delhi/woman-shot-dead-in-delhis-shalimar-bagh-prime-suspect-2-aides-arrested-10483842/",
+      "headline": "Delhi Woman's Murder: Prime Accused Bharat Yadav Arrested Days After Shalimar Bagh Shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.438,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "indian-express|general|2026-01-20|delhi-woman-s-murder-prime-accused-bharat-yadav-arrested-days-after-shalimar-bag"
+    },
+    {
+      "id": "bbc-2026-01-20-cannock-pothole-crash-put-me-in-hospital-on-spinal-board",
+      "published_at": "2026-01-20T06:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/clyz988qxngo",
+      "headline": "'Cannock pothole crash put me in hospital on spinal board'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.426,
+      "severity": 0.456,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "bbc|general|2026-01-20|cannock-pothole-crash-put-me-in-hospital-on-spinal-board"
+    },
+    {
+      "id": "bloomberg-2026-01-20-russian-attack-leaves-thousands-of-kyiv-s-buildings-without-",
+      "published_at": "2026-01-20T08:06:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-01-20/russian-attack-leaves-thousands-of-kyiv-s-buildings-without-heat",
+      "headline": "Russian Attack Leaves Thousands of Kyiv's Buildings Without Heat",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.154,
+      "severity": 0.388,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "bloomberg|general|2026-01-20|russian-attack-leaves-thousands-of-kyiv-s-buildings-without-heat"
+    },
+    {
+      "id": "bloomberg-2026-01-20-china-receives-us-invitation-to-join-trump-s-gaza-board-of-p",
+      "published_at": "2026-01-20T08:57:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-01-20/china-receives-us-invitation-to-join-trump-s-gaza-board-of-peace",
+      "headline": "China Receives US Invitation to Join Trump's Gaza Board of Peace",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.169,
+      "severity": 0.442,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "bloomberg|general|2026-01-20|china-receives-us-invitation-to-join-trump-s-gaza-board-of-peace"
+    },
+    {
+      "id": "cnn-2026-01-20-hawaii-supreme-court-weighs-state-s-default-ban-on-guns-on-p",
+      "published_at": "2026-01-20T09:00:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/01/20/politics/hawaii-supreme-court-guns-private-property-public-property",
+      "headline": "Hawaii: Supreme Court weighs state's 'default' ban on guns on private property that's open to the public",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.672,
+      "severity": 0.518,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "cnn|general|2026-01-20|hawaii-supreme-court-weighs-state-s-default-ban-on-guns-on-private-property-that"
+    },
+    {
+      "id": "the-hindu-2026-01-20-noida-techie-death-developer-accused-of-negligence-arrested",
+      "published_at": "2026-01-20T11:03:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/uttar-pradesh/noida-techie-death-developer-accused-of-negligence-arrested/article70529008.ece",
+      "headline": "Noida techie death: Developer accused of negligence arrested",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.486,
+      "severity": 0.471,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "the-hindu|general|2026-01-20|noida-techie-death-developer-accused-of-negligence-arrested"
+    },
+    {
+      "id": "bloomberg-2026-01-20-uk-approves-controversial-chinese-embassy-after-years-of-del",
+      "published_at": "2026-01-20T11:09:00Z",
+      "source": "Bloomberg",
+      "url": "https://www.bloomberg.com:443/news/articles/2026-01-20/uk-approves-controversial-chinese-embassy-after-years-of-delays",
+      "headline": "UK Approves Controversial Chinese Embassy After Years of Delays",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.043,
+      "severity": 0.411,
+      "reliability": 0.94,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "bloomberg|general|2026-01-20|uk-approves-controversial-chinese-embassy-after-years-of-delays"
+    },
+    {
+      "id": "cnbc-2026-01-20-trump-s-greenland-nato-tariff-threats-hinge-on-supreme-court",
+      "published_at": "2026-01-20T14:47:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/01/20/trump-greenland-tariffs-nato-supreme-court-decision.html",
+      "headline": "Trump's Greenland NATO tariff threats hinge on Supreme Court decision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.07,
+      "severity": 0.417,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "cnbc|general|2026-01-20|trump-s-greenland-nato-tariff-threats-hinge-on-supreme-court-decision"
+    },
+    {
+      "id": "forbes-2026-01-20-what-s-happening-with-avgo-stock",
+      "published_at": "2026-01-20T14:47:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/greatspeculations/2026/01/20/whats-happening-with-avgo-stock/",
+      "headline": "What's Happening With AVGO Stock?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.053,
+      "severity": 0.413,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "forbes|general|2026-01-20|what-s-happening-with-avgo-stock"
+    },
+    {
+      "id": "the-hindu-2026-01-20-protest-erupts-outside-kilimanoor-police-station-over-couple",
+      "published_at": "2026-01-20T15:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/protest-erupts-outside-kilimanoor-police-station-over-couples-death/article70530250.ece",
+      "headline": "Protest erupts outside Kilimanoor police station over couple's death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "the-hindu|general|2026-01-20|protest-erupts-outside-kilimanoor-police-station-over-couple-s-death"
+    },
+    {
+      "id": "forbes-2026-01-20-belarus-alexander-lukashenko-says-nation-is-joining-trump-s-",
+      "published_at": "2026-01-20T17:32:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/zacharyfolk/2026/01/20/belarus-authoritarian-leader-alexander-lukashenko-joins-trumps-board-of-peace/",
+      "headline": "Belarus' Alexander Lukashenko Says Nation Is Joining Trump's 'Board of Peace'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "forbes|general|2026-01-20|belarus-alexander-lukashenko-says-nation-is-joining-trump-s-board-of-peace"
+    },
+    {
+      "id": "bbc-2026-01-20-tribute-to-man-who-died-on-wolverhampton-school-grounds",
+      "published_at": "2026-01-20T17:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cwy8v75vwngo",
+      "headline": "Tribute to man who died on Wolverhampton school grounds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.08,
+      "severity": 0.37,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "bbc|general|2026-01-20|tribute-to-man-who-died-on-wolverhampton-school-grounds"
+    },
+    {
+      "id": "abc-australia-2026-01-20-samoa-s-prime-minister-proposes-ban-on-non-christian-faiths-",
+      "published_at": "2026-01-20T19:18:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-01-21/samoa-prime-minister-religion-restrictions/106225328",
+      "headline": "Samoa's prime minister proposes ban on non-Christian faiths after vowing 'God-centred' leadership",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:27:02Z",
+      "dedup_key": "abc-australia|general|2026-01-20|samoa-s-prime-minister-proposes-ban-on-non-christian-faiths-after-vowing-god-cen"
+    }
+  ]
+}

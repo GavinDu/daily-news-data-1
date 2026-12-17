@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:52:16Z",
+    "collection_window_start": "2026-04-23T00:00:00Z",
+    "collection_window_end": "2026-04-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 268 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "haaretz-2026-04-23-palestinian-reports-five-killed-including-three-children-in-",
+      "published_at": "2026-04-23T01:32:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-04-23/ty-article-live/reports-five-killed-including-three-children-in-israeli-strike-in-north-gaza/0000019d-b7ef-db3c-a1ff-f7efd6dc0000",
+      "headline": "Palestinian Reports: Five Killed, Including Three Children, in Israeli Strike in Northern Gaza",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.2,
+      "severity": 0.4,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "haaretz|general|2026-04-23|palestinian-reports-five-killed-including-three-children-in-israeli-strike-in-no"
+    },
+    {
+      "id": "sydney-morning-herald-2026-04-23-david-malouf-death-australia-s-sophisticated-literary-gent-u",
+      "published_at": "2026-04-23T07:30:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/australia-s-sophisticated-literary-gent-understood-our-identity-20210512-p57r8z.html",
+      "headline": "David Malouf death: Australia's 'sophisticated literary gent' understood our identity",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.126,
+      "severity": 0.381,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "sydney-morning-herald|general|2026-04-23|david-malouf-death-australia-s-sophisticated-literary-gent-understood-our-identi"
+    },
+    {
+      "id": "the-hindu-2026-04-23-respect-all-views-except-whatsapp-university-supreme-court-i",
+      "published_at": "2026-04-23T07:32:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/respect-all-views-except-whatsapp-university-supreme-court-in-sabarimala-case/article70896405.ece",
+      "headline": "Respect all views except Whatsapp University: Supreme Court in Sabarimala case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.227,
+      "severity": 0.457,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "the-hindu|general|2026-04-23|respect-all-views-except-whatsapp-university-supreme-court-in-sabarimala-case"
+    },
+    {
+      "id": "indian-express-2026-04-23-delhi-murder-case-accused-says-killed-irs-officer-s-daughter",
+      "published_at": "2026-04-23T09:39:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/legal-news/delhi-irs-officer-daughter-murder-rahul-meena-court-statement-10651874/",
+      "headline": "Delhi Murder Case: Accused Says Killed IRS Officer's Daughter for Money",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.16,
+      "severity": 0.44,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "indian-express|general|2026-04-23|delhi-murder-case-accused-says-killed-irs-officer-s-daughter-for-money"
+    },
+    {
+      "id": "bbc-2026-04-23-extreme-wildfire-warning-issued-for-parts-of-scotland",
+      "published_at": "2026-04-23T10:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvgk9482592o",
+      "headline": "'Extreme' wildfire warning issued for parts of Scotland",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.476,
+      "severity": 0.469,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "bbc|general|2026-04-23|extreme-wildfire-warning-issued-for-parts-of-scotland"
+    },
+    {
+      "id": "bbc-2026-04-23-tanzania-election-violence-mohamed-chande-othman-says-518-pe",
+      "published_at": "2026-04-23T10:43:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cgld775knzyo",
+      "headline": "Tanzania election violence: Mohamed Chande Othman says 518 people killed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "bbc|general|2026-04-23|tanzania-election-violence-mohamed-chande-othman-says-518-people-killed"
+    },
+    {
+      "id": "bbc-2026-04-23-us-senate-clears-key-hurdle-in-bid-to-fund-two-immigration-a",
+      "published_at": "2026-04-23T11:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr7118kn0rjo",
+      "headline": "US Senate clears key hurdle in bid to fund two immigration agencies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "bbc|general|2026-04-23|us-senate-clears-key-hurdle-in-bid-to-fund-two-immigration-agencies"
+    },
+    {
+      "id": "the-hindu-2026-04-23-west-bengal-voter-turnout-makes-me-certain-of-bjp-s-landslid",
+      "published_at": "2026-04-23T11:19:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/elections/west-bengal-assembly/pm-modi-bengal-election-2026-rallies-voting-phase-1-jhalmuri-tmc/article70897099.ece",
+      "headline": "West Bengal voter turnout makes me certain of BJP's landslide victory: PM Modi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.243,
+      "severity": 0.411,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "the-hindu|general|2026-04-23|west-bengal-voter-turnout-makes-me-certain-of-bjp-s-landslide-victory-pm-modi"
+    },
+    {
+      "id": "bbc-2026-04-23-senior-lucy-letby-hospital-boss-arrested",
+      "published_at": "2026-04-23T11:22:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5ylnvpg3l9o",
+      "headline": "Senior Lucy Letby hospital boss arrested",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "bbc|general|2026-04-23|senior-lucy-letby-hospital-boss-arrested"
+    },
+    {
+      "id": "bbc-2026-04-23-daily-life-in-tehran-continues-but-money-is-short-and-risk-o",
+      "published_at": "2026-04-23T11:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cdrm8k7lzmko",
+      "headline": "Daily life in Tehran continues - but money is short and risk of war looms",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.513,
+      "severity": 0.528,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "bbc|general|2026-04-23|daily-life-in-tehran-continues-but-money-is-short-and-risk-of-war-looms"
+    },
+    {
+      "id": "indian-express-2026-04-23-sibling-rivalry-mystery-death-black-magic-behind-an-odisha-b",
+      "published_at": "2026-04-23T13:29:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/india/dispute-brothers-untimely-death-black-magic-abduction-murder-odisha-businessman-10652305/",
+      "headline": "Sibling rivalry, mystery death, black magic: Behind an Odisha businessman's murder | India News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "indian-express|general|2026-04-23|sibling-rivalry-mystery-death-black-magic-behind-an-odisha-businessman-s-murder"
+    },
+    {
+      "id": "nbc-news-2026-04-23-warner-bros-discovery-shareholders-approve-paramount-skydanc",
+      "published_at": "2026-04-23T14:12:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/business/media/warner-bros-discovery-shareholders-approve-paramount-skydance-merger-rcna341529",
+      "headline": "Warner Bros. Discovery shareholders approve Paramount Skydance merger",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.009,
+      "severity": 0.402,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "nbc-news|general|2026-04-23|warner-bros-discovery-shareholders-approve-paramount-skydance-merger"
+    },
+    {
+      "id": "nbc-news-2026-04-23-darrell-sheets-star-of-reality-tv-hit-storage-wars-dies-at-6",
+      "published_at": "2026-04-23T15:01:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/darrell-sheets-star-reality-tv-hit-storage-wars-dies-67-rcna341609",
+      "headline": "Darrell Sheets, star of reality TV hit 'Storage Wars,' dies at 67",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.239,
+      "severity": 0.41,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "nbc-news|general|2026-04-23|darrell-sheets-star-of-reality-tv-hit-storage-wars-dies-at-67"
+    },
+    {
+      "id": "cbc-2026-04-23-body-recovered-from-lake-ontario-after-crash-near-kingston-s",
+      "published_at": "2026-04-23T15:06:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/ottawa/lake-ontario-loyalist-township-bath-crash-opp-siu-9.7174600",
+      "headline": "Body recovered from Lake Ontario after crash near Kingston: SIU",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.48,
+      "severity": 0.47,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "cbc|general|2026-04-23|body-recovered-from-lake-ontario-after-crash-near-kingston-siu"
+    },
+    {
+      "id": "cnbc-2026-04-23-microsoft-plans-first-voluntary-retirement-program-for-us-em",
+      "published_at": "2026-04-23T15:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/04/23/microsoft-plans-first-voluntary-retirement-program-for-us-employees.html",
+      "headline": "Microsoft plans first voluntary retirement program for US employees",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MSFT"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.13,
+      "severity": 0.532,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:52:16Z",
+      "dedup_key": "cnbc|general|2026-04-23|microsoft-plans-first-voluntary-retirement-program-for-us-employees"
+    }
+  ]
+}

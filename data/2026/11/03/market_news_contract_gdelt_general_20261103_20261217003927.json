@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:39:27Z",
+    "collection_window_start": "2026-11-03T00:00:00Z",
+    "collection_window_end": "2026-11-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 268 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-11-03-nasa-s-swift-space-telescope-predicted-to-crash-back-to-eart",
+      "published_at": "2026-11-03T00:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/science/2026-11-03/nasa-swift-telescope-crash-landing/100018476",
+      "headline": "NASA's Swift space telescope predicted to crash back to Earth tomorrow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.341,
+      "severity": 0.435,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "abc-australia|general|2026-11-03|nasa-s-swift-space-telescope-predicted-to-crash-back-to-earth-tomorrow"
+    },
+    {
+      "id": "abc-australia-2026-11-03-missing-boy-found-dead-after-search-near-broken-river-in-vic",
+      "published_at": "2026-11-03T01:18:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-11-03/missing-boy-search-broken-river-shepparton/107340398",
+      "headline": "Missing boy found dead after search near Broken River in Victoria's north",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.231,
+      "severity": 0.408,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "abc-australia|general|2026-11-03|missing-boy-found-dead-after-search-near-broken-river-in-victoria-s-north"
+    },
+    {
+      "id": "business-insider-2026-11-03-adam-robinson-s-tragic-florida-learjet-crash-shakes-the-tech",
+      "published_at": "2026-11-03T01:55:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/adam-robinson-florida-learjet-crash-tech-community-2026-11",
+      "headline": "Adam Robinson's Tragic Florida Learjet Crash Shakes the Tech Community",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.246,
+      "severity": 0.411,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "business-insider|general|2026-11-03|adam-robinson-s-tragic-florida-learjet-crash-shakes-the-tech-community"
+    },
+    {
+      "id": "washington-examiner-2026-11-03-new-york-reports-first-measles-death-in-30-years-hochul-says",
+      "published_at": "2026-11-03T03:31:00Z",
+      "source": "Washington Examiner",
+      "url": "http://www.washingtonexaminer.com/policy/healthcare/4788960/new-york-first-measles-death-child-hochul/",
+      "headline": "New York reports first measles death in 30 years, Hochul says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.41,
+      "severity": 0.452,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "washington-examiner|general|2026-11-03|new-york-reports-first-measles-death-in-30-years-hochul-says"
+    },
+    {
+      "id": "the-independent-2026-11-03-supermarket-freezer-and-fridge-temperatures-soar-in-europe-a",
+      "published_at": "2026-11-03T04:08:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/fridge-freezer-europe-supermarket-cyber-attack-supervalu-b3077997.html",
+      "headline": "Supermarket freezer and fridge temperatures soar in Europe after suspected cyber attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.05,
+      "severity": 0.362,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "the-independent|general|2026-11-03|supermarket-freezer-and-fridge-temperatures-soar-in-europe-after-suspected-cyber"
+    },
+    {
+      "id": "dw-2026-11-03-north-korea-denies-6-billion-binance-hack-claim",
+      "published_at": "2026-11-03T05:34:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/north-korea-denies-role-in-record-binance-hack-calls-us-charge-provocation/a-79835321",
+      "headline": "North Korea denies $6 billion Binance hack claim",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.368,
+      "severity": 0.492,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "dw|general|2026-11-03|north-korea-denies-6-billion-binance-hack-claim"
+    },
+    {
+      "id": "bbc-2026-11-03-somebody-must-know-who-killed-vicky-glass-family-says",
+      "published_at": "2026-11-03T06:08:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ck0j0l1gl499o",
+      "headline": "'Somebody must know' who killed Vicky Glass, family says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.17,
+      "severity": 0.392,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "bbc|general|2026-11-03|somebody-must-know-who-killed-vicky-glass-family-says"
+    },
+    {
+      "id": "bbc-2026-11-03-driver-s-driving-crimes-before-dragging-cyclist-to-death",
+      "published_at": "2026-11-03T06:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw33x0d3jy2zo",
+      "headline": "Driver's driving crimes before dragging cyclist to death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.346,
+      "severity": 0.436,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "bbc|general|2026-11-03|driver-s-driving-crimes-before-dragging-cyclist-to-death"
+    },
+    {
+      "id": "the-hindu-2026-11-03-indian-seafarer-killed-in-attack-on-ship-near-oman-13-others",
+      "published_at": "2026-11-03T07:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/india-seafarer-killed-in-attack-on-ship-near-oman-mea-west-asia-conflict/article71659910.ece",
+      "headline": "Indian seafarer killed in attack on ship near Oman; 13 others rescued: MEA",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.118,
+      "severity": 0.379,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "the-hindu|general|2026-11-03|indian-seafarer-killed-in-attack-on-ship-near-oman-13-others-rescued-mea"
+    },
+    {
+      "id": "the-independent-2026-11-03-us-strikes-iran-with-explosions-heard-on-qeshm-island-in-str",
+      "published_at": "2026-11-03T08:20:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/middle-east/us-strikes-iran-qeshm-island-trump-strait-hormuz-b3078007.html",
+      "headline": "US strikes Iran with explosions heard on Qeshm Island in Strait of Hormuz",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.413,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "the-independent|general|2026-11-03|us-strikes-iran-with-explosions-heard-on-qeshm-island-in-strait-of-hormuz"
+    },
+    {
+      "id": "bbc-2026-11-03-cwmdare-granddad-died-after-getting-stuck-in-barbed-wire-on-",
+      "published_at": "2026-11-03T12:55:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6rey41vxp8qo",
+      "headline": "Cwmdare granddad died after getting stuck in barbed wire on Maerdy mountain",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.243,
+      "severity": 0.411,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "bbc|general|2026-11-03|cwmdare-granddad-died-after-getting-stuck-in-barbed-wire-on-maerdy-mountain"
+    },
+    {
+      "id": "the-hindu-2026-11-03-thane-hingoli-courts-evacuated-after-bomb-threat-emails-poli",
+      "published_at": "2026-11-03T15:19:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/incoming/thane-hingoli-courts-evacuated-after-bomb-threat-emails-police-find-no-object/article71658017.ece",
+      "headline": "Thane, Hingoli courts evacuated after bomb threat emails; police find no object",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.363,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "the-hindu|general|2026-11-03|thane-hingoli-courts-evacuated-after-bomb-threat-emails-police-find-no-object"
+    },
+    {
+      "id": "nz-herald-2026-11-03-hoax-bomb-threats-disrupt-four-europe-flights",
+      "published_at": "2026-11-03T17:24:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/hoax-bomb-threats-disrupt-four-europe-flights/ZI2LEDMHBND3JEEYHSZUXQSA6I/",
+      "headline": "Hoax bomb threats disrupt four Europe flights",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.089,
+      "severity": 0.372,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "nz-herald|general|2026-11-03|hoax-bomb-threats-disrupt-four-europe-flights"
+    },
+    {
+      "id": "nz-herald-2026-11-03-bad-weather-a-major-focus-of-florida-plane-crash-probe",
+      "published_at": "2026-11-03T17:34:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/bad-weather-a-major-focus-of-florida-plane-crash-probe/6HKYB4WCMRC53BRUTZ73YAFBZQ/",
+      "headline": "Bad weather a 'major' focus of Florida plane crash probe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.671,
+      "severity": 0.518,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "nz-herald|general|2026-11-03|bad-weather-a-major-focus-of-florida-plane-crash-probe"
+    },
+    {
+      "id": "bbc-2026-11-03-spanish-transport-minister-resigns-days-after-deadly-train-c",
+      "published_at": "2026-11-03T20:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c6wydqd4yxdyo",
+      "headline": "Spanish transport minister resigns days after deadly train crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.366,
+      "severity": 0.442,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:39:27Z",
+      "dedup_key": "bbc|general|2026-11-03|spanish-transport-minister-resigns-days-after-deadly-train-crash"
+    }
+  ]
+}

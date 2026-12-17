@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:22:23Z",
+    "collection_window_start": "2026-08-21T00:00:00Z",
+    "collection_window_end": "2026-08-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "el-pais": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 232 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "globe-and-mail-2026-08-21-one-dead-as-plane-lands-on-road-crashes-into-cars-in-prince-",
+      "published_at": "2026-08-21T00:36:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/british-columbia/article-plane-crash-road-cars-prince-george-bc/",
+      "headline": "One dead as plane lands on road, crashes into cars in Prince George, B.C.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.096,
+      "severity": 0.374,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "globe-and-mail|general|2026-08-21|one-dead-as-plane-lands-on-road-crashes-into-cars-in-prince-george-b-c"
+    },
+    {
+      "id": "straits-times-2026-08-21-dengue-cases-spike-in-malaysia-with-55-deaths-so-far-in-2026",
+      "published_at": "2026-08-21T03:07:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/se-asia/dengue-cases-spike-in-malaysia-with-55-deaths-so-far-in-2026",
+      "headline": "Dengue cases spike in Malaysia, with 55 deaths so far in 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.077,
+      "severity": 0.369,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "straits-times|general|2026-08-21|dengue-cases-spike-in-malaysia-with-55-deaths-so-far-in-2026"
+    },
+    {
+      "id": "straits-times-2026-08-21-eight-killed-in-charter-plane-crash-near-remote-site-in-west",
+      "published_at": "2026-08-21T05:37:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/world/eight-killed-in-charter-plane-crash-near-remote-site-in-western-alaska",
+      "headline": "Eight killed in charter plane crash near remote site in western Alaska",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.393,
+      "severity": 0.498,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "straits-times|general|2026-08-21|eight-killed-in-charter-plane-crash-near-remote-site-in-western-alaska"
+    },
+    {
+      "id": "the-independent-2026-08-21-us-army-to-shut-down-unit-in-europe-focused-on-drone-warfare",
+      "published_at": "2026-08-21T05:56:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-army-drone-173rd-airborne-brigade-b3036815.html",
+      "headline": "US Army to shut down unit in Europe focused on drone warfare in latest shakeup",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.107,
+      "severity": 0.427,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "the-independent|general|2026-08-21|us-army-to-shut-down-unit-in-europe-focused-on-drone-warfare-in-latest-shakeup"
+    },
+    {
+      "id": "fortune-2026-08-21-the-ai-death-zone-is-here-and-most-corporate-ai-strategies-a",
+      "published_at": "2026-08-21T09:00:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/08/21/what-is-ai-death-zone-china-models-open-source/",
+      "headline": "The AI 'death zone' is here and most corporate AI strategies are standing in it",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "fortune|general|2026-08-21|the-ai-death-zone-is-here-and-most-corporate-ai-strategies-are-standing-in-it"
+    },
+    {
+      "id": "the-independent-2026-08-21-poland-s-anger-as-israel-drops-proceedings-over-airstrike-on",
+      "published_at": "2026-08-21T09:11:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/damian-sobol-poland-gaza-israel-b3036928.html",
+      "headline": "Poland's anger as Israel drops proceedings over airstrike on Gaza convoy that killed Polish volunteer",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.177,
+      "severity": 0.394,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "the-independent|general|2026-08-21|poland-s-anger-as-israel-drops-proceedings-over-airstrike-on-gaza-convoy-that-ki"
+    },
+    {
+      "id": "el-pais-2026-08-21-colombian-left-lashes-out-at-the-presence-of-israeli-soldier",
+      "published_at": "2026-08-21T11:00:00Z",
+      "source": "El Pais",
+      "url": "https://english.elpais.com/international/2026-08-21/colombian-left-lashes-out-at-the-presence-of-israeli-soldiers-in-earthquake-rescue-efforts.html",
+      "headline": "Colombian left lashes out at the presence of Israeli soldiers in earthquake rescue efforts",
+      "summary": "dissembling and covering up war crimes and crimes against humanity#4212|290||Why do they spread an industry of lies against Israel? There are families suffering immensely in Colombia",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.14,
+      "severity": 0.385,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "el-pais|general|2026-08-21|colombian-left-lashes-out-at-the-presence-of-israeli-soldiers-in-earthquake-resc"
+    },
+    {
+      "id": "bbc-2026-08-21-search-launched-for-man-feared-to-have-fallen-overboard-from",
+      "published_at": "2026-08-21T11:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cp8x6yl4j99o",
+      "headline": "Search launched for man feared to have fallen overboard from cruise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.208,
+      "severity": 0.452,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "bbc|general|2026-08-21|search-launched-for-man-feared-to-have-fallen-overboard-from-cruise"
+    },
+    {
+      "id": "the-hindu-2026-08-21-telangana-cm-condoles-death-of-veteran-actor-sowcar-janaki",
+      "published_at": "2026-08-21T11:39:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/telangana-cm-condoles-death-of-veteran-actor-sowcar-janaki/article71373412.ece",
+      "headline": "Telangana CM condoles death of veteran actor 'Sowcar' Janaki",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.062,
+      "severity": 0.365,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "the-hindu|general|2026-08-21|telangana-cm-condoles-death-of-veteran-actor-sowcar-janaki"
+    },
+    {
+      "id": "cnn-2026-08-21-hayden-panettiere-s-death-has-other-child-stars-opening-up",
+      "published_at": "2026-08-21T13:49:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/08/21/entertainment/hayden-panettiere-death-childhood-stardom",
+      "headline": "Hayden Panettiere's death has other child stars opening up",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.078,
+      "severity": 0.369,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "cnn|general|2026-08-21|hayden-panettiere-s-death-has-other-child-stars-opening-up"
+    },
+    {
+      "id": "cbc-2026-08-21-ebola-spreading-exponentially-in-congo-as-death-toll-tops-2-",
+      "published_at": "2026-08-21T15:09:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/health/ebola-drc-aug21-9.7315457",
+      "headline": "Ebola spreading exponentially in Congo as death toll tops 2,500, UN says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.4,
+      "severity": 0.45,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "cbc|general|2026-08-21|ebola-spreading-exponentially-in-congo-as-death-toll-tops-2-500-un-says"
+    },
+    {
+      "id": "the-hindu-2026-08-21-iisc-student-found-dead-in-hostel-room",
+      "published_at": "2026-08-21T15:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/bangalore/iisc-student-found-dead-in-hostel-room/article71374606.ece",
+      "headline": "IISc student found dead in hostel room",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.085,
+      "severity": 0.371,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "the-hindu|general|2026-08-21|iisc-student-found-dead-in-hostel-room"
+    },
+    {
+      "id": "cnn-2026-08-21-at-least-14-killed-and-over-100-wounded-in-russian-double-ta",
+      "published_at": "2026-08-21T16:01:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2026/08/21/europe/kryvyi-rih-shopping-center-strike-intl",
+      "headline": "At least 14 killed and over 100 wounded in Russian 'double-tap' strike on a Ukrainian shopping center",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.407,
+      "severity": 0.452,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "cnn|general|2026-08-21|at-least-14-killed-and-over-100-wounded-in-russian-double-tap-strike-on-a-ukrain"
+    },
+    {
+      "id": "cbc-2026-08-21-manitoba-rcmp-remind-people-to-drive-safe-on-off-road-vehicl",
+      "published_at": "2026-08-21T19:51:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/atv-crash-accident-fatal-safety-9.7316005",
+      "headline": "Manitoba RCMP remind people to drive safe on off-road vehicles after passenger killed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.159,
+      "severity": 0.39,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "cbc|general|2026-08-21|manitoba-rcmp-remind-people-to-drive-safe-on-off-road-vehicles-after-passenger-k"
+    },
+    {
+      "id": "abc-australia-2026-08-21-one-dead-several-injured-after-sword-attack-at-swedish-schoo",
+      "published_at": "2026-08-21T20:33:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-08-22/person-wielding-sword-injures-several-at-school-in-sweden/107066082",
+      "headline": "One dead, several injured after sword attack at Swedish school",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.389,
+      "severity": 0.547,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:22:23Z",
+      "dedup_key": "abc-australia|general|2026-08-21|one-dead-several-injured-after-sword-attack-at-swedish-school"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:28:17Z",
+    "collection_window_start": "2026-09-15T00:00:00Z",
+    "collection_window_end": "2026-09-15T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 267 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "sydney-morning-herald-2026-09-15-coroner-finds-death-of-two-year-old-pippa-white-was-wholly-p",
+      "published_at": "2026-09-15T06:49:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/trust-your-gut-parents-plea-after-toddler-s-sepsis-death-20260914-p60x1a.html",
+      "headline": "Coroner finds death of two-year-old Pippa White was 'wholly preventable'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "sydney-morning-herald|general|2026-09-15|coroner-finds-death-of-two-year-old-pippa-white-was-wholly-preventable"
+    },
+    {
+      "id": "arab-news-2026-09-15-arab-news-us-military-confirms-iran-war-has-led-to-munitions",
+      "published_at": "2026-09-15T07:01:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/us-military-confirms-iran-war-has-led-to-munitions-shortfall-3001756",
+      "headline": "Arab News | US military confirms Iran war has led to munitions shortfall",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.28,
+      "severity": 0.52,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "arab-news|general|2026-09-15|arab-news-us-military-confirms-iran-war-has-led-to-munitions-shortfall"
+    },
+    {
+      "id": "cbc-2026-09-15-toronto-centre-is-shaping-up-to-be-one-of-the-city-s-critica",
+      "published_at": "2026-09-15T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/toronto-centre-race-2026-9.7343483",
+      "headline": "Toronto Centre is shaping up to be one of the city's critical election battlegrounds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.078,
+      "severity": 0.369,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "cbc|general|2026-09-15|toronto-centre-is-shaping-up-to-be-one-of-the-city-s-critical-election-battlegro"
+    },
+    {
+      "id": "cbc-2026-09-15-n-l-businesses-put-focus-on-protecting-customers-amid-canada",
+      "published_at": "2026-09-15T08:30:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/newfoundland-labrador/canada-us-trade-war-impact-9.7340088",
+      "headline": "N.L. businesses put focus on protecting customers amid Canada-U.S. trade war",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.054,
+      "severity": 0.363,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "cbc|general|2026-09-15|n-l-businesses-put-focus-on-protecting-customers-amid-canada-u-s-trade-war"
+    },
+    {
+      "id": "the-independent-2026-09-15-supreme-court-deals-humiliating-blow-to-trump-by-throwing-ou",
+      "published_at": "2026-09-15T09:31:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-supreme-court-mail-in-ballot-midterms-b3050387.html",
+      "headline": "Supreme Court deals humiliating blow to Trump by throwing out mail ballot ban",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.438,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "the-independent|general|2026-09-15|supreme-court-deals-humiliating-blow-to-trump-by-throwing-out-mail-ballot-ban"
+    },
+    {
+      "id": "the-independent-2026-09-15-trump-is-compromised-over-ai-jon-ossoff-warns-in-latest-atta",
+      "published_at": "2026-09-15T12:50:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/trump-ai-jon-ossoff-attack-b3050479.html",
+      "headline": "Trump is 'compromised' over AI, Jon Ossoff warns in latest attack on president's plans",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.141,
+      "severity": 0.385,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "the-independent|general|2026-09-15|trump-is-compromised-over-ai-jon-ossoff-warns-in-latest-attack-on-president-s-pl"
+    },
+    {
+      "id": "haaretz-2026-09-15-hostage-families-challenge-netanyahu-with-list-of-gov-t-deci",
+      "published_at": "2026-09-15T13:14:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-politics/2026-09-15/ty-article/.premium/hostage-families-release-list-of-govt-decisions-preceding-oct-7/000001a0-a521-dea8-afe0-e5adef4a0000",
+      "headline": "Hostage Families Challenge Netanyahu With List of Gov't Decisions Preceding Oct. 7",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "haaretz|general|2026-09-15|hostage-families-challenge-netanyahu-with-list-of-gov-t-decisions-preceding-oct"
+    },
+    {
+      "id": "nbc-news-2026-09-15-u-s-acknowledges-for-the-first-time-that-it-has-deployed-wea",
+      "published_at": "2026-09-15T13:32:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/us-acknowledges-first-time-deployed-weapons-in-space-rcna597916",
+      "headline": "U.S. acknowledges for the first time that it has deployed weapons in space",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.242,
+      "severity": 0.51,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "nbc-news|general|2026-09-15|u-s-acknowledges-for-the-first-time-that-it-has-deployed-weapons-in-space"
+    },
+    {
+      "id": "the-hindu-2026-09-15-bangladesh-tribunal-sentences-seven-senior-awami-league-lead",
+      "published_at": "2026-09-15T13:40:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/bangladesh-tribunal-sentences-seven-senior-awami-league-leaders-to-death/article71468354.ece",
+      "headline": "Bangladesh tribunal sentences seven senior Awami League leaders to death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "the-hindu|general|2026-09-15|bangladesh-tribunal-sentences-seven-senior-awami-league-leaders-to-death"
+    },
+    {
+      "id": "bbc-2026-09-15-elizabeth-line-worker-died-after-single-punch-court-told",
+      "published_at": "2026-09-15T14:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqg7kyrrx21ro",
+      "headline": "Elizabeth line worker died after single punch, court told",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.23,
+      "severity": 0.407,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "bbc|general|2026-09-15|elizabeth-line-worker-died-after-single-punch-court-told"
+    },
+    {
+      "id": "bbc-2026-09-15-how-coventry-market-became-a-cbeebies-tv-set",
+      "published_at": "2026-09-15T14:13:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2zpn03803o",
+      "headline": "How Coventry Market became a CBeebies TV set",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.036,
+      "severity": 0.409,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "bbc|general|2026-09-15|how-coventry-market-became-a-cbeebies-tv-set"
+    },
+    {
+      "id": "bbc-2026-09-15-nick-reiner-will-not-face-death-penalty-if-convicted-of-kill",
+      "published_at": "2026-09-15T15:55:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6zxz18wlg4yo",
+      "headline": "Nick Reiner will not face death penalty if convicted of killing parents, prosecutors say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.462,
+      "severity": 0.565,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "bbc|general|2026-09-15|nick-reiner-will-not-face-death-penalty-if-convicted-of-killing-parents-prosecut"
+    },
+    {
+      "id": "dw-2026-09-15-south-africa-now-probing-deaths-of-8-women-near-johannesburg",
+      "published_at": "2026-09-15T16:26:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/south-africa-now-probing-deaths-of-8-women-near-johannesburg/a-79278296",
+      "headline": "South Africa now probing deaths of 8 women near Johannesburg",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.421,
+      "severity": 0.455,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "dw|general|2026-09-15|south-africa-now-probing-deaths-of-8-women-near-johannesburg"
+    },
+    {
+      "id": "nbc-news-2026-09-15-trump-s-handpicked-kennedy-center-board-votes-to-immediately",
+      "published_at": "2026-09-15T17:48:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/rcna597921",
+      "headline": "Trump's handpicked Kennedy Center board votes to immediately close venue for renovations",
+      "summary": "the board seeks to determine what recognition and acknowledgement will comply#5048|51||renovated and restored by President Donald J. Trump#6085|280||government offered 'no proof that current or future donations hinge on President Trump name being on the building' and 'no competent evidence that remo",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.097,
+      "severity": 0.424,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "nbc-news|general|2026-09-15|trump-s-handpicked-kennedy-center-board-votes-to-immediately-close-venue-for-ren"
+    },
+    {
+      "id": "nbc-news-2026-09-15-pennsylvania-teen-dies-from-measles-complications-the-state-",
+      "published_at": "2026-09-15T18:41:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/health/rcna597980",
+      "headline": "Pennsylvania teen dies from measles complications, the state's fourth death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.376,
+      "severity": 0.494,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:28:17Z",
+      "dedup_key": "nbc-news|general|2026-09-15|pennsylvania-teen-dies-from-measles-complications-the-state-s-fourth-death"
+    }
+  ]
+}

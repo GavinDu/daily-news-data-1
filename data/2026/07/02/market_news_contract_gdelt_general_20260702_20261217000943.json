@@ -1,0 +1,294 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:09:43Z",
+    "collection_window_start": "2026-07-02T00:00:00Z",
+    "collection_window_end": "2026-07-02T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "dw": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 366 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "dw-2026-07-02-russia-launches-major-drone-and-missile-attack-on-kyiv",
+      "published_at": "2026-07-02T01:34:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/russia-launches-major-drone-and-missile-attack-on-kyiv/a-77794194",
+      "headline": "Russia launches major drone and missile attack on Kyiv",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.465,
+      "severity": 0.616,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "dw|general|2026-07-02|russia-launches-major-drone-and-missile-attack-on-kyiv"
+    },
+    {
+      "id": "dw-2026-07-02-russian-attack-on-kyiv-kills-at-least-10-injures-dozens",
+      "published_at": "2026-07-02T01:34:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/russia-launches-attacks-on-kyiv-killing-at-least-10-and-injuring-dozens/a-77794194",
+      "headline": "Russian attack on Kyiv kills at least 10, injures dozens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.465,
+      "severity": 0.516,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "dw|general|2026-07-02|russian-attack-on-kyiv-kills-at-least-10-injures-dozens"
+    },
+    {
+      "id": "abc-australia-2026-07-02-nsw-mp-helen-dalton-s-agricultural-company-fined-over-quad-b",
+      "published_at": "2026-07-02T04:34:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-02/wumbulgal-agriculture-fined-over-quad-bike-death-/106869316",
+      "headline": "NSW MP Helen Dalton's agricultural company fined over quad bike death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.019,
+      "severity": 0.355,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "abc-australia|general|2026-07-02|nsw-mp-helen-dalton-s-agricultural-company-fined-over-quad-bike-death"
+    },
+    {
+      "id": "dw-2026-07-02-google-faces-eu-top-court-ruling-on-record-4-1-billion-fine",
+      "published_at": "2026-07-02T05:30:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/google-faces-eu-top-court-ruling-on-record-41-billion-fine/a-77794948",
+      "headline": "Google faces EU top court ruling on record €4.1 billion fine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.516,
+      "severity": 0.679,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "dw|general|2026-07-02|google-faces-eu-top-court-ruling-on-record-4-1-billion-fine"
+    },
+    {
+      "id": "bbc-2026-07-02-eight-thai-monks-killed-after-11-year-old-driver-collides-wi",
+      "published_at": "2026-07-02T10:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c23y90lygpzo",
+      "headline": "Eight Thai monks killed after 11-year-old driver collides with procession",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.073,
+      "severity": 0.418,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "bbc|general|2026-07-02|eight-thai-monks-killed-after-11-year-old-driver-collides-with-procession"
+    },
+    {
+      "id": "bbc-2026-07-02-home-secretary-admits-failures-led-to-southport-attack",
+      "published_at": "2026-07-02T10:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvge0pxzn46o",
+      "headline": "Home Secretary admits failures led to Southport attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.377,
+      "severity": 0.444,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "bbc|general|2026-07-02|home-secretary-admits-failures-led-to-southport-attack"
+    },
+    {
+      "id": "arab-news-2026-07-02-lithuania-moves-to-end-nuclear-weapon-ban-as-situation-getti",
+      "published_at": "2026-07-02T11:44:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2649402/world",
+      "headline": "Lithuania moves to end nuclear weapon ban as 'situation getting worse'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.326,
+      "severity": 0.431,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "arab-news|general|2026-07-02|lithuania-moves-to-end-nuclear-weapon-ban-as-situation-getting-worse"
+    },
+    {
+      "id": "cbc-2026-07-02-no-charges-for-officer-after-2024-shooting-of-cold-lake-firs",
+      "published_at": "2026-07-02T12:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/edmonton/fabian-skani-asirt-report-9.7253123",
+      "headline": "No charges for officer after 2024 shooting of Cold Lake First Nation man: ASIRT",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.16,
+      "severity": 0.39,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "cbc|general|2026-07-02|no-charges-for-officer-after-2024-shooting-of-cold-lake-first-nation-man-asirt"
+    },
+    {
+      "id": "bbc-2026-07-02-gary-glitter-charged-with-historical-sexual-offences",
+      "published_at": "2026-07-02T13:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c2lywez0zddo",
+      "headline": "Gary Glitter charged with historical sexual offences",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "bbc|general|2026-07-02|gary-glitter-charged-with-historical-sexual-offences"
+    },
+    {
+      "id": "arab-news-2026-07-02-damascus-cafe-blast-kills-5-wounds-16-syrian-state-news-agen",
+      "published_at": "2026-07-02T13:33:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2649412/middle-east",
+      "headline": "Damascus cafe blast kills 5, wounds 16, Syrian state news agency says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.347,
+      "severity": 0.487,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "arab-news|general|2026-07-02|damascus-cafe-blast-kills-5-wounds-16-syrian-state-news-agency-says"
+    },
+    {
+      "id": "the-independent-2026-07-02-man-pulled-from-rubble-eight-days-after-venezuela-earthquake",
+      "published_at": "2026-07-02T14:43:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/venezuela-earthquake-survivor-rescue-la-guaira-b3007638.html",
+      "headline": "Man pulled from rubble eight days after Venezuela earthquake in 'miraculous' rescue",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.009,
+      "severity": 0.402,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "the-independent|general|2026-07-02|man-pulled-from-rubble-eight-days-after-venezuela-earthquake-in-miraculous-rescu"
+    },
+    {
+      "id": "the-independent-2026-07-02-half-a-million-dead-but-just-40-sq-km-gained-in-six-months-i",
+      "published_at": "2026-07-02T15:15:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/europe/ukraine-russia-war-deaths-casualties-territory-b3007454.html",
+      "headline": "Half a million dead but just 40 sq km gained in six months: Impact of Putin's devastating war in numbers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.035,
+      "severity": 0.359,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "the-independent|general|2026-07-02|half-a-million-dead-but-just-40-sq-km-gained-in-six-months-impact-of-putin-s-dev"
+    },
+    {
+      "id": "bbc-2026-07-02-who-declares-hantavirus-outbreak-linked-to-cruise-ship-is-ov",
+      "published_at": "2026-07-02T16:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cd7wjy2e1d8o",
+      "headline": "WHO declares Hantavirus outbreak linked to cruise ship is over",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.27,
+      "severity": 0.417,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "bbc|general|2026-07-02|who-declares-hantavirus-outbreak-linked-to-cruise-ship-is-over"
+    },
+    {
+      "id": "nbc-news-2026-07-02-trump-administration-46-billion-smart-wall-races-ahead-on-us",
+      "published_at": "2026-07-02T16:42:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/trump-administration-46-billion-smart-wall-races-ahead-us-mexico-borde-rcna352762",
+      "headline": "Trump administration $46 billion smart wall races ahead on US-Mexico border",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.175,
+      "severity": 0.444,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "nbc-news|general|2026-07-02|trump-administration-46-billion-smart-wall-races-ahead-on-us-mexico-border"
+    },
+    {
+      "id": "the-hindu-2026-07-02-du-ug-admissions-phase-2-begins-first-merit-list-on-july-16",
+      "published_at": "2026-07-02T19:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Delhi/du-ug-admissions-phase-2-begins-first-merit-list-on-july-16/article71175527.ece",
+      "headline": "DU UG admissions: Phase 2 begins; first merit list on July 16",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.124,
+      "severity": 0.431,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:09:43Z",
+      "dedup_key": "the-hindu|general|2026-07-02|du-ug-admissions-phase-2-begins-first-merit-list-on-july-16"
+    }
+  ]
+}

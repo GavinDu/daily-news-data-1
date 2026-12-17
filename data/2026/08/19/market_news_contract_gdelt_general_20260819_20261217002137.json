@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:21:37Z",
+    "collection_window_start": "2026-08-19T00:00:00Z",
+    "collection_window_end": "2026-08-19T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 199 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-08-19-tumbler-ridge-school-demolition-new-chapter-in-recovery-afte",
+      "published_at": "2026-08-19T00:33:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-school-demolition-new-building-memorial-plans-9.7310968",
+      "headline": "Tumbler Ridge school demolition 'new chapter' in recovery after shooting, residents say",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.224,
+      "severity": 0.406,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "cbc|general|2026-08-19|tumbler-ridge-school-demolition-new-chapter-in-recovery-after-shooting-residents"
+    },
+    {
+      "id": "cnbc-2026-08-19-u-s-south-korea-halve-joint-drills-as-trump-seeks-kim-summit",
+      "published_at": "2026-08-19T01:15:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/08/19/south-korea-trump-military-drills-exercise-north-korea-kim-jong-un-.html",
+      "headline": "U.S., South Korea halve joint drills as Trump seeks Kim summit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "cnbc|general|2026-08-19|u-s-south-korea-halve-joint-drills-as-trump-seeks-kim-summit"
+    },
+    {
+      "id": "nz-herald-2026-08-19-ctv-building-memorial-plaque-stolen-from-christchurch-earthq",
+      "published_at": "2026-08-19T01:23:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/christchurch/ctv-building-memorial-plaque-stolen-from-christchurch-earthquake-site/GXI4VCMRMBGFPAQQZ6P6FQ6W4A/",
+      "headline": "CTV building memorial plaque stolen from Christchurch earthquake site",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.266,
+      "severity": 0.416,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "nz-herald|general|2026-08-19|ctv-building-memorial-plaque-stolen-from-christchurch-earthquake-site"
+    },
+    {
+      "id": "nz-herald-2026-08-19-mount-maunganui-landslide-council-releases-external-review-f",
+      "published_at": "2026-08-19T01:32:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/bay-of-plenty-times/news/mount-maunganui-landslide-council-to-release-external-review-findings/JLDU6YZ3ORACBERVH7LDBMUILE/",
+      "headline": "Mount Maunganui landslide: Council releases external review findings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.103,
+      "severity": 0.376,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "nz-herald|general|2026-08-19|mount-maunganui-landslide-council-releases-external-review-findings"
+    },
+    {
+      "id": "bbc-2026-08-19-thai-teen-found-stuffed-in-suitcase-died-from-suffocation-po",
+      "published_at": "2026-08-19T05:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c141605846jo",
+      "headline": "Thai teen found 'stuffed' in suitcase died from suffocation, police reveal",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "bbc|general|2026-08-19|thai-teen-found-stuffed-in-suitcase-died-from-suffocation-police-reveal"
+    },
+    {
+      "id": "dw-2026-08-19-india-news-several-killed-in-kolkata-hotel-fire",
+      "published_at": "2026-08-19T06:38:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/india-news-live-blog-kolkata-hotel-fire/live-78421640",
+      "headline": "India news: Several killed in Kolkata hotel fire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.175,
+      "severity": 0.394,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "dw|general|2026-08-19|india-news-several-killed-in-kolkata-hotel-fire"
+    },
+    {
+      "id": "cbc-2026-08-19-top-global-basic-income-experts-in-toronto-senate-bill-top-o",
+      "published_at": "2026-08-19T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/basic-income-congress-in-toronto-9.7310902",
+      "headline": "Top global basic income experts in Toronto, senate bill top of mind",
+      "summary": "let me go find out what happened in Brazil or Germany or South Africa",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.019,
+      "severity": 0.355,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "cbc|general|2026-08-19|top-global-basic-income-experts-in-toronto-senate-bill-top-of-mind"
+    },
+    {
+      "id": "bbc-2026-08-19-erin-patterson-appeal-mushroom-murderer-s-trial-undermined-b",
+      "published_at": "2026-08-19T08:25:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/czjlxenlgkko",
+      "headline": "Erin Patterson appeal: Mushroom murderer's trial undermined by hotel mix-up, court told",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.488,
+      "severity": 0.522,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "bbc|general|2026-08-19|erin-patterson-appeal-mushroom-murderer-s-trial-undermined-by-hotel-mix-up-court"
+    },
+    {
+      "id": "globe-and-mail-2026-08-19-grifols-revises-reports-of-serious-injuries-or-death-at-its-",
+      "published_at": "2026-08-19T09:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-grifols-revises-reports-of-serious-injuries-or-death-at-its-centres/",
+      "headline": "Grifols revises reports of serious injuries or death at its centres down to six from 25 since 2018",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.108,
+      "severity": 0.377,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "globe-and-mail|general|2026-08-19|grifols-revises-reports-of-serious-injuries-or-death-at-its-centres-down-to-six"
+    },
+    {
+      "id": "the-hindu-2026-08-19-man-arrested-for-pushing-mother-onto-train-track-near-thiruv",
+      "published_at": "2026-08-19T09:33:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/man-arrested-for-pushing-mother-onto-train-track-near-thiruvalangadu-station-killing-her/article71363351.ece",
+      "headline": "Man arrested for pushing mother onto train track near Thiruvalangadu station, killing her",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.276,
+      "severity": 0.419,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "the-hindu|general|2026-08-19|man-arrested-for-pushing-mother-onto-train-track-near-thiruvalangadu-station-kil"
+    },
+    {
+      "id": "bbc-2026-08-19-boy-8-taken-to-hospital-following-crash-in-perth",
+      "published_at": "2026-08-19T10:38:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvg7xpeey5wo",
+      "headline": "Boy, 8, taken to hospital following crash in Perth",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.332,
+      "severity": 0.433,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "bbc|general|2026-08-19|boy-8-taken-to-hospital-following-crash-in-perth"
+    },
+    {
+      "id": "bbc-2026-08-19-openai-slows-down-training-of-advanced-ai-after-cyber-attack",
+      "published_at": "2026-08-19T11:19:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c235dmndylzo",
+      "headline": "OpenAI slows down training of advanced AI after cyber-attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.196,
+      "severity": 0.449,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "bbc|general|2026-08-19|openai-slows-down-training-of-advanced-ai-after-cyber-attack"
+    },
+    {
+      "id": "bbc-2026-08-19-van-driver-to-face-trial-over-crash-that-killed-woman-and-fo",
+      "published_at": "2026-08-19T16:51:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cvgjd9l5q3qo",
+      "headline": "Van driver to face trial over crash that killed woman and four ponies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "bbc|general|2026-08-19|van-driver-to-face-trial-over-crash-that-killed-woman-and-four-ponies"
+    },
+    {
+      "id": "dw-2026-08-19-icc-slams-us-sanctions-on-court-as-flagrant-attack",
+      "published_at": "2026-08-19T21:20:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/icc-slams-us-sanctions-on-court-as-flagrant-attack/a-78437476",
+      "headline": "ICC slams US sanctions on court as 'flagrant attack'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.383,
+      "severity": 0.446,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "dw|general|2026-08-19|icc-slams-us-sanctions-on-court-as-flagrant-attack"
+    },
+    {
+      "id": "the-independent-2026-08-19-prince-harry-and-meghan-markle-to-move-back-to-the-uk",
+      "published_at": "2026-08-19T21:46:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/prince-harry-meghan-markle-moving-uk-return-b3035989.html",
+      "headline": "Prince Harry and Meghan Markle to move back to the UK",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.051,
+      "severity": 0.463,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:21:37Z",
+      "dedup_key": "the-independent|general|2026-08-19|prince-harry-and-meghan-markle-to-move-back-to-the-uk"
+    }
+  ]
+}

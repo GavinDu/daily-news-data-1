@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:53:38Z",
+    "collection_window_start": "2026-04-29T00:00:00Z",
+    "collection_window_end": "2026-04-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nature": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "scientific-american": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-new-yorker": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-nation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "straits-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 317 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nature-2026-04-29-roman-empire-s-collapse-created-a-genetic-melting-pot-in-eur",
+      "published_at": "2026-04-29T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-026-01395-x",
+      "headline": "Roman Empire's collapse created a genetic melting pot in Europe",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.091,
+      "severity": 0.373,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "nature|general|2026-04-29|roman-empire-s-collapse-created-a-genetic-melting-pot-in-europe"
+    },
+    {
+      "id": "cbc-2026-04-29-1-man-killed-another-injured-in-surrey-shooting",
+      "published_at": "2026-04-29T04:11:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/surrey-shooting-april-28-9.7180975",
+      "headline": "1 man killed, another injured in Surrey shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.354,
+      "severity": 0.439,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "cbc|general|2026-04-29|1-man-killed-another-injured-in-surrey-shooting"
+    },
+    {
+      "id": "abc-australia-2026-04-29-two-killed-in-light-plane-crash-at-parafield-airport-in-adel",
+      "published_at": "2026-04-29T07:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-04-29/two-killed-in-light-plane-crash-at-parafield-airport/106622644",
+      "headline": "Two killed in light plane crash at Parafield Airport in Adelaide's north",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.381,
+      "severity": 0.445,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "abc-australia|general|2026-04-29|two-killed-in-light-plane-crash-at-parafield-airport-in-adelaide-s-north"
+    },
+    {
+      "id": "bbc-2026-04-29-laura-dern-replaces-helena-bonham-carter-in-the-white-lotus",
+      "published_at": "2026-04-29T09:39:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx218w742jzo",
+      "headline": "Laura Dern replaces Helena Bonham Carter in The White Lotus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.086,
+      "severity": 0.421,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "bbc|general|2026-04-29|laura-dern-replaces-helena-bonham-carter-in-the-white-lotus"
+    },
+    {
+      "id": "time-2026-04-29-former-fbi-director-james-comey-indicted-over-alleged-trump-",
+      "published_at": "2026-04-29T09:45:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/04/29/james-comey-fbi-director-indictment-seashell-threat-trump/",
+      "headline": "Former FBI Director James Comey Indicted Over Alleged Trump Threat",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.311,
+      "severity": 0.578,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "time|general|2026-04-29|former-fbi-director-james-comey-indicted-over-alleged-trump-threat"
+    },
+    {
+      "id": "the-hindu-2026-04-29-iran-executed-21-arrested-4-000-since-west-asia-war-began-u-",
+      "published_at": "2026-04-29T11:16:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/iran-executed-21-arrested-4000-since-west-asia-war-began-un/article70920262.ece",
+      "headline": "Iran executed 21, arrested 4,000 since West Asia war began: U.N.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "the-hindu|general|2026-04-29|iran-executed-21-arrested-4-000-since-west-asia-war-began-u-n"
+    },
+    {
+      "id": "bbc-2026-04-29-tupac-s-family-files-wrongful-death-lawsuit-in-la",
+      "published_at": "2026-04-29T12:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c0l28d517gjo",
+      "headline": "Tupac's family files wrongful death lawsuit in LA",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.403,
+      "severity": 0.451,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "bbc|general|2026-04-29|tupac-s-family-files-wrongful-death-lawsuit-in-la"
+    },
+    {
+      "id": "bbc-2026-04-29-starmer-defends-record-as-badenoch-says-he-squandered-electi",
+      "published_at": "2026-04-29T13:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cx2182v12e4o",
+      "headline": "Starmer defends record as Badenoch says he squandered election win",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "bbc|general|2026-04-29|starmer-defends-record-as-badenoch-says-he-squandered-election-win"
+    },
+    {
+      "id": "scientific-american-2026-04-29-what-you-eat-for-lunch-could-influence-your-immune-system-ju",
+      "published_at": "2026-04-29T15:33:00Z",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/what-you-eat-for-lunch-could-influence-your-immune-system-just-hours-later/",
+      "headline": "What you eat for lunch could influence your immune system just hours later",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.088,
+      "severity": 0.422,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "scientific-american|general|2026-04-29|what-you-eat-for-lunch-could-influence-your-immune-system-just-hours-later"
+    },
+    {
+      "id": "the-new-yorker-2026-04-29-the-devil-wears-prada-2-movie-review",
+      "published_at": "2026-04-29T16:00:00Z",
+      "source": "The New Yorker",
+      "url": "https://www.newyorker.com/2026/05/11/the-devil-wears-prada-2-review",
+      "headline": "\"The Devil Wears Prada 2\" Movie Review",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.094,
+      "severity": 0.423,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "the-new-yorker|general|2026-04-29|the-devil-wears-prada-2-movie-review"
+    },
+    {
+      "id": "bbc-2026-04-29-we-can-t-abolish-leasehold-outright-minister-says",
+      "published_at": "2026-04-29T16:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cg7p888v24jo",
+      "headline": "We can't abolish leasehold outright, minister says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.093,
+      "severity": 0.423,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "bbc|general|2026-04-29|we-can-t-abolish-leasehold-outright-minister-says"
+    },
+    {
+      "id": "the-nation-2026-04-29-the-supreme-court-s-death-blow-against-voting-rights-is-the-",
+      "published_at": "2026-04-29T17:25:00Z",
+      "source": "The Nation",
+      "url": "https://www.thenation.com/article/society/jon-roberts-callais-v-louisiana-supreme-court-voting-rights/",
+      "headline": "The Supreme Court's Death Blow Against Voting Rights Is the Culmination of John Roberts's 50-Year Crusade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.143,
+      "severity": 0.386,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "the-nation|general|2026-04-29|the-supreme-court-s-death-blow-against-voting-rights-is-the-culmination-of-john"
+    },
+    {
+      "id": "straits-times-2026-04-29-trump-urges-iran-to-sign-a-deal-and-discusses-prolonged-bloc",
+      "published_at": "2026-04-29T17:33:00Z",
+      "source": "Straits Times",
+      "url": "https://www.straitstimes.com/asia/trump-urges-iran-to-sign-a-deal-and-discusses-prolonged-blockade",
+      "headline": "Trump urges Iran to sign a deal and discusses prolonged blockade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.038,
+      "severity": 0.409,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "straits-times|general|2026-04-29|trump-urges-iran-to-sign-a-deal-and-discusses-prolonged-blockade"
+    },
+    {
+      "id": "scientific-american-2026-04-29-a-giant-hailstorm-just-killed-an-emu-at-a-missouri-zoo",
+      "published_at": "2026-04-29T19:44:00Z",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/a-giant-hailstorm-just-killed-an-emu-at-a-missouri-zoo/",
+      "headline": "A giant hailstorm just killed an emu at a Missouri zoo",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.217,
+      "severity": 0.404,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "scientific-american|general|2026-04-29|a-giant-hailstorm-just-killed-an-emu-at-a-missouri-zoo"
+    },
+    {
+      "id": "cbc-2026-04-29-conservative-mp-jamil-jivani-returns-to-washington-to-meet-w",
+      "published_at": "2026-04-29T21:25:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/jamil-jivani-washington-dc-9.7182022",
+      "headline": "Conservative MP Jamil Jivani returns to Washington to meet with U.S. trade rep",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.055,
+      "severity": 0.414,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:53:38Z",
+      "dedup_key": "cbc|general|2026-04-29|conservative-mp-jamil-jivani-returns-to-washington-to-meet-with-u-s-trade-rep"
+    }
+  ]
+}

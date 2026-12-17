@@ -1,0 +1,308 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:18:10Z",
+    "collection_window_start": "2025-12-17T00:00:00Z",
+    "collection_window_end": "2025-12-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nature": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "japan-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "techcrunch": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 317 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nature-2025-12-17-mit-fusion-lab-head-shot-dead-a-horror-impossible-to-believe",
+      "published_at": "2025-12-17T00:00:00Z",
+      "source": "Nature",
+      "url": "https://www.nature.com/articles/d41586-025-04135-9",
+      "headline": "MIT fusion-lab head shot dead: a horror 'impossible to believe'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.056,
+      "severity": 0.364,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "nature|general|2025-12-17|mit-fusion-lab-head-shot-dead-a-horror-impossible-to-believe"
+    },
+    {
+      "id": "daily-mail-2025-12-17-trump-orders-total-and-complete-blockade-of-all-oil-tankers-",
+      "published_at": "2025-12-17T00:01:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15390591/Donald-Trump-Venezuela-blockade-terrorists.html",
+      "headline": "Trump orders 'total and complete' blockade of all oil tankers bound for Venezuela while warning Maduro with 'largest Armada ever assembled'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.589,
+      "severity": 0.597,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "daily-mail|general|2025-12-17|trump-orders-total-and-complete-blockade-of-all-oil-tankers-bound-for-venezuela"
+    },
+    {
+      "id": "sydney-morning-herald-2025-12-17-sajid-akram-nationality-bondi-shooter-was-indian-citizen-fro",
+      "published_at": "2025-12-17T01:05:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/bondi-shooter-s-indian-family-unaware-of-his-radical-mindset-police-20251217-p5nobg.html",
+      "headline": "Sajid Akram nationality: Bondi shooter was Indian citizen from Hyderabad",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.194,
+      "severity": 0.448,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-17|sajid-akram-nationality-bondi-shooter-was-indian-citizen-from-hyderabad"
+    },
+    {
+      "id": "sydney-morning-herald-2025-12-17-bondi-shooting-cesar-barazza-identified-as-hero-cop-who-kill",
+      "published_at": "2025-12-17T01:05:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/nsw/hero-cop-who-shot-bondi-terrorist-identified-20251217-p5nofm.html",
+      "headline": "Bondi shooting: Cesar Barazza identified as hero cop who killed Sajid Akram",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "sydney-morning-herald|general|2025-12-17|bondi-shooting-cesar-barazza-identified-as-hero-cop-who-killed-sajid-akram"
+    },
+    {
+      "id": "japan-times-2025-12-17-alleged-bondi-beach-gunman-to-be-charged-within-hours-austra",
+      "published_at": "2025-12-17T03:09:00Z",
+      "source": "Japan Times",
+      "url": "https://www.japantimes.co.jp/news/2025/12/17/asia-pacific/crime-legal/bondi-beach-gunman-charges/",
+      "headline": "Alleged Bondi Beach gunman to be charged within hours, Australia PM says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "japan-times|general|2025-12-17|alleged-bondi-beach-gunman-to-be-charged-within-hours-australia-pm-says"
+    },
+    {
+      "id": "cnn-2025-12-17-in-wake-of-syria-attack-that-killed-two-us-soldiers-trump-fa",
+      "published_at": "2025-12-17T05:01:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2025/12/17/politics/syria-partner-forces-attack-us-military",
+      "headline": "In wake of Syria attack that killed two US soldiers, Trump faces complicated ally and echoes of Afghanistan",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.226,
+      "severity": 0.406,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "cnn|general|2025-12-17|in-wake-of-syria-attack-that-killed-two-us-soldiers-trump-faces-complicated-ally"
+    },
+    {
+      "id": "bbc-2025-12-17-dj-warras-killed-in-johannesburg-south-africa-police-pursue-",
+      "published_at": "2025-12-17T08:44:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/pidgin/articles/c3w73x894zeo",
+      "headline": "DJ Warras killed in Johannesburg: South Africa police pursue killers of DJ Warrick Robert Stock afta fatal shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "bbc|general|2025-12-17|dj-warras-killed-in-johannesburg-south-africa-police-pursue-killers-of-dj-warric"
+    },
+    {
+      "id": "cbc-2025-12-17-how-isis-could-be-linked-to-the-deadly-bondi-beach-mass-shoo",
+      "published_at": "2025-12-17T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/bondi-beach-attack-isis-9.7018720",
+      "headline": "How ISIS could be linked to the deadly Bondi Beach mass shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.301,
+      "severity": 0.425,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "cbc|general|2025-12-17|how-isis-could-be-linked-to-the-deadly-bondi-beach-mass-shooting"
+    },
+    {
+      "id": "wired-2025-12-17-dei-died-this-year-maybe-it-was-supposed-to",
+      "published_at": "2025-12-17T11:00:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/dei-died-this-year-maybe-it-was-supposed-to/",
+      "headline": "DEI Died This Year. Maybe It Was Supposed To",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.008,
+      "severity": 0.352,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "wired|general|2025-12-17|dei-died-this-year-maybe-it-was-supposed-to"
+    },
+    {
+      "id": "cnn-2025-12-17-gil-gerard-buck-rogers-in-the-25th-century-star-dies-at-82",
+      "published_at": "2025-12-17T12:02:00Z",
+      "source": "CNN",
+      "url": "https://edition.cnn.com/2025/12/17/entertainment/gil-gerard-buck-rogers-dies-scli-intl",
+      "headline": "Gil Gerard, 'Buck Rogers in the 25th Century' star, dies at 82",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.108,
+      "severity": 0.427,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "cnn|general|2025-12-17|gil-gerard-buck-rogers-in-the-25th-century-star-dies-at-82"
+    },
+    {
+      "id": "the-hindu-2025-12-17-probe-ordered-into-student-s-death-in-wall-collapse-at-schoo",
+      "published_at": "2025-12-17T13:25:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Tiruchirapalli/probe-ordered-into-students-death-in-wall-collapse-at-school-anbil-mahesh/article70407260.ece",
+      "headline": "Probe ordered into student's death in wall collapse at school: Anbil Mahesh",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.48,
+      "severity": 0.47,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "the-hindu|general|2025-12-17|probe-ordered-into-student-s-death-in-wall-collapse-at-school-anbil-mahesh"
+    },
+    {
+      "id": "nbc-news-2025-12-17-nick-reiner-appears-in-l-a-court-after-being-charged-with-mu",
+      "published_at": "2025-12-17T17:25:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/nick-reiner-appears-l-court-charged-murder-deaths-parents-rcna249640",
+      "headline": "Nick Reiner appears in L.A. court after being charged with murder in deaths of his parents",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.12,
+      "severity": 0.38,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "nbc-news|general|2025-12-17|nick-reiner-appears-in-l-a-court-after-being-charged-with-murder-in-deaths-of-hi"
+    },
+    {
+      "id": "abc-australia-2025-12-17-man-dies-helping-fight-bushfire-in-wa",
+      "published_at": "2025-12-17T19:37:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2025-12-18/man-dies-helping-fight-bushfire-in-wa/106156208",
+      "headline": "Man dies helping fight bushfire in WA",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.1,
+      "severity": 0.375,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "abc-australia|general|2025-12-17|man-dies-helping-fight-bushfire-in-wa"
+    },
+    {
+      "id": "techcrunch-2025-12-17-youtube-will-stream-the-oscars-exclusively-beginning-in-2029",
+      "published_at": "2025-12-17T19:42:00Z",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2025/12/17/youtube-will-stream-the-oscars-exclusively-beginning-in-2029/",
+      "headline": "YouTube will stream the Oscars -- exclusively -- beginning in 2029",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.269,
+      "severity": 0.467,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "techcrunch|general|2025-12-17|youtube-will-stream-the-oscars-exclusively-beginning-in-2029"
+    },
+    {
+      "id": "abc-australia-2025-12-17-porepunkah-shows-resilience-in-wake-of-shooting",
+      "published_at": "2025-12-17T21:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2025-12-18/porepunkah-shows-resilience-in-wake-of-shooting/106156422",
+      "headline": "Porepunkah shows resilience in wake of shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:18:10Z",
+      "dedup_key": "abc-australia|general|2025-12-17|porepunkah-shows-resilience-in-wake-of-shooting"
+    }
+  ]
+}

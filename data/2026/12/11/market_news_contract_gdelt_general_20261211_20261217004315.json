@@ -1,0 +1,300 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:43:15Z",
+    "collection_window_start": "2026-12-11T00:00:00Z",
+    "collection_window_end": "2026-12-11T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "ars-technica": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 184 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-12-11-cheranalloor-car-crash-kerala-high-court-single-judge-return",
+      "published_at": "2026-12-11T01:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/cheranalloor-car-crash-kerala-high-court-single-judge-returns-minors-bail-cancellation-plea-to-jurisdictional-court/article71800565.ece",
+      "headline": "Cheranalloor car crash: Kerala High Court Single Judge returns minor's bail cancellation plea to jurisdictional court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.591,
+      "severity": 0.498,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "the-hindu|general|2026-12-11|cheranalloor-car-crash-kerala-high-court-single-judge-returns-minor-s-bail-cance"
+    },
+    {
+      "id": "dw-2026-12-11-india-modi-visits-canada-amid-sikh-protests",
+      "published_at": "2026-12-11T05:24:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/india-news-sikh-protests-mark-modis-visit-to-canada/live-80196014",
+      "headline": "India: Modi visits Canada amid Sikh protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "dw|general|2026-12-11|india-modi-visits-canada-amid-sikh-protests"
+    },
+    {
+      "id": "arab-news-2026-12-11-arab-news-more-than-a-dozen-killed-in-russian-strikes-on-ukr",
+      "published_at": "2026-12-11T06:27:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/more-than-a-dozen-killed-in-russian-strikes-on-ukraine-overnight-and-into-friday-3016082",
+      "headline": "Arab News | More than a dozen killed in Russian strikes on Ukraine overnight and into Friday",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.392,
+      "severity": 0.448,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "arab-news|general|2026-12-11|arab-news-more-than-a-dozen-killed-in-russian-strikes-on-ukraine-overnight-and-i"
+    },
+    {
+      "id": "the-hindu-2026-12-11-one-dead-as-ayyappa-devotees-van-plunges-into-gorge-on-dhimb",
+      "published_at": "2026-12-11T09:42:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/one-dead-as-ayyappa-devotees-van-plunges-into-gorge-on-dhimbam-ghat-road-in-erode/article71803442.ece",
+      "headline": "One dead as Ayyappa devotees' van plunges into gorge on Dhimbam ghat road in Erode",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.318,
+      "severity": 0.429,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "the-hindu|general|2026-12-11|one-dead-as-ayyappa-devotees-van-plunges-into-gorge-on-dhimbam-ghat-road-in-erod"
+    },
+    {
+      "id": "bbc-2026-12-11-punch-the-internet-famous-monkey-dies-aged-one-at-japanese-z",
+      "published_at": "2026-12-11T10:55:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0x4zqzrplo",
+      "headline": "Punch, the internet-famous monkey, dies aged one at Japanese zoo",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.337,
+      "severity": 0.434,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "bbc|general|2026-12-11|punch-the-internet-famous-monkey-dies-aged-one-at-japanese-zoo"
+    },
+    {
+      "id": "bbc-2026-12-11-car-bomb-rocks-central-kyiv-killing-four-in-apparent-targete",
+      "published_at": "2026-12-11T11:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do",
+      "headline": "Car bomb rocks central Kyiv, killing four in apparent targeted attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.497,
+      "severity": 0.474,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "bbc|general|2026-12-11|car-bomb-rocks-central-kyiv-killing-four-in-apparent-targeted-attack"
+    },
+    {
+      "id": "cbc-2026-12-11-car-bomb-in-central-kyiv-kills-senior-ukrainian-military-com",
+      "published_at": "2026-12-11T15:06:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/car-bombing-ukraine-9.7457252",
+      "headline": "Car bomb in central Kyiv kills senior Ukrainian military commander and 3 others",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.42,
+      "severity": 0.455,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "cbc|general|2026-12-11|car-bomb-in-central-kyiv-kills-senior-ukrainian-military-commander-and-3-others"
+    },
+    {
+      "id": "bbc-2026-12-11-sligo-investigation-after-two-men-found-dead-at-property",
+      "published_at": "2026-12-11T15:14:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c62l5y41k197o",
+      "headline": "Sligo: Investigation after two men found dead at property",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.048,
+      "severity": 0.362,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "bbc|general|2026-12-11|sligo-investigation-after-two-men-found-dead-at-property"
+    },
+    {
+      "id": "the-independent-2026-12-11-ex-trump-adviser-john-bolton-faces-harsher-prison-conditions",
+      "published_at": "2026-12-11T16:13:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/us-politics/john-bolton-sentence-iran-threats-prison-b3101265.html",
+      "headline": "Ex-Trump adviser John Bolton faces harsher prison conditions due to Iran threats",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.309,
+      "severity": 0.477,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "the-independent|general|2026-12-11|ex-trump-adviser-john-bolton-faces-harsher-prison-conditions-due-to-iran-threats"
+    },
+    {
+      "id": "wired-2026-12-11-what-counts-as-a-measles-death",
+      "published_at": "2026-12-11T17:23:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/what-counts-as-a-measles-death/",
+      "headline": "What Counts As a Measles Death?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.251,
+      "severity": 0.413,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "wired|general|2026-12-11|what-counts-as-a-measles-death"
+    },
+    {
+      "id": "cbc-2026-12-11-cody-chubey-convicted-of-2nd-degree-murder-for-beating-ex-pa",
+      "published_at": "2026-12-11T17:31:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/cody-chubey-verdict-murder-danielle-dobersheck-melfort-9.7457658",
+      "headline": "Cody Chubey convicted of 2nd-degree murder for beating ex-partner to death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.389,
+      "severity": 0.447,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "cbc|general|2026-12-11|cody-chubey-convicted-of-2nd-degree-murder-for-beating-ex-partner-to-death"
+    },
+    {
+      "id": "abc-australia-2026-12-11-russian-bus-strikes-kill-25-military-general-among-four-dead",
+      "published_at": "2026-12-11T17:31:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-12/russian-bus-strikes-kill-25-in-kyiv/107491690",
+      "headline": "Russian bus strikes kill 25, military general among four dead in Kyiv car bomb",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.398,
+      "severity": 0.45,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "abc-australia|general|2026-12-11|russian-bus-strikes-kill-25-military-general-among-four-dead-in-kyiv-car-bomb"
+    },
+    {
+      "id": "cnbc-2026-12-11-trump-says-putin-agreed-to-holiday-ceasefire-in-war-on-ukrai",
+      "published_at": "2026-12-11T17:32:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+      "headline": "Trump says Putin agreed to 'Holiday Ceasefire' in war on Ukraine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.204,
+      "severity": 0.401,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "cnbc|general|2026-12-11|trump-says-putin-agreed-to-holiday-ceasefire-in-war-on-ukraine"
+    },
+    {
+      "id": "abc-australia-2026-12-11-how-bondi-beach-s-surf-lifesavers-responded-to-australia-s-w",
+      "published_at": "2026-12-11T19:06:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-12/surf-lifesavers-who-helped-bondi-terror-attack-victims-reflect/107486582",
+      "headline": "How Bondi Beach's surf lifesavers responded to Australia's worst terror attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.036,
+      "severity": 0.359,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "abc-australia|general|2026-12-11|how-bondi-beach-s-surf-lifesavers-responded-to-australia-s-worst-terror-attack"
+    },
+    {
+      "id": "ars-technica-2026-12-11-cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-",
+      "published_at": "2026-12-11T19:49:00Z",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/health/2026/12/cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data/",
+      "headline": "CDC finally reports all measles deaths after RFK Jr. deleted some from data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:43:15Z",
+      "dedup_key": "ars-technica|general|2026-12-11|cdc-finally-reports-all-measles-deaths-after-rfk-jr-deleted-some-from-data"
+    }
+  ]
+}

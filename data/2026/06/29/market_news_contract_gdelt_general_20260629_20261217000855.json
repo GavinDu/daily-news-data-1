@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:08:55Z",
+    "collection_window_start": "2026-06-29T00:00:00Z",
+    "collection_window_end": "2026-06-29T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 251 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-06-29-who-will-take-care-of-the-children-on-way-to-haridwar-four-o",
+      "published_at": "2026-06-29T02:47:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/delhi/delhi-dehradun-expressway-accident-saharanpur-bahadurgarh-family-reversing-crash-10762154/",
+      "headline": "'Who will take care of the children?' On way to Haridwar, four of Haryana family killed in accident  | Delhi News",
+      "summary": "they said his condition is not stable. It will take a long time to recover",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.185,
+      "severity": 0.396,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "indian-express|general|2026-06-29|who-will-take-care-of-the-children-on-way-to-haridwar-four-of-haryana-family-kil"
+    },
+    {
+      "id": "bbc-2026-06-29-germany-may-be-reunited-but-it-s-divisions-are-still-apparen",
+      "published_at": "2026-06-29T04:49:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c24ylyv40y5o",
+      "headline": "Germany may be reunited, but it's divisions are still apparent",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.349,
+      "severity": 0.487,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "bbc|general|2026-06-29|germany-may-be-reunited-but-it-s-divisions-are-still-apparent"
+    },
+    {
+      "id": "the-hindu-2026-06-29-pakistan-says-carried-out-strikes-along-afghanistan-border-2",
+      "published_at": "2026-06-29T05:33:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/pakistan-says-carried-out-strikes-along-afghanistan-border/article71160127.ece",
+      "headline": "Pakistan says carried out strikes along Afghanistan border, 29 militants killed",
+      "summary": "followed by calibrated strikes in the border region against the hideouts and safe havens of terrorists belonging to Jamaat ul Ahrar and Fitna al khwarij",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.369,
+      "severity": 0.442,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "the-hindu|general|2026-06-29|pakistan-says-carried-out-strikes-along-afghanistan-border-29-militants-killed"
+    },
+    {
+      "id": "indian-express-2026-06-29-rarest-of-the-rare-death-penalty-to-65-year-old-man-in-toddl",
+      "published_at": "2026-06-29T07:13:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/pune/pune-3-year-old-girl-rape-murder-death-penalty-10762552/",
+      "headline": "'Rarest of the rare': Death penalty to 65-year-old man in toddler rape-murder case | Pune News",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "indian-express|general|2026-06-29|rarest-of-the-rare-death-penalty-to-65-year-old-man-in-toddler-rape-murder-case"
+    },
+    {
+      "id": "bbc-2026-06-29-speeding-teen-sentenced-for-killing-darwen-girl-17-in-113mph",
+      "published_at": "2026-06-29T09:46:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c872ry1jdlro",
+      "headline": "Speeding teen sentenced for killing Darwen girl, 17, in 113mph crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.54,
+      "severity": 0.485,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "bbc|general|2026-06-29|speeding-teen-sentenced-for-killing-darwen-girl-17-in-113mph-crash"
+    },
+    {
+      "id": "bbc-2026-06-29-scottish-man-missing-and-feared-dead-in-ukraine",
+      "published_at": "2026-06-29T12:33:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx2wxd23rq7o",
+      "headline": "Scottish man missing and feared dead in Ukraine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.327,
+      "severity": 0.432,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "bbc|general|2026-06-29|scottish-man-missing-and-feared-dead-in-ukraine"
+    },
+    {
+      "id": "bbc-2026-06-29-dad-describes-sisters-deaths-at-brighton-as-unbearable-as-fa",
+      "published_at": "2026-06-29T12:52:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6210qd5zeeo",
+      "headline": "Dad describes sisters' deaths at Brighton as 'unbearable' as family gathers for funeral",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.163,
+      "severity": 0.391,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "bbc|general|2026-06-29|dad-describes-sisters-deaths-at-brighton-as-unbearable-as-family-gathers-for-fun"
+    },
+    {
+      "id": "sydney-morning-herald-2026-06-29-germany-shooting-five-killed-at-youth-welfare-facility-in-st",
+      "published_at": "2026-06-29T13:28:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/world/europe/five-killed-in-shooting-at-youth-welfare-facility-in-germany-20260629-p60b4a.html",
+      "headline": "Germany shooting: Five killed at youth welfare facility in Stade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.433,
+      "severity": 0.508,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "sydney-morning-herald|general|2026-06-29|germany-shooting-five-killed-at-youth-welfare-facility-in-stade"
+    },
+    {
+      "id": "haaretz-2026-06-29-israel-2026-election-poll-tracker-the-latest-projections",
+      "published_at": "2026-06-29T15:38:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/elections/2026-06-29/ty-article-static/israel-2026-election-poll-tracker-the-latest-projections/0000019e-35f6-d813-adde-77fe823d0000",
+      "headline": "Israel 2026 Election Poll Tracker: The Latest Projections",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "haaretz|general|2026-06-29|israel-2026-election-poll-tracker-the-latest-projections"
+    },
+    {
+      "id": "arab-news-2026-06-29-vessels-avoid-omani-route-through-hormuz-after-ship-attack",
+      "published_at": "2026-06-29T17:15:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2649002/middle-east",
+      "headline": "Vessels avoid Omani route through Hormuz after ship attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.17,
+      "severity": 0.392,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "arab-news|general|2026-06-29|vessels-avoid-omani-route-through-hormuz-after-ship-attack"
+    },
+    {
+      "id": "the-hindu-2026-06-29-congress-seeks-rajnath-singh-s-resignation-in-controversy-ov",
+      "published_at": "2026-06-29T17:20:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/congress-seeks-rajnath-singhs-resignation-in-controversy-over-operation-sindoor-deaths/article71162274.ece",
+      "headline": "Congress seeks Rajnath Singh's resignation in controversy over Operation Sindoor deaths",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.258,
+      "severity": 0.414,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "the-hindu|general|2026-06-29|congress-seeks-rajnath-singh-s-resignation-in-controversy-over-operation-sindoor"
+    },
+    {
+      "id": "fortune-2026-06-29-lisa-cook-and-e-jean-carroll-win-against-trump-at-the-suprem",
+      "published_at": "2026-06-29T17:26:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/06/29/supreme-court-decisions-trump-lisa-cook-e-jean-carroll/",
+      "headline": "Lisa Cook and E. Jean Carroll win against Trump at the Supreme Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.037,
+      "severity": 0.359,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "fortune|general|2026-06-29|lisa-cook-and-e-jean-carroll-win-against-trump-at-the-supreme-court"
+    },
+    {
+      "id": "cbc-2026-06-29-u-s-supreme-court-rejects-trump-led-challenge-against-mail-i",
+      "published_at": "2026-06-29T18:38:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/trump-supreme-court-mail-in-ballots-late-counting-9.7252844",
+      "headline": "U.S. Supreme Court rejects Trump-led challenge against mail-in ballots",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.074,
+      "severity": 0.468,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "cbc|general|2026-06-29|u-s-supreme-court-rejects-trump-led-challenge-against-mail-in-ballots"
+    },
+    {
+      "id": "arab-news-2026-06-29-syrian-specialists-bring-earthquake-rescue-expertise-to-vene",
+      "published_at": "2026-06-29T19:35:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2649017/middle-east",
+      "headline": "Syrian specialists bring earthquake-rescue expertise to Venezuela",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.09,
+      "severity": 0.372,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "arab-news|general|2026-06-29|syrian-specialists-bring-earthquake-rescue-expertise-to-venezuela"
+    },
+    {
+      "id": "arab-news-2026-06-29-uae-lifts-war-related-ban-on-travel-to-lebanon",
+      "published_at": "2026-06-29T19:42:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2649019/middle-east",
+      "headline": "UAE lifts war-related ban on travel to Lebanon",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.491,
+      "severity": 0.473,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:08:55Z",
+      "dedup_key": "arab-news|general|2026-06-29|uae-lifts-war-related-ban-on-travel-to-lebanon"
+    }
+  ]
+}

@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:07:24Z",
+    "collection_window_start": "2026-06-23T00:00:00Z",
+    "collection_window_end": "2026-06-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-verge": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "foreign-policy": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 298 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "indian-express-2026-06-23-second-note-in-nancy-guthrie-case-said-she-died-shortly-afte",
+      "published_at": "2026-06-23T00:37:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/nancy-guthrie-second-note-died-savannah-guthrie-case-10752614/",
+      "headline": "Second note in Nancy Guthrie case said she died shortly after kidnapping",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.116,
+      "severity": 0.379,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "indian-express|general|2026-06-23|second-note-in-nancy-guthrie-case-said-she-died-shortly-after-kidnapping"
+    },
+    {
+      "id": "cbc-2026-06-23-completely-unacceptable-alleged-attack-on-victoria-imam-draw",
+      "published_at": "2026-06-23T00:52:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/victoria-bc-imam-alleged-attack-9.7245018",
+      "headline": "'Completely unacceptable': Alleged attack on Victoria imam draws condemnation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.335,
+      "severity": 0.434,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "cbc|general|2026-06-23|completely-unacceptable-alleged-attack-on-victoria-imam-draws-condemnation"
+    },
+    {
+      "id": "abc-australia-2026-06-23-nose-landing-gear-failure-could-have-caused-fatal-parafield-",
+      "published_at": "2026-06-23T01:42:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-23/nose-landing-gear-failure-in-fatal-parafield-plane-crash/106831154",
+      "headline": "Nose landing gear failure could have caused fatal Parafield plane crash, preliminary ATSB report notes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.548,
+      "severity": 0.487,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "abc-australia|general|2026-06-23|nose-landing-gear-failure-could-have-caused-fatal-parafield-plane-crash-prelimin"
+    },
+    {
+      "id": "indian-express-2026-06-23-woman-due-to-marry-parents-found-dead-in-mysuru-man-arrested",
+      "published_at": "2026-06-23T03:39:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/bangalore/mysuru-triple-suicide-case-bride-harassment-arrested-man-10752777/",
+      "headline": "Woman due to marry, parents found dead in Mysuru; man arrested for abetment of suicide",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.497,
+      "severity": 0.474,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "indian-express|general|2026-06-23|woman-due-to-marry-parents-found-dead-in-mysuru-man-arrested-for-abetment-of-sui"
+    },
+    {
+      "id": "abc-australia-2026-06-23-the-winners-and-losers-in-the-2026-nsw-budget",
+      "published_at": "2026-06-23T03:44:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-23/nsw-state-budget-2026-winners-and-losers-explained/106817296",
+      "headline": "The winners and losers in the 2026 NSW budget",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.091,
+      "severity": 0.423,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "abc-australia|general|2026-06-23|the-winners-and-losers-in-the-2026-nsw-budget"
+    },
+    {
+      "id": "globe-and-mail-2026-06-23-two-dead-after-shooting-at-a-northern-california-library-sus",
+      "published_at": "2026-06-23T05:37:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-two-dead-after-shooting-at-a-northern-california-library-suspect-is-in/",
+      "headline": "Two dead after shooting at a Northern California library, suspect in custody",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.409,
+      "severity": 0.452,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "globe-and-mail|general|2026-06-23|two-dead-after-shooting-at-a-northern-california-library-suspect-in-custody"
+    },
+    {
+      "id": "the-verge-2026-06-23-oracle-cut-21-000-jobs-because-of-ai",
+      "published_at": "2026-06-23T07:50:00Z",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/business/954330/oracle-cut-21000-jobs-because-of-ai",
+      "headline": "Oracle cut 21,000 jobs because of AI.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.645,
+      "severity": 0.711,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "the-verge|general|2026-06-23|oracle-cut-21-000-jobs-because-of-ai"
+    },
+    {
+      "id": "the-independent-2026-06-23-andy-burnham-prepares-for-a-uk-labour-leadership-contest-tha",
+      "published_at": "2026-06-23T08:36:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/politics/andy-burnham-keir-starmer-britain-parliament-wes-streeting-b3001072.html",
+      "headline": "Andy Burnham prepares for a UK Labour leadership contest that may be a coronation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.014,
+      "severity": 0.403,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "the-independent|general|2026-06-23|andy-burnham-prepares-for-a-uk-labour-leadership-contest-that-may-be-a-coronatio"
+    },
+    {
+      "id": "the-independent-2026-06-23-woman-dies-after-medical-emergency-on-popular-dorset-beach",
+      "published_at": "2026-06-23T10:01:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/uk/home-news/southbourne-beach-death-woman-dorset-b3001121.html",
+      "headline": "Woman dies after medical emergency on popular Dorset beach",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.233,
+      "severity": 0.408,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "the-independent|general|2026-06-23|woman-dies-after-medical-emergency-on-popular-dorset-beach"
+    },
+    {
+      "id": "foreign-policy-2026-06-23-the-u-s-won-the-war-with-iran",
+      "published_at": "2026-06-23T12:30:00Z",
+      "source": "Foreign Policy",
+      "url": "https://foreignpolicy.com/2026/06/23/iran-war-hormuz-oil-trump-victory-memorandum-ceasefire/?tpcc=recirc_trending062921",
+      "headline": "The U.S. Won the War With Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.236,
+      "severity": 0.509,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "foreign-policy|general|2026-06-23|the-u-s-won-the-war-with-iran"
+    },
+    {
+      "id": "bbc-2026-06-23-shildon-teen-treated-like-dirt-before-hospital-death",
+      "published_at": "2026-06-23T12:32:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c5yz85v08mgo",
+      "headline": "Shildon teen treated 'like dirt' before hospital death",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.216,
+      "severity": 0.404,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "bbc|general|2026-06-23|shildon-teen-treated-like-dirt-before-hospital-death"
+    },
+    {
+      "id": "cbc-2026-06-23-israeli-gunfire-kills-2-in-south-lebanon-civil-defence-says",
+      "published_at": "2026-06-23T13:26:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/israel-south-lebanon-people-killed-9.7245552",
+      "headline": "Israeli gunfire kills 2 in south Lebanon, Civil Defence says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.232,
+      "severity": 0.458,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "cbc|general|2026-06-23|israeli-gunfire-kills-2-in-south-lebanon-civil-defence-says"
+    },
+    {
+      "id": "the-hindu-2026-06-23-man-awarded-double-death-sentence-in-dharmapuri",
+      "published_at": "2026-06-23T15:26:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Coimbatore/man-awarded-double-death-sentence-in-dharmapuri/article71138525.ece",
+      "headline": "Man awarded double death sentence in Dharmapuri",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "the-hindu|general|2026-06-23|man-awarded-double-death-sentence-in-dharmapuri"
+    },
+    {
+      "id": "the-hindu-2026-06-23-pm-modi-speaks-to-qatar-s-amir-after-12-indians-killed-in-ra",
+      "published_at": "2026-06-23T19:31:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/pm-modi-speaks-to-qatars-amir-after-12-indians-killed-in-ras-laffan-blast-thanks-him-for-condolences/article71139191.ece",
+      "headline": "PM Modi speaks to Qatar's Amir after 12 Indians killed in Ras Laffan blast, thanks him for condolences",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.21,
+      "severity": 0.402,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "the-hindu|general|2026-06-23|pm-modi-speaks-to-qatar-s-amir-after-12-indians-killed-in-ras-laffan-blast-thank"
+    },
+    {
+      "id": "bbc-2026-06-23-montreal-shooting-suspect-identified-as-25-year-old-from-alb",
+      "published_at": "2026-06-23T19:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cx2w0yezeyxo",
+      "headline": "Montreal shooting suspect identified as 25-year-old from Alberta",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.312,
+      "severity": 0.478,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:07:24Z",
+      "dedup_key": "bbc|general|2026-06-23|montreal-shooting-suspect-identified-as-25-year-old-from-alberta"
+    }
+  ]
+}

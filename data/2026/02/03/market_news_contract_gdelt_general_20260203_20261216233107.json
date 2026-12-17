@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:31:07Z",
+    "collection_window_start": "2026-02-03T00:00:00Z",
+    "collection_window_end": "2026-02-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "daily-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 365 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "daily-mail-2026-02-03-the-jaw-dropping-discovery-police-made-after-officers-swoope",
+      "published_at": "2026-02-03T07:28:00Z",
+      "source": "Daily Mail",
+      "url": "https://www.dailymail.co.uk/news/article-15522443/Outlaw-media-ryan-mother.html",
+      "headline": "The jaw-dropping discovery police made after officers swooped on teenager accused of brazen home invasion against crime journalist Ryan Naumenko's elderly mother",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.377,
+      "severity": 0.444,
+      "reliability": 0.7,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "daily-mail|general|2026-02-03|the-jaw-dropping-discovery-police-made-after-officers-swooped-on-teenager-accuse"
+    },
+    {
+      "id": "globe-and-mail-2026-02-03-death-of-premature-alberta-baby-with-measles-was-not-made-pu",
+      "published_at": "2026-02-03T09:31:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-alberta-baby-measles-death-not-made-public-for-months-documents-show/",
+      "headline": "Death of premature Alberta baby with measles was not made public for months, documents show",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.155,
+      "severity": 0.389,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "globe-and-mail|general|2026-02-03|death-of-premature-alberta-baby-with-measles-was-not-made-public-for-months-docu"
+    },
+    {
+      "id": "abc-australia-2026-02-03-us-strikes-trade-deal-with-india",
+      "published_at": "2026-02-03T09:38:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/pm/us-strikes-trade-deal-with-india/106301700",
+      "headline": "US strikes trade deal with India",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.25,
+      "severity": 0.462,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "abc-australia|general|2026-02-03|us-strikes-trade-deal-with-india"
+    },
+    {
+      "id": "globe-and-mail-2026-02-03-is-the-annual-review-dead-or-simply-evolving",
+      "published_at": "2026-02-03T11:00:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/business/article-is-the-annual-review-dead-or-simply-evolving/",
+      "headline": "Is the annual review dead — or simply evolving?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.066,
+      "severity": 0.366,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "globe-and-mail|general|2026-02-03|is-the-annual-review-dead-or-simply-evolving"
+    },
+    {
+      "id": "abc-australia-2026-02-03-french-police-raid-x-offices-in-paris-as-musk-ordered-to-fac",
+      "published_at": "2026-02-03T11:26:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-02-03/french-police-raid-x-offices-in-paris/106301984",
+      "headline": "French police raid X offices in Paris as Musk ordered to face questions",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.37,
+      "severity": 0.493,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "abc-australia|general|2026-02-03|french-police-raid-x-offices-in-paris-as-musk-ordered-to-face-questions"
+    },
+    {
+      "id": "cbc-2026-02-03-b-c-woman-sentenced-to-2-years-after-drunk-driving-crash-tha",
+      "published_at": "2026-02-03T13:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/wilmer-crash-rollover-2024-9.7071705",
+      "headline": "B.C. woman sentenced to 2 years after drunk-driving crash that killed 3",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.503,
+      "severity": 0.476,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "cbc|general|2026-02-03|b-c-woman-sentenced-to-2-years-after-drunk-driving-crash-that-killed-3"
+    },
+    {
+      "id": "nbc-news-2026-02-03-today-co-anchor-savannah-guthrie-asks-for-prayers-as-her-mot",
+      "published_at": "2026-02-03T13:03:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/today-co-anchor-savannah-guthrie-asks-pray-mother-remains-missing-rcna257213",
+      "headline": "'TODAY' co-anchor Savannah Guthrie asks for prayers as her mother remains missing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.027,
+      "severity": 0.407,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "nbc-news|general|2026-02-03|today-co-anchor-savannah-guthrie-asks-for-prayers-as-her-mother-remains-missing"
+    },
+    {
+      "id": "nbc-news-2026-02-03-north-carolina-teen-who-killed-brother-and-4-neighbors-in-20",
+      "published_at": "2026-02-03T15:27:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/north-carolina-teen-killed-brother-4-neighbors-2022-attack-sentenced-rcna257219",
+      "headline": "North Carolina teen who killed brother and 4 neighbors in 2022 attack to be sentenced",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.341,
+      "severity": 0.435,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "nbc-news|general|2026-02-03|north-carolina-teen-who-killed-brother-and-4-neighbors-in-2022-attack-to-be-sent"
+    },
+    {
+      "id": "the-hindu-2026-02-03-four-including-three-women-farm-labourers-13-year-old-girl-k",
+      "published_at": "2026-02-03T15:32:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/four-including-three-women-farm-labourers-13-year-old-girl-killed-as-tractor-trolley-plunges-into-ditch/article70588443.ece",
+      "headline": "Four, including three women farm labourers, 13 year old girl, killed as tractor-trolley plunges into ditch",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.485,
+      "severity": 0.471,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "the-hindu|general|2026-02-03|four-including-three-women-farm-labourers-13-year-old-girl-killed-as-tractor-tro"
+    },
+    {
+      "id": "globe-and-mail-2026-02-03-chuck-negron-lead-singer-on-three-dog-night-hits-including-c",
+      "published_at": "2026-02-03T16:24:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/culture/music/article-chuck-negron-three-dog-night-obit/",
+      "headline": "Chuck Negron, lead singer on Three Dog Night hits including chart-topping Joy to the World, dies at 83",
+      "summary": "I don't think it hurt us. It started hurting a little after that when there was just too much product. We were going to towns too many times a year. I remember getting off a plane in Dallas and thinking",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.059,
+      "severity": 0.365,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "globe-and-mail|general|2026-02-03|chuck-negron-lead-singer-on-three-dog-night-hits-including-chart-topping-joy-to"
+    },
+    {
+      "id": "bbc-2026-02-03-brazil-15-dead-after-bus-carrying-pilgrims-overturns-in-alag",
+      "published_at": "2026-02-03T16:39:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cq6vn5j312lo",
+      "headline": "Brazil: 15 dead after bus carrying pilgrims overturns in Alagoas",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "bbc|general|2026-02-03|brazil-15-dead-after-bus-carrying-pilgrims-overturns-in-alagoas"
+    },
+    {
+      "id": "nbc-news-2026-02-03-new-mexico-warns-against-consuming-raw-milk-after-newborn-di",
+      "published_at": "2026-02-03T17:15:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/new-mexico-warns-consuming-raw-milk-newborn-dies-listeria-rcna257252",
+      "headline": "New Mexico warns against consuming raw milk after newborn dies from listeria",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.342,
+      "severity": 0.435,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "nbc-news|general|2026-02-03|new-mexico-warns-against-consuming-raw-milk-after-newborn-dies-from-listeria"
+    },
+    {
+      "id": "bbc-2026-02-03-kilkeel-11-year-old-boy-dies-following-road-traffic-collisio",
+      "published_at": "2026-02-03T18:20:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/ckglk9jpe94o",
+      "headline": "Kilkeel: 11-year-old boy dies following road traffic collision",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.142,
+      "severity": 0.385,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "bbc|general|2026-02-03|kilkeel-11-year-old-boy-dies-following-road-traffic-collision"
+    },
+    {
+      "id": "cnbc-2026-02-03-paris-prosecutor-s-cybercrime-unit-searches-x-office-musk-su",
+      "published_at": "2026-02-03T18:53:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/02/03/paris-prosecutors-cybercrime-unit-searches-x-office-musk-summoned.html",
+      "headline": "Paris prosecutor's cybercrime unit searches X office, Musk summoned",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.32,
+      "severity": 0.48,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "cnbc|general|2026-02-03|paris-prosecutor-s-cybercrime-unit-searches-x-office-musk-summoned"
+    },
+    {
+      "id": "bbc-2026-02-03-scottish-parliament-rejects-prostitution-bill-at-stage-one",
+      "published_at": "2026-02-03T19:06:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cqj2n7ylrgyo",
+      "headline": "Scottish Parliament rejects prostitution bill at stage one",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:31:07Z",
+      "dedup_key": "bbc|general|2026-02-03|scottish-parliament-rejects-prostitution-bill-at-stage-one"
+    }
+  ]
+}

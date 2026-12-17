@@ -1,0 +1,301 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-16T23:44:34Z",
+    "collection_window_start": "2026-03-25T00:00:00Z",
+    "collection_window_end": "2026-03-25T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 5
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "forbes": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "kff-health-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 357 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "bbc-2026-03-25-nhs-waited-two-days-before-raising-alarm-about-meningitis-ou",
+      "published_at": "2026-03-25T00:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cp8dnxln3y5o",
+      "headline": "NHS waited two days before raising alarm about meningitis outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.406,
+      "severity": 0.452,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "bbc|general|2026-03-25|nhs-waited-two-days-before-raising-alarm-about-meningitis-outbreak"
+    },
+    {
+      "id": "cbc-2026-03-25-who-were-the-pilots-killed-in-the-laguardia-runway-collision",
+      "published_at": "2026-03-25T00:47:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/player/play/video/9.7141020",
+      "headline": "Who were the pilots killed in the LaGuardia runway collision? | Hanomansing Tonight",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.444,
+      "severity": 0.461,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "cbc|general|2026-03-25|who-were-the-pilots-killed-in-the-laguardia-runway-collision-hanomansing-tonight"
+    },
+    {
+      "id": "bbc-2026-03-25-wildy-unaffordable-shared-ownership-scheme-leaves-buyers-exp",
+      "published_at": "2026-03-25T01:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm25e8k2je1o",
+      "headline": "'Wildy unaffordable' shared ownership  scheme leaves buyers exposed to costs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.189,
+      "severity": 0.447,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "bbc|general|2026-03-25|wildy-unaffordable-shared-ownership-scheme-leaves-buyers-exposed-to-costs"
+    },
+    {
+      "id": "bbc-2026-03-25-nhs-dentistry-is-rotting-will-the-plan-to-fix-it-work",
+      "published_at": "2026-03-25T01:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cr41lg6ddelo",
+      "headline": "NHS dentistry is rotting. Will the plan to fix it work?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.085,
+      "severity": 0.421,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "bbc|general|2026-03-25|nhs-dentistry-is-rotting-will-the-plan-to-fix-it-work"
+    },
+    {
+      "id": "bbc-2026-03-25-harish-rana-first-indian-to-be-allowed-passive-euthanasia-di",
+      "published_at": "2026-03-25T06:45:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvgkp52njj7o",
+      "headline": "Harish Rana: First Indian to be allowed 'passive euthanasia' dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.094,
+      "severity": 0.373,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "bbc|general|2026-03-25|harish-rana-first-indian-to-be-allowed-passive-euthanasia-dies"
+    },
+    {
+      "id": "forbes-2026-03-25-democrat-flips-seat-in-florida-special-election-for-mar-a-la",
+      "published_at": "2026-03-25T07:18:00Z",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/siladityaray/2026/03/25/democrat-flips-seat-in-florida-special-election-for-mar-a-lago-district/",
+      "headline": "Democrat Flips Seat In Florida Special Election For Mar-a-Lago's District",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.037,
+      "severity": 0.409,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "forbes|general|2026-03-25|democrat-flips-seat-in-florida-special-election-for-mar-a-lago-s-district"
+    },
+    {
+      "id": "kff-health-news-2026-03-25-demoralized-cdc-workforce-reels-from-year-of-firings-funding",
+      "published_at": "2026-03-25T09:00:00Z",
+      "source": "KFF Health News",
+      "url": "https://kffhealthnews.org/news/article/cdc-atlanta-public-health-one-year-later-firings-shooting-morale/",
+      "headline": "Demoralized CDC Workforce Reels From Year of Firings, Funding Cuts, and a Shooting",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.122,
+      "severity": 0.38,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "kff-health-news|general|2026-03-25|demoralized-cdc-workforce-reels-from-year-of-firings-funding-cuts-and-a-shooting"
+    },
+    {
+      "id": "time-2026-03-25-poor-countries-could-suffer-90-of-all-heat-related-deaths-by",
+      "published_at": "2026-03-25T10:55:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/03/24/climate-heat-deaths-poor-nations-research/",
+      "headline": "Poor Countries Could Suffer 90% of all Heat-Related Deaths By 2050",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.155,
+      "severity": 0.389,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "time|general|2026-03-25|poor-countries-could-suffer-90-of-all-heat-related-deaths-by-2050"
+    },
+    {
+      "id": "bbc-2026-03-25-matt-brittin-ex-google-boss-confirmed-as-new-bbc-director-ge",
+      "published_at": "2026-03-25T13:30:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cjd97evn2gko",
+      "headline": "Matt Brittin: Ex-Google boss confirmed as new BBC director general",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.157,
+      "severity": 0.539,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "bbc|general|2026-03-25|matt-brittin-ex-google-boss-confirmed-as-new-bbc-director-general"
+    },
+    {
+      "id": "the-hindu-2026-03-25-bose-krishnamachari-quit-kochi-biennale-following-sexual-all",
+      "published_at": "2026-03-25T13:37:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/bose-krishnamachari-quit-kochi-biennale-following-sexual-allegation-says-foundation/article70784152.ece",
+      "headline": "Bose Krishnamachari quit Kochi Biennale following sexual allegation, says foundation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.334,
+      "severity": 0.483,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "the-hindu|general|2026-03-25|bose-krishnamachari-quit-kochi-biennale-following-sexual-allegation-says-foundat"
+    },
+    {
+      "id": "cbc-2026-03-25-homicide-charges-laid-in-death-of-woman-discovered-dead-in-a",
+      "published_at": "2026-03-25T15:40:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/edmonton/homicide-fire-diab-9.7141579",
+      "headline": "Homicide charges laid in death of woman discovered dead in Alberta house fire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.294,
+      "severity": 0.423,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "cbc|general|2026-03-25|homicide-charges-laid-in-death-of-woman-discovered-dead-in-alberta-house-fire"
+    },
+    {
+      "id": "the-hindu-2026-03-25-election-squad-seizes-1-650-metres-of-banned-plastic-flex-ma",
+      "published_at": "2026-03-25T17:18:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/election-squad-seizes-1650-metres-of-banned-plastic-flex-materials-in-kochi/article70785097.ece",
+      "headline": "Election squad seizes 1,650 metres of banned plastic flex materials in Kochi",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.213,
+      "severity": 0.403,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "the-hindu|general|2026-03-25|election-squad-seizes-1-650-metres-of-banned-plastic-flex-materials-in-kochi"
+    },
+    {
+      "id": "globe-and-mail-2026-03-25-jury-finds-meta-and-google-liable-in-landmark-social-media-a",
+      "published_at": "2026-03-25T17:37:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-jury-meta-google-trial-social-media-addiction/",
+      "headline": "Jury finds Meta and Google liable in landmark social media addiction trial",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL",
+        "META"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.229,
+      "severity": 0.757,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "globe-and-mail|general|2026-03-25|jury-finds-meta-and-google-liable-in-landmark-social-media-addiction-trial"
+    },
+    {
+      "id": "nz-herald-2026-03-25-act-and-retail-nz-claim-paywave-surcharge-ban-dead-but-natio",
+      "published_at": "2026-03-25T19:30:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/act-and-retail-nz-claim-paywave-surcharge-ban-dead-but-national-says-thats-wrong/CYRF7CX74NHPBF26N6YQCPJ5CU/",
+      "headline": "Act and Retail NZ claim paywave surcharge ban 'dead', but National says that's wrong",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.244,
+      "severity": 0.411,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "nz-herald|general|2026-03-25|act-and-retail-nz-claim-paywave-surcharge-ban-dead-but-national-says-that-s-wron"
+    },
+    {
+      "id": "fortune-2026-03-25-bernie-sanders-and-aoc-launch-bill-to-ban-new-data-center-co",
+      "published_at": "2026-03-25T20:19:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/03/25/bernie-sanders-and-aoc-launch-bill-to-ban-new-data-center-construction/",
+      "headline": "Bernie Sanders and AOC launch bill to ban new data-center construction",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.334,
+      "severity": 0.483,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-16T23:44:34Z",
+      "dedup_key": "fortune|general|2026-03-25|bernie-sanders-and-aoc-launch-bill-to-ban-new-data-center-construction"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:14:01Z",
+    "collection_window_start": "2026-07-17T00:00:00Z",
+    "collection_window_end": "2026-07-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "carbon-brief": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "scientific-american": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-conversation": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-independent": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 304 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-07-17-explained-how-india-s-first-hydrogen-powered-train-works",
+      "published_at": "2026-07-17T03:40:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/explained-how-indias-first-hydrogen-powered-train-works/article71232664.ece",
+      "headline": "Explained | How India's first hydrogen-powered train works",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.009,
+      "severity": 0.402,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "the-hindu|general|2026-07-17|explained-how-india-s-first-hydrogen-powered-train-works"
+    },
+    {
+      "id": "abc-australia-2026-07-17-landslide-in-pengshui-in-south-western-china-s-chongqing-tra",
+      "published_at": "2026-07-17T05:26:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-17/china-landslide-chongqing-municipality/106928370",
+      "headline": "Landslide in Pengshui, in south-western China's Chongqing, traps people under rubble and destroys buildings",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.236,
+      "severity": 0.409,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "abc-australia|general|2026-07-17|landslide-in-pengshui-in-south-western-china-s-chongqing-traps-people-under-rubb"
+    },
+    {
+      "id": "dw-2026-07-17-china-s-xi-jinping-calls-for-ai-development-cooperation",
+      "published_at": "2026-07-17T05:35:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/xi-jinping-calls-for-international-cooperation-in-ai-development-at-waic-in-shanghai/a-77997024",
+      "headline": "China's Xi Jinping calls for AI development cooperation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.091,
+      "severity": 0.423,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "dw|general|2026-07-17|china-s-xi-jinping-calls-for-ai-development-cooperation"
+    },
+    {
+      "id": "bbc-2026-07-17-king-david-junior-school-ndejje-at-least-20-pupils-killed-in",
+      "published_at": "2026-07-17T05:36:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c151gegwqv1o",
+      "headline": "King David Junior School, Ndejje: At least 20 pupils killed in Uganda road crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.75,
+      "severity": 0.537,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "bbc|general|2026-07-17|king-david-junior-school-ndejje-at-least-20-pupils-killed-in-uganda-road-crash"
+    },
+    {
+      "id": "bbc-2026-07-17-what-you-need-to-know-as-andy-burnham-set-to-become-uk-prime",
+      "published_at": "2026-07-17T05:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/clyv9qe6wj7o",
+      "headline": "What you need to know as Andy Burnham set to become UK prime minister",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "bbc|general|2026-07-17|what-you-need-to-know-as-andy-burnham-set-to-become-uk-prime-minister"
+    },
+    {
+      "id": "cbc-2026-07-17-toronto-s-sense-of-safety-was-shaken-after-a-deadly-festival",
+      "published_at": "2026-07-17T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/toronto-festival-shooting-crime-data-9.7273033",
+      "headline": "Toronto's sense of safety was shaken after a deadly festival shooting. What can crime data tell us?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.386,
+      "severity": 0.447,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "cbc|general|2026-07-17|toronto-s-sense-of-safety-was-shaken-after-a-deadly-festival-shooting-what-can-c"
+    },
+    {
+      "id": "cbc-2026-07-17-thunder-bay-residents-come-together-to-support-wildfire-evac",
+      "published_at": "2026-07-17T08:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/thunder-bay/thunder-bay-wildfire-evacuee-support-9.7273586",
+      "headline": "Thunder Bay residents come together to support wildfire evacuees with toy drive, donation drop-offs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.358,
+      "severity": 0.44,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "cbc|general|2026-07-17|thunder-bay-residents-come-together-to-support-wildfire-evacuees-with-toy-drive"
+    },
+    {
+      "id": "carbon-brief-2026-07-17-canada-s-wildfire-evacuations-eu-carbon-market-revamp-uk-cut",
+      "published_at": "2026-07-17T08:58:00Z",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/daily-brief/canadas-wildfire-evacuations-eu-carbon-market-revamp-uk-cuts-africa-aid/",
+      "headline": "Canada's wildfire evacuations | EU carbon market 'revamp' | UK cuts Africa aid",
+      "summary": "several of whom privately said they were concerned about Miliband reputation as being more left-leaning",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.093,
+      "severity": 0.373,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "carbon-brief|general|2026-07-17|canada-s-wildfire-evacuations-eu-carbon-market-revamp-uk-cuts-africa-aid"
+    },
+    {
+      "id": "scientific-american-2026-07-17-cyclospora-outbreak-linked-to-iceberg-lettuce-supplied-to-ta",
+      "published_at": "2026-07-17T09:25:00Z",
+      "source": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/cyclospora-outbreak-linked-to-iceberg-lettuce-supplied-to-taco-bell/",
+      "headline": "Cyclospora outbreak linked to iceberg lettuce supplied to Taco Bell",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.164,
+      "severity": 0.391,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "scientific-american|general|2026-07-17|cyclospora-outbreak-linked-to-iceberg-lettuce-supplied-to-taco-bell"
+    },
+    {
+      "id": "dw-2026-07-17-uk-andy-burnham-confirmed-as-labour-party-leader",
+      "published_at": "2026-07-17T11:13:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/uk-andy-burnham-confirmed-as-labour-party-leader/a-78000524",
+      "headline": "UK: Andy Burnham confirmed as Labour Party leader",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.024,
+      "severity": 0.456,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "dw|general|2026-07-17|uk-andy-burnham-confirmed-as-labour-party-leader"
+    },
+    {
+      "id": "carbon-brief-2026-07-17-q-a-europe-s-may-and-june-heatwave-deaths-and-how-they-were-",
+      "published_at": "2026-07-17T11:17:00Z",
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/qa-europes-may-and-june-heatwave-deaths-and-how-they-were-counted/",
+      "headline": "Q&A: Europe's May and June heatwave deaths – and how they were counted",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.163,
+      "severity": 0.391,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "carbon-brief|general|2026-07-17|q-a-europe-s-may-and-june-heatwave-deaths-and-how-they-were-counted"
+    },
+    {
+      "id": "the-conversation-2026-07-17-the-trump-administration-s-global-campaign-against-radical-l",
+      "published_at": "2026-07-17T13:46:00Z",
+      "source": "The Conversation",
+      "url": "https://theconversation.com/the-trump-administrations-global-campaign-against-radical-left-terrorism-is-built-on-a-national-security-memo-without-congressional-approval-287276",
+      "headline": "The Trump administration's global campaign against 'radical left terrorism' is built on a national security memo without congressional approval",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.434,
+      "severity": 0.508,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "the-conversation|general|2026-07-17|the-trump-administration-s-global-campaign-against-radical-left-terrorism-is-bui"
+    },
+    {
+      "id": "the-independent-2026-07-17-two-dead-as-texas-braces-for-more-record-shattering-rain",
+      "published_at": "2026-07-17T15:16:00Z",
+      "source": "The Independent",
+      "url": "https://www.independent.co.uk/news/world/americas/texas-flooding-hill-country-death-toll-weather-forecast-b3016947.html",
+      "headline": "Two dead as Texas braces for more 'record-shattering' rain",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.251,
+      "severity": 0.413,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "the-independent|general|2026-07-17|two-dead-as-texas-braces-for-more-record-shattering-rain"
+    },
+    {
+      "id": "abc-australia-2026-07-17-brenda-fricker-oscar-winning-irish-actress-and-home-alone-st",
+      "published_at": "2026-07-17T20:40:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-07-18/irish-actress-brenda-fricker-home-alone-star-dies/106930922",
+      "headline": "Brenda Fricker, Oscar-winning Irish actress and Home Alone star, dies aged 81",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.05,
+      "severity": 0.362,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "abc-australia|general|2026-07-17|brenda-fricker-oscar-winning-irish-actress-and-home-alone-star-dies-aged-81"
+    },
+    {
+      "id": "dw-2026-07-17-gaza-officials-say-several-killed-in-israeli-strike",
+      "published_at": "2026-07-17T21:29:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/gaza-officials-say-several-killed-in-israeli-strike/a-78014902",
+      "headline": "Gaza officials say several killed in Israeli strike",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.443,
+      "severity": 0.461,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:14:01Z",
+      "dedup_key": "dw|general|2026-07-17|gaza-officials-say-several-killed-in-israeli-strike"
+    }
+  ]
+}

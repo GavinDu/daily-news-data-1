@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:02:14Z",
+    "collection_window_start": "2026-06-03T00:00:00Z",
+    "collection_window_end": "2026-06-03T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnn": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 304 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-06-03-uk-athletics-fined-for-wholly-avoidable-death-of-paralympian",
+      "published_at": "2026-06-03T00:56:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-03/uk-athletics-fined-for-death-of-paralympian/106753256",
+      "headline": "UK Athletics fined for 'wholly avoidable' death of Paralympian Abdullah Hayayei",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.222,
+      "severity": 0.405,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "abc-australia|general|2026-06-03|uk-athletics-fined-for-wholly-avoidable-death-of-paralympian-abdullah-hayayei"
+    },
+    {
+      "id": "nikkei-2026-06-03-us-floats-new-tariffs-on-60-economies-over-forced-labor-incl",
+      "published_at": "2026-06-03T04:43:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-floats-new-tariffs-on-60-economies-over-forced-labor-including-china",
+      "headline": "US floats new tariffs on 60 economies over forced labor, including China",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.303,
+      "severity": 0.476,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "nikkei|general|2026-06-03|us-floats-new-tariffs-on-60-economies-over-forced-labor-including-china"
+    },
+    {
+      "id": "abc-australia-2026-06-03-teen-left-with-fractured-skull-after-e-scooter-crash-raising",
+      "published_at": "2026-06-03T05:16:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-06-03/15yo-girl-left-with-fractured-skull-after-e-scooter-crash/106754206",
+      "headline": "Teen left with fractured skull after e-scooter crash, raising 'genuine concern' over e-devices",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.271,
+      "severity": 0.418,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "abc-australia|general|2026-06-03|teen-left-with-fractured-skull-after-e-scooter-crash-raising-genuine-concern-ove"
+    },
+    {
+      "id": "cnn-2026-06-03-ukraine-targets-st-petersburg-as-putin-s-davos-gets-underway",
+      "published_at": "2026-06-03T06:34:00Z",
+      "source": "CNN",
+      "url": "https://www.cnn.com/2026/06/03/europe/ukraine-drone-attack-russia-st-petersburg-intl-hnk",
+      "headline": "Ukraine targets St Petersburg as 'Putin's Davos' gets underway",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.335,
+      "severity": 0.484,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "cnn|general|2026-06-03|ukraine-targets-st-petersburg-as-putin-s-davos-gets-underway"
+    },
+    {
+      "id": "the-hindu-2026-06-03-minor-girl-injured-in-hit-and-run-on-chennai-s-koyambedu-fly",
+      "published_at": "2026-06-03T09:23:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/minor-girl-injured-in-hit-and-run-on-chennais-koyambedu-flyover-dies/article71055514.ece",
+      "headline": "Minor girl injured in hit-and-run on Chennai's Koyambedu flyover dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.393,
+      "severity": 0.448,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "the-hindu|general|2026-06-03|minor-girl-injured-in-hit-and-run-on-chennai-s-koyambedu-flyover-dies"
+    },
+    {
+      "id": "bbc-2026-06-03-ukrainian-drones-hit-st-petersburg-as-putin-s-flagship-econo",
+      "published_at": "2026-06-03T10:59:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c0e2vqd3j1vo",
+      "headline": "Ukrainian drones hit St Petersburg as Putin's flagship economic forum opens",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.089,
+      "severity": 0.472,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "bbc|general|2026-06-03|ukrainian-drones-hit-st-petersburg-as-putin-s-flagship-economic-forum-opens"
+    },
+    {
+      "id": "cbc-2026-06-03-what-text-messages-reveal-about-the-collapse-of-the-province",
+      "published_at": "2026-06-03T13:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/british-columbia/bc-reinstated-sd61-victoria-school-board-trustees-reinstated-text-messages-9.7215318",
+      "headline": "What text messages reveal about the collapse of the province's case against Victoria's school trustees",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "credit",
+      "sentiment": -0.027,
+      "severity": 0.357,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "cbc|general|2026-06-03|what-text-messages-reveal-about-the-collapse-of-the-province-s-case-against-vict"
+    },
+    {
+      "id": "indian-express-2026-06-03-iranian-missile-strike-hits-kuwait-airport-indian-national-k",
+      "published_at": "2026-06-03T13:11:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/kuwait-airport-attack-iran-missile-strike-indian-killed-us-retaliation-10722162/",
+      "headline": "Iranian Missile Strike Hits Kuwait Airport, Indian National Killed: How a Flashpoint Island Triggered a Massive West Asia Escalation",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.319,
+      "severity": 0.43,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "indian-express|general|2026-06-03|iranian-missile-strike-hits-kuwait-airport-indian-national-killed-how-a-flashpoi"
+    },
+    {
+      "id": "the-hindu-2026-06-03-death-sentence-to-man-for-sexually-assaulting-five-girls-ref",
+      "published_at": "2026-06-03T15:27:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/Madurai/death-sentence-to-man-for-sexually-assaulting-five-girls-referred-to-high-court/article71057978.ece",
+      "headline": "Death sentence to man for sexually assaulting five girls  referred to High Court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.317,
+      "severity": 0.429,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "the-hindu|general|2026-06-03|death-sentence-to-man-for-sexually-assaulting-five-girls-referred-to-high-court"
+    },
+    {
+      "id": "bbc-2026-06-03-nigeria-sentences-four-to-death-over-owo-catholic-church-att",
+      "published_at": "2026-06-03T15:44:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cj0p57q1m36o",
+      "headline": "Nigeria sentences four to death over Owo Catholic church attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "bbc|general|2026-06-03|nigeria-sentences-four-to-death-over-owo-catholic-church-attack"
+    },
+    {
+      "id": "cnn-2026-06-03-senate-republicans-drop-trump-ballroom-funding-from-immigrat",
+      "published_at": "2026-06-03T16:56:00Z",
+      "source": "CNN",
+      "url": "https://us.cnn.com/2026/06/03/politics/trump-ballroom-funding-senate-republicans",
+      "headline": "Senate Republicans drop Trump ballroom funding from immigration bill",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.399,
+      "severity": 0.5,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "cnn|general|2026-06-03|senate-republicans-drop-trump-ballroom-funding-from-immigration-bill"
+    },
+    {
+      "id": "nbc-news-2026-06-03-nasa-declares-its-mars-maven-spacecraft-dead",
+      "published_at": "2026-06-03T17:52:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/science/space/nasa-mars-maven-spacecraft-dead-rcna348286",
+      "headline": "NASA declares its Mars Maven spacecraft dead",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.06,
+      "severity": 0.415,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "nbc-news|general|2026-06-03|nasa-declares-its-mars-maven-spacecraft-dead"
+    },
+    {
+      "id": "nbc-news-2026-06-03-navy-vet-charged-with-murder-after-attack-on-california-man-",
+      "published_at": "2026-06-03T19:31:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/navy-vet-charged-murder-attack-california-man-known-trump-displays-rcna348172",
+      "headline": "Navy vet charged with murder after attack on California man known for pro-Trump displays",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.414,
+      "severity": 0.453,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "nbc-news|general|2026-06-03|navy-vet-charged-with-murder-after-attack-on-california-man-known-for-pro-trump"
+    },
+    {
+      "id": "haaretz-2026-06-03-german-authorities-probe-teen-for-planning-attack-on-local-s",
+      "published_at": "2026-06-03T19:35:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/world-news/europe/2026-06-03/ty-article/germany-investigates-15-year-old-planning-attack-on-local-synagogue/0000019e-8dbe-db6c-adff-bdfe494c0000",
+      "headline": "German Authorities Probe Teen for Planning Attack on Local Synagogue",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.583,
+      "severity": 0.496,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "haaretz|general|2026-06-03|german-authorities-probe-teen-for-planning-attack-on-local-synagogue"
+    },
+    {
+      "id": "nbc-news-2026-06-03-house-votes-to-rebuke-trump-over-war-with-iran",
+      "published_at": "2026-06-03T21:17:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/congress/house-votes-rebuke-trump-war-iran-rcna348281",
+      "headline": "House votes to rebuke Trump over war with Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.108,
+      "severity": 0.427,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:02:14Z",
+      "dedup_key": "nbc-news|general|2026-06-03|house-votes-to-rebuke-trump-over-war-with-iran"
+    }
+  ]
+}

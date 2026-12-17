@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:15:28Z",
+    "collection_window_start": "2026-07-23T00:00:00Z",
+    "collection_window_end": "2026-07-23T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 415 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "cbc-2026-07-23-2-teenagers-seriously-hurt-in-scooter-crash-police",
+      "published_at": "2026-07-23T00:32:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/windsor/windsor-crash-teenagers-scooter-9.7280259",
+      "headline": "2 teenagers seriously hurt in scooter crash: police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.537,
+      "severity": 0.484,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "cbc|general|2026-07-23|2-teenagers-seriously-hurt-in-scooter-crash-police"
+    },
+    {
+      "id": "globe-and-mail-2026-07-23-carney-convenes-federal-wildfire-response-group-as-three-bla",
+      "published_at": "2026-07-23T01:15:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-carney-wildfire-response-boston-bar/",
+      "headline": "Carney convenes federal wildfire response group as three blazes encircle Boston Bar, B.C.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.113,
+      "severity": 0.378,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "globe-and-mail|general|2026-07-23|carney-convenes-federal-wildfire-response-group-as-three-blazes-encircle-boston"
+    },
+    {
+      "id": "globe-and-mail-2026-07-23-wildfire-evacuees-from-first-nations-welcomed-by-northern-on",
+      "published_at": "2026-07-23T03:23:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/canada/article-first-nations-wildfire-evacuees-tiny-northern-ontario-communities/",
+      "headline": "Wildfire evacuees from First Nations welcomed by Northern Ontario communities",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.148,
+      "severity": 0.387,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "globe-and-mail|general|2026-07-23|wildfire-evacuees-from-first-nations-welcomed-by-northern-ontario-communities"
+    },
+    {
+      "id": "dw-2026-07-23-india-news-modi-orders-fast-track-courts-for-paper-leaks",
+      "published_at": "2026-07-23T05:04:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/india-modi-orders-fast-track-courts-for-paper-leaks-amid-protests/live-78078283",
+      "headline": "India news: Modi orders fast-track courts for paper leaks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.279,
+      "severity": 0.47,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "dw|general|2026-07-23|india-news-modi-orders-fast-track-courts-for-paper-leaks"
+    },
+    {
+      "id": "dw-2026-07-23-peru-10-killed-in-housefire-in-capital-lima",
+      "published_at": "2026-07-23T05:27:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/peru-10-killed-in-housefire-in-capital-lima/a-78078367",
+      "headline": "Peru: 10 killed in housefire in capital Lima",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.247,
+      "severity": 0.412,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "dw|general|2026-07-23|peru-10-killed-in-housefire-in-capital-lima"
+    },
+    {
+      "id": "bbc-2026-07-23-the-odyssey-cast-shown-oldest-book-copy-of-homer-s-epic-poem",
+      "published_at": "2026-07-23T05:57:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c80nlz8j0rzo",
+      "headline": "The Odyssey cast shown oldest book copy of Homer's epic poem",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.109,
+      "severity": 0.427,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "bbc|general|2026-07-23|the-odyssey-cast-shown-oldest-book-copy-of-homer-s-epic-poem"
+    },
+    {
+      "id": "arab-news-2026-07-23-more-than-10-000-evacuated-in-southwestern-france-as-wildfir",
+      "published_at": "2026-07-23T07:33:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/node/2651973/world",
+      "headline": "More than 10,000 evacuated in southwestern France as wildfire spreads",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.208,
+      "severity": 0.402,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "arab-news|general|2026-07-23|more-than-10-000-evacuated-in-southwestern-france-as-wildfire-spreads"
+    },
+    {
+      "id": "bbc-2026-07-23-around-12-000-evacuated-in-france-fires-as-firefighter-kille",
+      "published_at": "2026-07-23T08:56:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cy4kmr82n44o",
+      "headline": "Around 12,000 evacuated in France fires as firefighter killed in Italy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.263,
+      "severity": 0.416,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "bbc|general|2026-07-23|around-12-000-evacuated-in-france-fires-as-firefighter-killed-in-italy"
+    },
+    {
+      "id": "bbc-2026-07-23-millionaires-ask-andy-burnham-to-tax-them-more",
+      "published_at": "2026-07-23T09:34:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cvgjp79m42go",
+      "headline": "Millionaires ask Andy Burnham to tax them more",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.208,
+      "severity": 0.452,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "bbc|general|2026-07-23|millionaires-ask-andy-burnham-to-tax-them-more"
+    },
+    {
+      "id": "sydney-morning-herald-2026-07-23-google-hit-with-1-5-billion-eu-fine-in-constructive-talks-to",
+      "published_at": "2026-07-23T11:04:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/business/companies/google-hit-with-890-million-eu-fine-over-app-store-search-breaches-20260723-p60i3j.html",
+      "headline": "Google hit with $1.5 billion EU fine, in 'constructive' talks to avoid more penalties",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.372,
+      "severity": 0.593,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "sydney-morning-herald|general|2026-07-23|google-hit-with-1-5-billion-eu-fine-in-constructive-talks-to-avoid-more-penaltie"
+    },
+    {
+      "id": "bbc-2026-07-23-people-urged-to-stay-away-from-cairngorm-wildfire-area",
+      "published_at": "2026-07-23T12:35:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cn5n7lvw2d7o",
+      "headline": "People urged to stay away from Cairngorm wildfire area",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.068,
+      "severity": 0.367,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "bbc|general|2026-07-23|people-urged-to-stay-away-from-cairngorm-wildfire-area"
+    },
+    {
+      "id": "indian-express-2026-07-23-historic-pan-am-crash-wreckage-discovered-74-years-after-sin",
+      "published_at": "2026-07-23T13:23:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/world/pan-am-clipper-endeavor-wreck-found-1952-atlantic-crash-10800383/",
+      "headline": "Historic Pan Am crash wreckage discovered 74 years after sinking in US",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.211,
+      "severity": 0.403,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "indian-express|general|2026-07-23|historic-pan-am-crash-wreckage-discovered-74-years-after-sinking-in-us"
+    },
+    {
+      "id": "cbc-2026-07-23-northern-ontario-health-care-providers-highlight-need-for-se",
+      "published_at": "2026-07-23T15:36:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/thunder-bay/health-care-access-9.7280189",
+      "headline": "Northern Ontario health-care providers highlight need for services for wildfire evacuees",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.041,
+      "severity": 0.36,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "cbc|general|2026-07-23|northern-ontario-health-care-providers-highlight-need-for-services-for-wildfire"
+    },
+    {
+      "id": "nikkei-2026-07-23-japan-defense-ministry-to-adopt-zero-trust-after-infected-us",
+      "published_at": "2026-07-23T16:21:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/spotlight/cybersecurity/japan-defense-ministry-to-adopt-zero-trust-after-infected-usb-attack",
+      "headline": "Japan Defense Ministry to adopt 'zero trust' after infected USB attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.135,
+      "severity": 0.384,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "nikkei|general|2026-07-23|japan-defense-ministry-to-adopt-zero-trust-after-infected-usb-attack"
+    },
+    {
+      "id": "the-hindu-2026-07-23-protests-demanding-neet-ban-gather-momentum-across-city",
+      "published_at": "2026-07-23T19:18:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/cities/chennai/protests-demanding-neet-ban-gather-momentum-across-city/article71258215.ece",
+      "headline": "Protests demanding NEET ban gather momentum across city",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.482,
+      "severity": 0.47,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:15:28Z",
+      "dedup_key": "the-hindu|general|2026-07-23|protests-demanding-neet-ban-gather-momentum-across-city"
+    }
+  ]
+}

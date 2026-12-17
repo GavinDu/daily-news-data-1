@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-17T00:08:11Z",
+    "collection_window_start": "2026-06-26T00:00:00Z",
+    "collection_window_end": "2026-06-26T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "indian-express": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "globe-and-mail": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 302 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-06-26-venezuela-death-toll-rises-abc-listen",
+      "published_at": "2026-06-26T03:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/venezuela-death-toll-rises-/106847656",
+      "headline": "Venezuela death toll rises  - ABC listen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "abc-australia|general|2026-06-26|venezuela-death-toll-rises-abc-listen"
+    },
+    {
+      "id": "abc-australia-2026-06-26-nine-announces-karl-stefanovic-s-departure",
+      "published_at": "2026-06-26T03:45:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/worldtoday/nine-announces-karl-stefanovic-s-departure/106847704",
+      "headline": "Nine announces Karl Stefanovic's departure",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "abc-australia|general|2026-06-26|nine-announces-karl-stefanovic-s-departure"
+    },
+    {
+      "id": "bbc-2026-06-26-body-worn-video-shows-henry-nowak-s-killer-repeatedly-lie-to",
+      "published_at": "2026-06-26T05:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5yzl5xl3gjo",
+      "headline": "Body-worn video shows Henry Nowak's killer repeatedly lie to police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.525,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "bbc|general|2026-06-26|body-worn-video-shows-henry-nowak-s-killer-repeatedly-lie-to-police"
+    },
+    {
+      "id": "indian-express-2026-06-26-25-year-old-car-dealer-dies-after-parked-honda-airbag-sudden",
+      "published_at": "2026-06-26T07:43:00Z",
+      "source": "Indian Express",
+      "url": "https://indianexpress.com/article/cities/mumbai/airbag-malfunction-kills-car-dealer-vehicle-inspection-10758515/",
+      "headline": "25-Year-Old Car Dealer Dies After Parked Honda Airbag Suddenly Deploys and Strikes Him in the Neck",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.267,
+      "severity": 0.417,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "indian-express|general|2026-06-26|25-year-old-car-dealer-dies-after-parked-honda-airbag-suddenly-deploys-and-strik"
+    },
+    {
+      "id": "the-hindu-2026-06-26-cab-drivers-seek-withdrawal-of-strike-ban-at-bhogapuram-airp",
+      "published_at": "2026-06-26T13:15:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/cab-drivers-seek-withdrawal-of-strike-ban-at-bhogapuram-airport/article71150702.ece",
+      "headline": "Cab drivers seek withdrawal of strike ban at Bhogapuram airport",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.602,
+      "severity": 0.5,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "the-hindu|general|2026-06-26|cab-drivers-seek-withdrawal-of-strike-ban-at-bhogapuram-airport"
+    },
+    {
+      "id": "the-hindu-2026-06-26-pharma-distributor-s-licence-cancelled-over-kota-postpartum-",
+      "published_at": "2026-06-26T13:21:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/health/pharma-distributors-licence-cancelled-over-kota-postpartum-deaths-who-seeks-report/article71150696.ece",
+      "headline": "Pharma distributor's licence cancelled over Kota postpartum deaths; WHO seeks report",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.127,
+      "severity": 0.382,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "the-hindu|general|2026-06-26|pharma-distributor-s-licence-cancelled-over-kota-postpartum-deaths-who-seeks-rep"
+    },
+    {
+      "id": "globe-and-mail-2026-06-26-john-bolton-former-trump-adviser-pleads-guilty-to-illegally-",
+      "published_at": "2026-06-26T15:34:00Z",
+      "source": "Globe and Mail",
+      "url": "https://www.theglobeandmail.com/world/article-john-bolton-pleads-guilty-holding-classified-information/",
+      "headline": "John Bolton, former Trump adviser, pleads guilty to illegally holding classified information",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.475,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "globe-and-mail|general|2026-06-26|john-bolton-former-trump-adviser-pleads-guilty-to-illegally-holding-classified-i"
+    },
+    {
+      "id": "cbc-2026-06-26-man-34-dies-in-ajax-motorcycle-crash-police",
+      "published_at": "2026-06-26T15:51:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/ajax-motorcycle-crash-death-9.7250172",
+      "headline": "Man, 34, dies in Ajax motorcycle crash: police",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.515,
+      "severity": 0.479,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "cbc|general|2026-06-26|man-34-dies-in-ajax-motorcycle-crash-police"
+    },
+    {
+      "id": "morningstar-2026-06-26-coinbase-reducing-fair-value-estimate-as-cryptocurrency-pric",
+      "published_at": "2026-06-26T16:10:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/stocks/coinbase-reducing-fair-value-estimate-cryptocurrency-prices-collapse",
+      "headline": "Coinbase: Reducing Fair Value Estimate as Cryptocurrency Prices Collapse",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COIN"
+      ],
+      "event_type": "macro",
+      "sentiment": -0.045,
+      "severity": 0.461,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "morningstar|general|2026-06-26|coinbase-reducing-fair-value-estimate-as-cryptocurrency-prices-collapse"
+    },
+    {
+      "id": "cbc-2026-06-26-renowned-sask-author-gail-bowen-dies-at-84",
+      "published_at": "2026-06-26T17:43:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/saskatchewan/gail-bowen-renowned-author-dies-84-cancer-9.7250335",
+      "headline": "Renowned Sask. author Gail Bowen dies at 84",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.084,
+      "severity": 0.371,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "cbc|general|2026-06-26|renowned-sask-author-gail-bowen-dies-at-84"
+    },
+    {
+      "id": "bbc-2026-06-26-trump-accuses-iran-of-ceasefire-breach-after-strait-of-hormu",
+      "published_at": "2026-06-26T18:03:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckg54g0ry0vo",
+      "headline": "Trump accuses Iran of ceasefire breach after Strait of Hormuz attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.135,
+      "severity": 0.434,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "bbc|general|2026-06-26|trump-accuses-iran-of-ceasefire-breach-after-strait-of-hormuz-attack"
+    },
+    {
+      "id": "nz-herald-2026-06-26-venezuela-earthquakes-kill-920-tens-of-thousands-missing",
+      "published_at": "2026-06-26T20:23:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/venezuela-earthquakes-kill-920-tens-of-thousands-missing/WXQEABBS4RFA3AL5L66HERHVV4/",
+      "headline": "Venezuela earthquakes kill 920, tens of thousands missing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.247,
+      "severity": 0.462,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "nz-herald|general|2026-06-26|venezuela-earthquakes-kill-920-tens-of-thousands-missing"
+    },
+    {
+      "id": "washington-examiner-2026-06-26-israel-and-lebanon-sign-peace-framework",
+      "published_at": "2026-06-26T20:25:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/world/4627048/israel-lebanon-sign-peace-framework-hezbollah/",
+      "headline": "Israel and Lebanon sign peace framework",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.167,
+      "severity": 0.442,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "washington-examiner|general|2026-06-26|israel-and-lebanon-sign-peace-framework"
+    },
+    {
+      "id": "bbc-2026-06-26-us-conducts-strikes-on-iran-after-attack-on-cargo-ship",
+      "published_at": "2026-06-26T20:45:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/ckg590wqxwpo",
+      "headline": "US conducts strikes on Iran after attack on cargo ship",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.227,
+      "severity": 0.607,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "bbc|general|2026-06-26|us-conducts-strikes-on-iran-after-attack-on-cargo-ship"
+    },
+    {
+      "id": "washington-examiner-2026-06-26-carney-launches-contest-to-restore-canadian-prime-minister-r",
+      "published_at": "2026-06-26T20:52:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/world/4627123/carney-contest-restore-canada-prime-minister-residence/",
+      "headline": "Carney launches contest to restore Canadian prime minister residence",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.045,
+      "severity": 0.361,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-17T00:08:11Z",
+      "dedup_key": "washington-examiner|general|2026-06-26|carney-launches-contest-to-restore-canadian-prime-minister-residence"
+    }
+  ]
+}
