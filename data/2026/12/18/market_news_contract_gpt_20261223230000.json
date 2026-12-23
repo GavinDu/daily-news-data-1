@@ -1,0 +1,81 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "backfill": true,
+    "generated_at": "2026-12-23T23:00:00Z",
+    "collection_window_start": "2026-12-18T00:00:00Z",
+    "collection_window_end": "2026-12-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 2,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 2,
+        "note": "Only timestamp-verifiable Reuters-origin items from the sources recorded for this date were included; this is a curated partial sample, not a complete news feed."
+      },
+      "TradingView News": {
+        "status": "not_rechecked_in_this_run",
+        "verified_event_count": 0,
+        "note": "Not included in this backfill batch because timestamp-verifiable records were not established."
+      },
+      "Unusual Whales": {
+        "status": "blocked_without_authorized_api_token",
+        "verified_event_count": 0,
+        "note": "Historical/API access requires an authorized bearer token; no credential was available or stored."
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "structural_preflight": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 2,
+      "notes": "Manual preflight checked required fields, UTC day-window membership, fetched_at ordering, event_type enum, ticker format, numeric bounds and uniqueness of IDs, URLs and deduplication keys. Canonical Pydantic validation and repository CI were not run."
+    },
+    "limitations": [
+      "Partial historical backfill; the 100-event target is not a quota and records were not padded.",
+      "Only timestamp-verifiable Reuters-origin records found in the source review were included.",
+      "Weekend dates are optional under the repository backfill specification; this batch includes the Saturday Dec 19 item but no Sunday Dec 20 snapshot.",
+      "TradingView News was not rechecked in this batch; items without exact publication timestamps are excluded.",
+      "Unusual Whales API history remains unavailable without an authorized bearer token.",
+      "Canonical Pydantic validation and GitHub Actions have not been run."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261218-global-markets-ai-central-banks",
+      "published_at": "2026-12-18T09:10:00Z",
+      "source": "Reuters",
+      "url": "https://www.fidelity.com/news/article/international/202612180410RTRSNEWSCOMBINED_L6N47T0GI_1",
+      "headline": "Global markets: Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
+      "summary": "Global stocks were mixed as concerns about the AI trade tempered a prior-session rally. Rate increases by the European Central Bank and Bank of Japan supported the euro and yen. Analysts cited potential pressure from weaker Chinese demand, hyperscaler capital-spending constraints and slower data-center construction.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.2,
+      "severity": 0.72,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-18|global-markets-ai-central-banks"
+    },
+    {
+      "id": "evt-20261218-microsoft-post-quantum-encryption",
+      "published_at": "2026-12-18T17:01:00Z",
+      "source": "Reuters",
+      "url": "https://new.streetinsider.com/Reuters/Microsoft%2Bspeeds%2Bup%2Bpost-quantum%2Bencryption%2Boverhaul%2Bafter%2BNSA%2Bwarning%2Bon%2BAI%2Bthreats/27495154.html",
+      "headline": "Microsoft speeds up post-quantum encryption overhaul after NSA warning on AI threats",
+      "summary": "Microsoft said it was accelerating its transition to post-quantum cryptography for critical products and services, bringing forward its target to the end of 2027 from 2029. It also joined the Linux Foundation's Post-Quantum Cryptography Alliance and said it would introduce tools to help businesses identify cryptographic vulnerabilities.",
+      "entities": [
+        "MSFT"
+      ],
+      "event_type": "tech",
+      "sentiment": 0.35,
+      "severity": 0.7,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-18|microsoft-post-quantum-encryption"
+    }
+  ]
+}
