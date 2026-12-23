@@ -1,0 +1,197 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "backfill": true,
+    "generated_at": "2026-12-23T23:00:00Z",
+    "collection_window_start": "2026-12-17T00:00:00Z",
+    "collection_window_end": "2026-12-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 9,
+    "validated_event_count": 9,
+    "unique_dedup_keys": 9,
+    "source_status": {
+      "Reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 9,
+        "note": "Only timestamp-verifiable Reuters-origin items from the sources recorded for this date were included; this is a curated partial sample, not a complete news feed."
+      },
+      "TradingView News": {
+        "status": "not_rechecked_in_this_run",
+        "verified_event_count": 0,
+        "note": "Not included in this backfill batch because timestamp-verifiable records were not established."
+      },
+      "Unusual Whales": {
+        "status": "blocked_without_authorized_api_token",
+        "verified_event_count": 0,
+        "note": "Historical/API access requires an authorized bearer token; no credential was available or stored."
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "structural_preflight": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 9,
+      "notes": "Manual preflight checked required fields, UTC day-window membership, fetched_at ordering, event_type enum, ticker format, numeric bounds and uniqueness of IDs, URLs and deduplication keys. Canonical Pydantic validation and repository CI were not run."
+    },
+    "limitations": [
+      "Partial historical backfill; the 100-event target is not a quota and records were not padded.",
+      "Only timestamp-verifiable Reuters-origin records found in the source review were included.",
+      "Weekend dates are optional under the repository backfill specification; this batch includes the Saturday Dec 19 item but no Sunday Dec 20 snapshot.",
+      "TradingView News was not rechecked in this batch; items without exact publication timestamps are excluded.",
+      "Unusual Whales API history remains unavailable without an authorized bearer token.",
+      "Canonical Pydantic validation and GitHub Actions have not been run."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261217-global-markets-tech-central-banks",
+      "published_at": "2026-12-17T01:33:17Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/global-markets-wrapup-1-2026-12-17/",
+      "headline": "Tech rally lifts shares as Europe's central banks diverge",
+      "summary": "Global equities rebounded as AI and technology shares rallied. The ECB raised rates by 25 basis points while the Bank of England held rates; investors also weighed a stronger dollar, rising bond yields, US economic data and higher oil prices amid shipping risks near the Strait of Hormuz.",
+      "entities": [
+        "NVDA",
+        "MU"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.1,
+      "severity": 0.82,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|global-markets-tech-central-banks"
+    },
+    {
+      "id": "evt-20261217-anthropic-mercor-cyberattack",
+      "published_at": "2026-12-17T03:08:16Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/anthropic-halts-work-with-ai-data-startup-mercor-after-cyberattack-forbes-2026-12-17/",
+      "headline": "Anthropic halts work with AI data startup Mercor after cyberattack",
+      "summary": "Anthropic suspended work with AI data provider Mercor after a reported cyberattack. Anthropic said it had no evidence its models or customer data were accessed. The incident highlights third-party security exposure in AI training-data supply chains.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.45,
+      "severity": 0.82,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|anthropic-mercor-cyberattack"
+    },
+    {
+      "id": "evt-20261217-doj-fbi-nvidia-probe",
+      "published_at": "2026-12-17T09:50:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/top-democrat-probes-whether-doj-fbi-shielded-nvidia-ceo-chip-smuggling-case-2026-12-17/",
+      "headline": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case",
+      "summary": "A senior House Democrat asked the Justice Department and FBI whether they failed to pursue an investigation involving alleged transfers of advanced Nvidia chips to China. The inquiry raises questions about export-control enforcement, evidence handling and federal oversight; the agencies had not commented.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.78,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|doj-fbi-nvidia-probe"
+    },
+    {
+      "id": "evt-20261217-lutnick-nvidia-hearing",
+      "published_at": "2026-12-17T11:13:24Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/legal/government/senators-press-commerce-secretary-over-nvidia-chip-smuggling-2026-12-17/",
+      "headline": "Commerce Secretary Lutnick expects indictment of key figure in Nvidia scandal",
+      "summary": "Commerce Secretary Howard Lutnick told senators he expected prosecutors to indict a key figure connected to an investigation into alleged Nvidia chip smuggling. Senators questioned the Commerce Department's handling of the matter and scrutiny of advanced-chip exports to China.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.3,
+      "severity": 0.8,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|lutnick-nvidia-hearing"
+    },
+    {
+      "id": "evt-20261217-tiktok-eu-dsa-fine",
+      "published_at": "2026-12-17T11:15:41Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-2026-12-17/",
+      "headline": "TikTok fined record $1.91 billion by EU over harmful addictive designs",
+      "summary": "The European Commission imposed a record fine on TikTok under the Digital Services Act and ordered changes to product features including infinite scroll, autoplay and personalised feeds. TikTok said it would challenge the decision, raising regulatory and product-design risk for large consumer platforms.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.45,
+      "severity": 0.82,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|tiktok-eu-dsa-fine"
+    },
+    {
+      "id": "evt-20261217-hormuz-tanker-mine-reports",
+      "published_at": "2026-12-17T11:34:17Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/iran-says-two-tankers-hit-mines-during-oil-transfers-part-new-hormuz-management-2026-12-17/",
+      "headline": "Iran says two tankers hit mines during oil transfers in new Hormuz management phase",
+      "summary": "Iranian authorities said tankers caught fire after striking mines during oil transfers east of the Strait of Hormuz. Reuters said it could not independently verify the accounts. The claims added to shipping-security and energy-supply concerns in a strategically important oil corridor.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.6,
+      "severity": 0.9,
+      "reliability": 0.93,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|hormuz-tanker-mine-reports"
+    },
+    {
+      "id": "evt-20261217-morning-bid-europe-tightens",
+      "published_at": "2026-12-17T11:39:18Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-view-usa-2026-12-17/",
+      "headline": "Morning Bid: Europe tightens",
+      "summary": "Reuters' market commentary described a technology-led equity rebound while highlighting rising rates, AI-sector uncertainty, a strong dollar and geopolitical risks to energy shipping. Investors were focused on central-bank decisions, US economic data and scrutiny of advanced-chip exports.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.15,
+      "severity": 0.72,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|morning-bid-europe-tightens"
+    },
+    {
+      "id": "evt-20261217-lawmakers-nvidia-export-controls",
+      "published_at": "2026-12-17T12:00:22Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/china/five-questions-us-lawmakers-are-likely-ask-lutnick-involving-nvidia-2026-12-17/",
+      "headline": "Five questions US lawmakers are likely to ask Lutnick involving Nvidia",
+      "summary": "Reuters outlined lawmakers' questions about China's access to advanced Nvidia processors, export licensing, alleged chip diversion and remote access to advanced processors through overseas data centers. The issues frame a broader debate over enforcement and US technology leadership.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.25,
+      "severity": 0.78,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|lawmakers-nvidia-export-controls"
+    },
+    {
+      "id": "evt-20261217-micron-demand-headwinds",
+      "published_at": "2026-12-17T21:03:34Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/retail-consumer/micron-forecasts-second-quarter-revenue-above-estimates-steady-memory-chip-2026-12-17/",
+      "headline": "Micron flags pressure on chip demand from export controls, China weakness",
+      "summary": "Micron said export-control licensing, data-center regulation and financing, and weak Chinese consumer demand were weighing on memory-chip demand. The company said these factors could modestly reduce industry demand in 2027–2028, while its 2027 high-bandwidth-memory supply was already committed under customer contracts.",
+      "entities": [
+        "MU"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.25,
+      "severity": 0.72,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-17|micron-demand-headwinds"
+    }
+  ]
+}
