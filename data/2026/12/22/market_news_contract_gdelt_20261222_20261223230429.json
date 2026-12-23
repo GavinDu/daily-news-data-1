@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-23T23:04:29Z",
+    "collection_window_start": "2026-12-22T00:00:00Z",
+    "collection_window_end": "2026-12-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "fortune": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 47 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "arab-news-2026-12-22-arab-news-2-spacex-shares-arrive-in-millions-of-trump-accoun",
+      "published_at": "2026-12-22T01:32:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children-3017355",
+      "headline": "Arab News | 2 SpaceX shares arrive in millions of Trump Accounts for children",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.129,
+      "severity": 0.382,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "arab-news|2026-12-22|arab-news-2-spacex-shares-arrive-in-millions-of-trump-accounts-for-children"
+    },
+    {
+      "id": "fortune-2026-12-22-current-refi-mortgage-rates-report-for-dec-22-2026",
+      "published_at": "2026-12-22T08:01:00Z",
+      "source": "Fortune",
+      "url": "https://fortune.com/article/current-refi-mortgage-rates-12-22-2026/",
+      "headline": "Current refi mortgage rates report for Dec. 22, 2026",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.009,
+      "severity": 0.352,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "fortune|2026-12-22|current-refi-mortgage-rates-report-for-dec-22-2026"
+    },
+    {
+      "id": "dw-2026-12-22-ai-and-banking-growing-cybersecurity-risks",
+      "published_at": "2026-12-22T09:04:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/ai-cybersecurity-threats-banks-financial-system/a-80268831",
+      "headline": "AI and banking: Growing cybersecurity risks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.138,
+      "severity": 0.384,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "dw|2026-12-22|ai-and-banking-growing-cybersecurity-risks"
+    },
+    {
+      "id": "cnbc-2026-12-22-ai-export-curbs-hit-global-chip-stocks-spark-diplomatic-push",
+      "published_at": "2026-12-22T11:13:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+      "headline": "AI export curbs hit global chip stocks, spark diplomatic pushback",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.104,
+      "severity": 0.376,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "cnbc|2026-12-22|ai-export-curbs-hit-global-chip-stocks-spark-diplomatic-pushback"
+    },
+    {
+      "id": "abc-australia-2026-12-22-australia-s-housing-downturn-continues-to-erode-resale-profi",
+      "published_at": "2026-12-22T14:01:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-23/resale-profits-erode-australia-housing-downturn-property-sales/107526716",
+      "headline": "Australia's housing downturn continues to erode resale profits",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.045,
+      "severity": 0.361,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "abc-australia|2026-12-22|australia-s-housing-downturn-continues-to-erode-resale-profits"
+    },
+    {
+      "id": "motley-fool-2026-12-22-stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-",
+      "published_at": "2026-12-22T18:04:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-restrictions-rattle-wall-street/",
+      "headline": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.104,
+      "severity": 0.476,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "motley-fool|2026-12-22|stock-market-midday-dec-22-nvidia-drops-4-marvell-plunges-9-as-new-china-chip-re"
+    },
+    {
+      "id": "motley-fool-2026-12-22-prediction-investors-who-view-bear-markets-as-opportunities-",
+      "published_at": "2026-12-22T18:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/22/prediction-investors-who-view-bear-markets-as-opportunities-will-flourish-in-2027/",
+      "headline": "Prediction: Investors Who View Bear Markets as Opportunities Will Flourish in 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "motley-fool|2026-12-22|prediction-investors-who-view-bear-markets-as-opportunities-will-flourish-in-202"
+    },
+    {
+      "id": "cnbc-2026-12-22-synopsys-shares-are-gaining-momentum-here-s-how-much-higher-",
+      "published_at": "2026-12-22T19:00:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/22/synopsys-shares-are-gaining-momentum-heres-how-much-higher-they-could-go.html",
+      "headline": "Synopsys shares are gaining momentum. Here's how much higher they could go",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.188,
+      "severity": 0.397,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "cnbc|2026-12-22|synopsys-shares-are-gaining-momentum-here-s-how-much-higher-they-could-go"
+    },
+    {
+      "id": "cbc-2026-12-22-tesla-exclusion-from-manitoba-ev-rebate-driven-by-anger-towa",
+      "published_at": "2026-12-22T19:01:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/tesla-ev-rebate-elon-musk-9.7471949",
+      "headline": "Tesla exclusion from Manitoba EV rebate driven by anger toward Elon Musk, company lawyer tells court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "TSLA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.294,
+      "severity": 0.523,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "cbc|2026-12-22|tesla-exclusion-from-manitoba-ev-rebate-driven-by-anger-toward-elon-musk-company"
+    },
+    {
+      "id": "nikkei-2026-12-22-s-p-downgrades-nvidia-one-notch-amid-governance-concerns-exp",
+      "published_at": "2026-12-22T19:17:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny",
+      "headline": "S&P downgrades Nvidia one notch amid governance concerns, export scrutiny",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA"
+      ],
+      "event_type": "credit",
+      "sentiment": -0.249,
+      "severity": 0.512,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "nikkei|2026-12-22|s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny"
+    },
+    {
+      "id": "nikkei-2026-12-22-hong-kong-activist-investor-oasis-makes-simultaneous-bids-fo",
+      "published_at": "2026-12-22T19:26:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/property/hong-kong-activist-investor-oasis-makes-simultaneous-bids-for-3-japan-reits",
+      "headline": "Hong Kong activist investor Oasis makes simultaneous bids for 3 Japan REITs",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.278,
+      "severity": 0.419,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "nikkei|2026-12-22|hong-kong-activist-investor-oasis-makes-simultaneous-bids-for-3-japan-reits"
+    },
+    {
+      "id": "abc-australia-2026-12-22-pensioner-couple-call-for-change-to-sa-s-homestart-scheme",
+      "published_at": "2026-12-22T19:31:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-23/couple-on-pension-call-for-changes-to-homestart-scheme/107521170",
+      "headline": "Pensioner couple call for change to SA's HomeStart scheme",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.015,
+      "severity": 0.354,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "abc-australia|2026-12-22|pensioner-couple-call-for-change-to-sa-s-homestart-scheme"
+    },
+    {
+      "id": "motley-fool-2026-12-22-if-there-s-a-market-crash-in-2027-here-s-the-warren-buffett-",
+      "published_at": "2026-12-22T20:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/22/if-theres-a-market-crash-in-2027-heres-the-warren-buffett-advice-im-following/",
+      "headline": "If There's a Market Crash in 2027, Here's the Warren Buffett Advice I'm Following",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.271,
+      "severity": 0.418,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "motley-fool|2026-12-22|if-there-s-a-market-crash-in-2027-here-s-the-warren-buffett-advice-i-m-following"
+    },
+    {
+      "id": "motley-fool-2026-12-22-2-beaten-down-stocks-that-could-bounce-back-in-2027",
+      "published_at": "2026-12-22T20:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/22/2-beaten-down-stocks-that-could-bounce-back-in-2027/",
+      "headline": "2 Beaten-Down Stocks That Could Bounce Back in 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.036,
+      "severity": 0.359,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "motley-fool|2026-12-22|2-beaten-down-stocks-that-could-bounce-back-in-2027"
+    },
+    {
+      "id": "abc-australia-2026-12-22-wa-government-that-prides-itself-on-surpluses-could-soon-be-",
+      "published_at": "2026-12-22T21:18:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-23/wa-economy-bracing-for-global-storms/107526108",
+      "headline": "WA government that prides itself on surpluses could soon be counting cost of global headwinds",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.065,
+      "severity": 0.366,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:04:29Z",
+      "dedup_key": "abc-australia|2026-12-22|wa-government-that-prides-itself-on-surpluses-could-soon-be-counting-cost-of-glo"
+    }
+  ]
+}

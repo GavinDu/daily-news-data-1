@@ -1,0 +1,284 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-23T23:03:56Z",
+    "collection_window_start": "2026-12-21T00:00:00Z",
+    "collection_window_end": "2026-12-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 162 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-12-21-australia-s-home-affairs-hit-by-cyber-attack-on-online-servi",
+      "published_at": "2026-12-21T03:20:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/sci-tech/technology/australias-home-affairs-hit-by-cyber-attack-on-online-services/article71839989.ece",
+      "headline": "Australia's Home Affairs hit by cyber attack on online services",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.059,
+      "severity": 0.365,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "the-hindu|general|2026-12-21|australia-s-home-affairs-hit-by-cyber-attack-on-online-services"
+    },
+    {
+      "id": "bbc-2026-12-21-m5-traffic-motorway-closed-near-bridgwater-after-crash",
+      "published_at": "2026-12-21T09:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cq200l4y8rm4o",
+      "headline": "M5 traffic: Motorway closed near Bridgwater after crash",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.493,
+      "severity": 0.473,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "bbc|general|2026-12-21|m5-traffic-motorway-closed-near-bridgwater-after-crash"
+    },
+    {
+      "id": "bbc-2026-12-21-china-threatens-measures-against-us-laws-to-restrict-ai-chip",
+      "published_at": "2026-12-21T11:21:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo",
+      "headline": "China threatens 'measures' against US laws to restrict AI chip exports",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.05,
+      "severity": 0.412,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "bbc|general|2026-12-21|china-threatens-measures-against-us-laws-to-restrict-ai-chip-exports"
+    },
+    {
+      "id": "bbc-2026-12-21-parents-pay-tribute-to-silver-englefield-five-who-died-on-th",
+      "published_at": "2026-12-21T11:26:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cxddd7p7gdj1o",
+      "headline": "Parents pay tribute to Silver Englefield, five, who died on their wedding day",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.076,
+      "severity": 0.369,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "bbc|general|2026-12-21|parents-pay-tribute-to-silver-englefield-five-who-died-on-their-wedding-day"
+    },
+    {
+      "id": "bbc-2026-12-21-ecuador-flash-flood-leaves-19-dead-in-fishing-town",
+      "published_at": "2026-12-21T12:47:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c8y5542lpp35o",
+      "headline": "Ecuador flash flood leaves 19 dead in fishing town",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "bbc|general|2026-12-21|ecuador-flash-flood-leaves-19-dead-in-fishing-town"
+    },
+    {
+      "id": "bbc-2026-12-21-aliens-and-terminator-actor-lance-henriksen-dies-at-86",
+      "published_at": "2026-12-21T13:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cmr44019er32o",
+      "headline": "Aliens and Terminator actor Lance Henriksen dies at 86",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.357,
+      "severity": 0.439,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "bbc|general|2026-12-21|aliens-and-terminator-actor-lance-henriksen-dies-at-86"
+    },
+    {
+      "id": "cbc-2026-12-21-violence-in-congo-means-ebola-outbreak-could-last-at-least-u",
+      "published_at": "2026-12-21T15:20:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/health/ebola-outbreak-congo-9.7470086",
+      "headline": "Violence in Congo means Ebola outbreak could last at least until vaccine is ready, WHO chief says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.24,
+      "severity": 0.41,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "cbc|general|2026-12-21|violence-in-congo-means-ebola-outbreak-could-last-at-least-until-vaccine-is-read"
+    },
+    {
+      "id": "the-hindu-2026-12-21-two-more-arrested-over-attack-on-abn-telugu-office-total-arr",
+      "published_at": "2026-12-21T15:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/two-more-arrested-over-attack-on-abn-telugu-office-total-arrests-rise-to-six/article71842083.ece",
+      "headline": "Two more arrested over attack on ABN Telugu office, total arrests rise to six",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.234,
+      "severity": 0.408,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "the-hindu|general|2026-12-21|two-more-arrested-over-attack-on-abn-telugu-office-total-arrests-rise-to-six"
+    },
+    {
+      "id": "cbc-2026-12-21-13-year-old-in-custody-after-woman-shot-to-death-in-west-edm",
+      "published_at": "2026-12-21T16:02:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/edmonton/death-shooting-teen-9.7470177",
+      "headline": "13-year-old in custody after woman shot to death in west Edmonton",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.218,
+      "severity": 0.404,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "cbc|general|2026-12-21|13-year-old-in-custody-after-woman-shot-to-death-in-west-edmonton"
+    },
+    {
+      "id": "nikkei-2026-12-21-copper-prices-caught-in-tug-of-war-between-ai-jitters-and-ti",
+      "published_at": "2026-12-21T16:24:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/commodities/copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply",
+      "headline": "Copper prices caught in tug of war between AI jitters and tight supply",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.441,
+      "severity": 0.46,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "nikkei|general|2026-12-21|copper-prices-caught-in-tug-of-war-between-ai-jitters-and-tight-supply"
+    },
+    {
+      "id": "haaretz-2026-12-21-reports-four-killed-in-car-explosion-in-iraq-including-three",
+      "published_at": "2026-12-21T18:16:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/2026-12-21/ty-article/reports-two-iranians-among-four-killed-in-iraq-car-explosion/000001a2-9977-d8db-a7f3-99f79b8a0000",
+      "headline": "Reports: Four Killed in Car Explosion in Iraq, Including Three Iranians",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.256,
+      "severity": 0.414,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "haaretz|general|2026-12-21|reports-four-killed-in-car-explosion-in-iraq-including-three-iranians"
+    },
+    {
+      "id": "bbc-2026-12-21-two-polar-bears-killed-in-iceland-after-rare-sighting-in-cou",
+      "published_at": "2026-12-21T18:58:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c5evvjwm0l7no",
+      "headline": "Two polar bears killed in Iceland after rare sighting in country",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.161,
+      "severity": 0.39,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "bbc|general|2026-12-21|two-polar-bears-killed-in-iceland-after-rare-sighting-in-country"
+    },
+    {
+      "id": "haaretz-2026-12-21-former-lebanese-president-may-face-trial-over-2020-beirut-po",
+      "published_at": "2026-12-21T19:05:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/middle-east-news/lebanonnews/2026-12-21/ty-article/.premium/former-lebanese-president-may-face-trial-over-2020-beirut-port-explosion/000001a2-99ba-d9ee-afe3-99ffa8ac0000",
+      "headline": "Former Lebanese President May Face Trial Over 2020 Beirut Port Explosion",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "haaretz|general|2026-12-21|former-lebanese-president-may-face-trial-over-2020-beirut-port-explosion"
+    },
+    {
+      "id": "haaretz-2026-12-21-lieberman-netanyahu-issued-unlawful-order-that-could-have-ki",
+      "published_at": "2026-12-21T19:42:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-21/ty-article/.premium/lieberman-netanyahu-issued-unlawful-order-that-could-have-killed-thousands/000001a2-9a15-d8db-a7f3-9bf5b5ce0000",
+      "headline": "Lieberman: Netanyahu Issued Unlawful Order That Could Have Killed Thousands",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "haaretz|general|2026-12-21|lieberman-netanyahu-issued-unlawful-order-that-could-have-killed-thousands"
+    },
+    {
+      "id": "nz-herald-2026-12-21-frankie-valli-s-cause-of-death-revealed",
+      "published_at": "2026-12-21T20:11:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/entertainment/frankie-vallis-cause-of-death-revealed/CZLDGLCG6BBU7HHC6ZQBU2P4RU/",
+      "headline": "Frankie Valli's cause of death revealed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.229,
+      "severity": 0.407,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:03:56Z",
+      "dedup_key": "nz-herald|general|2026-12-21|frankie-valli-s-cause-of-death-revealed"
+    }
+  ]
+}

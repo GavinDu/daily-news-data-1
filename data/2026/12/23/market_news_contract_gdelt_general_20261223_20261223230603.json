@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-23T23:06:03Z",
+    "collection_window_start": "2026-12-23T00:00:00Z",
+    "collection_window_end": "2026-12-23T23:06:03Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "washington-examiner": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 215 articles; top 15 kept, deduplicated against this day's existing snapshots.",
+      "Collection ran before the UTC day ended; window closes at generated_at, later same-day stories are not included."
+    ]
+  },
+  "events": [
+    {
+      "id": "nz-herald-2026-12-23-worksafe-to-investigate-wadestown-bus-crash-that-killed-driv",
+      "published_at": "2026-12-23T00:16:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/worksafe-to-investigate-wadestown-bus-crash-that-killed-driver-kathleen-fernandez-patira-mcgill/UW7YFUFCONCJLEY47NURRLHUHE/",
+      "headline": "WorkSafe to investigate Wadestown bus crash that killed driver Kathleen Fernandez Patira-McGill",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.377,
+      "severity": 0.444,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "nz-herald|general|2026-12-23|worksafe-to-investigate-wadestown-bus-crash-that-killed-driver-kathleen-fernande"
+    },
+    {
+      "id": "cbc-2026-12-23-man-dead-after-fight-with-another-stony-mountain-institution",
+      "published_at": "2026-12-23T00:39:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/manitoba/stony-mountain-inmate-killed-lawson-9.7472676",
+      "headline": "Man dead after fight with another Stony Mountain Institution inmate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "cbc|general|2026-12-23|man-dead-after-fight-with-another-stony-mountain-institution-inmate"
+    },
+    {
+      "id": "bbc-2026-12-23-son-s-balcony-death-like-tornado-ripping-through-my-heart",
+      "published_at": "2026-12-23T06:05:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0xe8r4l5do",
+      "headline": "Son's balcony death 'like tornado ripping through my heart'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.07,
+      "severity": 0.367,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "bbc|general|2026-12-23|son-s-balcony-death-like-tornado-ripping-through-my-heart"
+    },
+    {
+      "id": "bbc-2026-12-23-christmas-eve-police-shooting-inquiry-too-slow-says-birmingh",
+      "published_at": "2026-12-23T06:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cr782pj222g6o",
+      "headline": "Christmas Eve police shooting inquiry too slow, says Birmingham mum",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.149,
+      "severity": 0.387,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "bbc|general|2026-12-23|christmas-eve-police-shooting-inquiry-too-slow-says-birmingham-mum"
+    },
+    {
+      "id": "bbc-2026-12-23-joanne-young-praised-for-volunteering-during-rape-case",
+      "published_at": "2026-12-23T09:28:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqy00g67lxndo",
+      "headline": "Joanne Young praised for volunteering during rape case",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.154,
+      "severity": 0.438,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "bbc|general|2026-12-23|joanne-young-praised-for-volunteering-during-rape-case"
+    },
+    {
+      "id": "nbc-news-2026-12-23-russia-launches-deadly-missile-barrage-on-ukraine-hours-befo",
+      "published_at": "2026-12-23T10:59:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/world/ukraine/russia-deadly-missile-barrage-ukraine-christmas-ceasefire-rcna616099",
+      "headline": "Russia launches deadly missile barrage on Ukraine hours before Christmas ceasefire",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.085,
+      "severity": 0.471,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "nbc-news|general|2026-12-23|russia-launches-deadly-missile-barrage-on-ukraine-hours-before-christmas-ceasefi"
+    },
+    {
+      "id": "nbc-news-2026-12-23-he-was-hollywood-tributes-pour-in-for-clint-eastwood",
+      "published_at": "2026-12-23T11:16:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/pop-culture/movies/clint-eastwood-dead-tributes-hollywood-spielberg-schwarzenegger-actor-rcna616097",
+      "headline": "'He was Hollywood': Tributes pour in for Clint Eastwood",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.266,
+      "severity": 0.516,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "nbc-news|general|2026-12-23|he-was-hollywood-tributes-pour-in-for-clint-eastwood"
+    },
+    {
+      "id": "nbc-news-2026-12-23-pulitzer-winning-novelist-william-kennedy-master-of-albany-t",
+      "published_at": "2026-12-23T12:18:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/news/us-news/pulitzer-winning-novelist-william-kennedy-master-albany-tales-dies-98-rcna616103",
+      "headline": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.026,
+      "severity": 0.356,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "nbc-news|general|2026-12-23|pulitzer-winning-novelist-william-kennedy-master-of-albany-tales-dies-at-98"
+    },
+    {
+      "id": "the-hindu-2026-12-23-death-toll-from-landslide-in-southern-peru-climbs-to-34",
+      "published_at": "2026-12-23T13:23:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/death-toll-from-landslide-in-southern-peru-climbs-to-34/article71849104.ece",
+      "headline": "Death toll from landslide in southern Peru climbs to 34",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.171,
+      "severity": 0.393,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "the-hindu|general|2026-12-23|death-toll-from-landslide-in-southern-peru-climbs-to-34"
+    },
+    {
+      "id": "washington-examiner-2026-12-23-ice-fires-officer-involved-in-fatal-maine-shooting-of-colomb",
+      "published_at": "2026-12-23T15:55:00Z",
+      "source": "Washington Examiner",
+      "url": "https://www.washingtonexaminer.com/news/investigations/4843407/ice-fires-officer-fatal-maine-shooting-colombian/",
+      "headline": "ICE fires officer involved in fatal Maine shooting of Colombian motorist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.395,
+      "severity": 0.449,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "washington-examiner|general|2026-12-23|ice-fires-officer-involved-in-fatal-maine-shooting-of-colombian-motorist"
+    },
+    {
+      "id": "time-2026-12-23-deadly-strikes-continue-ahead-of-first-russia-ukraine-cease-",
+      "published_at": "2026-12-23T17:26:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/12/23/deadly-strikes-russia-ukraine-cease-fire/",
+      "headline": "Deadly Strikes Continue Ahead of First Russia-Ukraine Cease-fire. What Will the Pause in Fighting Look Like?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.401,
+      "severity": 0.5,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "time|general|2026-12-23|deadly-strikes-continue-ahead-of-first-russia-ukraine-cease-fire-what-will-the-p"
+    },
+    {
+      "id": "the-hindu-2026-12-23-sit-formed-to-probe-transwoman-s-death-in-kozhikode",
+      "published_at": "2026-12-23T17:42:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/sit-formed-to-probe-transwomans-death-in-kozhikode/article71848722.ece",
+      "headline": "SIT formed to probe transwoman's death in Kozhikode",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.401,
+      "severity": 0.45,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "the-hindu|general|2026-12-23|sit-formed-to-probe-transwoman-s-death-in-kozhikode"
+    },
+    {
+      "id": "nz-herald-2026-12-23-bay-of-plenty-wildfire-risk-rises-as-el-ni-o-could-bring-dan",
+      "published_at": "2026-12-23T21:00:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/rotorua-daily-post/news/bay-of-plenty-wildfire-risk-rises-as-el-nino-could-bring-dangerous-fire-weather/TXMDVRJ7IZF67BAHDCRDVHATEU/",
+      "headline": "Bay of Plenty wildfire risk rises as El Niño could bring dangerous fire weather",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.469,
+      "severity": 0.467,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "nz-herald|general|2026-12-23|bay-of-plenty-wildfire-risk-rises-as-el-ni-o-could-bring-dangerous-fire-weather"
+    },
+    {
+      "id": "abc-australia-2026-12-23-dubbo-father-calls-for-caution-as-recovery-from-2010-road-cr",
+      "published_at": "2026-12-23T21:01:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-24/living-with-legacy-road-trauma/107527434",
+      "headline": "Dubbo father calls for caution as recovery from 2010 road crash continues",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.238,
+      "severity": 0.409,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "abc-australia|general|2026-12-23|dubbo-father-calls-for-caution-as-recovery-from-2010-road-crash-continues"
+    },
+    {
+      "id": "abc-australia-2026-12-23-riverland-man-jailed-for-hit-and-run-crash-when-five-times-o",
+      "published_at": "2026-12-23T21:36:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-24/riverland-man-jailed-for-drunk-run-over-woman-twice/107526730",
+      "headline": "Riverland man jailed for hit-and-run crash when five times over legal limit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.626,
+      "severity": 0.506,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:06:03Z",
+      "dedup_key": "abc-australia|general|2026-12-23|riverland-man-jailed-for-hit-and-run-crash-when-five-times-over-legal-limit"
+    }
+  ]
+}

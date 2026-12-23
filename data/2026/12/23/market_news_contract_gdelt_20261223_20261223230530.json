@@ -1,0 +1,298 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-23T23:05:30Z",
+    "collection_window_start": "2026-12-23T00:00:00Z",
+    "collection_window_end": "2026-12-23T23:05:30Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 50 articles; top 15 kept with per-domain and per-type diversity caps.",
+      "Collection ran before the UTC day ended; window closes at generated_at, later same-day stories are not included."
+    ]
+  },
+  "events": [
+    {
+      "id": "hindu-businessline-2026-12-23-commerce-and-diplomacy-in-oil-the-hindubusinessline",
+      "published_at": "2026-12-23T00:30:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/commerce-and-diplomacy-in-oil/article71846047.ece",
+      "headline": "Commerce and diplomacy in oil - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.036,
+      "severity": 0.359,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "hindu-businessline|2026-12-23|commerce-and-diplomacy-in-oil-the-hindubusinessline"
+    },
+    {
+      "id": "hindu-businessline-2026-12-23-budget-should-deliver-booster-shot-to-r-d-the-hindubusinessl",
+      "published_at": "2026-12-23T00:35:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/opinion/budget-should-deliver-booster-shot-to-rampd/article71846213.ece",
+      "headline": "Budget should deliver booster shot to R&D - The HinduBusinessLine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.021,
+      "severity": 0.355,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "hindu-businessline|2026-12-23|budget-should-deliver-booster-shot-to-r-d-the-hindubusinessline"
+    },
+    {
+      "id": "mint-2026-12-23-office-leasing-holds-firm-beware-spillover-from-rising-inter",
+      "published_at": "2026-12-23T06:27:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/mark-to-market/india-office-reits-rising-interest-rates-leasing-demand-11798002714506.html",
+      "headline": "Office leasing holds firm; beware spillover from rising interest rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.063,
+      "severity": 0.366,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "mint|2026-12-23|office-leasing-holds-firm-beware-spillover-from-rising-interest-rates"
+    },
+    {
+      "id": "seeking-alpha-2026-12-23-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-h",
+      "published_at": "2026-12-23T06:42:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685988-asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hang-seng-jumps-on-intel-ai-chip-news",
+      "headline": "Asia markets diverge:Nikkei falls on BOJ rate-hike signals; HSI jumps",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.55,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "seeking-alpha|2026-12-23|asia-markets-diverge-nikkei-falls-on-boj-rate-hike-signals-hsi-jumps"
+    },
+    {
+      "id": "morningstar-2026-12-23-dow-jones-top-markets-headlines-at-3-am-et-asian-stocks-mixe",
+      "published_at": "2026-12-23T08:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/20261223940/dow-jones-top-markets-headlines-at-3-am-et-asian-stocks-mixed-as-trump-expresses-skepticism-on-chip-restrictions-wall",
+      "headline": "Dow Jones Top Markets Headlines at 3 AM ET: Asian Stocks Mixed as Trump Expresses Skepticism on Chip Restrictions | Wall ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.25,
+      "severity": 0.512,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "morningstar|2026-12-23|dow-jones-top-markets-headlines-at-3-am-et-asian-stocks-mixed-as-trump-expresses"
+    },
+    {
+      "id": "morningstar-2026-12-23-treasurys-steady-european-bond-yields-mostly-higher-ahead-of",
+      "published_at": "2026-12-23T08:41:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612231083/treasurys-steady-european-bond-yields-mostly-higher-ahead-of-us-data",
+      "headline": "Treasurys Steady, European Bond Yields Mostly Higher Ahead of U.S. Data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.03,
+      "severity": 0.557,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "morningstar|2026-12-23|treasurys-steady-european-bond-yields-mostly-higher-ahead-of-u-s-data"
+    },
+    {
+      "id": "morningstar-2026-12-23-oil-prices-fall-as-trump-plays-down-prospect-of-imminent-mil",
+      "published_at": "2026-12-23T08:50:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612231122/oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran",
+      "headline": "Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.444,
+      "severity": 0.561,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "morningstar|2026-12-23|oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against"
+    },
+    {
+      "id": "morningstar-2026-12-23-dow-jones-top-energy-headlines-at-4-am-et-oil-prices-fall-as",
+      "published_at": "2026-12-23T09:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612231214/dow-jones-top-energy-headlines-at-4-am-et-oil-prices-fall-as-trump-plays-down-prospect-of-imminent-military-action-against-iran-bp",
+      "headline": "Dow Jones Top Energy Headlines at 4 AM ET: Oil Prices Fall as Trump Plays Down Prospect of Imminent Military Action Against Iran | BP, ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA",
+        "USO"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.404,
+      "severity": 0.551,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "morningstar|2026-12-23|dow-jones-top-energy-headlines-at-4-am-et-oil-prices-fall-as-trump-plays-down-pr"
+    },
+    {
+      "id": "cointelegraph-2026-12-23-bitcoin-briefly-tops-49k-on-anthropic-quantum-review",
+      "published_at": "2026-12-23T09:38:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review",
+      "headline": "Bitcoin Briefly Tops $49K On Anthropic Quantum Review",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.062,
+      "severity": 0.465,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "cointelegraph|2026-12-23|bitcoin-briefly-tops-49k-on-anthropic-quantum-review"
+    },
+    {
+      "id": "cnbc-2026-12-23-treasury-yields-are-little-changed-ahead-of-pce-inflation-da",
+      "published_at": "2026-12-23T10:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
+      "headline": "Treasury yields are little changed ahead of PCE inflation data",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.061,
+      "severity": 0.565,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "cnbc|2026-12-23|treasury-yields-are-little-changed-ahead-of-pce-inflation-data"
+    },
+    {
+      "id": "cointelegraph-2026-12-23-french-group-wants-paris-to-become-a-tokenized-stock-hub-by-",
+      "published_at": "2026-12-23T10:44:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/paris-tokenized-stock-hub-2030-working-group",
+      "headline": "French Group Wants Paris to Become a Tokenized Stock Hub by 2030",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.107,
+      "severity": 0.377,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "cointelegraph|2026-12-23|french-group-wants-paris-to-become-a-tokenized-stock-hub-by-2030"
+    },
+    {
+      "id": "cnbc-2026-12-23-trump-weighs-chip-export-bill-as-report-of-china-retaliation",
+      "published_at": "2026-12-23T11:12:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/23/briefing-room-nvidia-credit-trump-chip-bill.html",
+      "headline": "Trump weighs chip export bill as report of China retaliation lifts rare earth stocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.057,
+      "severity": 0.364,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "cnbc|2026-12-23|trump-weighs-chip-export-bill-as-report-of-china-retaliation-lifts-rare-earth-st"
+    },
+    {
+      "id": "nikkei-2026-12-23-japan-eyes-more-retail-government-bond-buyers-with-6-minimum",
+      "published_at": "2026-12-23T15:13:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/bonds/japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates",
+      "headline": "Japan eyes more retail government bond buyers with $6 minimum, higher rates",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.233,
+      "severity": 0.408,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "nikkei|2026-12-23|japan-eyes-more-retail-government-bond-buyers-with-6-minimum-higher-rates"
+    },
+    {
+      "id": "cointelegraph-2026-12-23-bitcoin-trades-near-47k-as-january-fed-rate-hike-odds-rise",
+      "published_at": "2026-12-23T17:40:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises",
+      "headline": "Bitcoin Trades Near $47K as January Fed Rate Hike Odds Rise",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": 0.169,
+      "severity": 0.692,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "cointelegraph|2026-12-23|bitcoin-trades-near-47k-as-january-fed-rate-hike-odds-rise"
+    },
+    {
+      "id": "cointelegraph-2026-12-23-zelenskyy-signs-ukraine-s-crypto-tax-and-regulation-law",
+      "published_at": "2026-12-23T18:08:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law",
+      "headline": "Zelenskyy Signs Ukraine's Crypto Tax and Regulation Law",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.098,
+      "severity": 0.374,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-23T23:05:30Z",
+      "dedup_key": "cointelegraph|2026-12-23|zelenskyy-signs-ukraine-s-crypto-tax-and-regulation-law"
+    }
+  ]
+}

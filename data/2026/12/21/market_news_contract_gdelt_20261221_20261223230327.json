@@ -1,0 +1,312 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-23T23:03:27Z",
+    "collection_window_start": "2026-12-21T00:00:00Z",
+    "collection_window_end": "2026-12-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "financial-post": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 51 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "financial-post-2026-12-21-what-a-u-s-stock-market-crash-could-do-to-canada-s-economy",
+      "published_at": "2026-12-21T12:56:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/news/stock-market-correction-hit-canada-economy/",
+      "headline": "What a U.S. stock market crash could do to Canada's economy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.179,
+      "severity": 0.395,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "financial-post|2026-12-21|what-a-u-s-stock-market-crash-could-do-to-canada-s-economy"
+    },
+    {
+      "id": "financial-post-2026-12-21-enveric-biosciences-to-participate-in-panel-discussion-at-sa",
+      "published_at": "2026-12-21T13:07:00Z",
+      "source": "Financial Post",
+      "url": "https://financialpost.com/press-releases/business-wire/enveric-biosciences-to-participate-in-panel-discussion-at-sachs-associates-10th-annual-neuroscience-innovation-forum-during-jpm-week-2027/",
+      "headline": "Enveric Biosciences to Participate in Panel Discussion at Sachs Associates' 10th Annual Neuroscience Innovation Forum During JPM Week 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.052,
+      "severity": 0.363,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "financial-post|2026-12-21|enveric-biosciences-to-participate-in-panel-discussion-at-sachs-associates-10th"
+    },
+    {
+      "id": "motley-fool-2026-12-21-costco-just-reported-earnings-is-now-a-good-time-to-buy-the-",
+      "published_at": "2026-12-21T13:17:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/21/costco-reported-earnings-now-good-time-to-buy-stock/",
+      "headline": "Costco Just Reported Earnings. Is Now a Good Time to Buy the Stock?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COST"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.121,
+      "severity": 0.48,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "motley-fool|2026-12-21|costco-just-reported-earnings-is-now-a-good-time-to-buy-the-stock"
+    },
+    {
+      "id": "motley-fool-2026-12-21-history-says-what-netflix-stock-usually-does-after-its-janua",
+      "published_at": "2026-12-21T13:17:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/21/history-says-what-netflix-stock-usually-does-after-its-january-earnings-report-the-next-one-is-jan-21/",
+      "headline": "History Says What Netflix Stock Usually Does After Its January Earnings Report. The Next One Is Jan. 21.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NFLX"
+      ],
+      "event_type": "earnings",
+      "sentiment": -0.005,
+      "severity": 0.451,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "motley-fool|2026-12-21|history-says-what-netflix-stock-usually-does-after-its-january-earnings-report-t"
+    },
+    {
+      "id": "cointelegraph-2026-12-21-strategy-buys-1-500-bitcoin-as-stock-sales-raise-630m",
+      "published_at": "2026-12-21T13:28:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million",
+      "headline": "Strategy Buys 1,500 Bitcoin as Stock Sales Raise $630M",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.124,
+      "severity": 0.481,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "cointelegraph|2026-12-21|strategy-buys-1-500-bitcoin-as-stock-sales-raise-630m"
+    },
+    {
+      "id": "motley-fool-2026-12-21-these-2-companies-are-expected-to-be-the-biggest-contributor",
+      "published_at": "2026-12-21T13:36:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/21/companies-expected-biggest-contributors-earnings-growth-2027/",
+      "headline": "These 2 Companies Are Expected to Be the Biggest Contributors to Earnings Growth in 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.368,
+      "severity": 0.442,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "motley-fool|2026-12-21|these-2-companies-are-expected-to-be-the-biggest-contributors-to-earnings-growth"
+    },
+    {
+      "id": "cnbc-2026-12-21-trader-who-made-300-million-timing-march-low-makes-s-p-500-r",
+      "published_at": "2026-12-21T15:09:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+      "headline": "Trader who made $300 million timing March low makes S&P 500 rally bet",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "SPY"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.181,
+      "severity": 0.495,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "cnbc|2026-12-21|trader-who-made-300-million-timing-march-low-makes-s-p-500-rally-bet"
+    },
+    {
+      "id": "cbc-2026-12-21-black-hawk-helicopter-deal-cleared-by-u-s-congress-after-tra",
+      "published_at": "2026-12-21T16:43:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/politics/helicopters-special-forces-us-congress-canada-military-9.7470317",
+      "headline": "Black Hawk helicopter deal cleared by U.S. Congress after trade war delay",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.195,
+      "severity": 0.399,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "cbc|2026-12-21|black-hawk-helicopter-deal-cleared-by-u-s-congress-after-trade-war-delay"
+    },
+    {
+      "id": "business-insider-2026-12-21-bitcoin-price-outlooks-roll-in-as-ai-encryption-threats-loom",
+      "published_at": "2026-12-21T16:44:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/bitcoin-price-outlook-2027-crypto-security-ai-encryption-risks-2026-12",
+      "headline": "Bitcoin Price Outlooks Roll in As AI Encryption Threats Loom Large",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.095,
+      "severity": 0.474,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "business-insider|2026-12-21|bitcoin-price-outlooks-roll-in-as-ai-encryption-threats-loom-large"
+    },
+    {
+      "id": "hindu-businessline-2026-12-21-gold-etfs-register-positive-inflows-for-the-second-week-in-a",
+      "published_at": "2026-12-21T16:51:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/gold/gold-etfs-register-positive-inflows-for-the-second-week-in-a-row/article71842012.ece",
+      "headline": "Gold ETFs register positive inflows for the second week in a row",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "energy",
+      "sentiment": 0.009,
+      "severity": 0.452,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "hindu-businessline|2026-12-21|gold-etfs-register-positive-inflows-for-the-second-week-in-a-row"
+    },
+    {
+      "id": "hindu-businessline-2026-12-21-yearender-strong-growth-sticky-inflation-what-s-next-for-the",
+      "published_at": "2026-12-21T16:52:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/yearender-strong-growth-sticky-inflation-whats-next-for-the-indian-economy-in-2027/article71840773.ece",
+      "headline": "Yearender: Strong growth, sticky inflation: What's next for the Indian economy in 2027?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.278,
+      "severity": 0.419,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "hindu-businessline|2026-12-21|yearender-strong-growth-sticky-inflation-what-s-next-for-the-indian-economy-in-2"
+    },
+    {
+      "id": "cointelegraph-2026-12-21-bitcoin-falls-as-iran-tensions-fed-rate-hike-concerns-grow",
+      "published_at": "2026-12-21T17:42:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+      "headline": "Bitcoin Falls as Iran Tensions, Fed Rate Hike Concerns Grow",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BTC"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.099,
+      "severity": 0.675,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "cointelegraph|2026-12-21|bitcoin-falls-as-iran-tensions-fed-rate-hike-concerns-grow"
+    },
+    {
+      "id": "nikkei-2026-12-21-condo-prices-in-prime-tokyo-districts-fall-more-sharply-than",
+      "published_at": "2026-12-21T18:21:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/business/markets/property/condo-prices-in-prime-tokyo-districts-fall-more-sharply-than-in-2008",
+      "headline": "Condo prices in prime Tokyo districts fall more sharply than in 2008",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.562,
+      "severity": 0.49,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "nikkei|2026-12-21|condo-prices-in-prime-tokyo-districts-fall-more-sharply-than-in-2008"
+    },
+    {
+      "id": "arab-news-2026-12-21-arab-news-nomura-says-some-saudi-stocks-trade-at-discounts-t",
+      "published_at": "2026-12-21T18:50:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/business/nomura-says-some-saudi-stocks-trade-at-discounts-that-rarely-last-3017317",
+      "headline": "Arab News | Nomura says some Saudi stocks trade at discounts that rarely last",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.075,
+      "severity": 0.369,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "arab-news|2026-12-21|arab-news-nomura-says-some-saudi-stocks-trade-at-discounts-that-rarely-last"
+    },
+    {
+      "id": "seeking-alpha-2026-12-21-acm-research-retreats-6-as-semiconductor-equipment-peers-dec",
+      "published_at": "2026-12-21T19:24:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4685416-acm-research-retreats-6-percent-as-semiconductor-equipment-peers-decline",
+      "headline": "ACM Research retreats 6% as semiconductor equipment peers decline",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.506,
+      "severity": 0.476,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:03:27Z",
+      "dedup_key": "seeking-alpha|2026-12-21|acm-research-retreats-6-as-semiconductor-equipment-peers-decline"
+    }
+  ]
+}

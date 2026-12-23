@@ -1,0 +1,293 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-23T23:01:23Z",
+    "collection_window_start": "2026-12-17T00:00:00Z",
+    "collection_window_end": "2026-12-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "cointelegraph": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "hindu-businessline": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 46 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "cointelegraph-2026-12-17-sec-staff-says-some-defi-lending-pools-don-t-require-registr",
+      "published_at": "2026-12-17T00:44:00Z",
+      "source": "Cointelegraph",
+      "url": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration",
+      "headline": "SEC Staff Says Some DeFi Lending Pools Don't Require Registration",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.053,
+      "severity": 0.563,
+      "reliability": 0.76,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "cointelegraph|2026-12-17|sec-staff-says-some-defi-lending-pools-don-t-require-registration"
+    },
+    {
+      "id": "hindu-businessline-2026-12-17-stock-market-today-live-stock-to-buy-today-bhel-447-45-buy",
+      "published_at": "2026-12-17T01:43:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/markets/sensex-nifty50-today-stock-market-live-updates-17-december-2026/article71825402.ece",
+      "headline": "Stock Market Today Live: Stock to buy today: BHEL (₹447.45) – BUY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.027,
+      "severity": 0.357,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "hindu-businessline|2026-12-17|stock-market-today-live-stock-to-buy-today-bhel-447-45-buy"
+    },
+    {
+      "id": "motley-fool-2026-12-17-nervous-about-the-stock-market-history-has-reassuring-news-f",
+      "published_at": "2026-12-17T08:17:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/17/nervous-about-the-stock-market-history-has-reassuring-news-for-investors/",
+      "headline": "Nervous About the Stock Market? History Has Reassuring News for Investors.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.144,
+      "severity": 0.386,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "motley-fool|2026-12-17|nervous-about-the-stock-market-history-has-reassuring-news-for-investors"
+    },
+    {
+      "id": "motley-fool-2026-12-17-costco-s-earnings-jumped-26-is-the-stock-a-buy-before-2027",
+      "published_at": "2026-12-17T08:18:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/17/costcos-earnings-jumped-26-is-the-stock-a-buy-before-2027/",
+      "headline": "Costco's Earnings Jumped 26%. Is the Stock a Buy Before 2027?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "COST"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.034,
+      "severity": 0.458,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "motley-fool|2026-12-17|costco-s-earnings-jumped-26-is-the-stock-a-buy-before-2027"
+    },
+    {
+      "id": "motley-fool-2026-12-17-prediction-oracle-stock-will-trade-at-this-price-by-the-end-",
+      "published_at": "2026-12-17T09:05:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/17/prediction-oracle-stock-will-trade-at-this-price-by-the-end-of-2027-hint-it-will-make-a-big-move/",
+      "headline": "Prediction: Oracle Stock Will Trade At This Price by the End of 2027 (Hint: It Will Make a Big Move)",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "ORCL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.039,
+      "severity": 0.46,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "motley-fool|2026-12-17|prediction-oracle-stock-will-trade-at-this-price-by-the-end-of-2027-hint-it-will"
+    },
+    {
+      "id": "motley-fool-2026-12-17-is-a-recession-coming-in-2027-3-recession-resistant-consumer",
+      "published_at": "2026-12-17T09:10:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/17/is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-either-way/",
+      "headline": "Is a Recession Coming in 2027? 3 Recession-Resistant Consumer Stocks to Own Either Way.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.534,
+      "severity": 0.483,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "motley-fool|2026-12-17|is-a-recession-coming-in-2027-3-recession-resistant-consumer-stocks-to-own-eithe"
+    },
+    {
+      "id": "morningstar-2026-12-17-dow-jones-top-energy-headlines-at-4-am-et-oil-rises-recent-s",
+      "published_at": "2026-12-17T09:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612171632/dow-jones-top-energy-headlines-at-4-am-et-oil-rises-recent-selling-appears-overdone-santos",
+      "headline": "Dow Jones Top Energy Headlines at 4 AM ET: Oil Rises; Recent Selling Appears Overdone | Santos, ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.078,
+      "severity": 0.469,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "morningstar|2026-12-17|dow-jones-top-energy-headlines-at-4-am-et-oil-rises-recent-selling-appears-overd"
+    },
+    {
+      "id": "morningstar-2026-12-17-norway-s-central-bank-holds-key-interest-rate-keeps-options-",
+      "published_at": "2026-12-17T09:30:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612171722/norways-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hikes",
+      "headline": "Norway's Central Bank Holds Key Interest Rate, Keeps Options Open for Further Hikes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.053,
+      "severity": 0.363,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "morningstar|2026-12-17|norway-s-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hik"
+    },
+    {
+      "id": "bbc-2026-12-17-bank-of-england-to-announce-latest-interest-rate-decision-af",
+      "published_at": "2026-12-17T11:04:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/live/cmd61edqd39yt",
+      "headline": "Bank of England to announce latest interest rate decision after first increase in more than three years",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "bbc|2026-12-17|bank-of-england-to-announce-latest-interest-rate-decision-after-first-increase-i"
+    },
+    {
+      "id": "bbc-2026-12-17-wales-not-consulted-over-burnham-s-10-year-or-bbc-licence-fe",
+      "published_at": "2026-12-17T11:09:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c6d9110jd9pzo",
+      "headline": "Wales not consulted over Burnham's 10-year or BBC licence fee plans, ap Iorwerth says",
+      "summary": "or start undoing the decades of underinvestment of rail#1010|94||offered late in the day or after announcements are made",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.145,
+      "severity": 0.386,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "bbc|2026-12-17|wales-not-consulted-over-burnham-s-10-year-or-bbc-licence-fee-plans-ap-iorwerth"
+    },
+    {
+      "id": "cnbc-2026-12-17-these-7-bank-accounts-pay-up-to-10-apy",
+      "published_at": "2026-12-17T11:17:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/credit-union-accounts-up-to-10-percent-apy/",
+      "headline": "These 7 Bank Accounts Pay Up To 10% APY",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.214,
+      "severity": 0.403,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "cnbc|2026-12-17|these-7-bank-accounts-pay-up-to-10-apy"
+    },
+    {
+      "id": "cnbc-2026-12-17-the-price-of-gold-today-dec-17-2026-and-the-best-places-to-b",
+      "published_at": "2026-12-17T14:52:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/select/the-price-of-gold-today-dec-17-2026/",
+      "headline": "The Price of Gold Today, Dec. 17, 2026 — and the Best Places to Buy",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GLD"
+      ],
+      "event_type": "macro",
+      "sentiment": 0.255,
+      "severity": 0.514,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "cnbc|2026-12-17|the-price-of-gold-today-dec-17-2026-and-the-best-places-to-buy"
+    },
+    {
+      "id": "hindu-businessline-2026-12-17-banking-corporate-governance-bill-5-new-bills-to-be-introduc",
+      "published_at": "2026-12-17T15:26:00Z",
+      "source": "Hindu BusinessLine",
+      "url": "https://www.thehindubusinessline.com/economy/banking-corporate-governance-bill-5-new-bills-to-be-introduced-during-winter-session/article71827968.ece",
+      "headline": "Banking Corporate Governance Bill, 5 new Bills to be introduced during winter session",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.146,
+      "severity": 0.386,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "hindu-businessline|2026-12-17|banking-corporate-governance-bill-5-new-bills-to-be-introduced-during-winter-ses"
+    },
+    {
+      "id": "cnbc-2026-12-17-josh-brown-says-this-best-stock-is-the-perfect-combination-o",
+      "published_at": "2026-12-17T16:38:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and-defensiveness.html",
+      "headline": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.262,
+      "severity": 0.415,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "cnbc|2026-12-17|josh-brown-says-this-best-stock-is-the-perfect-combination-of-secular-growth-and"
+    },
+    {
+      "id": "cnbc-2026-12-17-two-mag-7-stocks-made-jpmorgan-s-top-picks-list-nvidia-didn-",
+      "published_at": "2026-12-17T17:07:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+      "headline": "Two Mag-7 stocks made JPMorgan's top picks list. Nvidia didn't",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "JPM"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.169,
+      "severity": 0.492,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:01:23Z",
+      "dedup_key": "cnbc|2026-12-17|two-mag-7-stocks-made-jpmorgan-s-top-picks-list-nvidia-didn-t"
+    }
+  ]
+}
