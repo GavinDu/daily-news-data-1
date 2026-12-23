@@ -1,0 +1,67 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "backfill": true,
+    "generated_at": "2026-12-23T23:00:00Z",
+    "collection_window_start": "2026-12-22T00:00:00Z",
+    "collection_window_end": "2026-12-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 1,
+    "validated_event_count": 1,
+    "unique_dedup_keys": 1,
+    "source_status": {
+      "Reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 1,
+        "note": "Only timestamp-verifiable Reuters-origin items from the sources recorded for this date were included; this is a curated partial sample, not a complete news feed."
+      },
+      "TradingView News": {
+        "status": "not_rechecked_in_this_run",
+        "verified_event_count": 0,
+        "note": "Not included in this backfill batch because timestamp-verifiable records were not established."
+      },
+      "Unusual Whales": {
+        "status": "blocked_without_authorized_api_token",
+        "verified_event_count": 0,
+        "note": "Historical/API access requires an authorized bearer token; no credential was available or stored."
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "structural_preflight": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 1,
+      "notes": "Manual preflight checked required fields, UTC day-window membership, fetched_at ordering, event_type enum, ticker format, numeric bounds and uniqueness of IDs, URLs and deduplication keys. Canonical Pydantic validation and repository CI were not run."
+    },
+    "limitations": [
+      "Partial historical backfill; the 100-event target is not a quota and records were not padded.",
+      "Only timestamp-verifiable Reuters-origin records found in the source review were included.",
+      "Weekend dates are optional under the repository backfill specification; this batch includes the Saturday Dec 19 item but no Sunday Dec 20 snapshot.",
+      "TradingView News was not rechecked in this batch; items without exact publication timestamps are excluded.",
+      "Unusual Whales API history remains unavailable without an authorized bearer token.",
+      "Canonical Pydantic validation and GitHub Actions have not been run."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261222-morning-bid-ai-export-controls",
+      "published_at": "2026-12-22T05:33:00Z",
+      "source": "Reuters",
+      "url": "https://www.investing.com/news/economy-news/morning-bid-congress-turns-up-the-heat-on-the-ai-trade-5099519",
+      "headline": "Morning Bid: Congress turns up the heat on the AI trade",
+      "summary": "Reuters' market commentary examined the House's unanimous approval of tighter controls on advanced-chip exports to China, including pressure on allies to restrict chipmaking-equipment sales. The bill's path to the White House added uncertainty to the AI trade and semiconductor supply-chain outlook.",
+      "entities": [
+        "NVDA",
+        "ASML"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.25,
+      "severity": 0.76,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-22|morning-bid-ai-export-controls"
+    }
+  ]
+}
