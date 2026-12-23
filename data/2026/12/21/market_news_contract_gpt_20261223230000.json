@@ -1,0 +1,82 @@
+{
+  "metadata": {
+    "producer": "gpt",
+    "backfill": true,
+    "generated_at": "2026-12-23T23:00:00Z",
+    "collection_window_start": "2026-12-21T00:00:00Z",
+    "collection_window_end": "2026-12-21T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "actual_event_count": 2,
+    "validated_event_count": 2,
+    "unique_dedup_keys": 2,
+    "source_status": {
+      "Reuters": {
+        "status": "accessible_partial",
+        "verified_event_count": 2,
+        "note": "Only timestamp-verifiable Reuters-origin items from the sources recorded for this date were included; this is a curated partial sample, not a complete news feed."
+      },
+      "TradingView News": {
+        "status": "not_rechecked_in_this_run",
+        "verified_event_count": 0,
+        "note": "Not included in this backfill batch because timestamp-verifiable records were not established."
+      },
+      "Unusual Whales": {
+        "status": "blocked_without_authorized_api_token",
+        "verified_event_count": 0,
+        "note": "Historical/API access requires an authorized bearer token; no credential was available or stored."
+      }
+    },
+    "validation": {
+      "overall": "provisional",
+      "structural_preflight": "PASS",
+      "canonical_pydantic": "NOT_VERIFIED",
+      "canonical_pydantic_model_available": false,
+      "validated_record_count": 2,
+      "notes": "Manual preflight checked required fields, UTC day-window membership, fetched_at ordering, event_type enum, ticker format, numeric bounds and uniqueness of IDs, URLs and deduplication keys. Canonical Pydantic validation and repository CI were not run."
+    },
+    "limitations": [
+      "Partial historical backfill; the 100-event target is not a quota and records were not padded.",
+      "Only timestamp-verifiable Reuters-origin records found in the source review were included.",
+      "Weekend dates are optional under the repository backfill specification; this batch includes the Saturday Dec 19 item but no Sunday Dec 20 snapshot.",
+      "TradingView News was not rechecked in this batch; items without exact publication timestamps are excluded.",
+      "Unusual Whales API history remains unavailable without an authorized bearer token.",
+      "Canonical Pydantic validation and GitHub Actions have not been run."
+    ]
+  },
+  "events": [
+    {
+      "id": "evt-20261221-us-senate-chip-export-controls",
+      "published_at": "2026-12-21T07:47:00Z",
+      "source": "Reuters",
+      "url": "https://www.fidelity.com/news/article/technology/202612210247RTRSNEWSCOMBINED_L6N47W0D3_1",
+      "headline": "US Senate passes export-control legislation amid Nvidia concerns",
+      "summary": "The US Senate passed legislation that would give Congress greater authority over advanced-chip exports, require additional chip-tracking safeguards and press US allies to restrict sales of semiconductor manufacturing equipment to China. The measure followed scrutiny of alleged diversion of Nvidia processors and was set for House consideration.",
+      "entities": [
+        "NVDA",
+        "ASML"
+      ],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.88,
+      "reliability": 0.99,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-21|us-senate-chip-export-controls"
+    },
+    {
+      "id": "evt-20261221-anthropic-claude-56-launch",
+      "published_at": "2026-12-21T19:38:00Z",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+      "headline": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with tighter safeguards",
+      "summary": "Anthropic launched updated Opus and Sonnet models, describing improvements in coding and professional-work capabilities while adding safeguards intended to reduce misuse in high-risk areas. The release reflects intensifying competition to sell capable enterprise AI systems alongside growing scrutiny of agent autonomy and model safety.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": 0.35,
+      "severity": 0.68,
+      "reliability": 0.98,
+      "fetched_at": "2026-12-23T23:00:00Z",
+      "dedup_key": "reuters|2026-12-21|anthropic-claude-56-launch"
+    }
+  ]
+}
