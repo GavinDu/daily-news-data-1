@@ -1,0 +1,302 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill",
+    "generated_at": "2026-12-23T23:02:25Z",
+    "collection_window_start": "2026-12-18T00:00:00Z",
+    "collection_window_end": "2026-12-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "business-insider": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted publishers only; precise publication timestamps required."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "Backfill collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted publishers); not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity/reliability are heuristic publisher/topic tiers.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 39 articles; top 15 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-12-18-ocean-trade-sights-calmer-waters-as-war-worries-ease",
+      "published_at": "2026-12-18T00:01:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/economy/shipping-insurance-sea-trade-container-freight-premiums-indian-traders-11797506397056.html",
+      "headline": "Ocean trade sights calmer waters as war worries ease",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.128,
+      "severity": 0.382,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "mint|2026-12-18|ocean-trade-sights-calmer-waters-as-war-worries-ease"
+    },
+    {
+      "id": "mint-2026-12-18-india-us-trade-deal-a-m-naik-s-legacy-ixigo-yatra-deal-this-",
+      "published_at": "2026-12-18T00:31:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/news/indiaus-trade-deal-a-m-naik-s-legacy-ixigo-yatra-deal-this-week-s-news-in-numbers-11797501559560.html",
+      "headline": "India-US trade deal, A.M. Naik's legacy, ixigo-Yatra deal: This week's news in numbers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.511,
+      "severity": 0.478,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "mint|2026-12-18|india-us-trade-deal-a-m-naik-s-legacy-ixigo-yatra-deal-this-week-s-news-in-numbe"
+    },
+    {
+      "id": "cbc-2026-12-18-ryan-wedding-s-network-linked-to-more-than-100-murders-court",
+      "published_at": "2026-12-18T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/world/ryan-wedding-100-murders-9.7466312",
+      "headline": "Ryan Wedding's network linked to more than 100 murders, court told",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.421,
+      "severity": 0.455,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "cbc|2026-12-18|ryan-wedding-s-network-linked-to-more-than-100-murders-court-told"
+    },
+    {
+      "id": "morningstar-2026-12-18-dow-jones-top-energy-headlines-at-4-am-et-oil-declines-marke",
+      "published_at": "2026-12-18T09:15:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/dow-jones/202612181576/dow-jones-top-energy-headlines-at-4-am-et-oil-declines-market-caught-between-geopolitical-risk-rising-supply-a",
+      "headline": "Dow Jones Top Energy Headlines at 4 AM ET: Oil Declines; Market Caught Between Geopolitical Risk, Rising Supply | A ...",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "DIA"
+      ],
+      "event_type": "energy",
+      "sentiment": -0.386,
+      "severity": 0.546,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "morningstar|2026-12-18|dow-jones-top-energy-headlines-at-4-am-et-oil-declines-market-caught-between-geo"
+    },
+    {
+      "id": "motley-fool-2026-12-18-nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to",
+      "published_at": "2026-12-18T11:20:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/18/nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027/",
+      "headline": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "AVGO",
+        "MU"
+      ],
+      "event_type": "tech",
+      "sentiment": -0.004,
+      "severity": 0.451,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "motley-fool|2026-12-18|nvidia-vs-broadcom-vs-micron-which-is-the-best-chip-stock-to-buy-for-2027"
+    },
+    {
+      "id": "motley-fool-2026-12-18-have-500-000-saved-for-retirement-here-s-how-much-income-tha",
+      "published_at": "2026-12-18T15:00:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/retirement/2026/12/18/have-usd500-000-saved-for-retirement-here-s-how-much-income-that-could-buy-you/",
+      "headline": "Have $500,000 Saved for Retirement? Here's How Much Income That Could Buy You.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.044,
+      "severity": 0.361,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "motley-fool|2026-12-18|have-500-000-saved-for-retirement-here-s-how-much-income-that-could-buy-you"
+    },
+    {
+      "id": "cnbc-2026-12-18-the-fed-dot-plot-could-change-in-2027-here-s-what-s-at-stake",
+      "published_at": "2026-12-18T15:02:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html",
+      "headline": "The Fed 'dot plot' could change in 2027. Here's what's at stake",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.038,
+      "severity": 0.559,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "cnbc|2026-12-18|the-fed-dot-plot-could-change-in-2027-here-s-what-s-at-stake"
+    },
+    {
+      "id": "cnbc-2026-12-18-bank-of-america-says-market-buy-signal-triggered-but-just-fo",
+      "published_at": "2026-12-18T15:06:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/18/bank-of-america-says-market-buy-signal-triggered-but-just-for-a-short-term-bounce.html",
+      "headline": "Bank of America says market buy signal triggered, but just for a short-term bounce",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "BAC"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.072,
+      "severity": 0.468,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "cnbc|2026-12-18|bank-of-america-says-market-buy-signal-triggered-but-just-for-a-short-term-bounc"
+    },
+    {
+      "id": "motley-fool-2026-12-18-the-best-3-renewable-energy-stocks-to-buy-in-2027-and-hold-f",
+      "published_at": "2026-12-18T15:30:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/18/the-best-3-renewable-energy-stocks-to-buy-in-2027-and-hold-for-decades/",
+      "headline": "The Best 3 Renewable Energy Stocks to Buy in 2027 and Hold for Decades",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.047,
+      "severity": 0.362,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "motley-fool|2026-12-18|the-best-3-renewable-energy-stocks-to-buy-in-2027-and-hold-for-decades"
+    },
+    {
+      "id": "motley-fool-2026-12-18-micron-just-beat-earnings-yet-plunged-nearly-10-if-you-re-ti",
+      "published_at": "2026-12-18T19:15:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/18/micron-just-beat-earnings-yet-plunged-nearly-10-if-you-re-tired-of-ai-chip-whiplash-these-3-boring-dividend-stocks-pay-over-5-5-for-2027/",
+      "headline": "Micron Just Beat Earnings, Yet Plunged Nearly 10%. If You're Tired of AI Chip Whiplash, These 3 Boring Dividend Stocks Pay Over 5.5% for 2027.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "MU"
+      ],
+      "event_type": "earnings",
+      "sentiment": 0.25,
+      "severity": 0.512,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "motley-fool|2026-12-18|micron-just-beat-earnings-yet-plunged-nearly-10-if-you-re-tired-of-ai-chip-whipl"
+    },
+    {
+      "id": "business-insider-2026-12-18-retail-investors-traded-more-than-ever-in-2026-here-are-the-",
+      "published_at": "2026-12-18T19:17:00Z",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/retail-investors-flows-spacex-anthropic-nvidia-nvda-ant-2026-12",
+      "headline": "Retail Investors Traded More Than Ever in 2026. Here Are the Big Moves.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.017,
+      "severity": 0.354,
+      "reliability": 0.82,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "business-insider|2026-12-18|retail-investors-traded-more-than-ever-in-2026-here-are-the-big-moves"
+    },
+    {
+      "id": "seeking-alpha-2026-12-18-nasdaq-adds-5-5-this-week-as-wall-street-ends-in-the-green",
+      "published_at": "2026-12-18T21:14:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684772-nasdaq-adds-55-this-week-as-wall-street-ends-in-the-green",
+      "headline": "Nasdaq adds 5.5% this week as Wall Street ends in the green",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "QQQ"
+      ],
+      "event_type": "market_structure",
+      "sentiment": -0.227,
+      "severity": 0.507,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "seeking-alpha|2026-12-18|nasdaq-adds-5-5-this-week-as-wall-street-ends-in-the-green"
+    },
+    {
+      "id": "seeking-alpha-2026-12-18-growing-recession-fears-lurk-in-stock-yield-lockstep-economi",
+      "published_at": "2026-12-18T21:17:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684767-growing-recession-fears-lurk-in-stock-yield-lockstep---economist",
+      "headline": "Growing recession fears lurk in stock-yield lockstep - economist",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.544,
+      "severity": 0.486,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "seeking-alpha|2026-12-18|growing-recession-fears-lurk-in-stock-yield-lockstep-economist"
+    },
+    {
+      "id": "seeking-alpha-2026-12-18-centrus-energy-climbs-8-amid-broader-market-upswing",
+      "published_at": "2026-12-18T21:26:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4684762-centrus-energy-climbs-8-percent-amid-broader-market-upswing",
+      "headline": "Centrus Energy climbs 8% amid broader market upswing",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "seeking-alpha|2026-12-18|centrus-energy-climbs-8-amid-broader-market-upswing"
+    },
+    {
+      "id": "arab-news-2026-12-18-arab-news-libya-faces-import-financing-squeeze-after-us-susp",
+      "published_at": "2026-12-18T21:27:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/libya-faces-import-financing-squeeze-after-us-suspends-central-bank-transfers-3017025",
+      "headline": "Arab News | Libya faces import-financing squeeze after US suspends central bank transfers",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.177,
+      "severity": 0.394,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:02:25Z",
+      "dedup_key": "arab-news|2026-12-18|arab-news-libya-faces-import-financing-squeeze-after-us-suspends-central-bank-tr"
+    }
+  ]
+}

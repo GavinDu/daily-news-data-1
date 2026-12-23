@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-23T23:02:58Z",
+    "collection_window_start": "2026-12-18T00:00:00Z",
+    "collection_window_end": "2026-12-18T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "sydney-morning-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "time": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 149 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "nbc-news-2026-12-18-trump-faces-two-rebellions-in-the-last-days-of-the-republica",
+      "published_at": "2026-12-18T01:34:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/donald-trump/trump-two-rebellions-republican-congress-epstein-lutnick-china-rcna615156",
+      "headline": "Trump faces two rebellions in the last days of the Republican-led Congress",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "nbc-news|general|2026-12-18|trump-faces-two-rebellions-in-the-last-days-of-the-republican-led-congress"
+    },
+    {
+      "id": "sydney-morning-herald-2026-12-18-queensland-crocodile-attack-reptile-caught-removed-after-wom",
+      "published_at": "2026-12-18T03:24:00Z",
+      "source": "Sydney Morning Herald",
+      "url": "https://www.smh.com.au/national/queensland/crocodile-removed-after-attack-at-tourist-island-20261218-p61nlj.html",
+      "headline": "Queensland crocodile attack: Reptile caught, removed after woman bitten at Fitzroy Island off Cairns",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.14,
+      "severity": 0.385,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "sydney-morning-herald|general|2026-12-18|queensland-crocodile-attack-reptile-caught-removed-after-woman-bitten-at-fitzroy"
+    },
+    {
+      "id": "time-2026-12-18-avengers-doomsday-a-complete-accounting-of-everyone-who-dies",
+      "published_at": "2026-12-18T05:00:00Z",
+      "source": "TIME",
+      "url": "https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/",
+      "headline": "'Avengers: Doomsday': A Complete Accounting of Everyone Who Dies",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.444,
+      "severity": 0.461,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "time|general|2026-12-18|avengers-doomsday-a-complete-accounting-of-everyone-who-dies"
+    },
+    {
+      "id": "bbc-2026-12-18-at-least-14-migrants-dead-as-dinghy-hits-rocks-off-italian-i",
+      "published_at": "2026-12-18T11:57:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/c9gklllyxd5xo",
+      "headline": "At least 14 migrants dead as dinghy hits rocks off Italian island",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.278,
+      "severity": 0.419,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "bbc|general|2026-12-18|at-least-14-migrants-dead-as-dinghy-hits-rocks-off-italian-island"
+    },
+    {
+      "id": "the-hindu-2026-12-18-seven-months-into-power-tvk-led-tamil-nadu-govt-sanctions-an",
+      "published_at": "2026-12-18T13:24:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/tamil-nadu/seven-months-into-power-tvk-led-tamil-nadu-govt-sanctions-another-159-crore-for-urban-development-under-cm-mission/article71830828.ece",
+      "headline": "Seven months into power, TVK-led Tamil Nadu govt. sanctions another ₹159 crore for urban development under CM Mission",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.0,
+      "severity": 0.35,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "the-hindu|general|2026-12-18|seven-months-into-power-tvk-led-tamil-nadu-govt-sanctions-another-159-crore-for"
+    },
+    {
+      "id": "bbc-2026-12-18-richard-glossip-had-faced-nine-execution-dates-on-death-row-",
+      "published_at": "2026-12-18T14:43:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cmkgvvgqwwwno",
+      "headline": "Richard Glossip had faced nine execution dates on death row before finally walking free from court",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.238,
+      "severity": 0.409,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "bbc|general|2026-12-18|richard-glossip-had-faced-nine-execution-dates-on-death-row-before-finally-walki"
+    },
+    {
+      "id": "dw-2026-12-18-2016-berlin-christmas-market-terror-attack-remembered",
+      "published_at": "2026-12-18T14:59:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/berlin-christmas-market-attack-reshaped-how-germany-tackles-terror/a-80261988",
+      "headline": "2016 Berlin Christmas market terror attack remembered",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.458,
+      "severity": 0.464,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "dw|general|2026-12-18|2016-berlin-christmas-market-terror-attack-remembered"
+    },
+    {
+      "id": "the-hindu-2026-12-18-at-least-35-thais-recruited-in-russia-s-war-with-ukraine-for",
+      "published_at": "2026-12-18T15:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/international/at-least-35-thais-recruited-in-russias-war-with-ukraine-foreign-minister-says/article71832217.ece",
+      "headline": "At least 35 Thais recruited in Russia's war with Ukraine, Foreign Minister says",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.239,
+      "severity": 0.41,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "the-hindu|general|2026-12-18|at-least-35-thais-recruited-in-russia-s-war-with-ukraine-foreign-minister-says"
+    },
+    {
+      "id": "bbc-2026-12-18-glasgow-carnival-evacuated-after-people-injured-on-ride",
+      "published_at": "2026-12-18T16:56:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo",
+      "headline": "Glasgow Carnival evacuated after people injured on ride",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.02,
+      "severity": 0.355,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "bbc|general|2026-12-18|glasgow-carnival-evacuated-after-people-injured-on-ride"
+    },
+    {
+      "id": "cbc-2026-12-18-tignish-seniors-home-looking-for-volunteers-to-serve-meals-a",
+      "published_at": "2026-12-18T17:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/prince-edward-island/pei-tignish-seniors-home-seeks-volunteers-serve-meals-9.7466959",
+      "headline": "Tignish Seniors Home looking for volunteers to serve meals amid COVID-19 outbreak",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.101,
+      "severity": 0.375,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "cbc|general|2026-12-18|tignish-seniors-home-looking-for-volunteers-to-serve-meals-amid-covid-19-outbrea"
+    },
+    {
+      "id": "bbc-2026-12-18-afghan-men-jailed-for-sex-attack-on-lone-girl-14-on-kent-tra",
+      "published_at": "2026-12-18T17:01:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz9dd9n2ndpo",
+      "headline": "Afghan men jailed for sex attack on lone girl, 14, on Kent train",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.361,
+      "severity": 0.49,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "bbc|general|2026-12-18|afghan-men-jailed-for-sex-attack-on-lone-girl-14-on-kent-train"
+    },
+    {
+      "id": "cbc-2026-12-18-mandeep-lali-out-as-ttc-ceo-board-chair",
+      "published_at": "2026-12-18T17:13:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/toronto/ttc-mandeep-lali-out-board-chair-9.7467514",
+      "headline": "Mandeep Lali out as TTC CEO: board chair",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.03,
+      "severity": 0.407,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "cbc|general|2026-12-18|mandeep-lali-out-as-ttc-ceo-board-chair"
+    },
+    {
+      "id": "nz-herald-2026-12-18-mangled-wreckage-crushed-cars-early-morning-crash-rocks-new-",
+      "published_at": "2026-12-18T20:30:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/auckland/mangled-wreckage-crushed-cars-early-morning-crash-rocks-new-lynn-residents/2MAH7VYT2BD5BIVJYJ4VSNW2DA/",
+      "headline": "Mangled wreckage, crushed cars: Early-morning crash rocks New Lynn residents",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.692,
+      "severity": 0.523,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "nz-herald|general|2026-12-18|mangled-wreckage-crushed-cars-early-morning-crash-rocks-new-lynn-residents"
+    },
+    {
+      "id": "arab-news-2026-12-18-arab-news-pennsylvania-measles-cases-rise-to-1-978-as-outbre",
+      "published_at": "2026-12-18T21:09:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/world/pennsylvania-measles-cases-rise-to-1978-as-outbreak-surges-3017023",
+      "headline": "Arab News | Pennsylvania measles cases rise to 1,978 as outbreak surges",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.006,
+      "severity": 0.351,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "arab-news|general|2026-12-18|arab-news-pennsylvania-measles-cases-rise-to-1-978-as-outbreak-surges"
+    },
+    {
+      "id": "arab-news-2026-12-18-arab-news-israeli-strike-kills-2-teenagers-in-gaza",
+      "published_at": "2026-12-18T21:44:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/middle-east/israeli-strike-kills-2-teenagers-in-gaza-3017028",
+      "headline": "Arab News | Israeli strike kills 2 teenagers in Gaza",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.27,
+      "severity": 0.417,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-23T23:02:58Z",
+      "dedup_key": "arab-news|general|2026-12-18|arab-news-israeli-strike-kills-2-teenagers-in-gaza"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-23T23:01:57Z",
+    "collection_window_start": "2026-12-17T00:00:00Z",
+    "collection_window_end": "2026-12-17T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nbc-news": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "moscow-times": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nz-herald": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 186 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "the-hindu-2026-12-17-bengal-mine-explosion-coal-mine-accidents-went-up-as-safety-",
+      "published_at": "2026-12-17T01:30:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/data/bengal-mine-explosion-coal-mine-accidents-went-up-as-safety-inspections-dropped/article71824495.ece",
+      "headline": "Bengal mine explosion | Coal mine accidents went up as safety inspections dropped",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.473,
+      "severity": 0.468,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "the-hindu|general|2026-12-17|bengal-mine-explosion-coal-mine-accidents-went-up-as-safety-inspections-dropped"
+    },
+    {
+      "id": "nbc-news-2026-12-17-push-to-ban-lawmakers-and-president-from-buying-stocks-stall",
+      "published_at": "2026-12-17T01:35:00Z",
+      "source": "NBC News",
+      "url": "https://www.nbcnews.com/politics/congress/push-ban-lawmakers-president-buying-stocks-stalls-senate-rcna614958",
+      "headline": "Push to ban lawmakers and president from buying stocks stalls in Senate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.359,
+      "severity": 0.44,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "nbc-news|general|2026-12-17|push-to-ban-lawmakers-and-president-from-buying-stocks-stalls-in-senate"
+    },
+    {
+      "id": "bbc-2026-12-17-nigeria-blackout-national-grid-collapse-leaves-millions-with",
+      "published_at": "2026-12-17T06:39:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo",
+      "headline": "Nigeria blackout: National grid collapse leaves millions without power",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": -0.198,
+      "severity": 0.399,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "bbc|general|2026-12-17|nigeria-blackout-national-grid-collapse-leaves-millions-without-power"
+    },
+    {
+      "id": "dw-2026-12-17-philippine-vp-sara-duterte-impeached-by-senate",
+      "published_at": "2026-12-17T09:14:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/philippine-vp-sara-duterte-impeached-by-senate-ousted-from-office/a-80247305",
+      "headline": "Philippine VP Sara Duterte impeached by Senate",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.35,
+      "severity": 0.538,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "dw|general|2026-12-17|philippine-vp-sara-duterte-impeached-by-senate"
+    },
+    {
+      "id": "moscow-times-2026-12-17-drone-attack-injures-5-in-ryazan-as-russian-attacks-kill-8-i",
+      "published_at": "2026-12-17T11:01:00Z",
+      "source": "Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/17/drone-attack-injures-5-in-ryazan-as-russian-attacks-kill-8-in-ukraine-a812549",
+      "headline": "Drone Attack Injures 5 in Ryazan as Russian Attacks Kill 8 in Ukraine",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.294,
+      "severity": 0.423,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "moscow-times|general|2026-12-17|drone-attack-injures-5-in-ryazan-as-russian-attacks-kill-8-in-ukraine"
+    },
+    {
+      "id": "cnbc-2026-12-17-tiktok-fined-2-billion-by-eu-over-harmful-addictive-app-desi",
+      "published_at": "2026-12-17T11:18:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+      "headline": "TikTok fined $2 billion by EU over 'harmful' addictive app design",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.048,
+      "severity": 0.412,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "cnbc|general|2026-12-17|tiktok-fined-2-billion-by-eu-over-harmful-addictive-app-design"
+    },
+    {
+      "id": "cbc-2026-12-17-worker-dies-at-east-gatineau-que-grocery-store",
+      "published_at": "2026-12-17T12:50:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/ottawa/gatineau-buckingham-super-c-death-closed-9.7465129",
+      "headline": "Worker dies at east Gatineau, Que., grocery store",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.104,
+      "severity": 0.376,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "cbc|general|2026-12-17|worker-dies-at-east-gatineau-que-grocery-store"
+    },
+    {
+      "id": "bbc-2026-12-17-jail-and-health-board-fined-460-000-over-covid-death-prisone",
+      "published_at": "2026-12-17T13:23:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmpqrrnwv2gzo",
+      "headline": "Jail and health board fined £460,000 over Covid death prisoner",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.231,
+      "severity": 0.408,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "bbc|general|2026-12-17|jail-and-health-board-fined-460-000-over-covid-death-prisoner"
+    },
+    {
+      "id": "abc-australia-2026-12-17-the-anatomy-of-a-cyber-attack-abc-listen",
+      "published_at": "2026-12-17T15:00:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-news-daily/the-anatomy-of-a-cyber-attack/107511912",
+      "headline": "The anatomy of a cyber attack - ABC listen",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "tech",
+      "sentiment": -0.222,
+      "severity": 0.405,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "abc-australia|general|2026-12-17|the-anatomy-of-a-cyber-attack-abc-listen"
+    },
+    {
+      "id": "dw-2026-12-17-huaraz-flood-risk-rwe-faces-second-climate-lawsuit",
+      "published_at": "2026-12-17T15:14:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/peruvians-target-german-energy-giant-in-new-climate-lawsuit/a-80255430",
+      "headline": "Huaraz flood risk: RWE faces second climate lawsuit",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.472,
+      "severity": 0.468,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "dw|general|2026-12-17|huaraz-flood-risk-rwe-faces-second-climate-lawsuit"
+    },
+    {
+      "id": "cnbc-2026-12-17-congress-passes-bill-banning-chinese-automakers-in-u-s",
+      "published_at": "2026-12-17T16:08:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+      "headline": "Congress passes bill banning Chinese automakers in U.S.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.023,
+      "severity": 0.356,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "cnbc|general|2026-12-17|congress-passes-bill-banning-chinese-automakers-in-u-s"
+    },
+    {
+      "id": "cnbc-2026-12-17-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-official",
+      "published_at": "2026-12-17T16:50:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/17/trump-fires-tammy-bruce-deputy-un-ambassador.html",
+      "headline": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.125,
+      "severity": 0.431,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "cnbc|general|2026-12-17|trump-fires-tammy-bruce-as-his-deputy-un-ambassador-official-says-following-turm"
+    },
+    {
+      "id": "nz-herald-2026-12-17-mount-maunganui-landslide-council-committed-to-change-after-",
+      "published_at": "2026-12-17T19:07:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/nz/mount-maunganui-landslide-council-committed-to-change-after-guilty-pleas-says-ceo-gareth-green/KZ7ZQOBAPRGNHAVRKL7WCKCUO4/",
+      "headline": "Mount Maunganui landslide: Council committed to change after guilty pleas, says CEO Gareth Green",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.214,
+      "severity": 0.403,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "nz-herald|general|2026-12-17|mount-maunganui-landslide-council-committed-to-change-after-guilty-pleas-says-ce"
+    },
+    {
+      "id": "nz-herald-2026-12-17-epstein-files-bill-becomes-law-after-congress-overrides-trum",
+      "published_at": "2026-12-17T19:26:00Z",
+      "source": "NZ Herald",
+      "url": "https://www.nzherald.co.nz/world/epstein-files-bill-becomes-law-after-congress-overrides-trumps-veto/Z6PLKVNEVJE5LOFNV3CPHAUJRU/",
+      "headline": "Epstein files bill becomes law after Congress overrides Trump's veto",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.244,
+      "severity": 0.511,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "nz-herald|general|2026-12-17|epstein-files-bill-becomes-law-after-congress-overrides-trump-s-veto"
+    },
+    {
+      "id": "bbc-2026-12-17-at-least-13-killed-by-mudslide-in-peruvian-andes",
+      "published_at": "2026-12-17T20:51:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o",
+      "headline": "At least 13 killed by mudslide in Peruvian Andes",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.28,
+      "severity": 0.42,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:01:57Z",
+      "dedup_key": "bbc|general|2026-12-17|at-least-13-killed-by-mudslide-in-peruvian-andes"
+    }
+  ]
+}

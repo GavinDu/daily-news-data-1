@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-backfill-general",
+    "generated_at": "2026-12-23T23:05:01Z",
+    "collection_window_start": "2026-12-22T00:00:00Z",
+    "collection_window_end": "2026-12-22T23:59:59Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 15,
+    "unique_dedup_keys": 15,
+    "backfill": true,
+    "source_status": {
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "haaretz": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "dw": {
+        "status": "accessed",
+        "verified_events": 3
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 6
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "wired": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "the-hindu": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "nikkei": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 15,
+        "notes": "General/breaking pass: GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC; allowlisted general publishers; precise publication timestamps; ranked by cross-outlet headline coverage (breaking signal) plus reliability and breaking-keyword boosts."
+      }
+    },
+    "validation": {
+      "json_schema": "provisional_pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json and the NEWS_BACKFILL.md snapshot rules; see PR for reader verification."
+    },
+    "limitations": [
+      "General/breaking companion to the finance backfill snapshot for this day; collected after the fact from the GDELT Global Knowledge Graph archive (2-hourly sampled 15-minute files, allowlisted general publishers); not a complete daily archive.",
+      "Breaking ranking is a proxy: cross-outlet near-duplicate headline coverage within the sampled allowlist, plus reliability tier and breaking-keyword boosts. Sports/entertainment/lifestyle/opinion excluded.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG article tone with a headline lexicon; severity adds a coverage term.",
+      "event_type is mapped into the schema enum: science/health -> tech, climate/disasters -> geopolitical, general politics -> policy.",
+      "Scored from headline and GKG themes/tone only, without using subsequent market outcomes.",
+      "Candidate pool after filtering: 181 articles; top 15 kept, deduplicated against this day's existing snapshots."
+    ]
+  },
+  "events": [
+    {
+      "id": "abc-australia-2026-12-22-four-arrested-after-police-chase-through-canberra-s-north-en",
+      "published_at": "2026-12-22T01:17:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/news/2026-12-22/public-captures-police-car-chase-though-canberra/107526890",
+      "headline": "Four arrested after police chase through Canberra's north ends in flames",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.131,
+      "severity": 0.383,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "abc-australia|general|2026-12-22|four-arrested-after-police-chase-through-canberra-s-north-ends-in-flames"
+    },
+    {
+      "id": "haaretz-2026-12-22-shin-bet-fears-attacks-on-state-institutions-but-won-t-step-",
+      "published_at": "2026-12-22T03:45:00Z",
+      "source": "Haaretz",
+      "url": "https://www.haaretz.com/israel-news/israel-security/2026-12-22/ty-article/.premium/shin-bet-fears-attacks-on-state-institutions-but-wont-step-in-at-protests/000001a2-9a82-d4c9-a3ef-9e929afe0000",
+      "headline": "Shin Bet Fears Attacks on State Institutions but Won't Step in at Protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "haaretz|general|2026-12-22|shin-bet-fears-attacks-on-state-institutions-but-won-t-step-in-at-protests"
+    },
+    {
+      "id": "dw-2026-12-22-india-news-new-orders-bar-foreigners-from-joining-protests",
+      "published_at": "2026-12-22T07:08:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/india-news-new-orders-bar-foreigners-from-joining-protests/live-80273525",
+      "headline": "India news: New orders bar foreigners from joining protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.265,
+      "severity": 0.416,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "dw|general|2026-12-22|india-news-new-orders-bar-foreigners-from-joining-protests"
+    },
+    {
+      "id": "bbc-2026-12-22-india-bans-foreigners-and-oci-holders-from-participating-in-",
+      "published_at": "2026-12-22T07:46:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm9ddyl099qpo",
+      "headline": "India bans foreigners and OCI holders from participating in anti-government protests",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.179,
+      "severity": 0.395,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "bbc|general|2026-12-22|india-bans-foreigners-and-oci-holders-from-participating-in-anti-government-prot"
+    },
+    {
+      "id": "cbc-2026-12-22-family-of-naiomi-almeida-to-oppose-day-parole-for-man-who-ki",
+      "published_at": "2026-12-22T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/news/canada/london/naiomi-almeida-convicted-man-parole-board-hearing-9.7470563",
+      "headline": "Family of Naiomi Almeida to oppose day parole for man who killed 5-year-old in London, Ont., in 2001",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.285,
+      "severity": 0.421,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "cbc|general|2026-12-22|family-of-naiomi-almeida-to-oppose-day-parole-for-man-who-killed-5-year-old-in-l"
+    },
+    {
+      "id": "bbc-2026-12-22-sixth-man-jailed-for-sexual-assault-of-joanne-young",
+      "published_at": "2026-12-22T10:47:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cjqllvyeql4yo",
+      "headline": "Sixth man jailed for sexual assault of Joanne Young",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.0,
+      "severity": 0.4,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "bbc|general|2026-12-22|sixth-man-jailed-for-sexual-assault-of-joanne-young"
+    },
+    {
+      "id": "dw-2026-12-22-germany-two-arrested-over-plot-to-attack-weapons-factory",
+      "published_at": "2026-12-22T10:55:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/germany-two-arrested-over-plot-to-attack-weapons-factory/a-80275113",
+      "headline": "Germany: Two arrested over plot to attack weapons factory",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.376,
+      "severity": 0.444,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "dw|general|2026-12-22|germany-two-arrested-over-plot-to-attack-weapons-factory"
+    },
+    {
+      "id": "wired-2026-12-22-maga-is-dead-the-battle-for-america-first-has-begun",
+      "published_at": "2026-12-22T11:00:00Z",
+      "source": "WIRED",
+      "url": "https://www.wired.com/story/expired-tired-wired-far-right-2027/",
+      "headline": "MAGA Is Dead. The Battle for 'America First' Has Begun",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.162,
+      "severity": 0.39,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "wired|general|2026-12-22|maga-is-dead-the-battle-for-america-first-has-begun"
+    },
+    {
+      "id": "bbc-2026-12-22-avengers-doomsday-post-credits-scene-added-to-all-screenings",
+      "published_at": "2026-12-22T12:51:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do",
+      "headline": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.088,
+      "severity": 0.422,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "bbc|general|2026-12-22|avengers-doomsday-post-credits-scene-added-to-all-screenings-after-outcry"
+    },
+    {
+      "id": "bbc-2026-12-22-teenager-who-died-in-bolton-moped-crash-was-talented-footbal",
+      "published_at": "2026-12-22T12:55:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cmn88j989z8qo",
+      "headline": "Teenager who died in Bolton moped crash was 'talented footballer'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.095,
+      "severity": 0.374,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "bbc|general|2026-12-22|teenager-who-died-in-bolton-moped-crash-was-talented-footballer"
+    },
+    {
+      "id": "bbc-2026-12-22-serbia-blast-death-toll-rises-to-20-as-russia-continues-to-d",
+      "published_at": "2026-12-22T12:57:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.com/news/articles/cm5yy961lk41o",
+      "headline": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.446,
+      "severity": 0.561,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "bbc|general|2026-12-22|serbia-blast-death-toll-rises-to-20-as-russia-continues-to-deny-involvement"
+    },
+    {
+      "id": "the-hindu-2026-12-22-man-arrested-for-attempting-to-kill-wife-and-son-in-acid-att",
+      "published_at": "2026-12-22T13:34:00Z",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/man-arrested-for-attempting-to-kill-wife-and-son-in-acid-attack/article71845152.ece",
+      "headline": "Man arrested for attempting to kill wife and son in acid attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.84,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "the-hindu|general|2026-12-22|man-arrested-for-attempting-to-kill-wife-and-son-in-acid-attack"
+    },
+    {
+      "id": "nikkei-2026-12-22-palau-president-supports-japan-defense-buildup-as-peace-thro",
+      "published_at": "2026-12-22T15:45:00Z",
+      "source": "Nikkei",
+      "url": "https://asia.nikkei.com/editor-s-picks/interview/palau-president-supports-japan-defense-buildup-as-peace-through-strength",
+      "headline": "Palau president supports Japan defense buildup as 'peace through strength'",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": 0.405,
+      "severity": 0.451,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "nikkei|general|2026-12-22|palau-president-supports-japan-defense-buildup-as-peace-through-strength"
+    },
+    {
+      "id": "dw-2026-12-22-maradona-death-trial-doctor-sentenced-to-10-years-prison",
+      "published_at": "2026-12-22T16:46:00Z",
+      "source": "DW",
+      "url": "https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952",
+      "headline": "Maradona death trial: Doctor sentenced to 10 years prison",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.169,
+      "severity": 0.392,
+      "reliability": 0.86,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "dw|general|2026-12-22|maradona-death-trial-doctor-sentenced-to-10-years-prison"
+    },
+    {
+      "id": "bbc-2026-12-22-houthis-and-yemen-government-trade-blame-after-strike-kills-",
+      "published_at": "2026-12-22T17:11:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o",
+      "headline": "Houthis and Yemen government trade blame after strike kills 17",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": -0.301,
+      "severity": 0.425,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-23T23:05:01Z",
+      "dedup_key": "bbc|general|2026-12-22|houthis-and-yemen-government-trade-blame-after-strike-kills-17"
+    }
+  ]
+}
