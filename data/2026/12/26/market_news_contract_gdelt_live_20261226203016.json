@@ -1,0 +1,328 @@
+{
+  "metadata": {
+    "producer": "gdelt-gkg-live",
+    "generated_at": "2026-12-26T20:30:16Z",
+    "collection_window_start": "2026-12-25T20:00:00Z",
+    "collection_window_end": "2026-12-26T20:00:00Z",
+    "status": "partial_not_final",
+    "target_event_count": 100,
+    "validated_event_count": 17,
+    "unique_dedup_keys": 17,
+    "backfill": false,
+    "source_status": {
+      "mint": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "motley-fool": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "abc-australia": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "bbc": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "cbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "cnbc": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "morningstar": {
+        "status": "accessed",
+        "verified_events": 4
+      },
+      "seeking-alpha": {
+        "status": "accessed",
+        "verified_events": 1
+      },
+      "arab-news": {
+        "status": "accessed",
+        "verified_events": 2
+      },
+      "gdelt_gkg": {
+        "status": "accessed",
+        "verified_events": 17,
+        "notes": "GDELT GKG 2.0 raw 15-minute files sampled every 2 hours UTC over the 24 hours before collection; allowlisted publishers; precise publication timestamps required. Failed slots: 1."
+      }
+    },
+    "validation": {
+      "json_schema": "pass",
+      "canonical_validation": "NOT_VERIFIED",
+      "notes": "Checked against schemas/news-event.schema.json; whole archive loaded with reflexive-financial-analyst-public NewsSnapshotDirectoryProvider before push."
+    },
+    "limitations": [
+      "Live daily collection from the GDELT Global Knowledge Graph (2-hourly sampled 15-minute files, allowlisted publishers) for the 24 hours before collection; not a complete daily archive.",
+      "Headline-only records: summary is a GKG quotation snippet when available, otherwise a provenance note. Sentiment blends GKG tone with a headline lexicon; severity/reliability are heuristic tiers.",
+      "Candidate pool after filtering: 29 articles; top 17 kept with per-domain and per-type diversity caps."
+    ]
+  },
+  "events": [
+    {
+      "id": "mint-2026-12-26-the-near-94-000-crore-cushion-to-india-s-fpi-sell-off",
+      "published_at": "2026-12-26T00:30:00Z",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html",
+      "headline": "The near 94,000-crore cushion to India's FPI sell-off",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "energy",
+      "sentiment": 0.026,
+      "severity": 0.356,
+      "reliability": 0.8,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "mint|2026-12-26|the-near-94-000-crore-cushion-to-india-s-fpi-sell-off"
+    },
+    {
+      "id": "motley-fool-2026-12-26-walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-ev",
+      "published_at": "2026-12-26T05:04:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?source=iedfolrf0000001",
+      "headline": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "NVDA",
+        "WMT"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.444,
+      "severity": 0.561,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "motley-fool|2026-12-26|walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit"
+    },
+    {
+      "id": "motley-fool-2026-12-26-alphabet-stock-is-down-about-27-from-its-record-here-s-where",
+      "published_at": "2026-12-26T05:24:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/26/alphabet-stock-is-down-about-27-from-its-record-here-s-where-i-think-it-will-be-in-3-years/?source=iedfolrf0000001",
+      "headline": "Alphabet Stock Is Down About 27% From Its Record. Here's Where I Think It Will Be in 3 Years.",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [
+        "GOOGL"
+      ],
+      "event_type": "market_structure",
+      "sentiment": 0.023,
+      "severity": 0.456,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "motley-fool|2026-12-26|alphabet-stock-is-down-about-27-from-its-record-here-s-where-i-think-it-will-be"
+    },
+    {
+      "id": "abc-australia-2026-12-26-electrolux-customers-exposed-in-credit-card-skimming-attack",
+      "published_at": "2026-12-26T05:32:00Z",
+      "source": "ABC Australia",
+      "url": "https://www.abc.net.au/listen/programs/abc-newsradio/naus_nrelectrolux_2612/107538072",
+      "headline": "Electrolux customers exposed in credit card skimming attack",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.5,
+      "severity": 0.475,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "abc-australia|2026-12-26|electrolux-customers-exposed-in-credit-card-skimming-attack"
+    },
+    {
+      "id": "bbc-2026-12-26-yorkshire-chimney-sweep-on-how-more-women-are-taking-up-the-",
+      "published_at": "2026-12-26T07:12:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c54gn1dxx11yo",
+      "headline": "Yorkshire chimney sweep on how more women are taking up the trade",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.065,
+      "severity": 0.366,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "bbc|2026-12-26|yorkshire-chimney-sweep-on-how-more-women-are-taking-up-the-trade"
+    },
+    {
+      "id": "bbc-2026-12-26-no1-binman-shares-tips-to-tackle-christmas-waste",
+      "published_at": "2026-12-26T07:24:00Z",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c63dggnx8j9po",
+      "headline": "No1 Binman shares tips to tackle Christmas waste",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.074,
+      "severity": 0.368,
+      "reliability": 0.92,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "bbc|2026-12-26|no1-binman-shares-tips-to-tackle-christmas-waste"
+    },
+    {
+      "id": "cbc-2026-12-26-this-montreal-not-for-profit-is-giving-back-one-coat-at-a-ti",
+      "published_at": "2026-12-26T09:00:00Z",
+      "source": "CBC",
+      "url": "https://www.cbc.ca/player/play/video/9.7446859",
+      "headline": "This Montreal not-for-profit is giving back — one coat at a time",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.62,
+      "severity": 0.505,
+      "reliability": 0.88,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "cbc|2026-12-26|this-montreal-not-for-profit-is-giving-back-one-coat-at-a-time"
+    },
+    {
+      "id": "motley-fool-2026-12-26-a-bursting-bubble-no-not-ai-threatens-to-crush-president-don",
+      "published_at": "2026-12-26T09:06:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/26/a-bursting-bubble-not-ai-threatens-to-crush-donald-trump-economy-and-bull-market-in-2027/",
+      "headline": "A Bursting Bubble (No, Not AI) Threatens to Crush President Donald Trump's Economy and the Bull Market That's Thrived Under Him in 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.103,
+      "severity": 0.376,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "motley-fool|2026-12-26|a-bursting-bubble-no-not-ai-threatens-to-crush-president-donald-trump-s-economy"
+    },
+    {
+      "id": "cnbc-2026-12-26-russia-attacks-kyiv-after-christmas-ceasefire-one-person-kil",
+      "published_at": "2026-12-26T11:13:00Z",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+      "headline": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "geopolitical",
+      "sentiment": -0.123,
+      "severity": 0.381,
+      "reliability": 0.9,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "cnbc|2026-12-26|russia-attacks-kyiv-after-christmas-ceasefire-one-person-killed"
+    },
+    {
+      "id": "morningstar-2026-12-26-smart-investor-must-read-research-a-cautious-earnings-outloo",
+      "published_at": "2026-12-26T13:00:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/markets/smart-investor-must-read-research-cautious-earnings-outlook-ai-bond-binge",
+      "headline": "Smart Investor: Must-Read Research, a Cautious Earnings Outlook, and the AI Bond Binge",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "earnings",
+      "sentiment": 0.014,
+      "severity": 0.353,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "morningstar|2026-12-26|smart-investor-must-read-research-a-cautious-earnings-outlook-and-the-ai-bond-bi"
+    },
+    {
+      "id": "morningstar-2026-12-26-i-don-t-want-to-exchange-holiday-gifts-with-my-friends-anymo",
+      "published_at": "2026-12-26T14:04:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261226118/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it",
+      "headline": "I don't want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+      "summary": "why don't you come over for cookies?#4867|63||You accept the gift graciously and simply say",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.208,
+      "severity": 0.402,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "morningstar|2026-12-26|i-don-t-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out"
+    },
+    {
+      "id": "seeking-alpha-2026-12-26-notable-healthcare-headlines-for-the-week-unitedhealth-amgen",
+      "published_at": "2026-12-26T14:05:00Z",
+      "source": "Seeking Alpha",
+      "url": "https://seekingalpha.com/news/4686686-notable-healthcare-headlines-for-the-week-unitedhealth-amgen-and-novartis-in-focus",
+      "headline": "Notable healthcare headlines for the week: UnitedHealth, Amgen and Novartis in focus",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": 0.204,
+      "severity": 0.401,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "seeking-alpha|2026-12-26|notable-healthcare-headlines-for-the-week-unitedhealth-amgen-and-novartis-in-foc"
+    },
+    {
+      "id": "motley-fool-2026-12-26-enbridge-vs-occidental-petroleum-which-energy-stock-is-a-bet",
+      "published_at": "2026-12-26T15:20:00Z",
+      "source": "Motley Fool",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/26/enbridge-vs-occidental-petroleum-which-energy-stock-is-a-better-buy-for-2027/",
+      "headline": "Enbridge vs. Occidental Petroleum: Which Energy Stock Is a Better Buy for 2027?",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": -0.063,
+      "severity": 0.366,
+      "reliability": 0.75,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "motley-fool|2026-12-26|enbridge-vs-occidental-petroleum-which-energy-stock-is-a-better-buy-for-2027"
+    },
+    {
+      "id": "morningstar-2026-12-26-this-new-2-000-charitable-tax-deduction-is-another-great-rea",
+      "published_at": "2026-12-26T15:42:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261226122/this-new-2000-charitable-tax-deduction-is-another-great-reason-to-donate-before-dec-31",
+      "headline": "This new $2,000 charitable tax deduction is another great reason to donate before Dec. 31",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "policy",
+      "sentiment": 0.056,
+      "severity": 0.364,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "morningstar|2026-12-26|this-new-2-000-charitable-tax-deduction-is-another-great-reason-to-donate-before"
+    },
+    {
+      "id": "arab-news-2026-12-26-arab-news-africa-s-incumbents-insurgencies-and-history-to-co",
+      "published_at": "2026-12-26T16:50:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/opinion/africas-incumbents-insurgencies-and-history-to-collide-in-2027-3017723",
+      "headline": "Arab News | Africa's incumbents, insurgencies, and history to collide in 2027",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.199,
+      "severity": 0.4,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "arab-news|2026-12-26|arab-news-africa-s-incumbents-insurgencies-and-history-to-collide-in-2027"
+    },
+    {
+      "id": "arab-news-2026-12-26-arab-news-affordability-in-an-age-of-shocks",
+      "published_at": "2026-12-26T17:01:00Z",
+      "source": "Arab News",
+      "url": "https://www.arabnews.com/opinion/affordability-in-an-age-of-shocks-3014873",
+      "headline": "Arab News | Affordability in an age of shocks",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "macro",
+      "sentiment": -0.156,
+      "severity": 0.389,
+      "reliability": 0.78,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "arab-news|2026-12-26|arab-news-affordability-in-an-age-of-shocks"
+    },
+    {
+      "id": "morningstar-2026-12-26-3-reasons-this-is-a-great-time-to-buy-stocks-and-3-stocks-th",
+      "published_at": "2026-12-26T17:10:00Z",
+      "source": "Morningstar",
+      "url": "https://www.morningstar.com/news/marketwatch/20261226124/3-reasons-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love",
+      "headline": "3 reasons this is a great time to buy stocks - and 3 stocks that insiders love",
+      "summary": "Headline-only backfill record collected from the GDELT Global Knowledge Graph archive; scored from the headline and GKG themes/tone only, without subsequent market outcomes.",
+      "entities": [],
+      "event_type": "market_structure",
+      "sentiment": 0.05,
+      "severity": 0.362,
+      "reliability": 0.85,
+      "fetched_at": "2026-12-26T20:30:16Z",
+      "dedup_key": "morningstar|2026-12-26|3-reasons-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love"
+    }
+  ]
+}
