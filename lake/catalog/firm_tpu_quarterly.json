@@ -1,0 +1,51 @@
+{
+  "table": "firm_tpu_quarterly",
+  "description": "Quarterly firm-level trade policy uncertainty shares.",
+  "grain": "One row is one firm's trade policy uncertainty share for a quarter and company.",
+  "key": [
+    "quarter",
+    "firm",
+    "conm"
+  ],
+  "columns": [
+    {
+      "name": "quarter",
+      "type": "string",
+      "description": "Calendar quarter in uppercase YYYYQn form."
+    },
+    {
+      "name": "quarter_end",
+      "type": "date32",
+      "description": "Last calendar day of the quarter."
+    },
+    {
+      "name": "firm",
+      "type": "string",
+      "description": "Firm ticker as provided by the source."
+    },
+    {
+      "name": "conm",
+      "type": "string",
+      "description": "Company name."
+    },
+    {
+      "name": "tpu_share",
+      "type": "float64",
+      "description": "Firm-level trade policy uncertainty share."
+    }
+  ],
+  "rows": 119953,
+  "date_min": "2005-03-31",
+  "date_max": "2019-06-30",
+  "sources": [
+    {
+      "name": "tpu_firm_tpu.csv",
+      "url": "https://www.matteoiacoviello.com/tpu_files/firm_tpu.csv",
+      "fetched_at": "2026-12-26T23:55:42+00:00",
+      "sha256": "cebfd3a23ee1cd100762a26f7eca0cd1849d5407db08c5ef1630e6c3b35f2ada",
+      "license": "Caldara and Iacoviello, matteoiacoviello.com: free, cite the source"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:36.257731+00:00",
+  "build_script": "build/cause_misc.py"
+}

@@ -1,0 +1,47 @@
+{
+  "table": "news_event_entities",
+  "description": "Ticker entities associated with each news event occurrence.",
+  "grain": "One row is one normalized ticker entity on one event occurrence in a snapshot.",
+  "key": [
+    "file_path",
+    "event_index",
+    "ticker"
+  ],
+  "columns": [
+    {
+      "name": "file_path",
+      "type": "string",
+      "description": "Snapshot path relative to the source clone."
+    },
+    {
+      "name": "event_index",
+      "type": "int32",
+      "description": "Zero-based position in the snapshot events array."
+    },
+    {
+      "name": "ticker",
+      "type": "string",
+      "description": "Ticker entity, stripped and upper case."
+    },
+    {
+      "name": "dedup_key",
+      "type": "string",
+      "description": "Event story identity key."
+    }
+  ],
+  "rows": 5034,
+  "date_min": "2025-12-12",
+  "date_max": "2026-12-27",
+  "sources": [
+    {
+      "name": "GavinDu/daily-news-data-1 main",
+      "url": "https://github.com/GavinDu/daily-news-data-1",
+      "fetched_at": "2026-12-27T20:39:47-05:00",
+      "sha256": "8761187a3576a09fff7e474f7607bba8d137b66d",
+      "license": "Headlines and links from public news sources; see each url"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:37.114842+00:00",
+  "build_script": "build/news_events.py",
+  "commit": "8761187a3576a09fff7e474f7607bba8d137b66d"
+}

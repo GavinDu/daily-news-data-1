@@ -1,0 +1,40 @@
+{
+  "table": "retail_release_dates",
+  "description": "Scheduled Advance Monthly Retail Sales release dates and corresponding reference months.",
+  "grain": "One row is one scheduled retail sales release date.",
+  "key": [
+    "release_date"
+  ],
+  "columns": [
+    {
+      "name": "release_date",
+      "type": "date32",
+      "description": "Scheduled Advance Monthly Retail Sales release date."
+    },
+    {
+      "name": "reference_month",
+      "type": "date32",
+      "description": "First day of the reference month, one month before the release date, or null if delayed by shutdown."
+    },
+    {
+      "name": "delayed_shutdown",
+      "type": "bool",
+      "description": "True if the release was delayed due to the lapse in federal funding."
+    }
+  ],
+  "rows": 865,
+  "date_min": "1953-09-02",
+  "date_max": "2027-12-15",
+  "sources": [
+    {
+      "name": "retail_release_dates.xlsx",
+      "url": "https://www.census.gov/retail/marts/www/MARTSreleasedates.xlsx",
+      "fetched_at": "2026-12-26T23:55:30+00:00",
+      "sha256": "110fa24643b1a33bf8abb2643f09b5130fd8ed9d78d223f63dd51c71439cfa52",
+      "license": "U.S. Census Bureau, public domain"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:36.295542+00:00",
+  "build_script": "build/cause_misc.py",
+  "notes": "Advance Monthly Retail Sales release dates; reference_month assumes the one-month lag stated in the sheet for non-delayed releases. Cells marked ** are delayed due to the impacts of the lapse in federal funding and had a 1 to 2 month lag; reference_month is null for these releases because the lag is uncertain. Cells containing multiple comma-separated days produce one row per release date."
+}

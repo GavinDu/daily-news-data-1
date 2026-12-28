@@ -1,0 +1,111 @@
+{
+  "table": "news_events",
+  "description": "News events as recorded in each snapshot, retaining repeated stories across snapshots.",
+  "grain": "One row is one event occurrence at an index within a snapshot file.",
+  "key": [
+    "file_path",
+    "event_index"
+  ],
+  "columns": [
+    {
+      "name": "file_path",
+      "type": "string",
+      "description": "Snapshot path relative to the source clone."
+    },
+    {
+      "name": "event_index",
+      "type": "int32",
+      "description": "Zero-based position in the snapshot events array."
+    },
+    {
+      "name": "event_id",
+      "type": "string",
+      "description": "Optional source event identifier."
+    },
+    {
+      "name": "published_at",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "UTC publication timestamp."
+    },
+    {
+      "name": "fetched_at",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "UTC timestamp when the event was fetched."
+    },
+    {
+      "name": "source",
+      "type": "string",
+      "description": "News publisher or source."
+    },
+    {
+      "name": "url",
+      "type": "string",
+      "description": "URL of the source article."
+    },
+    {
+      "name": "headline",
+      "type": "string",
+      "description": "Article headline."
+    },
+    {
+      "name": "summary",
+      "type": "string",
+      "description": "Optional article summary."
+    },
+    {
+      "name": "event_type",
+      "type": "string",
+      "description": "Event classification."
+    },
+    {
+      "name": "sentiment",
+      "type": "float64",
+      "description": "Event sentiment score."
+    },
+    {
+      "name": "severity",
+      "type": "float64",
+      "description": "Event severity score."
+    },
+    {
+      "name": "reliability",
+      "type": "float64",
+      "description": "Event reliability score."
+    },
+    {
+      "name": "dedup_key",
+      "type": "string",
+      "description": "Cross-snapshot story identity key."
+    },
+    {
+      "name": "producer",
+      "type": "string",
+      "description": "Producer recorded in the containing snapshot."
+    },
+    {
+      "name": "entity_count",
+      "type": "int32",
+      "description": "Number of distinct non-empty normalized ticker entities."
+    },
+    {
+      "name": "first_seen",
+      "type": "bool",
+      "description": "True for the earliest snapshot occurrence of this dedup_key."
+    }
+  ],
+  "rows": 9820,
+  "date_min": "2025-12-12",
+  "date_max": "2026-12-27",
+  "sources": [
+    {
+      "name": "GavinDu/daily-news-data-1 main",
+      "url": "https://github.com/GavinDu/daily-news-data-1",
+      "fetched_at": "2026-12-27T20:39:47-05:00",
+      "sha256": "8761187a3576a09fff7e474f7607bba8d137b66d",
+      "license": "Headlines and links from public news sources; see each url"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:37.111669+00:00",
+  "build_script": "build/news_events.py",
+  "commit": "8761187a3576a09fff7e474f7607bba8d137b66d"
+}

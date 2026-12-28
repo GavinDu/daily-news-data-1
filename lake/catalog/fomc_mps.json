@@ -1,0 +1,40 @@
+{
+  "table": "fomc_mps",
+  "description": "Long-format monetary-policy surprise measures from the SF Fed.",
+  "grain": "One row is one monetary-policy surprise category on one date.",
+  "key": [
+    "date",
+    "kind"
+  ],
+  "columns": [
+    {
+      "name": "date",
+      "type": "date32",
+      "description": "FOMC-related event date (YYYY-MM-DD)."
+    },
+    {
+      "name": "kind",
+      "type": "string",
+      "description": "Monetary-policy surprise category."
+    },
+    {
+      "name": "mps",
+      "type": "float64",
+      "description": "Monetary-policy surprise measure; units as in the source."
+    }
+  ],
+  "rows": 835,
+  "date_min": "1994-02-04",
+  "date_max": "2026-12-09",
+  "sources": [
+    {
+      "name": "monetary_policy_surprises.zip",
+      "url": "https://www.frbsf.org/wp-content/uploads/monetary-policy-surprises.zip",
+      "fetched_at": "2026-12-26T23:55:34+00:00",
+      "sha256": "0380660997fc82ac090cf7d694fc9613237ffef5f9156a5155c72330d492489e",
+      "license": "Federal Reserve Bank of San Francisco, public research data; cite the source"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:35.745590+00:00",
+  "build_script": "build/fomc_surprises.py"
+}

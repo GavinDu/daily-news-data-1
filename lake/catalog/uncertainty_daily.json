@@ -1,0 +1,110 @@
+{
+  "table": "uncertainty_daily",
+  "description": "Daily news-based uncertainty indexes: US economic policy uncertainty, infectious-disease equity volatility, geopolitical risk, trade policy uncertainty.",
+  "grain": "One row is one uncertainty index series on one calendar date.",
+  "key": [
+    "date",
+    "series"
+  ],
+  "columns": [
+    {
+      "name": "date",
+      "type": "date32",
+      "description": "Observation date (YYYY-MM-DD, timezone-naive)."
+    },
+    {
+      "name": "series",
+      "type": "string",
+      "description": "Uncertainty index series identifier."
+    },
+    {
+      "name": "value",
+      "type": "float64",
+      "description": "Daily uncertainty index value."
+    },
+    {
+      "name": "source_file",
+      "type": "string",
+      "description": "Input source file name."
+    }
+  ],
+  "rows": 81031,
+  "date_min": "1985-01-01",
+  "date_max": "2026-12-25",
+  "sources": [
+    {
+      "name": "epu_daily.csv",
+      "url": "https://www.policyuncertainty.com/media/All_Daily_Policy_Data.csv",
+      "fetched_at": "2026-12-26T23:55:25+00:00",
+      "sha256": "32943eb3686943a87886335e5a3dfb8f475416903da53685f6667551a6ca79ac",
+      "license": "Baker, Bloom and Davis, policyuncertainty.com: free, cite the source"
+    },
+    {
+      "name": "emv_infectious_daily.csv",
+      "url": "https://www.policyuncertainty.com/media/All_Infectious_EMV_Data.csv",
+      "fetched_at": "2026-12-26T23:55:28+00:00",
+      "sha256": "28ccf6f5ea6d82b359b9291ade48cd303493602d561744964c37d87c620957cb",
+      "license": "Baker, Bloom and Davis, policyuncertainty.com: free, cite the source"
+    },
+    {
+      "name": "gpr_data_gpr_daily_recent.xls",
+      "url": "https://www.matteoiacoviello.com/gpr_files/data_gpr_daily_recent.xls",
+      "fetched_at": "2026-12-26T23:55:37+00:00",
+      "sha256": "dac0727fae68f996db5eda66b33f67ba8c18ccfa28d14d716e3140dab277265e",
+      "license": "Caldara and Iacoviello, matteoiacoviello.com: free, cite the source"
+    },
+    {
+      "name": "tpu_tpu_web_latest.xlsx",
+      "url": "https://www.matteoiacoviello.com/tpu_files/tpu_web_latest.xlsx",
+      "fetched_at": "2026-12-26T23:55:40+00:00",
+      "sha256": "88d11acee9e5056bbfa4dcb952c20a0febc1628e061e4e8e7597aff8b11ec23e",
+      "license": "Caldara and Iacoviello, matteoiacoviello.com: free, cite the source"
+    }
+  ],
+  "series": [
+    {
+      "series": "epu_us_daily",
+      "source_file": "epu_daily.csv",
+      "date_min": "1985-01-01",
+      "date_max": "2026-12-25",
+      "rows": 15334
+    },
+    {
+      "series": "emv_infectious_daily",
+      "source_file": "emv_infectious_daily.csv",
+      "date_min": "1985-01-01",
+      "date_max": "2026-12-25",
+      "rows": 15334
+    },
+    {
+      "series": "gprd",
+      "source_file": "gpr_data_gpr_daily_recent.xls",
+      "date_min": "1985-01-01",
+      "date_max": "2026-12-21",
+      "rows": 15330
+    },
+    {
+      "series": "gprd_act",
+      "source_file": "gpr_data_gpr_daily_recent.xls",
+      "date_min": "1985-01-01",
+      "date_max": "2026-12-21",
+      "rows": 15330
+    },
+    {
+      "series": "gprd_threat",
+      "source_file": "gpr_data_gpr_daily_recent.xls",
+      "date_min": "1985-01-01",
+      "date_max": "2026-12-21",
+      "rows": 15330
+    },
+    {
+      "series": "tpu_daily",
+      "source_file": "tpu_tpu_web_latest.xlsx",
+      "date_min": "2015-01-01",
+      "date_max": "2026-12-21",
+      "rows": 4373
+    }
+  ],
+  "built_at": "2026-12-28T18:32:35.478547+00:00",
+  "build_script": "build/uncertainty_daily.py"
+}

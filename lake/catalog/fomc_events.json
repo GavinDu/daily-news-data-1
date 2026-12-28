@@ -1,0 +1,210 @@
+{
+  "table": "fomc_events",
+  "description": "Market-price changes in narrow windows around FOMC announcements from the SF Fed USMPD.",
+  "grain": "One row is one FOMC announcement date.",
+  "key": [
+    "date"
+  ],
+  "columns": [
+    {
+      "name": "date",
+      "type": "date32",
+      "description": "FOMC announcement date (YYYY-MM-DD)."
+    },
+    {
+      "name": "event_time",
+      "type": "timestamp[us]",
+      "description": "Announcement time as supplied, timezone-naive US Eastern local time."
+    },
+    {
+      "name": "sep",
+      "type": "bool",
+      "description": "Whether the event included a Summary of Economic Projections (SEP)."
+    },
+    {
+      "name": "unscheduled",
+      "type": "bool",
+      "description": "Whether the FOMC event was unscheduled."
+    },
+    {
+      "name": "press_conference",
+      "type": "bool",
+      "description": "Whether the event included a press conference (PC)."
+    },
+    {
+      "name": "mp1",
+      "type": "float64",
+      "description": "MP1 market-price change; units as in the source."
+    },
+    {
+      "name": "mp2",
+      "type": "float64",
+      "description": "MP2 market-price change; units as in the source."
+    },
+    {
+      "name": "ff1",
+      "type": "float64",
+      "description": "FF1 market-price change; units as in the source."
+    },
+    {
+      "name": "ff2",
+      "type": "float64",
+      "description": "FF2 market-price change; units as in the source."
+    },
+    {
+      "name": "ff3",
+      "type": "float64",
+      "description": "FF3 market-price change; units as in the source."
+    },
+    {
+      "name": "ff4",
+      "type": "float64",
+      "description": "FF4 market-price change; units as in the source."
+    },
+    {
+      "name": "ff5",
+      "type": "float64",
+      "description": "FF5 market-price change; units as in the source."
+    },
+    {
+      "name": "ff6",
+      "type": "float64",
+      "description": "FF6 market-price change; units as in the source."
+    },
+    {
+      "name": "ed1",
+      "type": "float64",
+      "description": "ED1 market-price change; units as in the source."
+    },
+    {
+      "name": "ed2",
+      "type": "float64",
+      "description": "ED2 market-price change; units as in the source."
+    },
+    {
+      "name": "ed3",
+      "type": "float64",
+      "description": "ED3 market-price change; units as in the source."
+    },
+    {
+      "name": "ed4",
+      "type": "float64",
+      "description": "ED4 market-price change; units as in the source."
+    },
+    {
+      "name": "ed5",
+      "type": "float64",
+      "description": "ED5 market-price change; units as in the source."
+    },
+    {
+      "name": "ed6",
+      "type": "float64",
+      "description": "ED6 market-price change; units as in the source."
+    },
+    {
+      "name": "ed7",
+      "type": "float64",
+      "description": "ED7 market-price change; units as in the source."
+    },
+    {
+      "name": "ed8",
+      "type": "float64",
+      "description": "ED8 market-price change; units as in the source."
+    },
+    {
+      "name": "ois1y",
+      "type": "float64",
+      "description": "OIS1Y market-price change; units as in the source."
+    },
+    {
+      "name": "ois2y",
+      "type": "float64",
+      "description": "OIS2Y market-price change; units as in the source."
+    },
+    {
+      "name": "ust3m",
+      "type": "float64",
+      "description": "UST3M market-price change; units as in the source."
+    },
+    {
+      "name": "ust6m",
+      "type": "float64",
+      "description": "UST6M market-price change; units as in the source."
+    },
+    {
+      "name": "ust2y",
+      "type": "float64",
+      "description": "UST2Y market-price change; units as in the source."
+    },
+    {
+      "name": "ust5y",
+      "type": "float64",
+      "description": "UST5Y market-price change; units as in the source."
+    },
+    {
+      "name": "ust10y",
+      "type": "float64",
+      "description": "UST10Y market-price change; units as in the source."
+    },
+    {
+      "name": "ust30y",
+      "type": "float64",
+      "description": "UST30Y market-price change; units as in the source."
+    },
+    {
+      "name": "tips5y",
+      "type": "float64",
+      "description": "TIPS5Y market-price change; units as in the source."
+    },
+    {
+      "name": "tips10y",
+      "type": "float64",
+      "description": "TIPS10Y market-price change; units as in the source."
+    },
+    {
+      "name": "tips30y",
+      "type": "float64",
+      "description": "TIPS30Y market-price change; units as in the source."
+    },
+    {
+      "name": "sp500",
+      "type": "float64",
+      "description": "SP500 market-price change; units as in the source."
+    },
+    {
+      "name": "spfut",
+      "type": "float64",
+      "description": "SPFUT market-price change; units as in the source."
+    },
+    {
+      "name": "dxy",
+      "type": "float64",
+      "description": "DXY market-price change; units as in the source."
+    },
+    {
+      "name": "eurusd",
+      "type": "float64",
+      "description": "EURUSD market-price change; units as in the source."
+    },
+    {
+      "name": "usdjpy",
+      "type": "float64",
+      "description": "USDJPY market-price change; units as in the source."
+    }
+  ],
+  "rows": 281,
+  "date_min": "1994-02-04",
+  "date_max": "2026-12-09",
+  "sources": [
+    {
+      "name": "usmpd.xlsx",
+      "url": "https://www.frbsf.org/wp-content/uploads/USMPD.xlsx",
+      "fetched_at": "2026-12-26T23:55:32+00:00",
+      "sha256": "5feac163a18b67d403b65007df31ee17d4e99c5d05d823f828908bb74b265bae",
+      "license": "Federal Reserve Bank of San Francisco, public research data; cite the source"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:35.741623+00:00",
+  "build_script": "build/fomc_surprises.py",
+  "notes": "Changes in market prices in a narrow window around each FOMC announcement (USMPD, SF Fed). Units as in the source."
+}

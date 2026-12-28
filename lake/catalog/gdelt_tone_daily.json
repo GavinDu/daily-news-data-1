@@ -1,0 +1,51 @@
+{
+  "table": "gdelt_tone_daily",
+  "description": "GDELT DOC 2.0 daily tone and volume for articles with themes ECON_STOCKMARKET or EPU_ECONOMY, by source country.",
+  "grain": "One row is one source country on one calendar date.",
+  "key": [
+    "date",
+    "country"
+  ],
+  "columns": [
+    {
+      "name": "date",
+      "type": "date32",
+      "description": "Observation date (YYYY-MM-DD, timezone-naive)."
+    },
+    {
+      "name": "country",
+      "type": "string",
+      "description": "Two-letter source country code."
+    },
+    {
+      "name": "tone",
+      "type": "float64",
+      "description": "Average GDELT DOC tone of matching articles."
+    },
+    {
+      "name": "article_count",
+      "type": "Int64",
+      "description": "Number of matching articles for the country and date."
+    },
+    {
+      "name": "all_articles",
+      "type": "Int64",
+      "description": "Total articles GDELT monitored that day, from the norm series."
+    }
+  ],
+  "rows": 50316,
+  "date_min": "2017-01-01",
+  "date_max": "2026-12-23",
+  "sources": [
+    {
+      "name": "GDELT DOC 2.0 API (timelinetone, timelinevolraw)",
+      "url": "https://api.gdeltproject.org/api/v2/doc/doc",
+      "fetched_at": "2026-12-24T16:15:00Z",
+      "sha256": "04949468aa0c0e5ffa399ef5df93dea6d55211abc103f81276ca140c08a4cbcb",
+      "license": "GDELT: free and open, cite the GDELT Project"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:35.043948+00:00",
+  "build_script": "build/gdelt_tone_daily.py",
+  "notes": "Missing in every country 2025-06-15..2025-07-01; volume collapses after 2026-10."
+}

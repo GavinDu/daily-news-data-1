@@ -1,0 +1,70 @@
+{
+  "table": "news_snapshots",
+  "description": "Metadata and integrity hashes for collected daily-news-data-1 JSON snapshots.",
+  "grain": "One row is one JSON snapshot file.",
+  "key": [
+    "file_path"
+  ],
+  "columns": [
+    {
+      "name": "file_path",
+      "type": "string",
+      "description": "Snapshot path relative to the source clone."
+    },
+    {
+      "name": "producer",
+      "type": "string",
+      "description": "Producer recorded in snapshot metadata."
+    },
+    {
+      "name": "backfill",
+      "type": "bool",
+      "description": "Whether the snapshot is a backfill."
+    },
+    {
+      "name": "generated_at",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "UTC timestamp when the snapshot was generated."
+    },
+    {
+      "name": "collection_window_start",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "Start of the snapshot collection window."
+    },
+    {
+      "name": "collection_window_end",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "End of the snapshot collection window."
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "Snapshot collection status."
+    },
+    {
+      "name": "event_count",
+      "type": "int64",
+      "description": "Number of events in the snapshot."
+    },
+    {
+      "name": "sha256",
+      "type": "string",
+      "description": "SHA-256 digest of the snapshot file."
+    }
+  ],
+  "rows": 1006,
+  "date_min": "2026-11-02",
+  "date_max": "2026-12-28",
+  "sources": [
+    {
+      "name": "GavinDu/daily-news-data-1 main",
+      "url": "https://github.com/GavinDu/daily-news-data-1",
+      "fetched_at": "2026-12-27T20:39:47-05:00",
+      "sha256": "8761187a3576a09fff7e474f7607bba8d137b66d",
+      "license": "Headlines and links from public news sources; see each url"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:37.099016+00:00",
+  "build_script": "build/news_events.py",
+  "commit": "8761187a3576a09fff7e474f7607bba8d137b66d"
+}
