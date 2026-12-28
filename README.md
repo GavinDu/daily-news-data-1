@@ -20,6 +20,7 @@ Gaps in the sources are left as gaps; nothing is filled in.
 | fomc_mps | event, kind | 835 | 1994-02-04 .. 2026-12-09 | SF Fed surprises |
 | firm_tpu_quarterly | firm, quarter | 119,953 | 2005Q1 .. 2019Q2 | Caldara et al. |
 | retail_release_dates | release day | 865 | 1953-09-02 .. 2027-12-15 | U.S. Census |
+| prices_daily | symbol, day | 231,186 | 1985-01-02 .. 2026-12-28 | Yahoo Finance |
 
 Notes:
 
@@ -34,8 +35,10 @@ Notes:
   funding lapse; their reference month is left empty because the lag was one
   to two months.
 
-Daily Yahoo prices (`prices_daily`) are built by `build/prices_daily.py` but not
-published here, because Yahoo's terms allow personal use only.
+`prices_daily` holds daily Yahoo Finance prices (231,186 rows, 174 symbols,
+1985-01-02 .. 2026-12-28), one row per symbol and day, built by
+`build/prices_daily.py`. Yahoo's terms allow personal use only, so check them
+before reusing this table.
 
 ## Rebuilding
 

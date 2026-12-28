@@ -1,0 +1,106 @@
+{
+  "table": "prices_daily",
+  "description": "Daily OHLCV prices, adjusted close, dividends, and splits from Yahoo Finance pulls.",
+  "grain": "One row is one symbol on one trading date.",
+  "key": [
+    "date",
+    "symbol"
+  ],
+  "columns": [
+    {
+      "name": "date",
+      "type": "date32",
+      "description": "Trading date (YYYY-MM-DD, timezone-naive)."
+    },
+    {
+      "name": "symbol",
+      "type": "string",
+      "description": "Ticker symbol from manifest."
+    },
+    {
+      "name": "open",
+      "type": "float64",
+      "description": "Opening price."
+    },
+    {
+      "name": "high",
+      "type": "float64",
+      "description": "Intraday high price."
+    },
+    {
+      "name": "low",
+      "type": "float64",
+      "description": "Intraday low price."
+    },
+    {
+      "name": "close",
+      "type": "float64",
+      "description": "Closing price."
+    },
+    {
+      "name": "adj_close",
+      "type": "float64",
+      "description": "Adjusted closing price."
+    },
+    {
+      "name": "volume",
+      "type": "Int64",
+      "description": "Trading volume."
+    },
+    {
+      "name": "dividends",
+      "type": "float64",
+      "description": "Dividend payout on the date."
+    },
+    {
+      "name": "splits",
+      "type": "float64",
+      "description": "Stock split ratio on the date."
+    },
+    {
+      "name": "pull_id",
+      "type": "string",
+      "description": "Source pull folder name."
+    },
+    {
+      "name": "fetched_at",
+      "type": "timestamp[us, tz=UTC]",
+      "description": "UTC timestamp when the pull was fetched."
+    }
+  ],
+  "rows": 231186,
+  "date_min": "1985-01-02",
+  "date_max": "2026-12-28",
+  "sources": [
+    {
+      "name": "Yahoo Finance through yfinance 1.2.0",
+      "url": "https://finance.yahoo.com",
+      "fetched_at": "2026-12-24T02:47:34.529483+00:00",
+      "sha256": "e50b00aa7c23a578361ac7364b0a955891935902cd3a806010323d4ca2c91281",
+      "license": "Yahoo Finance terms: personal use, no redistribution"
+    },
+    {
+      "name": "Yahoo Finance through yfinance 1.2.0",
+      "url": "https://finance.yahoo.com",
+      "fetched_at": "2026-12-24T03:42:58.842559+00:00",
+      "sha256": "bd98ea5c52f1b5bdb46e3dc82b6e0273f49864d4a7ada447cb9f9cce88b2717c",
+      "license": "Yahoo Finance terms: personal use, no redistribution"
+    },
+    {
+      "name": "Yahoo Finance through yfinance 1.2.0",
+      "url": "https://finance.yahoo.com",
+      "fetched_at": "2026-12-28T14:46:52.018582+00:00",
+      "sha256": "2ccfcecfa567d1fd1612fdc0b3a946a89aaf40a093be00691dd303ebfcb1a4de",
+      "license": "Yahoo Finance terms: personal use, no redistribution"
+    },
+    {
+      "name": "Yahoo Finance through yfinance 1.2.0",
+      "url": "https://finance.yahoo.com",
+      "fetched_at": "2026-12-28T16:43:51.353714+00:00",
+      "sha256": "ea4a044dba1cebbb482c0994722e33b155a814cdf2c4480b82ec2ae449496356",
+      "license": "Yahoo Finance terms: personal use, no redistribution"
+    }
+  ],
+  "built_at": "2026-12-28T18:32:34.808930+00:00",
+  "build_script": "build/prices_daily.py"
+}
