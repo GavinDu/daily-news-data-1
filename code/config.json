@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "note": "Fixed before the first live day. A change means a new version, noted in README.md.",
+ "markets": {
+  "SPY": {"name": "S&P 500", "partner": "^GSPC", "way": 1, "words": "s&p|stocks|stock (market|futures|index)|wall street|dow|equities|nasdaq"},
+  "QQQ": {"name": "Nasdaq 100", "partner": "^NDX", "way": 1, "words": "nasdaq|tech(nology)? stocks|tech[- ]stock|tech shares|stocks|stock (market|futures|index)|wall street|chip(maker)?s?|ai (trade|stocks|rout|selloff|sell-off)"},
+  "IWM": {"name": "small US companies", "partner": "^RUT", "way": 1, "words": "small[- ]caps?|russell|stocks|stock (market|futures|index)|wall street"},
+  "TLT": {"name": "long US Treasuries", "partner": "^TYX", "way": -1, "words": "treasur(y|ies)|bond|bonds|yields?"},
+  "HYG": {"name": "risky company bonds", "partner": "JNK", "way": 1, "words": "junk|high[- ]yield|credit|corporate bonds?|bonds?|yields?|stocks|wall street"},
+  "UUP": {"name": "US dollar", "partner": "DX-Y.NYB", "way": 1, "words": "dollar|greenback|yen|euro|currenc(y|ies)|forex"},
+  "GLD": {"name": "gold", "partner": "GC=F", "way": 1, "words": "gold|bullion|silver|precious metals?"},
+  "USO": {"name": "oil", "partner": "CL=F", "way": 1, "words": "oil|crude|brent|opec|gasoline"},
+  "BTC-USD": {"name": "bitcoin", "partner": null, "way": 1, "words": "bitcoin|btc|crypto\\w*"}
+ },
+ "kinds": {
+  "war": "war|wars|missiles?|airstrikes?|strikes on|ceasefire|invasion|troops|military|drones?|hormuz|blockade|attacks? on|truce|nuclear",
+  "trade": "tariffs?|trade (deal|war|truce|talks|agreement)|export (controls?|curbs?)|sanctions?|import dut(y|ies)",
+  "rates": "fed|federal reserve|rate (hikes?|cuts?|path|rise)|rates (unchanged|steady)|raises rates|interest rates?|central banks?|ecb|bank of japan|boj|bank of england|warsh|powell|treasury (buybacks?|auction)|debt buyback",
+  "jobs_and_prices": "cpi|ppi|pce|inflation|consumer prices|jobs (report|data)|payrolls?|unemployment|gdp|recession|retail sales",
+  "currencies": "intervention|currency|currencies|rate checks?|yen|dollar|devaluation",
+  "ai_and_tech": "ai|artificial intelligence|nvidia|openai|anthropic|chips?|chipmakers?|semiconductors?|data[- ]cent(er|re)s?|quantum|encryption",
+  "crypto": "bitcoin|btc|crypto\\w*|stablecoins?|ethereum|ether|binance|coinbase",
+  "politics": "elections?|midterms?|congress|senate|white house|shutdown|supreme court|prime minister|president|impeach\\w*|resigns?|nominat(es?|ed|ion)",
+  "energy": "opec\\+?|oil supply|pipeline|refiner(y|ies)|reserve release|lng|natural gas",
+  "credit": "defaults?|bankruptc(y|ies)|bankrupt|downgrades?|private credit|bank (failure|run)|liquidity",
+  "companies": "earnings|results|revenue|profit|guidance|ipo|merger|acquisition|takeover"
+ },
+ "near": {
+  "SPY": ["war", "trade", "rates", "jobs_and_prices", "ai_and_tech", "politics"],
+  "QQQ": ["ai_and_tech", "companies", "rates", "trade", "jobs_and_prices"],
+  "IWM": ["rates", "jobs_and_prices", "trade", "politics"],
+  "TLT": ["rates", "jobs_and_prices", "war", "politics"],
+  "HYG": ["credit", "rates", "war", "jobs_and_prices"],
+  "UUP": ["currencies", "rates", "trade", "jobs_and_prices"],
+  "GLD": ["rates", "war", "trade", "currencies"],
+  "USO": ["war", "energy", "trade"],
+  "BTC-USD": ["crypto", "ai_and_tech", "rates"]
+ },
+ "price_check": {"partner_normal_moves": 1.0, "doubt_evenings": 3},
+ "us_market_holidays": ["2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
+  "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"],
+ "calendar_ends": "2027-12-31",
+ "date_only_producers": ["google-news-rss"]
+}
